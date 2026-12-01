@@ -41,7 +41,7 @@ try {
         HashAlgorithm = 'SHA-256 of local file bytes before Git text normalization'
         ManifestSelfExclusion = 'sync-audit/* is generated inventory and is omitted from its own hashes; these reports are committed separately'
         PublicationQA = 'Not performed again by this synchronization task'
-        RemoteUpload = 'Pending authentication, private repository creation and push verification'
+        RemoteUpload = 'Pre-push inventory snapshot; consult INITIAL-UPLOAD.md and the latest local verified-result.json for completed upload verification'
     }
     $summary | ConvertTo-Json | Set-Content -LiteralPath (Join-Path $auditDir 'summary.json') -Encoding utf8
     $summary | ConvertTo-Json
