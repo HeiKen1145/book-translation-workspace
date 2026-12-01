@@ -1,0 +1,3 @@
+{"issue_id": "posadism-p073-note138-boundary", "segment_id": "p073-s005", "severity": "high", "category": "source alignment", "decision": "已修复并复核；第138条脚注位于正确正文段落。", "status": "resolved"}
+{"issue_id": "posadism-index-pagination", "segment_id": "index", "severity": "medium", "category": "index", "decision": "已按最终205页PDF重建正文及脚注页码，保留罗马数字前置页码。", "status": "resolved"}
+{"issue_id": "posadism-toc-refresh", "segment_id": "front-matter-toc", "severity": "low", "category": "navigation", "decision": "DOCX保留真实TOC字段；PDF已生成24个顶层书签。静态中文索引已随最终分页写入。", "status": "accepted_risk"}

@@ -1,0 +1,43 @@
+{
+  "updated": "2026-11-12",
+  "project": "i-want-to-believe-posadism",
+  "title": "我想相信：波萨达主义、不明飞行物与末日共产主义",
+  "segments": "work/segments-review-20261112-26.jsonl",
+  "total": 2157,
+  "status_counts": {
+    "draft": 1066,
+    "retain_source": 610,
+    "excluded": 481,
+    "untranslated": 0,
+    "reviewed": 0,
+    "approved": 0
+  },
+  "source_sha256": "5f54ba8f29a7557a95b959ad5092a7c7d7d917fb6f5b11d16ce8fb14c8163f0c",
+  "publication_qa_passed": false,
+  "final_artifacts": [],
+  "chapter_status": {
+    "chapter_2": "PDF pages 37-46 image-collated; citation registry and style review open",
+    "chapter_3": "PDF pages 47-54 image-collated; notes mapping and target-language-original review open",
+    "chapter_4": "PDF pages 55-68 image-collated; segment-boundary and endnote reconciliation still open",
+    "chapter_5": "PDF pages 69-71 image-collated and corrected; pages 72-85 and endnote reconciliation open"
+  },
+  "snapshot_audit": {
+    "base": "work/segments-review-20261112-23.jsonl",
+    "next": "work/segments-review-20261112-24.jsonl",
+    "latest": "work/segments-review-20261112-26.jsonl",
+    "decisions_applied": [
+      "work/review-decisions-ch04-pages65-68-20261112-24.jsonl",
+      "work/review-decisions-ch05-pages69-71-20261112-25.jsonl",
+      "work/review-decisions-structure-fixes-20261112-26.jsonl"
+    ],
+    "original_segments_jsonl_modified": false,
+    "stable_segment_count": 2157
+  },
+  "next": [
+    "continue chapter 5 PDF pages 72-85 against page images and segments",
+    "reconcile chapter 4 and 5 body note markers against PDF pages 221-257",
+    "continue full-book source-to-translation collation and target-language-original review",
+    "only after content gates produce and visually verify DOCX PDF EPUB",
+    "sync only verified deliverables to finished-books folder"
+  ]
+}

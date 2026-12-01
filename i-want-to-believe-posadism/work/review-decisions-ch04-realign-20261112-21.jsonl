@@ -1,0 +1,2 @@
+{"id":"p057-s001","target_text":"第七，" ,"notes":["PDF57图中接续上页句首的条目编号是7；紧跟下方短句译为“两项次要职务：战争部长秘书，以及劳工与社会福利秘书。”但该短句在当前片段库尚无独立源片段，应先修抽取映射，不把它强塞入不对应的长段。"]}
+{"id":"p057-s001","source_text":"I WANT TO BELIEVE\ntwo minor positions: Secretary to the Minister of War and Secretariat of\nLabor and Social Welfare.","target_text":"我想相信\n两项次要职务：战争部长秘书，以及劳工与社会福利秘书。","status":"draft","notes":["当前片段把重复页眉和前页履历续句合在一起；保留原ID，仅作为临时工作映射，待从PDF文本/OCR源层恢复其正确前页片段ID。"]}

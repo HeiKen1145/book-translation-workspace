@@ -1,0 +1,2 @@
+{"issue_id": "PR-BOOK01-109", "segment_id": "introduction-s0033", "category": "cross-chapter terminology consistency", "before": "中国改革就像玩层层叠", "after": "中国改革就像玩叠叠乐", "evidence": "Standardize Jenga as 叠叠乐 throughout the book; Chapter 6 already uses this established mainland form.", "status": "corrected"}
+{"issue_id": "PR-BOOK01-110", "segment_id": "introduction-s0034", "category": "cross-chapter terminology consistency", "before": "就像层层叠游戏一样", "after": "就像叠叠乐游戏一样", "evidence": "Standardize Jenga terminology across the introduction and Chapter 6.", "status": "corrected"}

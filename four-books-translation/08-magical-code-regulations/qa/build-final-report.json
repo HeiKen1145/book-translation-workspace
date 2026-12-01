@@ -1,0 +1,1465 @@
+{
+  "page_mm": [
+    170,
+    240
+  ],
+  "body_rows": 9251,
+  "footnotes": 0,
+  "reference_count": 0,
+  "reference_sequence_matches": true,
+  "footnote_report": {
+    "footnote_source_references": [],
+    "footnote_references": [],
+    "footnote_ids": []
+  },
+  "pagination": {
+    "footnote_ids": [],
+    "changed_ids": [],
+    "rule": "keepLines for notes up to 700 characters; longer notes may flow across pages",
+    "page_break_before_text": null,
+    "page_break_added": false
+  },
+  "index_terms": 0,
+  "index_terms_with_occurrences": 0,
+  "index_occurrences": [],
+  "missing_index_terms": [],
+  "toc_entries": [
+    {
+      "title": "第一编　总则",
+      "level": 0,
+      "chapter": "part-1",
+      "bookmark": "toc_part-1"
+    },
+    {
+      "title": "§ 101.1 关键术语定义",
+      "level": 1,
+      "chapter": "part-1",
+      "bookmark": "toc_part-1_h01"
+    },
+    {
+      "title": "§ 101.2 法规适用范围",
+      "level": 1,
+      "chapter": "part-1",
+      "bookmark": "toc_part-1_h02"
+    },
+    {
+      "title": "§ 101.3 魔法教育机构中积极参与的定义",
+      "level": 1,
+      "chapter": "part-1",
+      "bookmark": "toc_part-1_h03"
+    },
+    {
+      "title": "§ 101.4 禁止使用“大卫”（David）这一姓名",
+      "level": 1,
+      "chapter": "part-1",
+      "bookmark": "toc_part-1_h04"
+    },
+    {
+      "title": "§ 101.5 获授权施法者：定义与要求",
+      "level": 1,
+      "chapter": "part-1",
+      "bookmark": "toc_part-1_h05"
+    },
+    {
+      "title": "§ 101.6 合格生物：定义与分类",
+      "level": 1,
+      "chapter": "part-1",
+      "bookmark": "toc_part-1_h06"
+    },
+    {
+      "title": "§ 101.7 施法中的合理注意义务",
+      "level": 1,
+      "chapter": "part-1",
+      "bookmark": "toc_part-1_h07"
+    },
+    {
+      "title": "§ 101.8 本法典未涵盖的法术和情形",
+      "level": 1,
+      "chapter": "part-1",
+      "bookmark": "toc_part-1_h08"
+    },
+    {
+      "title": "§ 101.9 魔法法律人格与身份连续性",
+      "level": 1,
+      "chapter": "part-1",
+      "bookmark": "toc_part-1_h09"
+    },
+    {
+      "title": "§ 102.1 魔法治理结构与行政程序",
+      "level": 1,
+      "chapter": "part-1",
+      "bookmark": "toc_part-1_h10"
+    },
+    {
+      "title": "§ 102.2 民事、行政与刑事处罚",
+      "level": 1,
+      "chapter": "part-1",
+      "bookmark": "toc_part-1_h11"
+    },
+    {
+      "title": "§ 102.3 行政忠诚约束血誓",
+      "level": 1,
+      "chapter": "part-1",
+      "bookmark": "toc_part-1_h12"
+    },
+    {
+      "title": "第二编　执照、认证与审计",
+      "level": 0,
+      "chapter": "part-2",
+      "bookmark": "toc_part-2"
+    },
+    {
+      "title": "§ 201.1 一般执照要求",
+      "level": 1,
+      "chapter": "part-2",
+      "bookmark": "toc_part-2_h01"
+    },
+    {
+      "title": "§ 201.2 资优学生临时执照",
+      "level": 1,
+      "chapter": "part-2",
+      "bookmark": "toc_part-2_h02"
+    },
+    {
+      "title": "§ 201.3 执照续期与吊销",
+      "level": 1,
+      "chapter": "part-2",
+      "bookmark": "toc_part-2_h03"
+    },
+    {
+      "title": "§ 201.4 审计程序与不合规处罚",
+      "level": 1,
+      "chapter": "part-2",
+      "bookmark": "toc_part-2_h04"
+    },
+    {
+      "title": "§ 201.5 受限实践认证",
+      "level": 1,
+      "chapter": "part-2",
+      "bookmark": "toc_part-2_h05"
+    },
+    {
+      "title": "§ 201.6 外国执业者特别执照",
+      "level": 1,
+      "chapter": "part-2",
+      "bookmark": "toc_part-2_h06"
+    },
+    {
+      "title": "§ 201.7 魔法实体的机构执照",
+      "level": 1,
+      "chapter": "part-2",
+      "bookmark": "toc_part-2_h07"
+    },
+    {
+      "title": "§ 201.8 真有人会读这些东西吗",
+      "level": 1,
+      "chapter": "part-2",
+      "bookmark": "toc_part-2_h08"
+    },
+    {
+      "title": "§ 201.9 濒危魔法传统特别许可",
+      "level": 1,
+      "chapter": "part-2",
+      "bookmark": "toc_part-2_h09"
+    },
+    {
+      "title": "§ 202.1 执业者有限执照",
+      "level": 1,
+      "chapter": "part-2",
+      "bookmark": "toc_part-2_h10"
+    },
+    {
+      "title": "第三编　魔法教育机构参与制度",
+      "level": 0,
+      "chapter": "part-3",
+      "bookmark": "toc_part-3"
+    },
+    {
+      "title": "§ 301.1 魔法教育机构：定义与要求",
+      "level": 1,
+      "chapter": "part-3",
+      "bookmark": "toc_part-3_h01"
+    },
+    {
+      "title": "§ 301.2 按机构划分的参与要求",
+      "level": 1,
+      "chapter": "part-3",
+      "bookmark": "toc_part-3_h02"
+    },
+    {
+      "title": "§ 301.3 魔法教育机构认证",
+      "level": 1,
+      "chapter": "part-3",
+      "bookmark": "toc_part-3_h03"
+    },
+    {
+      "title": "§ 301.4 魔法教育机构双重注册",
+      "level": 1,
+      "chapter": "part-3",
+      "bookmark": "toc_part-3_h04"
+    },
+    {
+      "title": "§ 301.5 活动归组",
+      "level": 1,
+      "chapter": "part-3",
+      "bookmark": "toc_part-3_h05"
+    },
+    {
+      "title": "第四编　施法活动监管",
+      "level": 0,
+      "chapter": "part-4",
+      "bookmark": "toc_part-4"
+    },
+    {
+      "title": "§ 401.1 施法执照与法术分类",
+      "level": 1,
+      "chapter": "part-4",
+      "bookmark": "toc_part-4_h01"
+    },
+    {
+      "title": "§ 401.2 法术风险与复杂度等级",
+      "level": 1,
+      "chapter": "part-4",
+      "bookmark": "toc_part-4_h02"
+    },
+    {
+      "title": "§ 401.3 公共区域施法",
+      "level": 1,
+      "chapter": "part-4",
+      "bookmark": "toc_part-4_h03"
+    },
+    {
+      "title": "§ 401.4 施法中使用魔法物件与器物",
+      "level": 1,
+      "chapter": "part-4",
+      "bookmark": "toc_part-4_h04"
+    },
+    {
+      "title": "§ 401.5 按风险等级记录施法的要求",
+      "level": 1,
+      "chapter": "part-4",
+      "bookmark": "toc_part-4_h05"
+    },
+    {
+      "title": "§ 401.6 安全保障与比例合规义务",
+      "level": 1,
+      "chapter": "part-4",
+      "bookmark": "toc_part-4_h06"
+    },
+    {
+      "title": "§ 401.7 公共施法遵守《魔法保密法》的要求",
+      "level": 1,
+      "chapter": "part-4",
+      "bookmark": "toc_part-4_h07"
+    },
+    {
+      "title": "§ 401.8 公众魔法暴露的紧急措施",
+      "level": 1,
+      "chapter": "part-4",
+      "bookmark": "toc_part-4_h08"
+    },
+    {
+      "title": "§ 401.9 高风险施法环境结界规程",
+      "level": 1,
+      "chapter": "part-4",
+      "bookmark": "toc_part-4_h09"
+    },
+    {
+      "title": "§ 402.1 高风险魔法的实时施法监控与报告",
+      "level": 1,
+      "chapter": "part-4",
+      "bookmark": "toc_part-4_h10"
+    },
+    {
+      "title": "§ 402.2 能力受损施法与基于能力的限制",
+      "level": 1,
+      "chapter": "part-4",
+      "bookmark": "toc_part-4_h11"
+    },
+    {
+      "title": "§ 402.3 天生、狂野与失控魔法的监管",
+      "level": 1,
+      "chapter": "part-4",
+      "bookmark": "toc_part-4_h12"
+    },
+    {
+      "title": "§ 402.4 梦境、梦游与位面导引施法",
+      "level": 1,
+      "chapter": "part-4",
+      "bookmark": "toc_part-4_h13"
+    },
+    {
+      "title": "第五编　法术持续时间与终止",
+      "level": 0,
+      "chapter": "part-5",
+      "bookmark": "toc_part-5"
+    },
+    {
+      "title": "§ 501.1 法术持续时间与效果",
+      "level": 1,
+      "chapter": "part-5",
+      "bookmark": "toc_part-5_h01"
+    },
+    {
+      "title": "§ 501.2 法术的终止与撤销",
+      "level": 1,
+      "chapter": "part-5",
+      "bookmark": "toc_part-5_h02"
+    },
+    {
+      "title": "第六编　施法限制与豁免",
+      "level": 0,
+      "chapter": "part-6",
+      "bookmark": "toc_part-6"
+    },
+    {
+      "title": "§ 601.1 正当防卫施法豁免",
+      "level": 1,
+      "chapter": "part-6",
+      "bookmark": "toc_part-6_h01"
+    },
+    {
+      "title": "§ 601.2 对非魔法生物施法",
+      "level": 1,
+      "chapter": "part-6",
+      "bookmark": "toc_part-6_h02"
+    },
+    {
+      "title": "§ 601.3 运气或机遇操纵限制",
+      "level": 1,
+      "chapter": "part-6",
+      "bookmark": "toc_part-6_h03"
+    },
+    {
+      "title": "§ 601.4 自然灾害期间的施法豁免",
+      "level": 1,
+      "chapter": "part-6",
+      "bookmark": "toc_part-6_h04"
+    },
+    {
+      "title": "§ 601.5 旨在影响公共政策的魔法限制",
+      "level": 1,
+      "chapter": "part-6",
+      "bookmark": "toc_part-6_h05"
+    },
+    {
+      "title": "§ 601.6 战争中的施法",
+      "level": 1,
+      "chapter": "part-6",
+      "bookmark": "toc_part-6_h06"
+    },
+    {
+      "title": "§ 601.7 魔法间谍活动",
+      "level": 1,
+      "chapter": "part-6",
+      "bookmark": "toc_part-6_h07"
+    },
+    {
+      "title": "§ 601.8 实施暴力犯罪时使用非法魔法",
+      "level": 1,
+      "chapter": "part-6",
+      "bookmark": "toc_part-6_h08"
+    },
+    {
+      "title": "§ 601.9 庇护令与保护区",
+      "level": 1,
+      "chapter": "part-6",
+      "bookmark": "toc_part-6_h09"
+    },
+    {
+      "title": "§ 602.1 魔能抽取行为",
+      "level": 1,
+      "chapter": "part-6",
+      "bookmark": "toc_part-6_h10"
+    },
+    {
+      "title": "§ 602.2 满月法典化与时间性例外",
+      "level": 1,
+      "chapter": "part-6",
+      "bookmark": "toc_part-6_h11"
+    },
+    {
+      "title": "§ 602.3 秋收期豁免",
+      "level": 1,
+      "chapter": "part-6",
+      "bookmark": "toc_part-6_h12"
+    },
+    {
+      "title": "§ 602.4 魔法紧急令",
+      "level": 1,
+      "chapter": "part-6",
+      "bookmark": "toc_part-6_h13"
+    },
+    {
+      "title": "§ 602.5 每日施法上限与规避企图",
+      "level": 1,
+      "chapter": "part-6",
+      "bookmark": "toc_part-6_h14"
+    },
+    {
+      "title": "§ 602.6 临时发生生物变形之公民的着装要求",
+      "level": 1,
+      "chapter": "part-6",
+      "bookmark": "toc_part-6_h15"
+    },
+    {
+      "title": "第七编　魔法伦理与监督",
+      "level": 0,
+      "chapter": "part-7",
+      "bookmark": "toc_part-7"
+    },
+    {
+      "title": "§ 701.1 魔法实践伦理标准",
+      "level": 1,
+      "chapter": "part-7",
+      "bookmark": "toc_part-7_h01"
+    },
+    {
+      "title": "§ 701.2 禁止的魔法实践",
+      "level": 1,
+      "chapter": "part-7",
+      "bookmark": "toc_part-7_h02"
+    },
+    {
+      "title": "§ 701.3 信仰操纵与崇拜型魔力生成",
+      "level": 1,
+      "chapter": "part-7",
+      "bookmark": "toc_part-7_h03"
+    },
+    {
+      "title": "§ 701.4 地牢和魔法拘留区域（MDA）检查",
+      "level": 1,
+      "chapter": "part-7",
+      "bookmark": "toc_part-7_h04"
+    },
+    {
+      "title": "§ 701.5 伦理违规行为的报告与调查",
+      "level": 1,
+      "chapter": "part-7",
+      "bookmark": "toc_part-7_h05"
+    },
+    {
+      "title": "§ 701.6 伦理补救与整改措施",
+      "level": 1,
+      "chapter": "part-7",
+      "bookmark": "toc_part-7_h06"
+    },
+    {
+      "title": "§ 701.7 规制魔宠和其他受保护生物的伦理规定",
+      "level": 1,
+      "chapter": "part-7",
+      "bookmark": "toc_part-7_h07"
+    },
+    {
+      "title": "§ 701.8 法师失范与奥术审查",
+      "level": 1,
+      "chapter": "part-7",
+      "bookmark": "toc_part-7_h08"
+    },
+    {
+      "title": "§ 701.9 《魔法秘密法》",
+      "level": 1,
+      "chapter": "part-7",
+      "bookmark": "toc_part-7_h09"
+    },
+    {
+      "title": "§ 702.1 无理主张和论证",
+      "level": 1,
+      "chapter": "part-7",
+      "bookmark": "toc_part-7_h10"
+    },
+    {
+      "title": "§ 702.2 善意遵守《魔法监管法典》的规定",
+      "level": 1,
+      "chapter": "part-7",
+      "bookmark": "toc_part-7_h11"
+    },
+    {
+      "title": "§ 702.3 天选者、孤胆英雄及其他命运所系个人的规制",
+      "level": 1,
+      "chapter": "part-7",
+      "bookmark": "toc_part-7_h12"
+    },
+    {
+      "title": "§ 702.4 预言关联器具的规制与保管控制",
+      "level": 1,
+      "chapter": "part-7",
+      "bookmark": "toc_part-7_h13"
+    },
+    {
+      "title": "§ 702.5 疑似高智力鸭子的规制",
+      "level": 1,
+      "chapter": "part-7",
+      "bookmark": "toc_part-7_h14"
+    },
+    {
+      "title": "第八编：魔法物件规制",
+      "level": 0,
+      "chapter": "part-8",
+      "bookmark": "toc_part-8"
+    },
+    {
+      "title": "§ 801.1 魔法物件和器物的分类",
+      "level": 1,
+      "chapter": "part-8",
+      "bookmark": "toc_part-8_h01"
+    },
+    {
+      "title": "§ 801.2 魔法物件的登记与检查",
+      "level": 1,
+      "chapter": "part-8",
+      "bookmark": "toc_part-8_h02"
+    },
+    {
+      "title": "§ 801.3 魔法物件的转让与销售",
+      "level": 1,
+      "chapter": "part-8",
+      "bookmark": "toc_part-8_h03"
+    },
+    {
+      "title": "§ 801.4 魔法邻接辅助装置（MAAD）",
+      "level": 1,
+      "chapter": "part-8",
+      "bookmark": "toc_part-8_h04"
+    },
+    {
+      "title": "§ 801.5 魔法装置防篡改规程",
+      "level": 1,
+      "chapter": "part-8",
+      "bookmark": "toc_part-8_h05"
+    },
+    {
+      "title": "§ 801.6 地牢作为魔法构造体的规制",
+      "level": 1,
+      "chapter": "part-8",
+      "bookmark": "toc_part-8_h06"
+    },
+    {
+      "title": "§ 801.7 魔法物件飞行规章",
+      "level": 1,
+      "chapter": "part-8",
+      "bookmark": "toc_part-8_h07"
+    },
+    {
+      "title": "§ 801.8 魔杖登记与一般投诉",
+      "level": 1,
+      "chapter": "part-8",
+      "bookmark": "toc_part-8_h08"
+    },
+    {
+      "title": "§ 801.9 面包硬度与公共安全",
+      "level": 1,
+      "chapter": "part-8",
+      "bookmark": "toc_part-8_h09"
+    },
+    {
+      "title": "第九编：资源保护与环境影响",
+      "level": 0,
+      "chapter": "part-9",
+      "bookmark": "toc_part-9"
+    },
+    {
+      "title": "§ 901.1 地脉的保护与使用",
+      "level": 1,
+      "chapter": "part-9",
+      "bookmark": "toc_part-9_h01"
+    },
+    {
+      "title": "§ 901.2 元素魔法与资源管理",
+      "level": 1,
+      "chapter": "part-9",
+      "bookmark": "toc_part-9_h02"
+    },
+    {
+      "title": "§ 901.3 魔法实践环境影响的报告",
+      "level": 1,
+      "chapter": "part-9",
+      "bookmark": "toc_part-9_h03"
+    },
+    {
+      "title": "§ 901.4 魔法生态系统的枯竭与损害",
+      "level": 1,
+      "chapter": "part-9",
+      "bookmark": "toc_part-9_h04"
+    },
+    {
+      "title": "§ 901.5 魔法灾害救济与响应",
+      "level": 1,
+      "chapter": "part-9",
+      "bookmark": "toc_part-9_h05"
+    },
+    {
+      "title": "§ 901.6 建立和维护社区魔法储存库",
+      "level": 1,
+      "chapter": "part-9",
+      "bookmark": "toc_part-9_h06"
+    },
+    {
+      "title": "§ 901.7 共享魔法住所中的温度调节规制",
+      "level": 1,
+      "chapter": "part-9",
+      "bookmark": "toc_part-9_h07"
+    },
+    {
+      "title": "§ 901.8 共享魔法住所中的非标准卫生做法限制",
+      "level": 1,
+      "chapter": "part-9",
+      "bookmark": "toc_part-9_h08"
+    },
+    {
+      "title": "第十编：金融与经济规制",
+      "level": 0,
+      "chapter": "part-10",
+      "bookmark": "toc_part-10"
+    },
+    {
+      "title": "§ 1001.1 魔法金融欺诈与货币操纵",
+      "level": 1,
+      "chapter": "part-10",
+      "bookmark": "toc_part-10_h01"
+    },
+    {
+      "title": "§ 1001.2 金融市场中的禁止法术与附魔",
+      "level": 1,
+      "chapter": "part-10",
+      "bookmark": "toc_part-10_h02"
+    },
+    {
+      "title": "§ 1001.3 金融市场中的禁止运气或机会操纵",
+      "level": 1,
+      "chapter": "part-10",
+      "bookmark": "toc_part-10_h03"
+    },
+    {
+      "title": "§ 1001.4 通过幻术进行金融欺诈",
+      "level": 1,
+      "chapter": "part-10",
+      "bookmark": "toc_part-10_h04"
+    },
+    {
+      "title": "§ 1001.5 通过变形术进行金融欺诈",
+      "level": 1,
+      "chapter": "part-10",
+      "bookmark": "toc_part-10_h05"
+    },
+    {
+      "title": "§ 1001.6 魔法资产的捐赠与赠与",
+      "level": 1,
+      "chapter": "part-10",
+      "bookmark": "toc_part-10_h06"
+    },
+    {
+      "title": "§ 1001.7 请派人救援",
+      "level": 1,
+      "chapter": "part-10",
+      "bookmark": "toc_part-10_h07"
+    },
+    {
+      "title": "§ 1001.8 魔法资产的法律定义",
+      "level": 1,
+      "chapter": "part-10",
+      "bookmark": "toc_part-10_h08"
+    },
+    {
+      "title": "§ 1001.9 死亡时转让魔法资产",
+      "level": 1,
+      "chapter": "part-10",
+      "bookmark": "toc_part-10_h09"
+    },
+    {
+      "title": "§ 1002.1 魔法保险与责任",
+      "level": 1,
+      "chapter": "part-10",
+      "bookmark": "toc_part-10_h10"
+    },
+    {
+      "title": "第十一编：魔法实践中的合同法",
+      "level": 0,
+      "chapter": "part-11",
+      "bookmark": "toc_part-11"
+    },
+    {
+      "title": "§ 1101.1 魔法合同法的一般原则",
+      "level": 1,
+      "chapter": "part-11",
+      "bookmark": "toc_part-11_h01"
+    },
+    {
+      "title": "§ 1101.2 血魔法合同",
+      "level": 1,
+      "chapter": "part-11",
+      "bookmark": "toc_part-11_h02"
+    },
+    {
+      "title": "§ 1101.3 涉及灵兽的合同",
+      "level": 1,
+      "chapter": "part-11",
+      "bookmark": "toc_part-11_h03"
+    },
+    {
+      "title": "§ 1101.4 恶魔合同",
+      "level": 1,
+      "chapter": "part-11",
+      "bookmark": "toc_part-11_h04"
+    },
+    {
+      "title": "§ 1101.5 魔法合同中的对价",
+      "level": 1,
+      "chapter": "part-11",
+      "bookmark": "toc_part-11_h05"
+    },
+    {
+      "title": "第十二编：过失施法规制",
+      "level": 0,
+      "chapter": "part-12",
+      "bookmark": "toc_part-12"
+    },
+    {
+      "title": "§ 1201.1 过失施法的定义",
+      "level": 1,
+      "chapter": "part-12",
+      "bookmark": "toc_part-12_h01"
+    },
+    {
+      "title": "§ 1201.2 过失使用魔杖与不当施法技术",
+      "level": 1,
+      "chapter": "part-12",
+      "bookmark": "toc_part-12_h02"
+    },
+    {
+      "title": "§ 1201.3 过失调制药剂的做法",
+      "level": 1,
+      "chapter": "part-12",
+      "bookmark": "toc_part-12_h03"
+    },
+    {
+      "title": "§ 1201.4 有知觉物件的过失附魔",
+      "level": 1,
+      "chapter": "part-12",
+      "bookmark": "toc_part-12_h04"
+    },
+    {
+      "title": "§ 1201.5 安全与报告要求",
+      "level": 1,
+      "chapter": "part-12",
+      "bookmark": "toc_part-12_h05"
+    },
+    {
+      "title": "§ 1201.6 含卵食品制备的伦理标准",
+      "level": 1,
+      "chapter": "part-12",
+      "bookmark": "toc_part-12_h06"
+    },
+    {
+      "title": "第十三编：死灵术规制",
+      "level": 0,
+      "chapter": "part-13",
+      "bookmark": "toc_part-13"
+    },
+    {
+      "title": "§ 1301.1 死灵术的定义",
+      "level": 1,
+      "chapter": "part-13",
+      "bookmark": "toc_part-13_h01"
+    },
+    {
+      "title": "§ 1301.2 普通死灵术实践的限制",
+      "level": 1,
+      "chapter": "part-13",
+      "bookmark": "toc_part-13_h02"
+    },
+    {
+      "title": "§ 1301.3 复活实体的保管、控制与身份完整性",
+      "level": 1,
+      "chapter": "part-13",
+      "bookmark": "toc_part-13_h03"
+    },
+    {
+      "title": "§ 1301.4 死灵造物规制",
+      "level": 1,
+      "chapter": "part-13",
+      "bookmark": "toc_part-13_h04"
+    },
+    {
+      "title": "§ 1301.5 法律与安保用途的例外",
+      "level": 1,
+      "chapter": "part-13",
+      "bookmark": "toc_part-13_h05"
+    },
+    {
+      "title": "§ 1301.6 死灵术的研究与教育用途",
+      "level": 1,
+      "chapter": "part-13",
+      "bookmark": "toc_part-13_h06"
+    },
+    {
+      "title": "第十四编：恢复性魔法规制",
+      "level": 0,
+      "chapter": "part-14",
+      "bookmark": "toc_part-14"
+    },
+    {
+      "title": "§ 1401.1 恢复性魔法的定义",
+      "level": 1,
+      "chapter": "part-14",
+      "bookmark": "toc_part-14_h01"
+    },
+    {
+      "title": "§ 1401.2 治疗魔法中的伦理考量",
+      "level": 1,
+      "chapter": "part-14",
+      "bookmark": "toc_part-14_h02"
+    },
+    {
+      "title": "§ 1401.3 魔法修复与环境恢复的限制",
+      "level": 1,
+      "chapter": "part-14",
+      "bookmark": "toc_part-14_h03"
+    },
+    {
+      "title": "第十五编：新法术的创设",
+      "level": 0,
+      "chapter": "part-15",
+      "bookmark": "toc_part-15"
+    },
+    {
+      "title": "§ 1501.1 创设新法术的一般要求",
+      "level": 1,
+      "chapter": "part-15",
+      "bookmark": "toc_part-15_h01"
+    },
+    {
+      "title": "§ 1501.2 新法术的伦理与安全标准",
+      "level": 1,
+      "chapter": "part-15",
+      "bookmark": "toc_part-15_h02"
+    },
+    {
+      "title": "§ 1501.3 不稳定法术效果的报告要求",
+      "level": 1,
+      "chapter": "part-15",
+      "bookmark": "toc_part-15_h03"
+    },
+    {
+      "title": "§ 1501.4 魔法版权与法术所有权",
+      "level": 1,
+      "chapter": "part-15",
+      "bookmark": "toc_part-15_h04"
+    },
+    {
+      "title": "第十六编：火系魔法规制",
+      "level": 0,
+      "chapter": "part-16",
+      "bookmark": "toc_part-16"
+    },
+    {
+      "title": "§ 1601.1 火系魔法的一般限制",
+      "level": 1,
+      "chapter": "part-16",
+      "bookmark": "toc_part-16_h01"
+    },
+    {
+      "title": "§ 1601.2 火系魔法的伦理使用与安全规程",
+      "level": 1,
+      "chapter": "part-16",
+      "bookmark": "toc_part-16_h02"
+    },
+    {
+      "title": "§ 1601.3 火系魔法的环境影响",
+      "level": 1,
+      "chapter": "part-16",
+      "bookmark": "toc_part-16_h03"
+    },
+    {
+      "title": "第十七编：附魔",
+      "level": 0,
+      "chapter": "part-17",
+      "bookmark": "toc_part-17"
+    },
+    {
+      "title": "§ 1701.1 附魔的一般规则",
+      "level": 1,
+      "chapter": "part-17",
+      "bookmark": "toc_part-17_h01"
+    },
+    {
+      "title": "§ 1701.2 附魔安全规程",
+      "level": 1,
+      "chapter": "part-17",
+      "bookmark": "toc_part-17_h02"
+    },
+    {
+      "title": "第十八编：诅咒",
+      "level": 0,
+      "chapter": "part-18",
+      "bookmark": "toc_part-18"
+    },
+    {
+      "title": "§ 1801.1 诅咒的一般禁令",
+      "level": 1,
+      "chapter": "part-18",
+      "bookmark": "toc_part-18_h01"
+    },
+    {
+      "title": "§ 1801.2 法律或保护性诅咒的例外",
+      "level": 1,
+      "chapter": "part-18",
+      "bookmark": "toc_part-18_h02"
+    },
+    {
+      "title": "第十九编：魔法决斗",
+      "level": 0,
+      "chapter": "part-19",
+      "bookmark": "toc_part-19"
+    },
+    {
+      "title": "§ 1901.1 魔法决斗的定义",
+      "level": 1,
+      "chapter": "part-19",
+      "bookmark": "toc_part-19_h01"
+    },
+    {
+      "title": "§ 1901.2 决斗交战规则",
+      "level": 1,
+      "chapter": "part-19",
+      "bookmark": "toc_part-19_h02"
+    },
+    {
+      "title": "第二十编：变形术规制",
+      "level": 0,
+      "chapter": "part-20",
+      "bookmark": "toc_part-20"
+    },
+    {
+      "title": "§ 2001.1 获准的变形术实践",
+      "level": 1,
+      "chapter": "part-20",
+      "bookmark": "toc_part-20_h01"
+    },
+    {
+      "title": "§ 2001.2 对生物实施变形术的限制",
+      "level": 1,
+      "chapter": "part-20",
+      "bookmark": "toc_part-20_h02"
+    },
+    {
+      "title": "§ 2001.3 变形术中的伦理边界与同意",
+      "level": 1,
+      "chapter": "part-20",
+      "bookmark": "toc_part-20_h03"
+    },
+    {
+      "title": "§ 2001.4 变形术的合法用途与经济影响",
+      "level": 1,
+      "chapter": "part-20",
+      "bookmark": "toc_part-20_h04"
+    },
+    {
+      "title": "§ 2001.5 变形术的可逆性与责任",
+      "level": 1,
+      "chapter": "part-20",
+      "bookmark": "toc_part-20_h05"
+    },
+    {
+      "title": "§ 2001.6 变形物体与生物的规制",
+      "level": 1,
+      "chapter": "part-20",
+      "bookmark": "toc_part-20_h06"
+    },
+    {
+      "title": "第二十一编：心灵控制魔法规制",
+      "level": 0,
+      "chapter": "part-21",
+      "bookmark": "toc_part-21"
+    },
+    {
+      "title": "§ 2101.1 心灵控制魔法的一般限制",
+      "level": 1,
+      "chapter": "part-21",
+      "bookmark": "toc_part-21_h01"
+    },
+    {
+      "title": "§ 2101.2 执法中的心灵控制合法使用",
+      "level": 1,
+      "chapter": "part-21",
+      "bookmark": "toc_part-21_h02"
+    },
+    {
+      "title": "§ 2101.3 临时记忆删除：存储与检索标准",
+      "level": 1,
+      "chapter": "part-21",
+      "bookmark": "toc_part-21_h03"
+    },
+    {
+      "title": "§ 2101.4 操纵自由意志的伦理边界",
+      "level": 1,
+      "chapter": "part-21",
+      "bookmark": "toc_part-21_h04"
+    },
+    {
+      "title": "§ 2101.5 精神隐私与读心限制",
+      "level": 1,
+      "chapter": "part-21",
+      "bookmark": "toc_part-21_h05"
+    },
+    {
+      "title": "§ 2101.6 禁止使丈夫忘记结婚纪念日的咒语",
+      "level": 1,
+      "chapter": "part-21",
+      "bookmark": "toc_part-21_h06"
+    },
+    {
+      "title": "§ 2101.7 长期和反复使用心灵控制魔法",
+      "level": 1,
+      "chapter": "part-21",
+      "bookmark": "toc_part-21_h07"
+    },
+    {
+      "title": "§ 2101.8 同意与记录保存要求",
+      "level": 1,
+      "chapter": "part-21",
+      "bookmark": "toc_part-21_h08"
+    },
+    {
+      "title": "第二十二编：时间操纵魔法规章",
+      "level": 0,
+      "chapter": "part-22",
+      "bookmark": "toc_part-22"
+    },
+    {
+      "title": "§ 2201.1 时间旅行与时间变更限制",
+      "level": 1,
+      "chapter": "part-22",
+      "bookmark": "toc_part-22_h01"
+    },
+    {
+      "title": "§ 2201.2 时间操纵的获准使用",
+      "level": 1,
+      "chapter": "part-22",
+      "bookmark": "toc_part-22_h02"
+    },
+    {
+      "title": "§ 2201.3 时间悖论与异常",
+      "level": 1,
+      "chapter": "part-22",
+      "bookmark": "toc_part-22_h03"
+    },
+    {
+      "title": "§ 2201.4 时间旅行者的时代错置考量",
+      "level": 1,
+      "chapter": "part-22",
+      "bookmark": "toc_part-22_h04"
+    },
+    {
+      "title": "§ 2201.5 伦理考量与对现实的影响",
+      "level": 1,
+      "chapter": "part-22",
+      "bookmark": "toc_part-22_h05"
+    },
+    {
+      "title": "§ 2201.6 时间操纵的登记与监测",
+      "level": 1,
+      "chapter": "part-22",
+      "bookmark": "toc_part-22_h06"
+    },
+    {
+      "title": "§ 2201.7 紧急时间魔法规定",
+      "level": 1,
+      "chapter": "part-22",
+      "bookmark": "toc_part-22_h07"
+    },
+    {
+      "title": "第二十三编：跨维度旅行与现实操纵",
+      "level": 0,
+      "chapter": "part-23",
+      "bookmark": "toc_part-23"
+    },
+    {
+      "title": "§ 2301.1 跨维度旅行一般规章",
+      "level": 1,
+      "chapter": "part-23",
+      "bookmark": "toc_part-23_h01"
+    },
+    {
+      "title": "§ 2301.2 允许和禁止的维度",
+      "level": 1,
+      "chapter": "part-23",
+      "bookmark": "toc_part-23_h02"
+    },
+    {
+      "title": "§ 2301.3 跨维度旅行安全规程",
+      "level": 1,
+      "chapter": "part-23",
+      "bookmark": "toc_part-23_h03"
+    },
+    {
+      "title": "§ 2301.4 替代现实操纵：定义与限制",
+      "level": 1,
+      "chapter": "part-23",
+      "bookmark": "toc_part-23_h04"
+    },
+    {
+      "title": "§ 2301.5 维度旅行法术的登记与监测",
+      "level": 1,
+      "chapter": "part-23",
+      "bookmark": "toc_part-23_h05"
+    },
+    {
+      "title": "§ 2301.6 改变现实的伦理影响",
+      "level": 1,
+      "chapter": "part-23",
+      "bookmark": "toc_part-23_h06"
+    },
+    {
+      "title": "§ 2301.7 替代现实异常的遏制与纠正",
+      "level": 1,
+      "chapter": "part-23",
+      "bookmark": "toc_part-23_h07"
+    },
+    {
+      "title": "§ 2301.8 维度旅行许可与限制",
+      "level": 1,
+      "chapter": "part-23",
+      "bookmark": "toc_part-23_h08"
+    },
+    {
+      "title": "§ 2301.9 跨维度贸易规章",
+      "level": 1,
+      "chapter": "part-23",
+      "bookmark": "toc_part-23_h09"
+    },
+    {
+      "title": "第二十四编：魔法广播",
+      "level": 0,
+      "chapter": "part-24",
+      "bookmark": "toc_part-24"
+    },
+    {
+      "title": "§ 2401.1 魔法广播网络规制",
+      "level": 1,
+      "chapter": "part-24",
+      "bookmark": "toc_part-24_h01"
+    },
+    {
+      "title": "§ 2401.2 广播法术与附魔的限制",
+      "level": 1,
+      "chapter": "part-24",
+      "bookmark": "toc_part-24_h02"
+    },
+    {
+      "title": "§ 2401.3 向替代现实和维度广播",
+      "level": 1,
+      "chapter": "part-24",
+      "bookmark": "toc_part-24_h03"
+    },
+    {
+      "title": "§ 2401.4 公共魔法广播的监测与规制",
+      "level": 1,
+      "chapter": "part-24",
+      "bookmark": "toc_part-24_h04"
+    },
+    {
+      "title": "第二十五编：财产与分区规制",
+      "level": 0,
+      "chapter": "part-25",
+      "bookmark": "toc_part-25"
+    },
+    {
+      "title": "§ 2501.1 魔法财产与分区要求",
+      "level": 1,
+      "chapter": "part-25",
+      "bookmark": "toc_part-25_h01"
+    },
+    {
+      "title": "§ 2501.2 魔法区域与避难所的指定",
+      "level": 1,
+      "chapter": "part-25",
+      "bookmark": "toc_part-25_h02"
+    },
+    {
+      "title": "§ 2501.3 魔法保护地役权",
+      "level": 1,
+      "chapter": "part-25",
+      "bookmark": "toc_part-25_h03"
+    },
+    {
+      "title": "§ 2501.4 《魔法保密法》项下的指定区域与受保护地带",
+      "level": 1,
+      "chapter": "part-25",
+      "bookmark": "toc_part-25_h04"
+    },
+    {
+      "title": "第二十六编：豁免与保护",
+      "level": 0,
+      "chapter": "part-26",
+      "bookmark": "toc_part-26"
+    },
+    {
+      "title": "§ 2601.1 治理与执业中的魔法豁免",
+      "level": 1,
+      "chapter": "part-26",
+      "bookmark": "toc_part-26_h01"
+    },
+    {
+      "title": "§ 2601.2 紧急施法的豁免",
+      "level": 1,
+      "chapter": "part-26",
+      "bookmark": "toc_part-26_h02"
+    },
+    {
+      "title": "§ 2601.3 对魔法实体和传统的保护",
+      "level": 1,
+      "chapter": "part-26",
+      "bookmark": "toc_part-26_h03"
+    },
+    {
+      "title": "第二十七编：诡异生物",
+      "level": 0,
+      "chapter": "part-27",
+      "bookmark": "toc_part-27"
+    },
+    {
+      "title": "§ 2701.1 诡异生物的定义",
+      "level": 1,
+      "chapter": "part-27",
+      "bookmark": "toc_part-27_h01"
+    },
+    {
+      "title": "§ 2701.2 诡异生物的收容与检疫规程",
+      "level": 1,
+      "chapter": "part-27",
+      "bookmark": "toc_part-27_h02"
+    },
+    {
+      "title": "§ 2701.3 诡异威胁等级的分类",
+      "level": 1,
+      "chapter": "part-27",
+      "bookmark": "toc_part-27_h03"
+    },
+    {
+      "title": "§ 2701.4 诡异效应对现实及时空的影响",
+      "level": 1,
+      "chapter": "part-27",
+      "bookmark": "toc_part-27_h04"
+    },
+    {
+      "title": "§ 2701.5 仪式召唤与驱逐",
+      "level": 1,
+      "chapter": "part-27",
+      "bookmark": "toc_part-27_h05"
+    },
+    {
+      "title": "§ 2701.6 施法中禁止注入诡异影响",
+      "level": 1,
+      "chapter": "part-27",
+      "bookmark": "toc_part-27_h06"
+    },
+    {
+      "title": "§ 2701.7 诡异相关公共卫生与安全规章",
+      "level": 1,
+      "chapter": "part-27",
+      "bookmark": "toc_part-27_h07"
+    },
+    {
+      "title": "§ 2701.8 诡异遗物的监管",
+      "level": 1,
+      "chapter": "part-27",
+      "bookmark": "toc_part-27_h08"
+    },
+    {
+      "title": "第二十八编：龙类规章",
+      "level": 0,
+      "chapter": "part-28",
+      "bookmark": "toc_part-28"
+    },
+    {
+      "title": "§ 2801.1 龙类保护区与领地边界",
+      "level": 1,
+      "chapter": "part-28",
+      "bookmark": "toc_part-28_h01"
+    },
+    {
+      "title": "§ 2801.2 龙类飞行航线和移动限制",
+      "level": 1,
+      "chapter": "part-28",
+      "bookmark": "toc_part-28_h02"
+    },
+    {
+      "title": "§ 2801.3 龙类收容与魔法监测",
+      "level": 1,
+      "chapter": "part-28",
+      "bookmark": "toc_part-28_h03"
+    },
+    {
+      "title": "§ 2801.4 龙类魔法监管",
+      "level": 1,
+      "chapter": "part-28",
+      "bookmark": "toc_part-28_h04"
+    },
+    {
+      "title": "§ 2801.5 龙的权利与福利",
+      "level": 1,
+      "chapter": "part-28",
+      "bookmark": "toc_part-28_h05"
+    },
+    {
+      "title": "第二十九编：魔法保密行为",
+      "level": 0,
+      "chapter": "part-29",
+      "bookmark": "toc_part-29"
+    },
+    {
+      "title": "§ 2901.1 魔法保密行为的概述与目的",
+      "level": 1,
+      "chapter": "part-29",
+      "bookmark": "toc_part-29_h01"
+    },
+    {
+      "title": "§ 2901.2 秘密魔法行为的分类",
+      "level": 1,
+      "chapter": "part-29",
+      "bookmark": "toc_part-29_h02"
+    },
+    {
+      "title": "§ 2901.3 对秘密魔法的获授权访问",
+      "level": 1,
+      "chapter": "part-29",
+      "bookmark": "toc_part-29_h03"
+    },
+    {
+      "title": "§ 2901.4 处理秘密魔法的安全规程",
+      "level": 1,
+      "chapter": "part-29",
+      "bookmark": "toc_part-29_h04"
+    },
+    {
+      "title": "§ 2901.5 未经授权披露的报告",
+      "level": 1,
+      "chapter": "part-29",
+      "bookmark": "toc_part-29_h05"
+    },
+    {
+      "title": "第三十编：魔法实践中的隐私保护",
+      "level": 0,
+      "chapter": "part-30",
+      "bookmark": "toc_part-30"
+    },
+    {
+      "title": "§ 3001.1 魔法隐私的一般原则",
+      "level": 1,
+      "chapter": "part-30",
+      "bookmark": "toc_part-30_h01"
+    },
+    {
+      "title": "§ 3001.2 施法和仪式中的隐私",
+      "level": 1,
+      "chapter": "part-30",
+      "bookmark": "toc_part-30_h02"
+    },
+    {
+      "title": "§ 3001.3 魔法记录的保密性",
+      "level": 1,
+      "chapter": "part-30",
+      "bookmark": "toc_part-30_h03"
+    },
+    {
+      "title": "§ 3001.4 心灵感应与精神控制魔法中的隐私",
+      "level": 1,
+      "chapter": "part-30",
+      "bookmark": "toc_part-30_h04"
+    },
+    {
+      "title": "§ 3001.5 魔法监视与监测",
+      "level": 1,
+      "chapter": "part-30",
+      "bookmark": "toc_part-30_h05"
+    },
+    {
+      "title": "§ 3001.6 防范魔法窃听",
+      "level": 1,
+      "chapter": "part-30",
+      "bookmark": "toc_part-30_h06"
+    },
+    {
+      "title": "§ 3001.7 魔法隐私保护的法律例外",
+      "level": 1,
+      "chapter": "part-30",
+      "bookmark": "toc_part-30_h07"
+    },
+    {
+      "title": "§ 3001.8 魔法研究中的同意与披露",
+      "level": 1,
+      "chapter": "part-30",
+      "bookmark": "toc_part-30_h08"
+    },
+    {
+      "title": "第三十一编：定期更新、修订与补充材料",
+      "level": 0,
+      "chapter": "part-31",
+      "bookmark": "toc_part-31"
+    },
+    {
+      "title": "§ 3101.1 魔法法典更新指南",
+      "level": 1,
+      "chapter": "part-31",
+      "bookmark": "toc_part-31_h01"
+    },
+    {
+      "title": "§ 3101.2 修订程序与审查",
+      "level": 1,
+      "chapter": "part-31",
+      "bookmark": "toc_part-31_h02"
+    },
+    {
+      "title": "§ 3101.3 补充材料的发布",
+      "level": 1,
+      "chapter": "part-31",
+      "bookmark": "toc_part-31_h03"
+    },
+    {
+      "title": "第三十二编：关于魔法文书编纂与简化的监管命令",
+      "level": 0,
+      "chapter": "part-32",
+      "bookmark": "toc_part-32"
+    },
+    {
+      "title": "§ 3201.1 编纂过程中禁止无谓冗长与混淆性迂回表述",
+      "level": 1,
+      "chapter": "part-32",
+      "bookmark": "toc_part-32_h01"
+    },
+    {
+      "title": "§ 3201.2 对重复、冗余或反复文书的规范性限制",
+      "level": 1,
+      "chapter": "part-32",
+      "bookmark": "toc_part-32_h02"
+    },
+    {
+      "title": "§ 3201.3 减轻简化程序中过度官僚化的义务",
+      "level": 1,
+      "chapter": "part-32",
+      "bookmark": "toc_part-32_h03"
+    },
+    {
+      "title": "§ 3201.4 简化合规与冗余裁决委员会（SCRAB）",
+      "level": 1,
+      "chapter": "part-32",
+      "bookmark": "toc_part-32_h04"
+    },
+    {
+      "title": "作者简介",
+      "level": 0,
+      "chapter": "about-author",
+      "bookmark": "toc_about-author"
+    }
+  ],
+  "static_toc_entries": 238,
+  "static_index_entries": 0,
+  "includes_index": false,
+  "embedded_figures": [],
+  "embedded_figure_count": 0,
+  "embedded_front_images": [
+    "source-title-page"
+  ],
+  "embedded_front_image_count": 1
+}

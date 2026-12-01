@@ -1,0 +1,40 @@
+{
+  "format": "epub",
+  "source": "four-books-translation\\07-beast-that-shouted-love\\source\\The+Beast+That+Shouted+Love_+(z-library.sk,+1lib.sk,+z-lib.sk).epub",
+  "sha256": "b621224b8014a51b891dc01aa64211890c55778caf6408684e3f460a2342b3f1",
+  "spine_documents": 23,
+  "segments": 2808,
+  "part_counts": {
+    "praise": 10,
+    "front-matter": 2,
+    "introduction": 41,
+    "story_01": 92,
+    "story_02": 125,
+    "story_03": 62,
+    "story_04": 198,
+    "story_05": 303,
+    "story_06": 73,
+    "story_07": 35,
+    "story_08": 113,
+    "story_09": 36,
+    "story_10": 518,
+    "story_11": 162,
+    "story_12": 117,
+    "story_13": 313,
+    "story_14": 122,
+    "story_15": 486
+  },
+  "kind_counts": {
+    "heading": 54,
+    "paragraph": 2748,
+    "quotation": 4,
+    "front_matter": 2
+  },
+  "footnote_markers": 0,
+  "footnote_targets": 0,
+  "unreferenced_note_targets": 0,
+  "missing_note_targets": 0,
+  "images_referenced": 0,
+  "table_cells": 0,
+  "source_word_tokens": 95005
+}

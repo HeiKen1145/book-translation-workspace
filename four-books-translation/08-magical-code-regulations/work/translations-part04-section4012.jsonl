@@ -1,0 +1,54 @@
+{"id":"part-4-s0040","target_text":"§ 401.2 法术风险与复杂度等级","status":"reviewed"}
+{"id":"part-4-s0041","target_text":"（a）风险分类要求。","status":"reviewed"}
+{"id":"part-4-s0042","target_text":"凡属§ 101.1所称“魔法”的施法、附魔活动、仪式操作、魔法传送、器物启动、环境操纵或其他行为，均须在开始、授权、监督或协助前适当确定风险等级。","status":"reviewed"}
+{"id":"part-4-s0043","target_text":"任何魔法活动在依本条明确指定风险分类并形成记录之前，不得开始。","status":"reviewed"}
+{"id":"part-4-s0044","target_text":"未依本款要求对活动进行分类的，构成违反§ 101.7。","status":"reviewed"}
+{"id":"part-4-s0045","target_text":"（b）认定标准。","status":"reviewed"}
+{"id":"part-4-s0046","target_text":"风险等级应根据全部事实和情形认定，包括但不限于：","status":"reviewed"}
+{"id":"part-4-s0047","target_text":"（1）人身伤害、财产损害、生态扰乱或魔能不稳定的可预见性。","status":"reviewed"}
+{"id":"part-4-s0048","target_text":"（2）发生故障、不稳定或失去控制时潜在损害的严重程度。","status":"reviewed"}
+{"id":"part-4-s0049","target_text":"（3）正常使用期间可以合理预期的操作控制程度。","status":"reviewed"}
+{"id":"part-4-s0050","target_text":"（4）是否涉及无照、临时、受监督或在其他方面处于弱势的执业者。","status":"reviewed"}
+{"id":"part-4-s0051","target_text":"（5）是否使用第八编规制的附魔物件。","status":"reviewed"}
+{"id":"part-4-s0052","target_text":"（6）活动发生的环境背景，包括是否具备封控措施。","status":"reviewed"}
+{"id":"part-4-s0053","target_text":"（7）实质相似活动以往有文件记录的任何事件、不稳定报告、执法认定或整改措施。","status":"reviewed"}
+{"id":"part-4-s0054","target_text":"任何单一因素均不得起决定作用。分类不得取决于施法者主观上的自信、意图或声誉。","status":"reviewed"}
+{"id":"part-4-s0055","target_text":"（c）风险类别。","status":"reviewed"}
+{"id":"part-4-s0056","target_text":"（1）第一级：最低风险。在正常实施和合理可预见的变化下，法术不存在造成人身伤害、财产损害、生态扰乱、形而上不稳定、连锁魔能干扰或不可逆后果之实质可能性的，应归为低风险。","status":"reviewed"}
+{"id":"part-4-s0057","target_text":"（A）判断法术是否符合低风险条件时，相关考量包括：","status":"reviewed"}
+{"id":"part-4-s0058","target_text":"（i）运作机制是否始终完全处于施法者直接且持续的控制之下；","status":"reviewed"}
+{"id":"part-4-s0059","target_text":"（ii）意志、咒语吟诵或能量导引停止时，法术效果是否随之终止；","status":"reviewed"}
+{"id":"part-4-s0060","target_text":"（iii）法术是否不会产生自主、半自主或自我维持的显现；","status":"reviewed"}
+{"id":"part-4-s0061","target_text":"（iv）法术是否不会实质改变身份、人格、时间性、概率、因果关系、生物完整性或形而上连续性；","status":"reviewed"}
+{"id":"part-4-s0062","target_text":"（v）法术是否不会传播至其预定主体、物件或作用位置以外；","status":"reviewed"}
+{"id":"part-4-s0063","target_text":"（vi）法术是否不会以可能放大或造成失稳的方式，与环境魔法场发生实质相互作用。","status":"reviewed"}
+{"id":"part-4-s0064","target_text":"（B）不得仅因某项法术为人熟知、使用频繁、用于教学环境、属于文化传统或过去未被执法，即将其归为低风险。","status":"reviewed"}
+{"id":"part-4-s0065","target_text":"（C）归为低风险的法术在合理可预见条件下产生不稳定或附带后果的，必须依第（2）项或第（3）项重新分类。","status":"reviewed"}
+{"id":"part-4-s0066","target_text":"（2）第二级：中等风险。缺少符合§ 401.6的基本安全保障时，法术存在造成不稳定、非预期传播、附带后果、局部损害，或对人员、财产、环境或现有附魔产生实质干扰之可预见风险的，应归为中等风险。","status":"reviewed"}
+{"id":"part-4-s0067","target_text":"（A）存在下列一项或多项因素的，适宜依本项分类：","status":"reviewed"}
+{"id":"part-4-s0068","target_text":"（i）法术以并非微不足道的方式改变物理形态、元素平衡、生物状态、环境状况、奥术结构或人工附魔；","status":"reviewed"}
+{"id":"part-4-s0069","target_text":"（ii）法术产生的效果持续至施法时刻之后；","status":"reviewed"}
+{"id":"part-4-s0070","target_text":"（iii）法术与现有防护结界、附魔、构造体、地脉或环境魔法基础设施发生相互作用；","status":"reviewed"}
+{"id":"part-4-s0071","target_text":"（iv）法术需要持续集中注意力、分阶段实施、延迟触发或附条件启动；","status":"reviewed"}
+{"id":"part-4-s0072","target_text":"（v）法术产生的效果能够影响其作用范围内未表示同意的人员；","status":"reviewed"}
+{"id":"part-4-s0073","target_text":"（vi）法术涉及有限度的概率操纵、有限的时间改变或附条件的因果修正。","status":"reviewed"}
+{"id":"part-4-s0074","target_text":"（B）多个低风险法术按照协调序列、统一设计或累积仪式实施，其综合效果会实质增加可预见的不稳定或后果的，应归为中等风险。","status":"reviewed"}
+{"id":"part-4-s0075","target_text":"（C）在任何执法、民事或行政程序中，符合本款标准的法术应归为低风险的证明责任由责任施法者承担，并须有同期文件支持。","status":"reviewed"}
+{"id":"part-4-s0076","target_text":"（3）第三级：高风险。缺少强化安全保障时，法术存在造成严重人身伤害、结构失稳、大规模生态失衡、形而上碎裂、系统性干扰、不可逆改变，或超出局部封控范围的连锁后果之可预见风险的，应归为高风险。","status":"reviewed"}
+{"id":"part-4-s0077","target_text":"（A）存在下列情形的，适宜依本项分类：","status":"reviewed"}
+{"id":"part-4-s0078","target_text":"（i）法术实质改变身份、记忆、意识、灵魂绑定状态、形而上连续性或人格；","status":"reviewed"}
+{"id":"part-4-s0079","target_text":"（ii）法术对时间性的操纵超出孤立、可逆或严格限定的范围；","status":"reviewed"}
+{"id":"part-4-s0080","target_text":"（iii）法术以可能产生系统性连锁效应的方式改变概率、因果关系或命运；","status":"reviewed"}
+{"id":"part-4-s0081","target_text":"（iv）法术实质扰乱生命力阈值、复活参数或存在稳定性；","status":"reviewed"}
+{"id":"part-4-s0082","target_text":"（v）法术产生自主、半自主或自我传播的显现；","status":"reviewed"}
+{"id":"part-4-s0083","target_text":"（vi）法术有灾难性滥用、结构不稳定或执法干预的记录。","status":"reviewed"}
+{"id":"part-4-s0084","target_text":"（B）任何法术的效果无法通过通常的恢复或封控魔法合理逆转、终止或减轻的，推定为高风险。","status":"reviewed"}
+{"id":"part-4-s0085","target_text":"（C）反驳高风险分类的证明责任由责任施法者承担，并须有技术分析、先例和有文件记录的合规历史支持。","status":"reviewed"}
+{"id":"part-4-s0086","target_text":"（d）记录与推定。","status":"reviewed"}
+{"id":"part-4-s0087","target_text":"（a）款要求的风险分类应依§ 401.5形成记录。未记录分类的，产生该法术至少属于中等风险的可反驳推定。在民事或行政程序中，缺少文件记录可以作为不合规证据采纳。","status":"reviewed"}
+{"id":"part-4-s0088","target_text":"（e）合并认定。","status":"reviewed"}
+{"id":"part-4-s0089","target_text":"因运作目的、共用附魔装置、监督权限或时间接近性而存在实质联系的魔法活动，应合并进行分类。人为拆分以降低风险等级的，构成§ 702.2项下规避行为。","status":"reviewed"}
+{"id":"part-4-s0090","target_text":"（f）交叉引用。","status":"reviewed"}
+{"id":"part-4-s0091","target_text":"关于记录要求，见§ 401.5。关于合理注意义务，见§ 101.7。关于受限或禁止的实践，见§ 201.5。","status":"reviewed"}
+{"id":"part-4-s0092","target_text":"（g）历史注释。","status":"reviewed"}
+{"id":"part-4-s0093","target_text":"依据1996年9日（星期三）C.C.D. 4102、86 MR 1197制定；此前各机构分类做法不一致，并经常把危险法术错误描述为“普通”或“传统”法术，造成大范围不合规。依据2004年18日（星期二）C.C.D. 4776、89 MR 2330修订，以明确证明责任分配和合并认定原则。依据2026年3日（星期五）C.C.D. 5320、94 MR 2011修订，以处理复合风险施法、环境魔法场放大，以及涉及混合魔法学派的分类争议。","status":"reviewed"}

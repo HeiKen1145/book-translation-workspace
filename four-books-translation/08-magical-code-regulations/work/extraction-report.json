@@ -1,0 +1,185 @@
+{
+  "format": "pdf",
+  "source": "F:\\学习资料\\待翻译文件\\four-books-translation\\08-magical-code-regulations\\source\\The+Magical+Code+of+Regulat_+(z-library.sk,+1lib.sk,+z-lib.sk).pdf",
+  "sha256": "dffeb92a937f6df84c4a9b68cd9316b0e33509ad7e6523c1755b39ecd3407ccd",
+  "pages": 392,
+  "searchable_pages": 392,
+  "segments": 9402,
+  "part_counts": {
+    "front-matter": 93,
+    "part-1": 543,
+    "part-2": 441,
+    "part-3": 180,
+    "part-4": 563,
+    "part-5": 83,
+    "part-6": 690,
+    "part-7": 762,
+    "part-8": 492,
+    "part-9": 450,
+    "part-10": 549,
+    "part-11": 245,
+    "part-12": 207,
+    "part-13": 210,
+    "part-14": 96,
+    "part-15": 133,
+    "part-16": 106,
+    "part-17": 70,
+    "part-18": 61,
+    "part-19": 58,
+    "part-20": 165,
+    "part-21": 362,
+    "part-22": 271,
+    "part-23": 460,
+    "part-24": 173,
+    "part-25": 194,
+    "part-26": 89,
+    "part-27": 419,
+    "part-28": 356,
+    "part-29": 223,
+    "part-30": 386,
+    "part-31": 121,
+    "part-32": 148,
+    "about-author": 3
+  },
+  "kind_counts": {
+    "heading": 2263,
+    "paragraph": 7106,
+    "chapter_title": 33
+  },
+  "footnote_markers": 0,
+  "outline_boundaries": {
+    "4": {
+      "part": "front-matter",
+      "title": "Table of Contents"
+    },
+    "9": {
+      "part": "part-1",
+      "title": "Part I: General Provisions"
+    },
+    "39": {
+      "part": "part-2",
+      "title": "Part II: Licensing, Certifications, and Audits"
+    },
+    "58": {
+      "part": "part-3",
+      "title": "Part III: Participation in Magical Educational Institutions"
+    },
+    "69": {
+      "part": "part-4",
+      "title": "Part IV: Spellcasting Regulations"
+    },
+    "96": {
+      "part": "part-5",
+      "title": "Part V: Spell Duration and Termination"
+    },
+    "100": {
+      "part": "part-6",
+      "title": "Part VI: Spellcasting Limitations and Exemptions"
+    },
+    "127": {
+      "part": "part-7",
+      "title": "Part VII: Magical Ethics and Oversight"
+    },
+    "157": {
+      "part": "part-8",
+      "title": "Part VIII: Magical Object Regulation"
+    },
+    "176": {
+      "part": "part-9",
+      "title": "Part IX: Resource Conservation and Environmental Impact"
+    },
+    "192": {
+      "part": "part-10",
+      "title": "Part X: Financial and Economic Regulations"
+    },
+    "213": {
+      "part": "part-11",
+      "title": "Part XI: Contract Law in Magical Practices"
+    },
+    "224": {
+      "part": "part-8",
+      "title": "Part VIII: Magical Object Regulation"
+    },
+    "233": {
+      "part": "part-13",
+      "title": "Part XIII: Necromancy Regulations"
+    },
+    "242": {
+      "part": "part-14",
+      "title": "Part XIV: Restorative Magic Regulations"
+    },
+    "246": {
+      "part": "part-15",
+      "title": "Part XV: Creation of New Spells"
+    },
+    "252": {
+      "part": "part-16",
+      "title": "Part XVI: Fire-Based Magic Regulations"
+    },
+    "257": {
+      "part": "part-17",
+      "title": "Part XVII: Enchantments"
+    },
+    "260": {
+      "part": "part-18",
+      "title": "Part XVIII: Curses"
+    },
+    "263": {
+      "part": "part-19",
+      "title": "Part XIX: Magical Duels"
+    },
+    "266": {
+      "part": "part-20",
+      "title": "Part XX: Transfiguration Regulations"
+    },
+    "273": {
+      "part": "part-21",
+      "title": "Part XXI: Mind-Control Magic Regulations"
+    },
+    "288": {
+      "part": "part-22",
+      "title": "Part XXII: Time Manipulation Magic Regulations"
+    },
+    "299": {
+      "part": "part-23",
+      "title": "Part XXIII: Interdimensional Travel and Reality Manipulation"
+    },
+    "315": {
+      "part": "part-24",
+      "title": "Part XXIV: Magical Broadcasting"
+    },
+    "322": {
+      "part": "part-25",
+      "title": "Part XXV: Property and Zoning Regulations"
+    },
+    "330": {
+      "part": "part-26",
+      "title": "Part XXVI: Immunities and Protections"
+    },
+    "334": {
+      "part": "part-27",
+      "title": "Part XXVII: Creatures of Eldritch Origin"
+    },
+    "348": {
+      "part": "part-28",
+      "title": "Part XXVIII: Dragon Regulations"
+    },
+    "360": {
+      "part": "part-29",
+      "title": "Part XXIX: Magical Acts of Secrecy"
+    },
+    "368": {
+      "part": "part-30",
+      "title": "Part XXX: Protection of Privacy in Magical Practices"
+    },
+    "380": {
+      "part": "part-31",
+      "title": "Part XXXI: Periodic Updates, Amendments, and Supplements"
+    },
+    "384": {
+      "part": "part-32",
+      "title": "Part XXXII: Regulatory Mandates Concerning the Codification and Simplification of Magical Documentation"
+    }
+  },
+  "source_word_tokens": 120274
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "issue_id": "PR-BOOK01-069",
+    "id": "fn-0022",
+    "category": "term precision",
+    "old": "国家曾以若干形式参与或垄断铁盐产业。",
+    "new": "国家曾以若干形式参与或垄断铁器和盐业。",
+    "evidence": "Authority refers separately to the iron and salt industries; 铁盐产业 is an opaque compression."
+  },
+  {
+    "issue_id": "PR-BOOK01-070",
+    "id": "fn-0033",
+    "category": "academic terminology",
+    "old": "原始凯恩斯主义",
+    "new": "前凯恩斯主义",
+    "evidence": "Proto-Keynesianism is conventionally rendered 前凯恩斯主义 in Chinese academic prose."
+  }
+]

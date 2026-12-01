@@ -1,0 +1,6 @@
+[
+  {"issue_id":"WEB-C01-001","segment_id":"1-s0017","severity":"low","category":"source date","source_excerpt":"Spring and Autumn period (772–476 BCE)","question":"原书写作公元前772—前476年，通行断代通常从公元前770年起算。","recommendation":"正文忠实保留原书年份，终校时由出版社决定是否校正或加译者注。","decision":"暂保留公元前772—前476年，不静默改写。","status":"accepted_risk"},
+  {"issue_id":"WEB-C01-002","segment_id":"1-s0053","severity":"medium","category":"source proper name","source_excerpt":"Duke Wen of the Wen State","question":"原书英文疑有讹误；李悝所仕为魏文侯。","recommendation":"依据中国史通行专名规范为魏文侯，并登记原文异常。","decision":"译文使用魏文侯，待终校核对原版勘误。","status":"resolved"},
+  {"issue_id":"WEB-C01-003","segment_id":"1-s0062","severity":"medium","category":"source logic","source_excerpt":"the price would still be higher in autumn than in spring and summer","question":"该句称秋季粮价仍高于春夏，与同段秋季供给增加、价格较低的解释相矛盾。","recommendation":"不擅自反转作者句意，正文按原文翻译并列入终校问题单。","decision":"暂译为秋季粮价仍会高于春夏，等待出版社核定。","status":"accepted_risk"},
+  {"issue_id":"WEB-C01-004","segment_id":"1-s0082","severity":"high","category":"source date","source_excerpt":"After Emperor Wu died in 81 BCE","question":"同章前文将汉武帝在位时间正确写为公元前141—前87年；公元前81年是盐铁会议年份，并非其去世年份。","recommendation":"正文忠实保留原书日期并登记严重内部矛盾，终校时核对原版勘误后决定改正或加注。","decision":"暂保留公元前81年，不静默纠错。","status":"accepted_risk"}
+]

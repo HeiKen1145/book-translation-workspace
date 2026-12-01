@@ -1,0 +1,44 @@
+{"id":"part-2-s0001","target_text":"第二编　执照、认证与审计","status":"reviewed"}
+{"id":"part-2-s0002","target_text":"§ 201.1 一般执照要求","status":"reviewed"}
+{"id":"part-2-s0003","target_text":"（a）目的与范围。","status":"reviewed"}
+{"id":"part-2-s0004","target_text":"本条规定取得魔法实践一般执照的要求。个人拟依§ 401.1施用法术，或者在《魔法监管法典》（MCOR）管辖范围内从事受监管的魔法活动，必须取得执照。本条适用于§ 101.1（a）（2）所称全部“施法者”。§ 101.1（a）（3）所称从业者只能依§ 201.9申请有限执照。","status":"reviewed"}
+{"id":"part-2-s0005","target_text":"（b）资格要求。","status":"reviewed"}
+{"id":"part-2-s0006","target_text":"个人申请一般执照，必须符合下列标准：","status":"reviewed"}
+{"id":"part-2-s0007","target_text":"（1）教育资格。","status":"reviewed"}
+{"id":"part-2-s0008","target_text":"（A）在依§ 301.3取得认证的获认可魔法教育机构（MEI）完成至少两（2）年的学习。","status":"reviewed"}
+{"id":"part-2-s0009","target_text":"（B）教育课程必须包括§ 101.1所称至少一个获认可魔法学派的课程，以及符合§ 301.2标准的施法实践活动。","status":"reviewed"}
+{"id":"part-2-s0010","target_text":"（C）未在魔法教育机构就读的从业者，必须提交同等学习经历的证明，并附理事会总会作出的独立评估。","status":"reviewed"}
+{"id":"part-2-s0011","target_text":"（2）能力证明。","status":"reviewed"}
+{"id":"part-2-s0012","target_text":"（A）申请人必须通过执照与授权部（DLA）组织的能力考试，证明具备魔法理论知识和实践运用能力。","status":"reviewed"}
+{"id":"part-2-s0013","target_text":"（B）申请熟练施法者或大师级施法者等级（§ 101.1（a）（2）（A））的，还必须提交有监督施法活动记录（§ 401.5）及持照教师出具的推荐证明。","status":"reviewed"}
+{"id":"part-2-s0014","target_text":"（3）背景核查。","status":"reviewed"}
+{"id":"part-2-s0015","target_text":"（A）所有申请人均必须通过背景核查，确认其遵守§ 701.1规定的伦理标准。","status":"reviewed"}
+{"id":"part-2-s0016","target_text":"（B）此前曾有违反本法典伦理规定记录的个人，可以接受额外审查，并可能被拒绝颁发执照。","status":"reviewed"}
+{"id":"part-2-s0017","target_text":"（c）申请程序。","status":"reviewed"}
+{"id":"part-2-s0018","target_text":"（1）提交要求。","status":"reviewed"}
+{"id":"part-2-s0019","target_text":"（A）申请人必须填写并提交9342-A号表（一般魔法执照申请），同时提交下列证明材料：","status":"reviewed"}
+{"id":"part-2-s0020","target_text":"（i）教育资格证明（§ 201.1（b）（1））；","status":"reviewed"}
+{"id":"part-2-s0021","target_text":"（ii）能力考试成绩；","status":"reviewed"}
+{"id":"part-2-s0022","target_text":"（iii）熟练级或大师级申请人的推荐证明及施法记录。","status":"reviewed"}
+{"id":"part-2-s0023","target_text":"（2）缴纳费用。","status":"reviewed"}
+{"id":"part-2-s0024","target_text":"（A）申请时必须缴纳500 MCU且不予退还的申请费。","status":"reviewed"}
+{"id":"part-2-s0025","target_text":"（B）申请人要求加速办理的，可以额外缴纳200 MCU，但以能够提供加速服务为限。","status":"reviewed"}
+{"id":"part-2-s0026","target_text":"（3）审查期限。","status":"reviewed"}
+{"id":"part-2-s0027","target_text":"（A）执照与授权部必须在收到完整申请之日起六十（60）日内作出决定。","status":"reviewed"}
+{"id":"part-2-s0028","target_text":"（B）申请材料不完整的，将导致办理延迟并可能被驳回；重新申请须另行缴费。","status":"reviewed"}
+{"id":"part-2-s0029","target_text":"（d）执照颁发与有效期。","status":"reviewed"}
+{"id":"part-2-s0030","target_text":"（1）执照期限。","status":"reviewed"}
+{"id":"part-2-s0031","target_text":"（A）一般执照自颁发之日起两（2）年内有效，但依§ 201.3被暂停或吊销的除外。","status":"reviewed"}
+{"id":"part-2-s0032","target_text":"（B）续期申请最迟必须在有效期届满前三十（30）日提交。","status":"reviewed"}
+{"id":"part-2-s0033","target_text":"（2）执照等级。","status":"reviewed"}
+{"id":"part-2-s0034","target_text":"（A）执照应当依§ 101.1（a）（2）载明施法者的能力等级为见习级、熟练级或大师级。","status":"reviewed"}
+{"id":"part-2-s0035","target_text":"（B）执照不得转让，只能由执照所载个人使用。","status":"reviewed"}
+{"id":"part-2-s0036","target_text":"（e）不合规处罚。","status":"reviewed"}
+{"id":"part-2-s0037","target_text":"（1）无照从业。","status":"reviewed"}
+{"id":"part-2-s0038","target_text":"（A）未持有效执照施用法术的，构成§ 401.1所称违法行为，可以暂时暂停其取得执照的资格，期限最长为两（2）年；","status":"reviewed"}
+{"id":"part-2-s0039","target_text":"（2）欺诈申请。","status":"reviewed"}
+{"id":"part-2-s0040","target_text":"（A）申请过程中提交虚假或误导性信息的，立即驳回申请，并禁止其重新申请，期限最长为五（5）年。","status":"reviewed"}
+{"id":"part-2-s0041","target_text":"（f）交叉引用。","status":"reviewed"}
+{"id":"part-2-s0042","target_text":"关于适用于从业者的有限执照，见§ 201.9；关于法术分类和监督要求，见§ 401.1和§ 401.2；关于伦理要求和补救措施，见§ 701.1和§ 701.6。","status":"reviewed"}
+{"id":"part-2-s0043","target_text":"（g）沿革注。","status":"reviewed"}
+{"id":"part-2-s0044","target_text":"本条依据C.C.D. 4671, 84 MR 2345, Wed. 10, 1983制定，旨在确立标准化执照要求。后依据C.C.D. 5123, 89 MR 5672, Mon. 15, 2004修订，增设背景核查和能力推荐证明的规定。又依据C.C.D. 6217, 93 MR 7842, Fri. 20, 2021进一步修订，以明确执照等级和不合规处罚。","status":"reviewed"}

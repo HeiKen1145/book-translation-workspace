@@ -1,0 +1,81 @@
+{
+  "date": "2026-11-17",
+  "source_sha256": "5f54ba8f29a7557a95b959ad5092a7c7d7d917fb6f5b11d16ce8fb14c8163f0c",
+  "segment_snapshot": "work/segments-review-20261117-100.jsonl",
+  "segment_snapshot_sha256": "8c1903372835f74d8acbe9eb3562d97bf15f34826a997b65e181e3eaaa77076a",
+  "segments": 2158,
+  "status_counts": {
+    "draft": 789,
+    "retain_source": 511,
+    "excluded": 658,
+    "reviewed": 200
+  },
+  "chapter_review": {
+    "ch04": {
+      "body_pdf_pages_visual_checked": [
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68
+      ],
+      "note_pdf_pages_visual_checked": [
+        226,
+        227,
+        228,
+        229
+      ],
+      "body_segments_reviewed": 37,
+      "note_registry": "work/note-registry-ch04-20261117-99.jsonl",
+      "note_registry_entries": 48,
+      "marker_sequence_verified": true,
+      "chapter_translation_review_gate": false,
+      "publication_gate": false,
+      "unfinished_in_scope_segments": [
+        "第五章以后章节仍待终审",
+        "正式DOCX/PDF/EPUB和视觉QA"
+      ],
+      "open_issues": [
+        "IWBCH04-WORLD-SET-FREE-TITLE-56",
+        "IWBCH04-SKI-CORPS-CLAIM-56",
+        "IWBCH04-STALINGRAD-SIXTH-DIVISION-57",
+        "IWBCH04-POSADAS-TROTSKY-QUOTE-ORIGINAL-60"
+      ]
+    },
+    "ch05": {
+      "body_pdf_pages_visual_checked": [
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83
+      ],
+      "body_segments_reviewed": 45,
+      "chapter_translation_review_gate": false,
+      "publication_gate": false,
+      "notes": "既有45条逐页审校决策已合并到100号快照；尾注注册和中文终审仍待完成"
+    }
+  },
+  "source_hash_verified": true,
+  "formal_outputs": [],
+  "next": "继续完成第五章尾注登记和第六章以后逐页审校；全部章节通过后再生成正式DOCX、PDF、EPUB并做全页视觉QA。"
+}

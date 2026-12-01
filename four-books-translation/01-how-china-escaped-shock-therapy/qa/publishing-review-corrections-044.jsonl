@@ -1,0 +1,2 @@
+{"issue_id": "PR-BOOK01-118", "segment_id": "7-s0025", "category": "institution and personal name localization", "before": "在Yale大学做访问学者时", "after": "在耶鲁大学做访问学者时", "evidence": "Use the established mainland Chinese institution name in running prose.", "status": "corrected"}
+{"issue_id": "PR-BOOK01-119", "segment_id": "7-s0025", "category": "personal name localization", "before": "师从Michael Montias研究比较经济体制", "after": "师从迈克尔·蒙蒂亚斯研究比较经济体制", "evidence": "Use the same Chinese personal-name form already adopted in the preface.", "status": "corrected"}

@@ -1,0 +1,18 @@
+[
+  {
+    "issue_id": "PR-BOOK01-105",
+    "id": "6-s0002",
+    "category": "core terminology",
+    "old": "市场创造与价格放开",
+    "new": "市场创造与价格自由化",
+    "evidence": "Price liberalization is the book’s core analytical term and should not be weakened to the less precise 价格放开."
+  },
+  {
+    "issue_id": "PR-BOOK01-106",
+    "id": "6-s0018",
+    "category": "fidelity and register",
+    "old": "被送往“五七干校”劳动改造。",
+    "new": "被送往“五七干校”接受劳动再教育。",
+    "evidence": "Authority says ‘sent to a May Seventh Cadre School for reeducation by labor’; avoid strengthening it to criminal punishment."
+  }
+]

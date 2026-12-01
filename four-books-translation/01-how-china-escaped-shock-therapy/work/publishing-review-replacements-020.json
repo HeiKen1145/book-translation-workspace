@@ -1,0 +1,18 @@
+[
+  {
+    "issue_id": "PR-BOOK01-072",
+    "id": "2-s0023",
+    "category": "economic terminology",
+    "old": "把购买力限制在紧缩后的消费品供给范围内",
+    "new": "把购买力限制在受限的消费品供给所能吸收的范围内",
+    "evidence": "Authority says ‘match the constrained consumption supply’; 紧缩后的 wrongly makes the supply the result of austerity."
+  },
+  {
+    "issue_id": "PR-BOOK01-073",
+    "id": "2-s0034",
+    "category": "fidelity and Chinese academic style",
+    "old": "发展生产能力、技能和国内原料来源，使预期压力点能够顺利扩大",
+    "new": "发展生产能力、技能和国内原料来源，以缓解预期压力点在扩张中造成的瓶颈",
+    "evidence": "Authority calls for capacity development to smooth anticipated pressure points, not for the pressure points themselves to expand smoothly."
+  }
+]

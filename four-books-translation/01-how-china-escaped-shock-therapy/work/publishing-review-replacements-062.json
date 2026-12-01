@@ -1,0 +1,54 @@
+[
+  {
+    "issue_id": "PR-BOOK01-252",
+    "id": "1-s0071",
+    "category": "target-language original restoration",
+    "old": "并主张顺应时令组织生产（《管子》，转引自Rickett，1998，第427页）：农闲时由国家大量雇人煮盐，春耕开始后则禁止民间雇工煮盐（同上）。",
+    "new": "并主张顺应时令组织生产（《管子·地数》，转引自Rickett，1998，第427页）：农闲时由国家大量雇人“煮泲水为盐”；“阳春农事方作”后，统治者便下令“北海之众毋得聚庸而煮盐”（同上）。",
+    "evidence": "Restore the corresponding Chinese Guanzi wording from the received text instead of back-translating Rickett's English quotations; retain only the phrases represented in the English excerpt.",
+    "target_language_original": {
+      "status": "verified",
+      "text": "煮泲水为盐；阳春农事方作；北海之众毋得聚庸而煮盐",
+      "evidence": "《管子·地数》通行文本（中国哲学书电子化计划）所载相应段落。",
+      "normalization": "繁体转简体，采用现代标点；未扩展英文底本的引文范围。"
+    }
+  },
+  {
+    "issue_id": "PR-BOOK01-253",
+    "id": "fn-0002",
+    "category": "institution name localization",
+    "old": "据Observatory of Economic Complexity（2018）统计",
+    "new": "据经济复杂性观察站（Observatory of Economic Complexity，2018）统计",
+    "evidence": "Translate the institutional source name in discursive note prose and retain the original at first occurrence."
+  },
+  {
+    "issue_id": "PR-BOOK01-254",
+    "id": "fn-0005",
+    "category": "term consistency",
+    "old": "1948年在日本实施的Dodge Line",
+    "new": "1948年在日本实施的道奇路线",
+    "evidence": "Use the Chinese policy label established in Chapter 7."
+  },
+  {
+    "issue_id": "PR-BOOK01-255",
+    "id": "fn-0008",
+    "category": "personal name localization",
+    "old": "我对Gewirtz著作的书评",
+    "new": "我对格维茨著作的书评",
+    "evidence": "Use the Chinese surname established in running prose."
+  },
+  {
+    "issue_id": "PR-BOOK01-256",
+    "id": "preface-s0107",
+    "category": "target-language personal-name provenance",
+    "old": "鲁利玲（2016）。北京，9月24日、10月19日。",
+    "new": "鲁利玲（2016）。北京，9月24日、10月19日。",
+    "evidence": "External Chinese publications identify Lu Liling as 鲁利玲; metadata is being upgraded from unresolved to verified without changing the already correct displayed text.",
+    "target_language_original": {
+      "status": "verified",
+      "text": "鲁利玲",
+      "evidence": "中文公开资料和学术活动报道采用‘鲁利玲’，并与原书拼音 Lu Liling 一致。",
+      "normalization": "采用简体中文原名。"
+    }
+  }
+]

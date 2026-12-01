@@ -1,0 +1,85 @@
+﻿{
+  "segments": 4125,
+  "scope_segments": 66,
+  "chapter_filter": "epilogue",
+  "status_counts": {
+    "reviewed": 57,
+    "excluded": 1,
+    "retain_source": 8
+  },
+  "kind_counts": {
+    "heading": 1,
+    "paragraph": 57,
+    "endnote": 8
+  },
+  "chapter_status_counts": {
+    "epilogue": {
+      "reviewed": 57,
+      "excluded": 1,
+      "retain_source": 8
+    }
+  },
+  "mojibake_ids": [],
+  "whitespace_ids": [
+    "fn-0537",
+    "fn-0538",
+    "fn-0539",
+    "fn-0540",
+    "fn-0541",
+    "fn-0542",
+    "fn-0543",
+    "fn-0544"
+  ],
+  "marker_mismatches": [],
+  "latin_heavy": [],
+  "number_mismatches": [
+    {
+      "id": "epilogue-s0003",
+      "source_only": {},
+      "target_only": {
+        "2": 1
+      }
+    },
+    {
+      "id": "epilogue-s0006",
+      "source_only": {},
+      "target_only": {
+        "17": 1
+      }
+    },
+    {
+      "id": "epilogue-s0009",
+      "source_only": {
+        "196": 1,
+        "197": 1,
+        "202": 1,
+        "203": 1
+      },
+      "target_only": {
+        "20": 1,
+        "1960": 1,
+        "1970": 1,
+        "2020": 1,
+        "2030": 1
+      }
+    },
+    {
+      "id": "epilogue-s0032",
+      "source_only": {
+        "52": 1,
+        "196": 1
+      },
+      "target_only": {
+        "520": 1,
+        "1960": 1
+      }
+    },
+    {
+      "id": "epilogue-s0039",
+      "source_only": {
+        "1500": 1
+      },
+      "target_only": {}
+    }
+  ]
+}

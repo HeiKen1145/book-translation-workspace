@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "assets": 26,
+  "included": 20,
+  "roles": {
+    "support": 4,
+    "figure": 14,
+    "photo": 6,
+    "cover": 2
+  },
+  "unresolved": [],
+  "missing_derivatives": [],
+  "docx_media_files": 0,
+  "docx_media_names": []
+}

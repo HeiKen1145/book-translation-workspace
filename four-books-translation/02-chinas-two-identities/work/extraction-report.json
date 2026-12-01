@@ -1,0 +1,26 @@
+{
+  "format": "pdf",
+  "source": "F:\\学习资料\\待翻译文件\\four-books-translation\\02-chinas-two-identities\\source\\Chinas Two Identities Terri_ (Z-Library).pdf",
+  "sha256": "8314d917a41b5cf418f9fa639d46a4bf44d3b04cef12edcb1020736f1e11d7b4",
+  "pages": 276,
+  "searchable_pages": 276,
+  "segments": 707,
+  "part_counts": {
+    "front-matter": 35,
+    "1": 35,
+    "2": 109,
+    "3": 134,
+    "4": 89,
+    "5": 136,
+    "6": 132,
+    "7": 37
+  },
+  "kind_counts": {
+    "heading": 107,
+    "paragraph": 572,
+    "chapter_title": 7,
+    "bibliography": 21
+  },
+  "footnote_markers": 0,
+  "source_word_tokens": 138464
+}

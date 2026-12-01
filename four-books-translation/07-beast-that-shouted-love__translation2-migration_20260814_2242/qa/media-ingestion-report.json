@@ -1,0 +1,13 @@
+{
+  "source": "F:\\学习资料\\待翻译文件\\four-books-translation\\07-beast-that-shouted-love\\source\\The+Beast+That+Shouted+Love_+(z-library.sk,+1lib.sk,+z-lib.sk).epub",
+  "assets": 4,
+  "references": 1,
+  "roles": {
+    "cover": 4
+  },
+  "dispositions": {
+    "exclude:source-cover-or-back-cover": 4
+  },
+  "included": 0,
+  "unresolved": []
+}

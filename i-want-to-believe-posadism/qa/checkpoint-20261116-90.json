@@ -1,0 +1,55 @@
+{
+  "date": "2026-11-16",
+  "source_sha256": "5f54ba8f29a7557a95b959ad5092a7c7d7d917fb6f5b11d16ce8fb14c8163f0c",
+  "segment_snapshot": "work/segments-review-20261116-90.jsonl",
+  "segment_snapshot_sha256": "9bae5cc856fd940cff883cc98b0dca782c21e07110534f7d7bd3f3f9de62ea25",
+  "segments": 2158,
+  "status_counts": {
+    "draft": 949,
+    "retain_source": 515,
+    "excluded": 655,
+    "reviewed": 39
+  },
+  "chapter_review": {
+    "ch01": {
+      "body_pdf_pages_visual_checked": [
+        32,
+        33,
+        34,
+        35,
+        36
+      ],
+      "note_pdf_pages_visual_checked": [
+        222,
+        223
+      ],
+      "body_segments_reviewed": 16,
+      "chapter_title_segments_reviewed": 1,
+      "notes": 16,
+      "markers": [
+        1,
+        16
+      ],
+      "marker_sequence_verified": true,
+      "note_placement_page_images_compared": true,
+      "note_registry": "work/note-registry-ch01-20261116-90.jsonl",
+      "note_registry_sha256": "4d5d644fb548eda24fd09bc0e12755064be9bd99012b4d7e6b409e6baf0c2112",
+      "note_transcription_image_collation_complete": true,
+      "note_translation_review_complete": true,
+      "language_review_complete": true,
+      "open_high_issues": [],
+      "open_medium_issues": [
+        "IWBCH01-COUNTY-TYPO-90"
+      ],
+      "native_ooxml_validated": false,
+      "chapter_translation_review_gate": true,
+      "publication_gate": false,
+      "unfinished_in_scope_segments": [],
+      "notes_snapshot_sha256": "9bae5cc856fd940cff883cc98b0dca782c21e07110534f7d7bd3f3f9de62ea25"
+    }
+  },
+  "source_hash_verified": true,
+  "publication_gate": false,
+  "formal_outputs": [],
+  "next": "第一章翻译与源页语言审校已完成，出版门仍因全书输出结构、原生注释、DOCX/PDF/EPUB生成与视觉检查未完成而关闭；继续对第二章正文、引文与注释逐页审校。"
+}

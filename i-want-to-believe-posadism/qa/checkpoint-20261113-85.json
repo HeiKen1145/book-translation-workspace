@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-13",
+  "source_sha256": "5f54ba8f29a7557a95b959ad5092a7c7d7d917fb6f5b11d16ce8fb14c8163f0c",
+  "segment_snapshot": "work/segments-review-20261113-85.jsonl",
+  "segment_snapshot_sha256": "e1dc6f6065d7c4b9785a1d00a76060c525bf76d5daf389e970a0d40f39a9018f",
+  "segments": 2157,
+  "status_counts": {
+    "draft": 967,
+    "retain_source": 515,
+    "excluded": 655,
+    "reviewed": 20
+  },
+  "chapter_review": {
+    "ch18": {
+      "body_pdf_pages_visual_checked": [202, 213],
+      "note_pdf_pages_visual_checked": [255, 257],
+      "notes": 30,
+      "markers": [1, 30],
+      "marker_sequence_verified": true,
+      "note_placement_page_images_compared": true,
+      "note_registry": "work/note-registry-ch18-20261113-85.jsonl",
+      "note_registry_sha256": "056cd8e8623fde149da1e9ff77ecff7086341e963e9424c03727d3c9865ac9bb",
+      "note_transcription_image_collation_complete": true,
+      "note_translation_review_complete": false,
+      "structural_repairs": true,
+      "language_review_complete": false,
+      "open_high_issues": ["IWB18-HEGEL-ORIGINAL-82"],
+      "open_medium_issues": ["IWB18-SECURITY-STATES-82"],
+      "native_ooxml_validated": false,
+      "publication_gate": false
+    }
+  },
+  "source_hash_verified": true,
+  "publication_gate": false,
+  "formal_outputs": [],
+  "next": "完成第十八章正文和尾注语言终审，核验黑格尔既有中译、security states术语；随后继续全书审校并补齐项目生产档案与DOCX/PDF/EPUB。"
+}

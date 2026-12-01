@@ -1,0 +1,18 @@
+[
+  {
+    "issue_id": "PR-BOOK01-086",
+    "id": "4-s0006",
+    "category": "fidelity",
+    "old": "完全看不出革命将至的迹象。",
+    "new": "根本看不出革命的迹象。",
+    "evidence": "Authority says ‘There is no sign of revolution at all’; 将至 adds an unwarranted future sense."
+  },
+  {
+    "issue_id": "PR-BOOK01-087",
+    "id": "4-s0019",
+    "category": "institutional fidelity",
+    "old": "政府对重要农产品收购和分配的垄断",
+    "new": "政府对重要农产品收购和分配的垄断",
+    "evidence": "Authority says a monopoly over procurement and distribution; 销售 is not the same as distribution in this clause."
+  }
+]

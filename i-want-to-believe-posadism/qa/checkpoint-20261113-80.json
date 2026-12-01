@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-13",
+  "source_sha256": "5f54ba8f29a7557a95b959ad5092a7c7d7d917fb6f5b11d16ce8fb14c8163f0c",
+  "segment_snapshot": "work/segments-review-20261113-80.jsonl",
+  "segment_snapshot_sha256": "7d587e5c719711afae715466a4fbaf6b2a98473ac548baa10bb68861c2a15186",
+  "segments": 2157,
+  "status_counts": {
+    "draft": 947,
+    "retain_source": 535,
+    "excluded": 655,
+    "reviewed": 20
+  },
+  "chapter_review": {
+    "ch18": {
+      "body_pdf_pages_collated": [202, 205],
+      "body_pdf_pages_total": [202, 213],
+      "notes": 30,
+      "markers": [1, 30],
+      "marker_sequence_verified": true,
+      "note_registry": "work/note-registry-ch18-20261113-80.jsonl",
+      "note_registry_sha256": "4b6994935aa37de390737f33f16070965d63e560558d8b8d079b712dc4d07448",
+      "structural_repairs": true,
+      "target_text_fixes": 9,
+      "language_review_complete": false,
+      "native_ooxml_validated": false,
+      "publication_gate": false
+    }
+  },
+  "source_hash_verified": true,
+  "publication_gate": false,
+  "formal_outputs": [],
+  "next": "继续逐页审校第十八章PDF206–213页并完成本章30条注释文本终校，然后继续其余未审章节和全书输出。"
+}

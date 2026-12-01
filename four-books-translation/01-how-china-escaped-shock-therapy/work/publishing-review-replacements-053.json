@@ -1,0 +1,18 @@
+[
+  {
+    "issue_id": "PR-BOOK01-150",
+    "id": "8-s0079",
+    "category": "personal name consistency",
+    "old": "李祥鲁",
+    "new": "李湘鲁",
+    "evidence": "Use the verified personal name already established in the preface and interview inventory."
+  },
+  {
+    "issue_id": "PR-BOOK01-151",
+    "id": "8-s0080",
+    "category": "personal name consistency",
+    "old": "李祥鲁",
+    "new": "李湘鲁",
+    "evidence": "Correct the repeated character error in the immediately following segment."
+  }
+]

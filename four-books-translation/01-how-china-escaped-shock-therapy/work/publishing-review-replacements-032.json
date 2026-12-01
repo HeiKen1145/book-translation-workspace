@@ -1,0 +1,26 @@
+[
+  {
+    "issue_id": "PR-BOOK01-092",
+    "id": "fn-0099",
+    "category": "term precision",
+    "old": "基本无法用其他尺度认识生产成本",
+    "new": "基本无法用其他尺度确定生产成本",
+    "evidence": "Authority says it was impossible to know production costs in any terms other than empirically given input prices; 确定 is the relevant economic operation."
+  },
+  {
+    "issue_id": "PR-BOOK01-093",
+    "id": "fn-0105",
+    "category": "Chinese academic style",
+    "old": "关于当时华国锋观察者的讨论",
+    "new": "关于当时观察者如何看待华国锋的讨论",
+    "evidence": "Contemporary observers of Hua means observers’ views of Hua, not a noun phrase modifying observers."
+  },
+  {
+    "issue_id": "PR-BOOK01-094",
+    "id": "fn-0106",
+    "category": "quantitative fidelity",
+    "old": "外汇需求从最初方案的约18亿美元增加到1978年9月方案的57亿美元，增长两倍以上。",
+    "new": "外汇需求从最初方案的约18亿美元增至1978年9月方案的57亿美元，即原来的三倍以上。",
+    "evidence": "Authority says the foreign-exchange requirement ‘more than tripled’; make the multiplicative relation unambiguous."
+  }
+]

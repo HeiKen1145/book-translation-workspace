@@ -1,0 +1,308 @@
+{
+  "source": "F:\\学习资料\\待翻译文件\\chinas-rising-foreign-ministry\\work\\source-repaired.docx",
+  "parts": {
+    "front": {
+      "segments": 132,
+      "kinds": {
+        "front_matter": 66,
+        "heading": 2,
+        "page_number": 2,
+        "table_cell": 62
+      },
+      "statuses": {
+        "untranslated": 129,
+        "excluded": 3
+      }
+    },
+    "introduction": {
+      "segments": 56,
+      "kinds": {
+        "chapter_title": 3,
+        "paragraph": 40,
+        "running_head": 1,
+        "heading": 4,
+        "endnote": 8
+      },
+      "statuses": {
+        "untranslated": 55,
+        "excluded": 1
+      }
+    },
+    "chapter-1": {
+      "segments": 142,
+      "kinds": {
+        "chapter_title": 1,
+        "heading": 15,
+        "paragraph": 93,
+        "running_head": 12,
+        "endnote": 21
+      },
+      "statuses": {
+        "approved": 130,
+        "excluded": 12
+      }
+    },
+    "chapter-2": {
+      "segments": 162,
+      "kinds": {
+        "chapter_title": 2,
+        "quotation": 2,
+        "paragraph": 98,
+        "running_head": 12,
+        "heading": 5,
+        "caption": 2,
+        "endnote": 41
+      },
+      "statuses": {
+        "untranslated": 149,
+        "excluded": 12,
+        "retain_source": 1
+      }
+    },
+    "chapter-3": {
+      "segments": 202,
+      "kinds": {
+        "chapter_title": 2,
+        "quotation": 1,
+        "paragraph": 111,
+        "running_head": 16,
+        "heading": 12,
+        "caption": 3,
+        "table_cell": 12,
+        "endnote": 45
+      },
+      "statuses": {
+        "untranslated": 185,
+        "excluded": 16,
+        "retain_source": 1
+      }
+    },
+    "chapter-4": {
+      "segments": 135,
+      "kinds": {
+        "chapter_title": 2,
+        "quotation": 1,
+        "paragraph": 77,
+        "running_head": 11,
+        "heading": 8,
+        "endnote": 36
+      },
+      "statuses": {
+        "untranslated": 124,
+        "excluded": 11
+      }
+    },
+    "chapter-5": {
+      "segments": 103,
+      "kinds": {
+        "chapter_title": 2,
+        "quotation": 3,
+        "paragraph": 73,
+        "running_head": 9,
+        "heading": 5,
+        "endnote": 11
+      },
+      "statuses": {
+        "untranslated": 94,
+        "excluded": 9
+      }
+    },
+    "conclusion": {
+      "segments": 112,
+      "kinds": {
+        "chapter_title": 2,
+        "paragraph": 61,
+        "heading": 4,
+        "running_head": 7,
+        "caption": 12,
+        "page_number": 1,
+        "endnote": 25
+      },
+      "statuses": {
+        "untranslated": 98,
+        "excluded": 8,
+        "retain_source": 6
+      }
+    },
+    "appendix-a": {
+      "segments": 432,
+      "kinds": {
+        "chapter_title": 3,
+        "paragraph": 15,
+        "caption": 12,
+        "table_cell": 401,
+        "page_number": 1
+      },
+      "statuses": {
+        "untranslated": 314,
+        "excluded": 118
+      }
+    },
+    "appendix-b": {
+      "segments": 88,
+      "kinds": {
+        "chapter_title": 2,
+        "paragraph": 84,
+        "running_head": 1,
+        "page_number": 1
+      },
+      "statuses": {
+        "untranslated": 86,
+        "excluded": 2
+      }
+    },
+    "references": {
+      "segments": 712,
+      "kinds": {
+        "heading": 1,
+        "bibliography": 685,
+        "running_head": 25,
+        "page_number": 1
+      },
+      "statuses": {
+        "untranslated": 1,
+        "retain_source": 685,
+        "excluded": 26
+      }
+    },
+    "index": {
+      "segments": 235,
+      "kinds": {
+        "heading": 2,
+        "index_entry": 227,
+        "running_head": 3,
+        "page_number": 3
+      },
+      "statuses": {
+        "untranslated": 2,
+        "retain_source": 227,
+        "excluded": 6
+      }
+    }
+  },
+  "segments": 2511,
+  "duplicate_ids": [],
+  "tables": 17,
+  "media": {
+    "media/image1.jpeg": {
+      "path": "work\\assets\\source-media\\image1.jpeg",
+      "size_bytes": 88481,
+      "sha256": "2dc31432aefec813d6c02e46e5e22b15ef2930c2197537ffa67c8b109e961b0c"
+    },
+    "media/image10.png": {
+      "path": "work\\assets\\source-media\\image10.png",
+      "size_bytes": 215,
+      "sha256": "7520c1033858247abc72cdd2e9a82d92e0940cec53079b2d510013464e2436d7"
+    },
+    "media/image11.png": {
+      "path": "work\\assets\\source-media\\image11.png",
+      "size_bytes": 590,
+      "sha256": "663f46e601db54b4d500f02d80a7ab592ee6a5269ecd9f9b29a28bc5aba26c2b"
+    },
+    "media/image12.png": {
+      "path": "work\\assets\\source-media\\image12.png",
+      "size_bytes": 291,
+      "sha256": "d2628d2fe1141b648d3cea7178bcf0297a52b08978f75076de4fbe5d43fc3095"
+    },
+    "media/image13.png": {
+      "path": "work\\assets\\source-media\\image13.png",
+      "size_bytes": 1339,
+      "sha256": "e97d6f017e9592a7ee52c6f862df6efd14fd527270c92e067b4457e36bce5529"
+    },
+    "media/image14.png": {
+      "path": "work\\assets\\source-media\\image14.png",
+      "size_bytes": 823,
+      "sha256": "d943a0dcb08e5242a88c2b6500cff8a2d8c7119664b07f0efa00d31847d0dc4b"
+    },
+    "media/image15.png": {
+      "path": "work\\assets\\source-media\\image15.png",
+      "size_bytes": 990,
+      "sha256": "033f1b940e539aae0417e1e6474015c89f44deb741ce8a60657a57d8b23dee24"
+    },
+    "media/image16.jpeg": {
+      "path": "work\\assets\\source-media\\image16.jpeg",
+      "size_bytes": 20948,
+      "sha256": "e0568f768016621a1a8edabcb8af7684c2afff9caf860c15b3f520b875fa3e3e"
+    },
+    "media/image17.jpeg": {
+      "path": "work\\assets\\source-media\\image17.jpeg",
+      "size_bytes": 21496,
+      "sha256": "7930c1cbcc9b3968e6ac6e5a6b1f58d03838149c54faca9f5d4ae31168af2b5b"
+    },
+    "media/image18.png": {
+      "path": "work\\assets\\source-media\\image18.png",
+      "size_bytes": 118577,
+      "sha256": "4990b148dec289f6eb1b4d12da5efa497f48a09043f76a05da1651b323f727df"
+    },
+    "media/image19.jpeg": {
+      "path": "work\\assets\\source-media\\image19.jpeg",
+      "size_bytes": 17355,
+      "sha256": "7b356b76cf744aacf734b9aedcbd81b99880c9d9336dd8de6422e6426bc20e6b"
+    },
+    "media/image2.png": {
+      "path": "work\\assets\\source-media\\image2.png",
+      "size_bytes": 127,
+      "sha256": "2578a85a897f59a68b245102fbba72179060d735fedee0e75482b2bbeb2a22df"
+    },
+    "media/image20.jpeg": {
+      "path": "work\\assets\\source-media\\image20.jpeg",
+      "size_bytes": 20217,
+      "sha256": "3c793d7494dce33b08e48d04342857fb34d6cd6c349d2dde0faa9f7bf3130584"
+    },
+    "media/image21.jpeg": {
+      "path": "work\\assets\\source-media\\image21.jpeg",
+      "size_bytes": 19678,
+      "sha256": "a133ccdb5b5b3b48a33e193aaed606d9e8962cac6994177bdf0bad9b32fa0ba0"
+    },
+    "media/image22.png": {
+      "path": "work\\assets\\source-media\\image22.png",
+      "size_bytes": 144,
+      "sha256": "c214335052650f4332fb1817b80123514ccca6b8646eb14fc80d2c26dd1d8d1b"
+    },
+    "media/image23.jpeg": {
+      "path": "work\\assets\\source-media\\image23.jpeg",
+      "size_bytes": 843,
+      "sha256": "3181f19095daa4e11f48f300ba8919e3282aa877817b3d53ebbb87f8ec21e4f0"
+    },
+    "media/image24.png": {
+      "path": "work\\assets\\source-media\\image24.png",
+      "size_bytes": 241336,
+      "sha256": "e9f52be7ff5ce82cdf7aac57008451a9eca9c6333ab2948154fbe2cc8efa241f"
+    },
+    "media/image3.png": {
+      "path": "work\\assets\\source-media\\image3.png",
+      "size_bytes": 117,
+      "sha256": "5e833e87af04005456d5fedab736c8c2620d05b55c431eb98084b6d3f87c4c45"
+    },
+    "media/image4.png": {
+      "path": "work\\assets\\source-media\\image4.png",
+      "size_bytes": 121,
+      "sha256": "d3ffebcd553701a40442ee3f7e84a2ac1a3b00dee244c4b7f3dce7590b5316c2"
+    },
+    "media/image5.png": {
+      "path": "work\\assets\\source-media\\image5.png",
+      "size_bytes": 93,
+      "sha256": "b41c94354fa8ead78198a47c2b74e8489d26548512a22af3ee588c19c37fc00e"
+    },
+    "media/image6.png": {
+      "path": "work\\assets\\source-media\\image6.png",
+      "size_bytes": 157,
+      "sha256": "dea42e419a86a37d827af41af507655497c1ba73c1c81ac4b32fd679ca54b11a"
+    },
+    "media/image7.png": {
+      "path": "work\\assets\\source-media\\image7.png",
+      "size_bytes": 144,
+      "sha256": "2ce28ae2e34f7a811647d9cce503a6919a09d6e50dbff965b1d59f2bb07ecdc9"
+    },
+    "media/image8.png": {
+      "path": "work\\assets\\source-media\\image8.png",
+      "size_bytes": 54346,
+      "sha256": "15216434e07ee1620c1099621b211179dcf21d3e4135dcc33d922aafe1bd7b79"
+    },
+    "media/image9.png": {
+      "path": "work\\assets\\source-media\\image9.png",
+      "size_bytes": 14317,
+      "sha256": "635c4b7c99378e914dad0f3c38921ed9d472e9f7c396a69cd3991f98526609a6"
+    }
+  }
+}

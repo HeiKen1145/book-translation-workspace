@@ -1,0 +1,45 @@
+{"id":"part-8-s0227","target_text":"§ 801.5 魔法装置防篡改规程","status":"reviewed"}
+{"id":"part-8-s0228","target_text":"（a）一般规定。","status":"reviewed"}
+{"id":"part-8-s0229","target_text":"任何人不得以规避保障措施、改变分类功能或使装置不符合本法典的方式，改变、停用、绕过、干扰或以其他方式篡改任何魔法装置、物件或器物。所有魔法装置均应根据其依§ 801.1的分类，适用相应的防篡改规程。","status":"reviewed"}
+{"id":"part-8-s0230","target_text":"（b）篡改的定义。","status":"reviewed"}
+{"id":"part-8-s0231","target_text":"就本条而言，“篡改”包括具有下列情形的任何作为或不作为：","status":"reviewed"}
+{"id":"part-8-s0232","target_text":"（1）修改或移除内置保障措施、限制或约束；","status":"reviewed"}
+{"id":"part-8-s0233","target_text":"（2）超出批准设计改变装置的运行参数、输出或行为；","status":"reviewed"}
+{"id":"part-8-s0234","target_text":"（3）干扰本法典要求的监测、日志记录或报告功能；","status":"reviewed"}
+{"id":"part-8-s0235","target_text":"（4）使装置能够以其他受到限制或禁止的方式使用。","status":"reviewed"}
+{"id":"part-8-s0236","target_text":"（c）必需的保障措施。","status":"reviewed"}
+{"id":"part-8-s0237","target_text":"（1）一般规则。所有魔法装置均应纳入旨在实现下列目的的保障措施：","status":"reviewed"}
+{"id":"part-8-s0238","target_text":"（A）防止未经授权的启动或使用；","status":"reviewed"}
+{"id":"part-8-s0239","target_text":"（B）将运行限制在获准参数内；","status":"reviewed"}
+{"id":"part-8-s0240","target_text":"（C）确保符合适用的分类和授权要求。","status":"reviewed"}
+{"id":"part-8-s0241","target_text":"（2）强化保障措施。","status":"reviewed"}
+{"id":"part-8-s0242","target_text":"（A）第三类装置应包括受控停用、进入限制和防止滥用的机制；","status":"reviewed"}
+{"id":"part-8-s0243","target_text":"（B）第四类器物应包括分层收容、失效保护规程，并在可行时包括受§ 102.1约束的独立覆盖机制。","status":"reviewed"}
+{"id":"part-8-s0244","target_text":"（d）禁止规避。","status":"reviewed"}
+{"id":"part-8-s0245","target_text":"（1）一般规则。任何人不得实施旨在规避本法典要求的任何保障措施的行为。","status":"reviewed"}
+{"id":"part-8-s0246","target_text":"（2）具体行为。禁止的行为包括：","status":"reviewed"}
+{"id":"part-8-s0247","target_text":"（A）停用或降低安全或收容机制的性能；","status":"reviewed"}
+{"id":"part-8-s0248","target_text":"（B）修改装置部件以规避分类或规制要求；","status":"reviewed"}
+{"id":"part-8-s0249","target_text":"（C）引入改变装置受规制功能的外部增强件或附加件；","status":"reviewed"}
+{"id":"part-8-s0250","target_text":"（D）未经适当授权进入受限功能。","status":"reviewed"}
+{"id":"part-8-s0251","target_text":"（e）授权修改。","status":"reviewed"}
+{"id":"part-8-s0252","target_text":"（1）一般规则。仅在下列情形下，方可修改魔法装置：","status":"reviewed"}
+{"id":"part-8-s0253","target_text":"（A）依§ 102.1获得授权；或者","status":"reviewed"}
+{"id":"part-8-s0254","target_text":"（B）在第十五编项下获批准的研究或测试环境中进行。","status":"reviewed"}
+{"id":"part-8-s0255","target_text":"（2）条件。","status":"reviewed"}
+{"id":"part-8-s0256","target_text":"（A）任何获授权的修改均应形成文档并接受审查；","status":"reviewed"}
+{"id":"part-8-s0257","target_text":"（B）该等修改可能导致依§ 801.1重新分类。","status":"reviewed"}
+{"id":"part-8-s0258","target_text":"（f）发现与报告。","status":"reviewed"}
+{"id":"part-8-s0259","target_text":"（1）监测义务。负责魔法装置的人员应采取合理措施发现篡改。","status":"reviewed"}
+{"id":"part-8-s0260","target_text":"（2）报告要求。","status":"reviewed"}
+{"id":"part-8-s0261","target_text":"（A）任何疑似或已确认的篡改，均应依§ 701.5报告；","status":"reviewed"}
+{"id":"part-8-s0262","target_text":"（B）该报告应包括篡改的性质及由此产生的任何风险。","status":"reviewed"}
+{"id":"part-8-s0263","target_text":"（3）装置完整性日志。在适用时，装置应维护足以发现和重建篡改事件的日志。","status":"reviewed"}
+{"id":"part-8-s0264","target_text":"（g）篡改的后果。","status":"reviewed"}
+{"id":"part-8-s0265","target_text":"（1）不合规。遭篡改的装置应视为不合规，并可以受到限制、没收或停用。","status":"reviewed"}
+{"id":"part-8-s0266","target_text":"（2）风险推定。发现遭篡改的任何装置，在经核验另有结论前，推定为不安全。","status":"reviewed"}
+{"id":"part-8-s0267","target_text":"（3）分别违规。每一篡改或规避行为，均构成本法典项下的单独违规。","status":"reviewed"}
+{"id":"part-8-s0268","target_text":"（h）交叉引用。","status":"reviewed"}
+{"id":"part-8-s0269","target_text":"关于魔法装置的分类，见§ 801.1；关于登记和检查，见§ 801.2；关于禁止实践，见§ 701.2；关于报告要求，见§ 701.5；关于行政权限，见§ 102.1；关于处罚，见§ 102.2。","status":"reviewed"}
+{"id":"part-8-s0270","target_text":"（i）历史注释。","status":"reviewed"}
+{"id":"part-8-s0271","target_text":"最初依据1732年11日（星期二）C.C.D. 5342、19 MR 771制定，以处理未经授权修改附魔装置的问题。依据1810年7日（星期五）C.C.D. 6201、31 MR 118修订，纳入保障措施要求。依据2002年22日（星期一）C.C.D. 9522、65 MR 442修订，纳入现代反规避和发现标准。","status":"reviewed"}

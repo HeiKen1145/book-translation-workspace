@@ -1,0 +1,1982 @@
+{
+  "passed": true,
+  "pages": 394,
+  "expected_size_px": [
+    1205,
+    1701
+  ],
+  "issues": [],
+  "statistics": [
+    {
+      "page": 1,
+      "ink_ratio": 0.00895,
+      "bytes": 32434
+    },
+    {
+      "page": 2,
+      "ink_ratio": 0.013723,
+      "bytes": 77551
+    },
+    {
+      "page": 3,
+      "ink_ratio": 0.000697,
+      "bytes": 9990
+    },
+    {
+      "page": 4,
+      "ink_ratio": 0.098035,
+      "bytes": 327218
+    },
+    {
+      "page": 5,
+      "ink_ratio": 0.114216,
+      "bytes": 373219
+    },
+    {
+      "page": 6,
+      "ink_ratio": 0.112339,
+      "bytes": 377425
+    },
+    {
+      "page": 7,
+      "ink_ratio": 0.112571,
+      "bytes": 370205
+    },
+    {
+      "page": 8,
+      "ink_ratio": 0.109658,
+      "bytes": 359064
+    },
+    {
+      "page": 9,
+      "ink_ratio": 0.111351,
+      "bytes": 366371
+    },
+    {
+      "page": 10,
+      "ink_ratio": 0.009244,
+      "bytes": 39571
+    },
+    {
+      "page": 11,
+      "ink_ratio": 0.102953,
+      "bytes": 348367
+    },
+    {
+      "page": 12,
+      "ink_ratio": 0.10688,
+      "bytes": 360105
+    },
+    {
+      "page": 13,
+      "ink_ratio": 0.112348,
+      "bytes": 375350
+    },
+    {
+      "page": 14,
+      "ink_ratio": 0.119085,
+      "bytes": 387853
+    },
+    {
+      "page": 15,
+      "ink_ratio": 0.108952,
+      "bytes": 365804
+    },
+    {
+      "page": 16,
+      "ink_ratio": 0.023115,
+      "bytes": 87720
+    },
+    {
+      "page": 17,
+      "ink_ratio": 0.098988,
+      "bytes": 338775
+    },
+    {
+      "page": 18,
+      "ink_ratio": 0.106714,
+      "bytes": 364743
+    },
+    {
+      "page": 19,
+      "ink_ratio": 0.100957,
+      "bytes": 346634
+    },
+    {
+      "page": 20,
+      "ink_ratio": 0.118045,
+      "bytes": 395145
+    },
+    {
+      "page": 21,
+      "ink_ratio": 0.108784,
+      "bytes": 391666
+    },
+    {
+      "page": 22,
+      "ink_ratio": 0.109532,
+      "bytes": 372563
+    },
+    {
+      "page": 23,
+      "ink_ratio": 0.107469,
+      "bytes": 362085
+    },
+    {
+      "page": 24,
+      "ink_ratio": 0.108539,
+      "bytes": 387352
+    },
+    {
+      "page": 25,
+      "ink_ratio": 0.111152,
+      "bytes": 386089
+    },
+    {
+      "page": 26,
+      "ink_ratio": 0.105356,
+      "bytes": 362895
+    },
+    {
+      "page": 27,
+      "ink_ratio": 0.016302,
+      "bytes": 63836
+    },
+    {
+      "page": 28,
+      "ink_ratio": 0.002898,
+      "bytes": 19178
+    },
+    {
+      "page": 29,
+      "ink_ratio": 0.085873,
+      "bytes": 310016
+    },
+    {
+      "page": 30,
+      "ink_ratio": 0.106156,
+      "bytes": 373651
+    },
+    {
+      "page": 31,
+      "ink_ratio": 0.099666,
+      "bytes": 353123
+    },
+    {
+      "page": 32,
+      "ink_ratio": 0.097062,
+      "bytes": 343769
+    },
+    {
+      "page": 33,
+      "ink_ratio": 0.104714,
+      "bytes": 365851
+    },
+    {
+      "page": 34,
+      "ink_ratio": 0.102862,
+      "bytes": 371046
+    },
+    {
+      "page": 35,
+      "ink_ratio": 0.104634,
+      "bytes": 372302
+    },
+    {
+      "page": 36,
+      "ink_ratio": 0.09924,
+      "bytes": 348294
+    },
+    {
+      "page": 37,
+      "ink_ratio": 0.113662,
+      "bytes": 408947
+    },
+    {
+      "page": 38,
+      "ink_ratio": 0.105786,
+      "bytes": 373434
+    },
+    {
+      "page": 39,
+      "ink_ratio": 0.104788,
+      "bytes": 359581
+    },
+    {
+      "page": 40,
+      "ink_ratio": 0.11096,
+      "bytes": 386186
+    },
+    {
+      "page": 41,
+      "ink_ratio": 0.100432,
+      "bytes": 373743
+    },
+    {
+      "page": 42,
+      "ink_ratio": 0.106374,
+      "bytes": 378732
+    },
+    {
+      "page": 43,
+      "ink_ratio": 0.096931,
+      "bytes": 359539
+    },
+    {
+      "page": 44,
+      "ink_ratio": 0.109997,
+      "bytes": 391023
+    },
+    {
+      "page": 45,
+      "ink_ratio": 0.107838,
+      "bytes": 380075
+    },
+    {
+      "page": 46,
+      "ink_ratio": 0.109112,
+      "bytes": 405702
+    },
+    {
+      "page": 47,
+      "ink_ratio": 0.110889,
+      "bytes": 392919
+    },
+    {
+      "page": 48,
+      "ink_ratio": 0.101656,
+      "bytes": 351350
+    },
+    {
+      "page": 49,
+      "ink_ratio": 0.100728,
+      "bytes": 352777
+    },
+    {
+      "page": 50,
+      "ink_ratio": 0.102836,
+      "bytes": 365665
+    },
+    {
+      "page": 51,
+      "ink_ratio": 0.106617,
+      "bytes": 360943
+    },
+    {
+      "page": 52,
+      "ink_ratio": 0.108045,
+      "bytes": 362570
+    },
+    {
+      "page": 53,
+      "ink_ratio": 0.108864,
+      "bytes": 373296
+    },
+    {
+      "page": 54,
+      "ink_ratio": 0.051565,
+      "bytes": 188087
+    },
+    {
+      "page": 55,
+      "ink_ratio": 0.085666,
+      "bytes": 275730
+    },
+    {
+      "page": 56,
+      "ink_ratio": 0.106391,
+      "bytes": 363164
+    },
+    {
+      "page": 57,
+      "ink_ratio": 0.115461,
+      "bytes": 394706
+    },
+    {
+      "page": 58,
+      "ink_ratio": 0.105217,
+      "bytes": 364351
+    },
+    {
+      "page": 59,
+      "ink_ratio": 0.103612,
+      "bytes": 353285
+    },
+    {
+      "page": 60,
+      "ink_ratio": 0.10873,
+      "bytes": 378235
+    },
+    {
+      "page": 61,
+      "ink_ratio": 0.106069,
+      "bytes": 366058
+    },
+    {
+      "page": 62,
+      "ink_ratio": 0.114186,
+      "bytes": 383819
+    },
+    {
+      "page": 63,
+      "ink_ratio": 0.10844,
+      "bytes": 374662
+    },
+    {
+      "page": 64,
+      "ink_ratio": 0.105717,
+      "bytes": 351815
+    },
+    {
+      "page": 65,
+      "ink_ratio": 0.110374,
+      "bytes": 382360
+    },
+    {
+      "page": 66,
+      "ink_ratio": 0.106998,
+      "bytes": 360974
+    },
+    {
+      "page": 67,
+      "ink_ratio": 0.097628,
+      "bytes": 362235
+    },
+    {
+      "page": 68,
+      "ink_ratio": 0.102098,
+      "bytes": 344119
+    },
+    {
+      "page": 69,
+      "ink_ratio": 0.113954,
+      "bytes": 379131
+    },
+    {
+      "page": 70,
+      "ink_ratio": 0.114363,
+      "bytes": 395507
+    },
+    {
+      "page": 71,
+      "ink_ratio": 0.108456,
+      "bytes": 368282
+    },
+    {
+      "page": 72,
+      "ink_ratio": 0.044592,
+      "bytes": 164170
+    },
+    {
+      "page": 73,
+      "ink_ratio": 0.080529,
+      "bytes": 265959
+    },
+    {
+      "page": 74,
+      "ink_ratio": 0.113506,
+      "bytes": 417384
+    },
+    {
+      "page": 75,
+      "ink_ratio": 0.108213,
+      "bytes": 374562
+    },
+    {
+      "page": 76,
+      "ink_ratio": 0.106445,
+      "bytes": 365849
+    },
+    {
+      "page": 77,
+      "ink_ratio": 0.103704,
+      "bytes": 373759
+    },
+    {
+      "page": 78,
+      "ink_ratio": 0.114212,
+      "bytes": 402465
+    },
+    {
+      "page": 79,
+      "ink_ratio": 0.106841,
+      "bytes": 384136
+    },
+    {
+      "page": 80,
+      "ink_ratio": 0.113088,
+      "bytes": 384851
+    },
+    {
+      "page": 81,
+      "ink_ratio": 0.111277,
+      "bytes": 375349
+    },
+    {
+      "page": 82,
+      "ink_ratio": 0.113658,
+      "bytes": 377393
+    },
+    {
+      "page": 83,
+      "ink_ratio": 0.098361,
+      "bytes": 349231
+    },
+    {
+      "page": 84,
+      "ink_ratio": 0.106616,
+      "bytes": 380749
+    },
+    {
+      "page": 85,
+      "ink_ratio": 0.114613,
+      "bytes": 383946
+    },
+    {
+      "page": 86,
+      "ink_ratio": 0.114699,
+      "bytes": 387697
+    },
+    {
+      "page": 87,
+      "ink_ratio": 0.101941,
+      "bytes": 367706
+    },
+    {
+      "page": 88,
+      "ink_ratio": 0.110774,
+      "bytes": 392487
+    },
+    {
+      "page": 89,
+      "ink_ratio": 0.104629,
+      "bytes": 368437
+    },
+    {
+      "page": 90,
+      "ink_ratio": 0.107411,
+      "bytes": 372656
+    },
+    {
+      "page": 91,
+      "ink_ratio": 0.102162,
+      "bytes": 365035
+    },
+    {
+      "page": 92,
+      "ink_ratio": 0.097698,
+      "bytes": 354937
+    },
+    {
+      "page": 93,
+      "ink_ratio": 0.103081,
+      "bytes": 367330
+    },
+    {
+      "page": 94,
+      "ink_ratio": 0.104923,
+      "bytes": 385795
+    },
+    {
+      "page": 95,
+      "ink_ratio": 0.105598,
+      "bytes": 363933
+    },
+    {
+      "page": 96,
+      "ink_ratio": 0.103878,
+      "bytes": 381727
+    },
+    {
+      "page": 97,
+      "ink_ratio": 0.10163,
+      "bytes": 353909
+    },
+    {
+      "page": 98,
+      "ink_ratio": 0.104082,
+      "bytes": 379089
+    },
+    {
+      "page": 99,
+      "ink_ratio": 0.104083,
+      "bytes": 356985
+    },
+    {
+      "page": 100,
+      "ink_ratio": 0.104554,
+      "bytes": 354221
+    },
+    {
+      "page": 101,
+      "ink_ratio": 0.107266,
+      "bytes": 362789
+    },
+    {
+      "page": 102,
+      "ink_ratio": 0.102996,
+      "bytes": 352975
+    },
+    {
+      "page": 103,
+      "ink_ratio": 0.112307,
+      "bytes": 398841
+    },
+    {
+      "page": 104,
+      "ink_ratio": 0.074654,
+      "bytes": 251331
+    },
+    {
+      "page": 105,
+      "ink_ratio": 0.003041,
+      "bytes": 19993
+    },
+    {
+      "page": 106,
+      "ink_ratio": 0.084692,
+      "bytes": 280358
+    },
+    {
+      "page": 107,
+      "ink_ratio": 0.113007,
+      "bytes": 378440
+    },
+    {
+      "page": 108,
+      "ink_ratio": 0.099721,
+      "bytes": 355420
+    },
+    {
+      "page": 109,
+      "ink_ratio": 0.110684,
+      "bytes": 377003
+    },
+    {
+      "page": 110,
+      "ink_ratio": 0.106891,
+      "bytes": 354351
+    },
+    {
+      "page": 111,
+      "ink_ratio": 0.112038,
+      "bytes": 375646
+    },
+    {
+      "page": 112,
+      "ink_ratio": 0.11164,
+      "bytes": 393103
+    },
+    {
+      "page": 113,
+      "ink_ratio": 0.101703,
+      "bytes": 356268
+    },
+    {
+      "page": 114,
+      "ink_ratio": 0.100091,
+      "bytes": 359438
+    },
+    {
+      "page": 115,
+      "ink_ratio": 0.104235,
+      "bytes": 377904
+    },
+    {
+      "page": 116,
+      "ink_ratio": 0.106575,
+      "bytes": 371336
+    },
+    {
+      "page": 117,
+      "ink_ratio": 0.106206,
+      "bytes": 377423
+    },
+    {
+      "page": 118,
+      "ink_ratio": 0.094737,
+      "bytes": 344593
+    },
+    {
+      "page": 119,
+      "ink_ratio": 0.101169,
+      "bytes": 359229
+    },
+    {
+      "page": 120,
+      "ink_ratio": 0.104674,
+      "bytes": 347846
+    },
+    {
+      "page": 121,
+      "ink_ratio": 0.105627,
+      "bytes": 361570
+    },
+    {
+      "page": 122,
+      "ink_ratio": 0.085644,
+      "bytes": 335307
+    },
+    {
+      "page": 123,
+      "ink_ratio": 0.078172,
+      "bytes": 273703
+    },
+    {
+      "page": 124,
+      "ink_ratio": 0.101917,
+      "bytes": 343266
+    },
+    {
+      "page": 125,
+      "ink_ratio": 0.103732,
+      "bytes": 355130
+    },
+    {
+      "page": 126,
+      "ink_ratio": 0.111155,
+      "bytes": 386170
+    },
+    {
+      "page": 127,
+      "ink_ratio": 0.103381,
+      "bytes": 349638
+    },
+    {
+      "page": 128,
+      "ink_ratio": 0.107663,
+      "bytes": 376627
+    },
+    {
+      "page": 129,
+      "ink_ratio": 0.110139,
+      "bytes": 392275
+    },
+    {
+      "page": 130,
+      "ink_ratio": 0.104111,
+      "bytes": 359896
+    },
+    {
+      "page": 131,
+      "ink_ratio": 0.104073,
+      "bytes": 366295
+    },
+    {
+      "page": 132,
+      "ink_ratio": 0.109196,
+      "bytes": 374106
+    },
+    {
+      "page": 133,
+      "ink_ratio": 0.096263,
+      "bytes": 351581
+    },
+    {
+      "page": 134,
+      "ink_ratio": 0.105685,
+      "bytes": 367166
+    },
+    {
+      "page": 135,
+      "ink_ratio": 0.102169,
+      "bytes": 360651
+    },
+    {
+      "page": 136,
+      "ink_ratio": 0.104324,
+      "bytes": 354168
+    },
+    {
+      "page": 137,
+      "ink_ratio": 0.116171,
+      "bytes": 395264
+    },
+    {
+      "page": 138,
+      "ink_ratio": 0.109043,
+      "bytes": 370872
+    },
+    {
+      "page": 139,
+      "ink_ratio": 0.106326,
+      "bytes": 362682
+    },
+    {
+      "page": 140,
+      "ink_ratio": 0.024071,
+      "bytes": 88389
+    },
+    {
+      "page": 141,
+      "ink_ratio": 0.088843,
+      "bytes": 288865
+    },
+    {
+      "page": 142,
+      "ink_ratio": 0.10304,
+      "bytes": 352680
+    },
+    {
+      "page": 143,
+      "ink_ratio": 0.109739,
+      "bytes": 367666
+    },
+    {
+      "page": 144,
+      "ink_ratio": 0.109624,
+      "bytes": 392777
+    },
+    {
+      "page": 145,
+      "ink_ratio": 0.097432,
+      "bytes": 324655
+    },
+    {
+      "page": 146,
+      "ink_ratio": 0.115218,
+      "bytes": 401085
+    },
+    {
+      "page": 147,
+      "ink_ratio": 0.105439,
+      "bytes": 362553
+    },
+    {
+      "page": 148,
+      "ink_ratio": 0.107445,
+      "bytes": 368060
+    },
+    {
+      "page": 149,
+      "ink_ratio": 0.111762,
+      "bytes": 378285
+    },
+    {
+      "page": 150,
+      "ink_ratio": 0.102566,
+      "bytes": 353352
+    },
+    {
+      "page": 151,
+      "ink_ratio": 0.088709,
+      "bytes": 295269
+    },
+    {
+      "page": 152,
+      "ink_ratio": 0.112218,
+      "bytes": 380069
+    },
+    {
+      "page": 153,
+      "ink_ratio": 0.105574,
+      "bytes": 350655
+    },
+    {
+      "page": 154,
+      "ink_ratio": 0.116689,
+      "bytes": 380869
+    },
+    {
+      "page": 155,
+      "ink_ratio": 0.057538,
+      "bytes": 195003
+    },
+    {
+      "page": 156,
+      "ink_ratio": 0.071922,
+      "bytes": 251130
+    },
+    {
+      "page": 157,
+      "ink_ratio": 0.102536,
+      "bytes": 352817
+    },
+    {
+      "page": 158,
+      "ink_ratio": 0.108752,
+      "bytes": 364313
+    },
+    {
+      "page": 159,
+      "ink_ratio": 0.107258,
+      "bytes": 359507
+    },
+    {
+      "page": 160,
+      "ink_ratio": 0.11062,
+      "bytes": 366353
+    },
+    {
+      "page": 161,
+      "ink_ratio": 0.103861,
+      "bytes": 342839
+    },
+    {
+      "page": 162,
+      "ink_ratio": 0.108803,
+      "bytes": 383667
+    },
+    {
+      "page": 163,
+      "ink_ratio": 0.111725,
+      "bytes": 378335
+    },
+    {
+      "page": 164,
+      "ink_ratio": 0.104005,
+      "bytes": 355173
+    },
+    {
+      "page": 165,
+      "ink_ratio": 0.1104,
+      "bytes": 364061
+    },
+    {
+      "page": 166,
+      "ink_ratio": 0.104968,
+      "bytes": 352734
+    },
+    {
+      "page": 167,
+      "ink_ratio": 0.106266,
+      "bytes": 370399
+    },
+    {
+      "page": 168,
+      "ink_ratio": 0.112966,
+      "bytes": 368236
+    },
+    {
+      "page": 169,
+      "ink_ratio": 0.099369,
+      "bytes": 342319
+    },
+    {
+      "page": 170,
+      "ink_ratio": 0.110689,
+      "bytes": 394031
+    },
+    {
+      "page": 171,
+      "ink_ratio": 0.112264,
+      "bytes": 372002
+    },
+    {
+      "page": 172,
+      "ink_ratio": 0.088406,
+      "bytes": 299188
+    },
+    {
+      "page": 173,
+      "ink_ratio": 0.087387,
+      "bytes": 291474
+    },
+    {
+      "page": 174,
+      "ink_ratio": 0.105257,
+      "bytes": 354069
+    },
+    {
+      "page": 175,
+      "ink_ratio": 0.108422,
+      "bytes": 362372
+    },
+    {
+      "page": 176,
+      "ink_ratio": 0.117513,
+      "bytes": 393406
+    },
+    {
+      "page": 177,
+      "ink_ratio": 0.10451,
+      "bytes": 348352
+    },
+    {
+      "page": 178,
+      "ink_ratio": 0.103272,
+      "bytes": 345837
+    },
+    {
+      "page": 179,
+      "ink_ratio": 0.098742,
+      "bytes": 334594
+    },
+    {
+      "page": 180,
+      "ink_ratio": 0.112551,
+      "bytes": 378788
+    },
+    {
+      "page": 181,
+      "ink_ratio": 0.110081,
+      "bytes": 364250
+    },
+    {
+      "page": 182,
+      "ink_ratio": 0.103622,
+      "bytes": 347379
+    },
+    {
+      "page": 183,
+      "ink_ratio": 0.1128,
+      "bytes": 367569
+    },
+    {
+      "page": 184,
+      "ink_ratio": 0.112275,
+      "bytes": 364155
+    },
+    {
+      "page": 185,
+      "ink_ratio": 0.116749,
+      "bytes": 383082
+    },
+    {
+      "page": 186,
+      "ink_ratio": 0.114548,
+      "bytes": 372511
+    },
+    {
+      "page": 187,
+      "ink_ratio": 0.118707,
+      "bytes": 387494
+    },
+    {
+      "page": 188,
+      "ink_ratio": 0.106677,
+      "bytes": 353591
+    },
+    {
+      "page": 189,
+      "ink_ratio": 0.343837,
+      "bytes": 539529
+    },
+    {
+      "page": 190,
+      "ink_ratio": 0.297417,
+      "bytes": 324917
+    },
+    {
+      "page": 191,
+      "ink_ratio": 0.264233,
+      "bytes": 417271
+    },
+    {
+      "page": 192,
+      "ink_ratio": 0.23451,
+      "bytes": 257962
+    },
+    {
+      "page": 193,
+      "ink_ratio": 0.326974,
+      "bytes": 78873
+    },
+    {
+      "page": 194,
+      "ink_ratio": 0.282378,
+      "bytes": 420681
+    },
+    {
+      "page": 195,
+      "ink_ratio": 0.196986,
+      "bytes": 349041
+    },
+    {
+      "page": 196,
+      "ink_ratio": 0.332938,
+      "bytes": 99226
+    },
+    {
+      "page": 197,
+      "ink_ratio": 0.3527,
+      "bytes": 558672
+    },
+    {
+      "page": 198,
+      "ink_ratio": 0.391906,
+      "bytes": 96009
+    },
+    {
+      "page": 199,
+      "ink_ratio": 0.380062,
+      "bytes": 73640
+    },
+    {
+      "page": 200,
+      "ink_ratio": 0.338139,
+      "bytes": 77577
+    },
+    {
+      "page": 201,
+      "ink_ratio": 0.2936,
+      "bytes": 412141
+    },
+    {
+      "page": 202,
+      "ink_ratio": 0.38654,
+      "bytes": 116529
+    },
+    {
+      "page": 203,
+      "ink_ratio": 0.37757,
+      "bytes": 276680
+    },
+    {
+      "page": 204,
+      "ink_ratio": 0.494366,
+      "bytes": 767110
+    },
+    {
+      "page": 205,
+      "ink_ratio": 0.17988,
+      "bytes": 289394
+    },
+    {
+      "page": 206,
+      "ink_ratio": 0.342314,
+      "bytes": 342594
+    },
+    {
+      "page": 207,
+      "ink_ratio": 0.170046,
+      "bytes": 310357
+    },
+    {
+      "page": 208,
+      "ink_ratio": 0.005499,
+      "bytes": 25219
+    },
+    {
+      "page": 209,
+      "ink_ratio": 0.080104,
+      "bytes": 270404
+    },
+    {
+      "page": 210,
+      "ink_ratio": 0.112736,
+      "bytes": 374213
+    },
+    {
+      "page": 211,
+      "ink_ratio": 0.100347,
+      "bytes": 340531
+    },
+    {
+      "page": 212,
+      "ink_ratio": 0.107547,
+      "bytes": 366653
+    },
+    {
+      "page": 213,
+      "ink_ratio": 0.100473,
+      "bytes": 358223
+    },
+    {
+      "page": 214,
+      "ink_ratio": 0.108681,
+      "bytes": 368389
+    },
+    {
+      "page": 215,
+      "ink_ratio": 0.104367,
+      "bytes": 346554
+    },
+    {
+      "page": 216,
+      "ink_ratio": 0.114268,
+      "bytes": 378152
+    },
+    {
+      "page": 217,
+      "ink_ratio": 0.105459,
+      "bytes": 366319
+    },
+    {
+      "page": 218,
+      "ink_ratio": 0.117162,
+      "bytes": 396700
+    },
+    {
+      "page": 219,
+      "ink_ratio": 0.102019,
+      "bytes": 359824
+    },
+    {
+      "page": 220,
+      "ink_ratio": 0.113218,
+      "bytes": 382575
+    },
+    {
+      "page": 221,
+      "ink_ratio": 0.110708,
+      "bytes": 378044
+    },
+    {
+      "page": 222,
+      "ink_ratio": 0.108042,
+      "bytes": 369170
+    },
+    {
+      "page": 223,
+      "ink_ratio": 0.11186,
+      "bytes": 374242
+    },
+    {
+      "page": 224,
+      "ink_ratio": 0.104417,
+      "bytes": 374951
+    },
+    {
+      "page": 225,
+      "ink_ratio": 0.106322,
+      "bytes": 371706
+    },
+    {
+      "page": 226,
+      "ink_ratio": 0.107003,
+      "bytes": 367093
+    },
+    {
+      "page": 227,
+      "ink_ratio": 0.103811,
+      "bytes": 357319
+    },
+    {
+      "page": 228,
+      "ink_ratio": 0.105376,
+      "bytes": 356022
+    },
+    {
+      "page": 229,
+      "ink_ratio": 0.107416,
+      "bytes": 366931
+    },
+    {
+      "page": 230,
+      "ink_ratio": 0.11372,
+      "bytes": 388588
+    },
+    {
+      "page": 231,
+      "ink_ratio": 0.104448,
+      "bytes": 369701
+    },
+    {
+      "page": 232,
+      "ink_ratio": 0.055957,
+      "bytes": 198583
+    },
+    {
+      "page": 233,
+      "ink_ratio": 0.086448,
+      "bytes": 278711
+    },
+    {
+      "page": 234,
+      "ink_ratio": 0.107436,
+      "bytes": 371451
+    },
+    {
+      "page": 235,
+      "ink_ratio": 0.104868,
+      "bytes": 361487
+    },
+    {
+      "page": 236,
+      "ink_ratio": 0.108409,
+      "bytes": 382800
+    },
+    {
+      "page": 237,
+      "ink_ratio": 0.109257,
+      "bytes": 385859
+    },
+    {
+      "page": 238,
+      "ink_ratio": 0.111101,
+      "bytes": 400976
+    },
+    {
+      "page": 239,
+      "ink_ratio": 0.10543,
+      "bytes": 380301
+    },
+    {
+      "page": 240,
+      "ink_ratio": 0.101006,
+      "bytes": 350897
+    },
+    {
+      "page": 241,
+      "ink_ratio": 0.103384,
+      "bytes": 353547
+    },
+    {
+      "page": 242,
+      "ink_ratio": 0.103448,
+      "bytes": 342569
+    },
+    {
+      "page": 243,
+      "ink_ratio": 0.106376,
+      "bytes": 391319
+    },
+    {
+      "page": 244,
+      "ink_ratio": 0.110509,
+      "bytes": 368313
+    },
+    {
+      "page": 245,
+      "ink_ratio": 0.108827,
+      "bytes": 366170
+    },
+    {
+      "page": 246,
+      "ink_ratio": 0.107365,
+      "bytes": 379805
+    },
+    {
+      "page": 247,
+      "ink_ratio": 0.095801,
+      "bytes": 335641
+    },
+    {
+      "page": 248,
+      "ink_ratio": 0.114308,
+      "bytes": 395603
+    },
+    {
+      "page": 249,
+      "ink_ratio": 0.102853,
+      "bytes": 355145
+    },
+    {
+      "page": 250,
+      "ink_ratio": 0.114047,
+      "bytes": 385367
+    },
+    {
+      "page": 251,
+      "ink_ratio": 0.105286,
+      "bytes": 367002
+    },
+    {
+      "page": 252,
+      "ink_ratio": 0.053346,
+      "bytes": 183598
+    },
+    {
+      "page": 253,
+      "ink_ratio": 0.085499,
+      "bytes": 288431
+    },
+    {
+      "page": 254,
+      "ink_ratio": 0.099454,
+      "bytes": 348842
+    },
+    {
+      "page": 255,
+      "ink_ratio": 0.108607,
+      "bytes": 397194
+    },
+    {
+      "page": 256,
+      "ink_ratio": 0.099943,
+      "bytes": 353871
+    },
+    {
+      "page": 257,
+      "ink_ratio": 0.10691,
+      "bytes": 367143
+    },
+    {
+      "page": 258,
+      "ink_ratio": 0.105392,
+      "bytes": 364333
+    },
+    {
+      "page": 259,
+      "ink_ratio": 0.105734,
+      "bytes": 370752
+    },
+    {
+      "page": 260,
+      "ink_ratio": 0.106759,
+      "bytes": 366385
+    },
+    {
+      "page": 261,
+      "ink_ratio": 0.104952,
+      "bytes": 377573
+    },
+    {
+      "page": 262,
+      "ink_ratio": 0.107259,
+      "bytes": 366688
+    },
+    {
+      "page": 263,
+      "ink_ratio": 0.106732,
+      "bytes": 363637
+    },
+    {
+      "page": 264,
+      "ink_ratio": 0.113088,
+      "bytes": 380877
+    },
+    {
+      "page": 265,
+      "ink_ratio": 0.103497,
+      "bytes": 349293
+    },
+    {
+      "page": 266,
+      "ink_ratio": 0.111617,
+      "bytes": 394561
+    },
+    {
+      "page": 267,
+      "ink_ratio": 0.10967,
+      "bytes": 381047
+    },
+    {
+      "page": 268,
+      "ink_ratio": 0.109778,
+      "bytes": 376923
+    },
+    {
+      "page": 269,
+      "ink_ratio": 0.104123,
+      "bytes": 372359
+    },
+    {
+      "page": 270,
+      "ink_ratio": 0.110779,
+      "bytes": 397141
+    },
+    {
+      "page": 271,
+      "ink_ratio": 0.101117,
+      "bytes": 352030
+    },
+    {
+      "page": 272,
+      "ink_ratio": 0.106365,
+      "bytes": 373916
+    },
+    {
+      "page": 273,
+      "ink_ratio": 0.112832,
+      "bytes": 377676
+    },
+    {
+      "page": 274,
+      "ink_ratio": 0.10671,
+      "bytes": 364030
+    },
+    {
+      "page": 275,
+      "ink_ratio": 0.106422,
+      "bytes": 372177
+    },
+    {
+      "page": 276,
+      "ink_ratio": 0.113908,
+      "bytes": 383744
+    },
+    {
+      "page": 277,
+      "ink_ratio": 0.080901,
+      "bytes": 274926
+    },
+    {
+      "page": 278,
+      "ink_ratio": 0.107122,
+      "bytes": 382849
+    },
+    {
+      "page": 279,
+      "ink_ratio": 0.103815,
+      "bytes": 355429
+    },
+    {
+      "page": 280,
+      "ink_ratio": 0.109731,
+      "bytes": 372444
+    },
+    {
+      "page": 281,
+      "ink_ratio": 0.103837,
+      "bytes": 377524
+    },
+    {
+      "page": 282,
+      "ink_ratio": 0.104213,
+      "bytes": 358977
+    },
+    {
+      "page": 283,
+      "ink_ratio": 0.101682,
+      "bytes": 351650
+    },
+    {
+      "page": 284,
+      "ink_ratio": 0.103141,
+      "bytes": 375266
+    },
+    {
+      "page": 285,
+      "ink_ratio": 0.107066,
+      "bytes": 374514
+    },
+    {
+      "page": 286,
+      "ink_ratio": 0.101834,
+      "bytes": 360668
+    },
+    {
+      "page": 287,
+      "ink_ratio": 0.103197,
+      "bytes": 366007
+    },
+    {
+      "page": 288,
+      "ink_ratio": 0.106146,
+      "bytes": 365410
+    },
+    {
+      "page": 289,
+      "ink_ratio": 0.092848,
+      "bytes": 315232
+    },
+    {
+      "page": 290,
+      "ink_ratio": 0.003557,
+      "bytes": 20001
+    },
+    {
+      "page": 291,
+      "ink_ratio": 0.079065,
+      "bytes": 267980
+    },
+    {
+      "page": 292,
+      "ink_ratio": 0.120082,
+      "bytes": 391939
+    },
+    {
+      "page": 293,
+      "ink_ratio": 0.106772,
+      "bytes": 375936
+    },
+    {
+      "page": 294,
+      "ink_ratio": 0.108589,
+      "bytes": 389403
+    },
+    {
+      "page": 295,
+      "ink_ratio": 0.099415,
+      "bytes": 344765
+    },
+    {
+      "page": 296,
+      "ink_ratio": 0.111662,
+      "bytes": 396444
+    },
+    {
+      "page": 297,
+      "ink_ratio": 0.102732,
+      "bytes": 350697
+    },
+    {
+      "page": 298,
+      "ink_ratio": 0.115419,
+      "bytes": 384846
+    },
+    {
+      "page": 299,
+      "ink_ratio": 0.117327,
+      "bytes": 385990
+    },
+    {
+      "page": 300,
+      "ink_ratio": 0.105911,
+      "bytes": 370274
+    },
+    {
+      "page": 301,
+      "ink_ratio": 0.103705,
+      "bytes": 356493
+    },
+    {
+      "page": 302,
+      "ink_ratio": 0.116144,
+      "bytes": 397826
+    },
+    {
+      "page": 303,
+      "ink_ratio": 0.101895,
+      "bytes": 361074
+    },
+    {
+      "page": 304,
+      "ink_ratio": 0.108935,
+      "bytes": 385424
+    },
+    {
+      "page": 305,
+      "ink_ratio": 0.106363,
+      "bytes": 370882
+    },
+    {
+      "page": 306,
+      "ink_ratio": 0.110953,
+      "bytes": 378125
+    },
+    {
+      "page": 307,
+      "ink_ratio": 0.039576,
+      "bytes": 143088
+    },
+    {
+      "page": 308,
+      "ink_ratio": 0.076917,
+      "bytes": 272024
+    },
+    {
+      "page": 309,
+      "ink_ratio": 0.104669,
+      "bytes": 356467
+    },
+    {
+      "page": 310,
+      "ink_ratio": 0.110848,
+      "bytes": 370666
+    },
+    {
+      "page": 311,
+      "ink_ratio": 0.109354,
+      "bytes": 375271
+    },
+    {
+      "page": 312,
+      "ink_ratio": 0.105462,
+      "bytes": 368728
+    },
+    {
+      "page": 313,
+      "ink_ratio": 0.108994,
+      "bytes": 360054
+    },
+    {
+      "page": 314,
+      "ink_ratio": 0.111243,
+      "bytes": 375038
+    },
+    {
+      "page": 315,
+      "ink_ratio": 0.096937,
+      "bytes": 340161
+    },
+    {
+      "page": 316,
+      "ink_ratio": 0.113926,
+      "bytes": 378563
+    },
+    {
+      "page": 317,
+      "ink_ratio": 0.100343,
+      "bytes": 348841
+    },
+    {
+      "page": 318,
+      "ink_ratio": 0.112234,
+      "bytes": 384023
+    },
+    {
+      "page": 319,
+      "ink_ratio": 0.113139,
+      "bytes": 397175
+    },
+    {
+      "page": 320,
+      "ink_ratio": 0.103113,
+      "bytes": 370472
+    },
+    {
+      "page": 321,
+      "ink_ratio": 0.09706,
+      "bytes": 343459
+    },
+    {
+      "page": 322,
+      "ink_ratio": 0.104401,
+      "bytes": 373165
+    },
+    {
+      "page": 323,
+      "ink_ratio": 0.046849,
+      "bytes": 178253
+    },
+    {
+      "page": 324,
+      "ink_ratio": 0.00289,
+      "bytes": 17990
+    },
+    {
+      "page": 325,
+      "ink_ratio": 0.075171,
+      "bytes": 257288
+    },
+    {
+      "page": 326,
+      "ink_ratio": 0.112605,
+      "bytes": 385959
+    },
+    {
+      "page": 327,
+      "ink_ratio": 0.109232,
+      "bytes": 374328
+    },
+    {
+      "page": 328,
+      "ink_ratio": 0.106791,
+      "bytes": 358244
+    },
+    {
+      "page": 329,
+      "ink_ratio": 0.108981,
+      "bytes": 369748
+    },
+    {
+      "page": 330,
+      "ink_ratio": 0.115318,
+      "bytes": 384437
+    },
+    {
+      "page": 331,
+      "ink_ratio": 0.107871,
+      "bytes": 368825
+    },
+    {
+      "page": 332,
+      "ink_ratio": 0.091592,
+      "bytes": 309702
+    },
+    {
+      "page": 333,
+      "ink_ratio": 0.090301,
+      "bytes": 299275
+    },
+    {
+      "page": 334,
+      "ink_ratio": 0.111056,
+      "bytes": 381747
+    },
+    {
+      "page": 335,
+      "ink_ratio": 0.09973,
+      "bytes": 341739
+    },
+    {
+      "page": 336,
+      "ink_ratio": 0.108766,
+      "bytes": 366526
+    },
+    {
+      "page": 337,
+      "ink_ratio": 0.109755,
+      "bytes": 367006
+    },
+    {
+      "page": 338,
+      "ink_ratio": 0.115095,
+      "bytes": 384150
+    },
+    {
+      "page": 339,
+      "ink_ratio": 0.112066,
+      "bytes": 377202
+    },
+    {
+      "page": 340,
+      "ink_ratio": 0.10499,
+      "bytes": 359550
+    },
+    {
+      "page": 341,
+      "ink_ratio": 0.118314,
+      "bytes": 389026
+    },
+    {
+      "page": 342,
+      "ink_ratio": 0.116165,
+      "bytes": 385623
+    },
+    {
+      "page": 343,
+      "ink_ratio": 0.108423,
+      "bytes": 361019
+    },
+    {
+      "page": 344,
+      "ink_ratio": 0.112705,
+      "bytes": 369480
+    },
+    {
+      "page": 345,
+      "ink_ratio": 0.110608,
+      "bytes": 369120
+    },
+    {
+      "page": 346,
+      "ink_ratio": 0.120969,
+      "bytes": 395926
+    },
+    {
+      "page": 347,
+      "ink_ratio": 0.108798,
+      "bytes": 363994
+    },
+    {
+      "page": 348,
+      "ink_ratio": 0.114038,
+      "bytes": 376156
+    },
+    {
+      "page": 349,
+      "ink_ratio": 0.110406,
+      "bytes": 391720
+    },
+    {
+      "page": 350,
+      "ink_ratio": 0.119975,
+      "bytes": 397373
+    },
+    {
+      "page": 351,
+      "ink_ratio": 0.103117,
+      "bytes": 347048
+    },
+    {
+      "page": 352,
+      "ink_ratio": 0.117631,
+      "bytes": 386858
+    },
+    {
+      "page": 353,
+      "ink_ratio": 0.107162,
+      "bytes": 376949
+    },
+    {
+      "page": 354,
+      "ink_ratio": 0.110304,
+      "bytes": 383397
+    },
+    {
+      "page": 355,
+      "ink_ratio": 0.113521,
+      "bytes": 376517
+    },
+    {
+      "page": 356,
+      "ink_ratio": 0.081058,
+      "bytes": 306104
+    },
+    {
+      "page": 357,
+      "ink_ratio": 0.0895,
+      "bytes": 368783
+    },
+    {
+      "page": 358,
+      "ink_ratio": 0.092499,
+      "bytes": 375851
+    },
+    {
+      "page": 359,
+      "ink_ratio": 0.09161,
+      "bytes": 335113
+    },
+    {
+      "page": 360,
+      "ink_ratio": 0.059138,
+      "bytes": 287262
+    },
+    {
+      "page": 361,
+      "ink_ratio": 0.052552,
+      "bytes": 273928
+    },
+    {
+      "page": 362,
+      "ink_ratio": 0.0628,
+      "bytes": 311979
+    },
+    {
+      "page": 363,
+      "ink_ratio": 0.056742,
+      "bytes": 288563
+    },
+    {
+      "page": 364,
+      "ink_ratio": 0.054162,
+      "bytes": 273210
+    },
+    {
+      "page": 365,
+      "ink_ratio": 0.059413,
+      "bytes": 298898
+    },
+    {
+      "page": 366,
+      "ink_ratio": 0.054357,
+      "bytes": 274285
+    },
+    {
+      "page": 367,
+      "ink_ratio": 0.059461,
+      "bytes": 295374
+    },
+    {
+      "page": 368,
+      "ink_ratio": 0.06013,
+      "bytes": 303147
+    },
+    {
+      "page": 369,
+      "ink_ratio": 0.061257,
+      "bytes": 303058
+    },
+    {
+      "page": 370,
+      "ink_ratio": 0.061291,
+      "bytes": 309132
+    },
+    {
+      "page": 371,
+      "ink_ratio": 0.063809,
+      "bytes": 316414
+    },
+    {
+      "page": 372,
+      "ink_ratio": 0.002073,
+      "bytes": 20411
+    },
+    {
+      "page": 373,
+      "ink_ratio": 0.041392,
+      "bytes": 200466
+    },
+    {
+      "page": 374,
+      "ink_ratio": 0.050072,
+      "bytes": 238780
+    },
+    {
+      "page": 375,
+      "ink_ratio": 0.039026,
+      "bytes": 202037
+    },
+    {
+      "page": 376,
+      "ink_ratio": 0.045951,
+      "bytes": 219882
+    },
+    {
+      "page": 377,
+      "ink_ratio": 0.051529,
+      "bytes": 253024
+    },
+    {
+      "page": 378,
+      "ink_ratio": 0.042634,
+      "bytes": 214857
+    },
+    {
+      "page": 379,
+      "ink_ratio": 0.044828,
+      "bytes": 224713
+    },
+    {
+      "page": 380,
+      "ink_ratio": 0.048352,
+      "bytes": 238239
+    },
+    {
+      "page": 381,
+      "ink_ratio": 0.036698,
+      "bytes": 193200
+    },
+    {
+      "page": 382,
+      "ink_ratio": 0.042109,
+      "bytes": 217769
+    },
+    {
+      "page": 383,
+      "ink_ratio": 0.050085,
+      "bytes": 236450
+    },
+    {
+      "page": 384,
+      "ink_ratio": 0.044366,
+      "bytes": 215320
+    },
+    {
+      "page": 385,
+      "ink_ratio": 0.058111,
+      "bytes": 264966
+    },
+    {
+      "page": 386,
+      "ink_ratio": 0.045234,
+      "bytes": 219055
+    },
+    {
+      "page": 387,
+      "ink_ratio": 0.044442,
+      "bytes": 213415
+    },
+    {
+      "page": 388,
+      "ink_ratio": 0.053143,
+      "bytes": 253487
+    },
+    {
+      "page": 389,
+      "ink_ratio": 0.050459,
+      "bytes": 241155
+    },
+    {
+      "page": 390,
+      "ink_ratio": 0.048425,
+      "bytes": 230281
+    },
+    {
+      "page": 391,
+      "ink_ratio": 0.054407,
+      "bytes": 259795
+    },
+    {
+      "page": 392,
+      "ink_ratio": 0.044723,
+      "bytes": 210384
+    },
+    {
+      "page": 393,
+      "ink_ratio": 0.028422,
+      "bytes": 149945
+    },
+    {
+      "page": 394,
+      "ink_ratio": 0.000804,
+      "bytes": 10986
+    }
+  ],
+  "review_method": "100-percent rendered PNG corpus; automated blank/edge/size checks plus contact-sheet review"
+}

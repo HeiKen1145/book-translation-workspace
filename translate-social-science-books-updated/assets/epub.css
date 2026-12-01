@@ -1,0 +1,61 @@
+@charset "utf-8";
+
+:root {
+  color-scheme: light dark;
+}
+
+html {
+  writing-mode: horizontal-tb;
+}
+
+body {
+  font-family: "Noto Serif CJK SC", "Noto Serif SC", "Source Han Serif SC", "Songti SC", SimSun, serif;
+  line-height: 1.75;
+  margin: 0 5%;
+  text-align: justify;
+}
+
+h1, h2, h3, h4 {
+  font-family: "Noto Sans CJK SC", "Noto Sans SC", "Source Han Sans SC", "Microsoft YaHei", sans-serif;
+  break-after: avoid;
+  text-align: left;
+}
+
+p {
+  margin: 0;
+  text-indent: 2em;
+}
+
+p.no-indent,
+p.blockquote,
+p.caption,
+p.bibliography,
+p.note {
+  text-indent: 0;
+}
+
+blockquote {
+  margin: 1em 2em;
+}
+
+img {
+  height: auto;
+  max-width: 100%;
+}
+
+table {
+  border-collapse: collapse;
+  margin: 1em auto;
+  max-width: 100%;
+}
+
+th, td {
+  border: 1px solid currentColor;
+  padding: 0.35em 0.5em;
+  vertical-align: top;
+}
+
+a[epub|type~="noteref"] {
+  font-size: 0.8em;
+  vertical-align: super;
+}

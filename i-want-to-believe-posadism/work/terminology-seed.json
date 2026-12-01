@@ -1,0 +1,9 @@
+[
+  {"source_term":"Posadism","preferred_zh":"波萨达主义","variants":["波萨达斯主义"],"category":"political tendency","evidence":"author/title and established Chinese transliteration of J. Posadas","status":"candidate"},
+  {"source_term":"J. Posadas","preferred_zh":"J·波萨达斯","variants":[],"category":"person","evidence":"author's subject","status":"candidate"},
+  {"source_term":"Trotskyism","preferred_zh":"托洛茨基主义","variants":[],"category":"political theory","evidence":"established mainland usage","status":"candidate"},
+  {"source_term":"Fourth International","preferred_zh":"第四国际","variants":[],"category":"organization","evidence":"established mainland usage","status":"candidate"},
+  {"source_term":"UFO","preferred_zh":"不明飞行物（UFO）","variants":["飞碟"],"category":"concept","evidence":"context-sensitive; retain UFO at first use","status":"candidate"},
+  {"source_term":"Apocalypse Communism","preferred_zh":"末日共产主义","variants":["启示录共产主义"],"category":"author-specific concept","evidence":"working translation; review in pilot","status":"candidate"},
+  {"source_term":"revolutionary internationalism","preferred_zh":"革命国际主义","variants":[],"category":"political theory","evidence":"established mainland usage","status":"candidate"}
+]

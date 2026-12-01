@@ -1,0 +1,15 @@
+{
+  "source": "F:\\学习资料\\待翻译文件\\four-books-translation\\09-revolution-in-the-air\\source\\Revolution.epub",
+  "assets": 23,
+  "references": 23,
+  "roles": {
+    "decorative": 22,
+    "cover": 1
+  },
+  "dispositions": {
+    "exclude:decorative-or-title-art": 22,
+    "exclude:source-cover-or-back-cover": 1
+  },
+  "included": 0,
+  "unresolved": []
+}

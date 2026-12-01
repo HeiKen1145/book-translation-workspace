@@ -1,0 +1,50 @@
+[
+  {
+    "issue_id": "PR-BOOK01-210",
+    "id": "introduction-s0008",
+    "category": "personal name localization",
+    "old": "著名的哈佛发展经济学家Dani Rodrik",
+    "new": "著名的哈佛发展经济学家丹尼·罗德里克（Dani Rodrik）",
+    "evidence": "Use the established Chinese name and retain the original spelling at first occurrence."
+  },
+  {
+    "issue_id": "PR-BOOK01-211",
+    "id": "introduction-s0014",
+    "category": "personal name localization",
+    "old": "世界上私有化最主要的倡导者Margaret Thatcher",
+    "new": "世界上私有化最主要的倡导者玛格丽特·撒切尔",
+    "evidence": "Use the established mainland Chinese name inside the translated quotation."
+  },
+  {
+    "issue_id": "PR-BOOK01-212",
+    "id": "introduction-s0020",
+    "category": "personal name consistency",
+    "old": "Lipton、萨克斯以及许多其他人",
+    "new": "利普顿、萨克斯以及许多其他人",
+    "evidence": "Use the Chinese surname already established in the preceding discussion."
+  },
+  {
+    "issue_id": "PR-BOOK01-213",
+    "id": "introduction-s0021",
+    "category": "personal name consistency",
+    "old": "在Smith看来",
+    "new": "在斯密看来",
+    "evidence": "Use the Chinese surname already established at the start of the paragraph."
+  },
+  {
+    "issue_id": "PR-BOOK01-214",
+    "id": "introduction-s0044",
+    "category": "personal name localization",
+    "old": "美国的John Kenneth Galbraith和英国的Alec 凯恩克罗斯等著名制度主义经济学家",
+    "new": "美国的约翰·肯尼斯·加尔布雷思和英国的亚历克·凯恩克罗斯等著名制度主义经济学家",
+    "evidence": "Remove mixed English-Chinese names and use established Chinese renderings."
+  },
+  {
+    "issue_id": "PR-BOOK01-215",
+    "id": "introduction-s0044",
+    "category": "personal name consistency",
+    "old": "凯恩克罗斯和Galbraith后来都成为",
+    "new": "凯恩克罗斯和加尔布雷思后来都成为",
+    "evidence": "Use the Chinese surname consistently after first occurrence."
+  }
+]

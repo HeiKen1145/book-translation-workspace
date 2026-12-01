@@ -1,0 +1,22 @@
+{
+  "source": "F:\\学习资料\\待翻译文件\\chinas-rising-foreign-ministry\\work\\source-repaired.docx",
+  "chapter": "3",
+  "paragraph_bounds": {
+    "start": 715,
+    "end_exclusive": 940
+  },
+  "segments": 189,
+  "translatable": 174,
+  "excluded": 15,
+  "kinds": {
+    "chapter_title": 1,
+    "heading": 15,
+    "paragraph": 114,
+    "running_head": 15,
+    "endnote": 44
+  },
+  "warning_counts": {
+    "possible_line_hyphenation": 78,
+    "possible_digit_letter_confusion": 7
+  }
+}

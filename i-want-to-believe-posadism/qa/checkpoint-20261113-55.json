@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-13",
+  "snapshot": "work/segments-review-20261113-55.jsonl",
+  "sha256": "ea9fc6fc9ee86e0eb54ba11ff9a38fcf3eadce9724ca81a60758e7199a882548",
+  "segments": 2157,
+  "status": {
+    "draft": 995,
+    "retain_source": 608,
+    "excluded": 554
+  },
+  "source_fields_preserved_against_snapshot51": true,
+  "chapter_boundary_mismatches": [],
+  "ch10": {
+    "source_pages": [
+      124,
+      134
+    ],
+    "note_source_pages": [
+      239,
+      241
+    ],
+    "marker_count": 35,
+    "registry_count": 35,
+    "figure_ids": [
+      "fig-01",
+      "fig-02"
+    ],
+    "page_collation": "first_complete_internal_pass",
+    "publication_approved": false
+  },
+  "final_formats_generated": false
+}

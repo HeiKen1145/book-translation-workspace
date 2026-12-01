@@ -1,0 +1,42 @@
+# Credentials and local machine state
+.env
+.env.*
+!.env.example
+auth.json
+credentials.json
+hosts.yml
+*.pem
+*.key
+.ssh/
+.aws/
+.azure/
+.codex/
+codex-switch-backups/
+
+# Rebuildable dependencies and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+.pytest_cache/
+validator-deps/
+epubcheck-5.4.0/
+*.traineddata
+~$*
+*.tmp
+Thumbs.db
+.DS_Store
+
+# Renders and contact sheets; keep original source/media/assets artwork
+**/qa/**/*.png
+**/qa/**/*.jpg
+**/qa/**/*.jpeg
+**/output/render-*/
+**/work/pages/
+**/work/pages-*/
+**/work/notes-pages/
+**/work/*contact*.png
+
+# Local-only inventory and authorization state
+.github-sync-local/

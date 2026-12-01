@@ -1,0 +1,152 @@
+﻿{
+  "segments": 4125,
+  "scope_segments": 79,
+  "chapter_filter": "11",
+  "status_counts": {
+    "reviewed": 53,
+    "retain_source": 26
+  },
+  "kind_counts": {
+    "heading": 2,
+    "paragraph": 51,
+    "endnote": 26
+  },
+  "chapter_status_counts": {
+    "11": {
+      "reviewed": 53,
+      "retain_source": 26
+    }
+  },
+  "mojibake_ids": [],
+  "whitespace_ids": [
+    "fn-0274",
+    "fn-0275",
+    "fn-0276",
+    "fn-0277",
+    "fn-0278",
+    "fn-0279",
+    "fn-0280",
+    "fn-0281",
+    "fn-0282",
+    "fn-0283",
+    "fn-0284",
+    "fn-0285",
+    "fn-0286",
+    "fn-0287",
+    "fn-0288",
+    "fn-0289",
+    "fn-0290",
+    "fn-0291",
+    "fn-0292",
+    "fn-0293",
+    "fn-0294",
+    "fn-0295",
+    "fn-0296",
+    "fn-0297",
+    "fn-0298",
+    "fn-0299"
+  ],
+  "marker_mismatches": [],
+  "latin_heavy": [],
+  "number_mismatches": [
+    {
+      "id": "11-s0001",
+      "source_only": {
+        "11": 1
+      },
+      "target_only": {}
+    },
+    {
+      "id": "11-s0004",
+      "source_only": {},
+      "target_only": {
+        "9": 1
+      }
+    },
+    {
+      "id": "11-s0006",
+      "source_only": {},
+      "target_only": {
+        "5": 1
+      }
+    },
+    {
+      "id": "11-s0008",
+      "source_only": {},
+      "target_only": {
+        "2": 1
+      }
+    },
+    {
+      "id": "11-s0015",
+      "source_only": {},
+      "target_only": {
+        "70": 1
+      }
+    },
+    {
+      "id": "11-s0028",
+      "source_only": {},
+      "target_only": {
+        "25": 1
+      }
+    },
+    {
+      "id": "11-s0030",
+      "source_only": {
+        "300": 1
+      },
+      "target_only": {}
+    },
+    {
+      "id": "11-s0033",
+      "source_only": {},
+      "target_only": {
+        "4": 1
+      }
+    },
+    {
+      "id": "11-s0034",
+      "source_only": {},
+      "target_only": {
+        "3": 1
+      }
+    },
+    {
+      "id": "11-s0038",
+      "source_only": {
+        "198": 1
+      },
+      "target_only": {
+        "20": 1,
+        "80": 1,
+        "36": 1
+      }
+    },
+    {
+      "id": "11-s0041",
+      "source_only": {
+        "200": 1
+      },
+      "target_only": {
+        "21": 1
+      }
+    },
+    {
+      "id": "11-s0044",
+      "source_only": {},
+      "target_only": {
+        "2": 1
+      }
+    },
+    {
+      "id": "11-s0046",
+      "source_only": {
+        "01": 1
+      },
+      "target_only": {
+        "0.01": 1
+      }
+    }
+  ]
+}

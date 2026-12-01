@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-13",
+  "source_sha256": "5f54ba8f29a7557a95b959ad5092a7c7d7d917fb6f5b11d16ce8fb14c8163f0c",
+  "segment_snapshot": "work/segments-review-20261113-77.jsonl",
+  "segment_snapshot_sha256": "13315a866e4263543ad7b8f8642c6c42904c1df15724e683ac88fb7a5e9c37d8",
+  "segments": 2157,
+  "status_counts": {
+    "draft": 947,
+    "retain_source": 535,
+    "excluded": 655,
+    "reviewed": 20
+  },
+  "chapter_review": {
+    "ch18": {
+      "body_pdf_pages": [202, 213],
+      "notes": 30,
+      "markers": [1, 30],
+      "marker_sequence_verified": true,
+      "note_registry": "work/note-registry-ch18-20261113-77.jsonl",
+      "note_registry_sha256": "5938004cbfa07df11ccbc8e54781d8dd4ec191bbda119189b2dc629c9a246278",
+      "structural_repairs": true,
+      "target_text_fixes": 7,
+      "language_review_complete": false,
+      "native_ooxml_validated": false,
+      "publication_gate": false
+    }
+  },
+  "source_hash_verified": true,
+  "publication_gate": false,
+  "formal_outputs": [],
+  "next": "继续第十八章逐段忠实度、中文可读性和30条注释文本终审；随后按剩余章节及全书附属内容继续审校与成品制作。"
+}

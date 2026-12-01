@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-13",
+  "source_sha256": "5f54ba8f29a7557a95b959ad5092a7c7d7d917fb6f5b11d16ce8fb14c8163f0c",
+  "segment_snapshot": "work/segments-review-20261113-71.jsonl",
+  "segment_snapshot_sha256": "37642dc35da4d39cc65f2a34a9639d87db45138f4757f39fd6db7027fc5f6381",
+  "segments": 2157,
+  "status_counts": {
+    "draft": 947,
+    "retain_source": 535,
+    "excluded": 655,
+    "reviewed": 20
+  },
+  "chapter_review": {
+    "ch17": {
+      "body_pdf_pages": [
+        190,
+        201
+      ],
+      "notes": 36,
+      "markers": [
+        1,
+        36
+      ],
+      "marker_sequence_verified": true,
+      "note_registry": "work/note-registry-ch17-20261113-71.jsonl",
+      "image_text_figure": "fig-06",
+      "native_ooxml_validated": false,
+      "publication_gate": false
+    }
+  },
+  "source_hash_verified": true,
+  "publication_gate": false,
+  "formal_outputs": [],
+  "next": "继续完成第十七章语言终审和图片成品锚定，再逐章推进尚未完成部分及全书脚注、DOCX/PDF/EPUB制作与视觉验证。"
+}

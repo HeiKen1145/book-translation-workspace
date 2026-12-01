@@ -1,0 +1,26 @@
+{
+  "pdf_pages": 219,
+  "chapter_physical_starts": {
+    "introduction": 11,
+    "1": 24,
+    "2": 51,
+    "3": 79,
+    "4": 111,
+    "5": 129,
+    "conclusion": 151,
+    "appendix-a": 171,
+    "appendix-b": 184,
+    "references": 189,
+    "index": 219
+  },
+  "toc_entries": 62,
+  "index_entries": 64,
+  "missing_headings": [],
+  "absent_index_terms": [
+    "中国—马来西亚关系",
+    "新加坡装甲车事件",
+    "象征资本",
+    "南海仲裁案"
+  ],
+  "max_index_page_groups": 20
+}

@@ -1,0 +1,15 @@
+{"issue_id":"AUTO-00001","segment_id":"preface-s0007","decision":"accepted-risk","status":"resolved","reason":"Acknowledgement names remain in original Latin spelling where no verified mainland Chinese form was established; this is not untranslated prose."}
+{"issue_id":"AUTO-00002","segment_id":"2-s0060","decision":"accepted-risk","status":"resolved","reason":"Long English tokens are author-year bibliography keys and source-language titles inside an otherwise translated paragraph."}
+{"issue_id":"AUTO-00003","segment_id":"2-s0093","decision":"accepted-risk","status":"resolved","reason":"The formal English institution name is retained once alongside its established Chinese name/abbreviation in a documentary citation context."}
+{"issue_id":"AUTO-00004","segment_id":"4-s0092","decision":"false-positive","status":"resolved","reason":"1979 is present as Chinese numerals 一九七九年."}
+{"issue_id":"AUTO-00005","segment_id":"6-s0075","decision":"false-positive","status":"resolved","reason":"The source's 2000s is represented as 21世纪初."}
+{"issue_id":"AUTO-00006","segment_id":"7-s0097","decision":"false-positive","status":"resolved","reason":"The source's 2000s is represented as 21世纪初."}
+{"issue_id":"AUTO-00007","segment_id":"8-s0090","decision":"false-positive","status":"resolved","reason":"The source's early 2000s is represented as 21世纪初以来."}
+{"issue_id":"AUTO-00008","segment_id":"preface-s0028","decision":"false-positive","status":"resolved","reason":"The source's 1950s is represented as 20世纪50—80年代."}
+{"issue_id":"AUTO-00009","segment_id":"preface-s0056","decision":"false-positive","status":"resolved","reason":"The source's 1980s is represented by the explicit 20世纪80年代 chronology in the same biography."}
+{"issue_id":"AUTO-00010","segment_id":"preface-s0074","decision":"false-positive","status":"resolved","reason":"The source's early 2000s is represented as 21世纪初以来."}
+{"issue_id":"AUTO-00011","segment_id":"preface-s0097","decision":"unresolved-proper-name","status":"accepted-risk","reason":"Jiang Dongsi remains in source pinyin because no reliable Chinese-character form was established; logged for later primary-source confirmation."}
+{"issue_id":"AUTO-00012","segment_id":"preface-s0110","decision":"unresolved-proper-name","status":"accepted-risk","reason":"Peng Xiaomeng remains in source pinyin because available internal variants conflict and no reliable authoritative form was established."}
+{"issue_id":"AUTO-00013","segment_id":"preface-s0115","decision":"unresolved-proper-name","status":"accepted-risk","reason":"Tian Yucao remains in source pinyin because no reliable Chinese-character form was established."}
+{"issue_id":"AUTO-00014","segment_id":"fn-0021","decision":"false-positive","status":"resolved","reason":"The source's by 2000 years is translated as 早约两千年."}
+{"issue_id":"AUTO-00015","segment_id":"fn-0089","decision":"false-positive","status":"resolved","reason":"The source's 1960s and 1970s are represented as 20世纪60、70年代."}

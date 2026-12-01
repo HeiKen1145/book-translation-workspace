@@ -1,0 +1,54 @@
+{
+  "segments": 2157,
+  "in_scope_segments": 1706,
+  "status_counts": {
+    "draft": 1095,
+    "retain_source": 611,
+    "excluded": 451
+  },
+  "kind_counts": {
+    "paragraph": 799,
+    "heading": 279,
+    "front_matter": 8,
+    "page_number": 201,
+    "running_head": 105,
+    "chapter_title": 5,
+    "quotation": 60,
+    "caption": 2,
+    "endnote": 107,
+    "bibliography": 549,
+    "index_entry": 42
+  },
+  "chapter_counts": {
+    "front-matter": 41,
+    "introduction": 72,
+    "ch01": 16,
+    "ch02": 55,
+    "ch03": 43,
+    "ch04": 57,
+    "ch05": 54,
+    "ch06": 24,
+    "ch07": 50,
+    "ch08": 70,
+    "ch09": 43,
+    "ch10": 52,
+    "ch11": 42,
+    "ch12": 57,
+    "ch13": 62,
+    "ch14": 76,
+    "ch15": 14,
+    "ch16": 51,
+    "ch17": 33,
+    "ch18": 40,
+    "timeline": 85,
+    "notes": 664,
+    "index": 5
+  },
+  "issues": 1102,
+  "issues_by_severity": {
+    "high": 1095,
+    "low": 3,
+    "medium": 4
+  },
+  "review_rule": "Automated queue only; every in-scope semantic segment still requires manual source-target review."
+}

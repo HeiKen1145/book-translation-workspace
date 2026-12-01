@@ -1,0 +1,137 @@
+﻿{
+  "segments": 4125,
+  "scope_segments": 109,
+  "chapter_filter": "19",
+  "status_counts": {
+    "reviewed": 88,
+    "retain_source": 21
+  },
+  "kind_counts": {
+    "heading": 2,
+    "paragraph": 86,
+    "endnote": 21
+  },
+  "chapter_status_counts": {
+    "19": {
+      "reviewed": 88,
+      "retain_source": 21
+    }
+  },
+  "mojibake_ids": [],
+  "whitespace_ids": [
+    "fn-0493",
+    "fn-0494",
+    "fn-0495",
+    "fn-0496",
+    "fn-0497",
+    "fn-0498",
+    "fn-0499",
+    "fn-0500",
+    "fn-0501",
+    "fn-0502",
+    "fn-0503",
+    "fn-0504",
+    "fn-0505",
+    "fn-0506",
+    "fn-0507",
+    "fn-0508",
+    "fn-0509",
+    "fn-0510",
+    "fn-0511",
+    "fn-0512",
+    "fn-0513"
+  ],
+  "marker_mismatches": [],
+  "latin_heavy": [],
+  "number_mismatches": [
+    {
+      "id": "19-s0001",
+      "source_only": {
+        "19": 1
+      },
+      "target_only": {}
+    },
+    {
+      "id": "19-s0004",
+      "source_only": {},
+      "target_only": {
+        "3": 1
+      }
+    },
+    {
+      "id": "19-s0015",
+      "source_only": {},
+      "target_only": {
+        "10": 1
+      }
+    },
+    {
+      "id": "19-s0020",
+      "source_only": {
+        "20000": 1
+      },
+      "target_only": {}
+    },
+    {
+      "id": "19-s0024",
+      "source_only": {},
+      "target_only": {
+        "2": 1
+      }
+    },
+    {
+      "id": "19-s0028",
+      "source_only": {
+        "200": 1
+      },
+      "target_only": {
+        "2000": 1
+      }
+    },
+    {
+      "id": "19-s0036",
+      "source_only": {
+        "9": 1
+      },
+      "target_only": {
+        "3": 1
+      }
+    },
+    {
+      "id": "19-s0044",
+      "source_only": {
+        "19": 1
+      },
+      "target_only": {}
+    },
+    {
+      "id": "19-s0056",
+      "source_only": {},
+      "target_only": {
+        "12": 1
+      }
+    },
+    {
+      "id": "19-s0069",
+      "source_only": {},
+      "target_only": {
+        "10": 1,
+        "2": 1
+      }
+    },
+    {
+      "id": "19-s0084",
+      "source_only": {},
+      "target_only": {
+        "8": 1
+      }
+    },
+    {
+      "id": "19-s0086",
+      "source_only": {},
+      "target_only": {
+        "9": 1
+      }
+    }
+  ]
+}

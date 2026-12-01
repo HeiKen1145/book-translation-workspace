@@ -1,0 +1,21 @@
+{
+  "pdf_pages": 216,
+  "chapter_physical_starts": {
+    "introduction": 11,
+    "1": 24,
+    "2": 51,
+    "3": 78,
+    "4": 111,
+    "5": 129,
+    "conclusion": 151,
+    "appendix-a": 168,
+    "appendix-b": 181,
+    "references": 186,
+    "index": 216
+  },
+  "toc_entries": 62,
+  "index_entries": 64,
+  "missing_headings": [],
+  "absent_index_terms": [],
+  "max_index_page_groups": 20
+}

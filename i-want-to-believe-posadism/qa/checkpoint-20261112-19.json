@@ -1,0 +1,27 @@
+{
+  "updated": "2026-11-12",
+  "project": "i-want-to-believe-posadism",
+  "title": "我想相信：波萨达主义、不明飞行物与末日共产主义",
+  "segments": "work/segments-review-20261112-19.jsonl",
+  "total": 2157,
+  "status_counts": {"draft": 1073, "retain_source": 610, "excluded": 474, "untranslated": 0, "reviewed": 0, "approved": 0},
+  "publication_qa_passed": false,
+  "final_artifacts": [],
+  "current_state": [
+    "Chapter 2 PDF pages 37-46 have page-image corrections logged; complete citation and stylistic review remains open.",
+    "Chapter 3 PDF pages 47-54 have been image-collated and corrected; note mapping and target-language quotation review remain open.",
+    "Chapter 4 PDF pages 55-58 are only partially collated. Revisions 16-18 contained segment misalignment; revision 19 retracts one unsupported insertion. Do not use this chapter segment range for layout until it is re-collated from page images.",
+    "Chapter 11 begins on PDF page 135; PDF page 134 is chapter 10 body text. Full segment chapter fields remain to be reconciled.",
+    "No publication deliverables exist in output/."
+  ],
+  "next": [
+    "re-collate_chapter_04_pdf_pages_55_58_against_segments_and_figure_the_correct_source_segment_boundaries",
+    "continue_chapter_04_pdf_page_images_from_59",
+    "full_source_collation_remaining_sections",
+    "notes_citations_bibliography_and_index_reconciliation",
+    "terminology_and_name_consistency",
+    "figure_placement_and_image_text_review",
+    "build_render_and_validate_docx_searchable_pdf_epub",
+    "sync_verified_deliverables_to_finished_books_folder"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "segments": 2808,
+  "in_scope_segments": 2798,
+  "status_counts": {
+    "excluded": 10,
+    "reviewed": 2798
+  },
+  "kind_counts": {
+    "heading": 54,
+    "paragraph": 2748,
+    "quotation": 4,
+    "front_matter": 2
+  },
+  "chapter_counts": {
+    "front-matter": 2,
+    "introduction": 41,
+    "story_01": 92,
+    "story_02": 125,
+    "story_03": 62,
+    "story_04": 198,
+    "story_05": 303,
+    "story_06": 73,
+    "story_07": 35,
+    "story_08": 113,
+    "story_09": 36,
+    "story_10": 518,
+    "story_11": 162,
+    "story_12": 117,
+    "story_13": 313,
+    "story_14": 122,
+    "story_15": 486
+  },
+  "issues": 0,
+  "issues_by_severity": {},
+  "review_rule": "Automated queue only; every in-scope semantic segment still requires manual source-target review."
+}

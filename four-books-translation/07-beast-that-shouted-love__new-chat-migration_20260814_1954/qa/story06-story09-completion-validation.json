@@ -1,0 +1,56 @@
+{
+    "generated_at":  "2026-08-14T23:29:23.1040460+08:00",
+    "completed_chapters":  [
+                               {
+                                   "chapter":  "story_06",
+                                   "segments":  73,
+                                   "reviewed":  73,
+                                   "empty":  0,
+                                   "first":  "story_06-s0001",
+                                   "last":  "story_06-s0073"
+                               },
+                               {
+                                   "chapter":  "story_07",
+                                   "segments":  35,
+                                   "reviewed":  35,
+                                   "empty":  0,
+                                   "first":  "story_07-s0001",
+                                   "last":  "story_07-s0035"
+                               },
+                               {
+                                   "chapter":  "story_08",
+                                   "segments":  113,
+                                   "reviewed":  113,
+                                   "empty":  0,
+                                   "first":  "story_08-s0001",
+                                   "last":  "story_08-s0113"
+                               },
+                               {
+                                   "chapter":  "story_09",
+                                   "segments":  36,
+                                   "reviewed":  36,
+                                   "empty":  0,
+                                   "first":  "story_09-s0001",
+                                   "last":  "story_09-s0036"
+                               }
+                           ],
+    "all_translation_files":  41,
+    "all_translation_records":  1028,
+    "duplicate_ids":  [
+
+                      ],
+    "pre_story06_rows_unchanged":  true,
+    "sha256":  {
+                   "segments.story09-complete.jsonl":  "9f1051b42dc06766064cd12a46e6037123226f190c7d0f88bc503e74f47039b1",
+                   "segments.story08-complete.jsonl":  "e39f8f0b598de454d32b4270c69664cb1fcf1b6a8947d80a502fcd67ea9ac0a9",
+                   "segments.story06-complete.jsonl":  "17f1b8897b8ae8f24bf10284ec19563b33bb8a208645ef4588e0531efdea41d3",
+                   "segments.story07-complete.jsonl":  "f1a9de34312c1d352c5047e1232f905e8aabdac5bf708f1a1905491091186fd5"
+               },
+    "next_chapter":  {
+                         "chapter":  "story_10",
+                         "segments":  518,
+                         "reviewed":  1,
+                         "next_id":  "story_10-s0002"
+                     },
+    "passed":  true
+}

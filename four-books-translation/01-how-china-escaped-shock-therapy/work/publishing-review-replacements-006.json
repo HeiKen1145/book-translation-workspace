@@ -1,0 +1,34 @@
+[
+  {
+    "issue_id": "PR-BOOK01-041",
+    "id": "preface-s0103",
+    "category": "place localization",
+    "old": "英国Oxford",
+    "new": "英国牛津",
+    "evidence": "Use the established mainland Chinese place name."
+  },
+  {
+    "issue_id": "PR-BOOK01-042",
+    "id": "preface-s0107",
+    "category": "proper name restoration",
+    "old": "Lu Liling（2016）",
+    "new": "鲁利玲（2016）",
+    "evidence": "The same interviewee is identified in the source-derived 1984 conference photo caption as 鲁利玲."
+  },
+  {
+    "issue_id": "PR-BOOK01-043",
+    "id": "preface-s0111",
+    "category": "place localization",
+    "old": "Massachusetts州剑桥",
+    "new": "马萨诸塞州剑桥",
+    "evidence": "Use the established mainland Chinese place name."
+  },
+  {
+    "issue_id": "PR-BOOK01-044",
+    "id": "preface-s0124",
+    "category": "personal name and place localization",
+    "old": "Adrian Wood（2016）。英国Brighton",
+    "new": "阿德里安·伍德（2016）。英国布赖顿",
+    "evidence": "Use forms already established elsewhere in the book and localize the place name."
+  }
+]

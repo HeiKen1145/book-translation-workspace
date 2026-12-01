@@ -1,0 +1,59 @@
+{
+  "path": "F:\\学习资料\\待翻译文件\\chinas-rising-foreign-ministry\\source\\Chinas Rising Foreign Minis_ (Z-Library).docx",
+  "name": "Chinas Rising Foreign Minis_ (Z-Library).docx",
+  "size_bytes": 1866557,
+  "sha256": "82df9b178383d7fd5264bce58382c60f0cf4d16c32e33e4ab8c3d8cad4162a67",
+  "format": "docx",
+  "warnings": [
+    "5 internal bookmark links are stored as invalid package relationships",
+    "more than 80% of non-empty paragraphs have no semantic paragraph style",
+    "page-like paragraph sections suggest PDF-to-DOCX conversion",
+    "high-level DOCX parser cannot open the package"
+  ],
+  "zip_valid": true,
+  "paragraphs": 3131,
+  "nonempty_paragraphs": 2045,
+  "tables": 17,
+  "drawings": 117,
+  "body_section_properties": 1,
+  "paragraph_section_properties": 246,
+  "footnote_references": 0,
+  "endnote_references": 0,
+  "media_files": 25,
+  "has_footnotes_part": false,
+  "has_endnotes_part": false,
+  "has_comments_part": false,
+  "style_counts": {
+    "<none>": 2032,
+    "BodyText": 13
+  },
+  "suspicious_relationships": [
+    {
+      "id": "rId9",
+      "type": "hyperlink",
+      "target": "#bookmark2"
+    },
+    {
+      "id": "rId21",
+      "type": "hyperlink",
+      "target": "#bookmark5"
+    },
+    {
+      "id": "rId15",
+      "type": "hyperlink",
+      "target": "#bookmark4"
+    },
+    {
+      "id": "rId13",
+      "type": "hyperlink",
+      "target": "#bookmark3"
+    },
+    {
+      "id": "rId11",
+      "type": "hyperlink",
+      "target": "#bookmark1"
+    }
+  ],
+  "python_docx_open": false,
+  "python_docx_error": "KeyError: \"There is no item named 'word/#bookmark2' in the archive\""
+}

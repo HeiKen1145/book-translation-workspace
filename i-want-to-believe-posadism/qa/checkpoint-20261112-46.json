@@ -1,0 +1,32 @@
+{
+  "updated": "2026-11-12",
+  "project": "i-want-to-believe-posadism",
+  "segments": "work/segments-review-20261112-46.jsonl",
+  "total": 2157,
+  "status_counts": {"draft": 1036, "retain_source": 609, "excluded": 512, "untranslated": 0, "reviewed": 0, "approved": 0},
+  "source_sha256": "5f54ba8f29a7557a95b959ad5092a7c7d7d917fb6f5b11d16ce8fb14c8163f0c",
+  "publication_qa_passed": false,
+  "final_artifacts": [],
+  "chapter_status": {
+    "chapter_6": "PDF86-91 re-collated; missing prose and notes 9/13/14 restored; 22 body-note links recorded; final fidelity/style/output review open",
+    "chapter_7": "40 corrected defects introduced by earlier edits; 37 body-note links recorded; source-date and target-language-original questions remain open",
+    "chapter_8": "PDF102-116 first source-image collation applied in 43-46; 69 marker sequence exact; no internal note placeholders; 69 body-note links recorded; citation/term/style/output gates open"
+  },
+  "note_registry": "work/note-registry-ch06-ch08-20261112-46.jsonl",
+  "registered_notes": {"ch06": 22, "ch07": 37, "ch08": 69, "total": 128},
+  "checks": {"source_hash_matches": true, "chapter_8_note_sequence_1_to_69": true, "chapter_8_note_placeholders": 0, "broken_merge_links": 0},
+  "snapshot_audit": {
+    "base": "work/segments-review-20261112-40.jsonl",
+    "latest": "work/segments-review-20261112-46.jsonl",
+    "applied_decision_versions": [41, 42, 43, 44, 45, 46],
+    "original_segments_jsonl_modified": false,
+    "historical_decision_34_replay_limitation_recorded": true
+  },
+  "next": [
+    "continue chapter 9 PDF117-123 source collation",
+    "complete chapter 6-8 fidelity/style and bibliographic issue resolution",
+    "continue chapters 10-18, front matter, introduction, timeline, notes, figures and index",
+    "adapt output support for embedded chapter heading before production",
+    "generate and fully verify DOCX, searchable PDF and EPUB only after content gates; then sync finished directory"
+  ]
+}

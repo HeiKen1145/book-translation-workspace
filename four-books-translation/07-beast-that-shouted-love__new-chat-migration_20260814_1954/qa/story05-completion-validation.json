@@ -1,0 +1,44 @@
+{
+  "generated_at": "2026-08-14T23:03:55+08:00",
+  "checks": {
+    "part12_utf8_jsonl_records": 25,
+    "part12_range": [
+      "story_05-s0277",
+      "story_05-s0301"
+    ],
+    "part13_utf8_jsonl_records": 2,
+    "part13_range": [
+      "story_05-s0302",
+      "story_05-s0303"
+    ],
+    "story05_parts": 13,
+    "story05_translation_records": 302,
+    "all_translation_files": 29,
+    "all_translation_records": 775,
+    "cross_file_duplicate_ids": {},
+    "story05_segments": 303,
+    "story05_ids_continuous": true,
+    "story05_unique_ids": true,
+    "story05_all_reviewed": true,
+    "story05_empty_targets": [],
+    "pre_story05_rows_unchanged": true,
+    "source_dotted_spider_count": 34,
+    "target_dotted_spider_count": 34,
+    "target_undotted_spider_ids": [],
+    "period_deletion_line": "他只要把那些句点删掉就行了。",
+    "fictional_language_line": "他刚要走出办公室，科洛便神色慌乱地冲了进来。“吉布尔 吉普 弗里西 吉姆吉姆。”科洛说。克里斯一屁股瘫回座位。",
+    "reindeer_line": "达舍把维克森的肚子搞大了。",
+    "editor_note_preserved": true,
+    "location_date_preserved": true,
+    "qa_number_mismatch_review": {
+      "story_05-s0203": "500 -> 五百美元; faithful",
+      "story_05-s0244": "24th -> 二十四日; faithful"
+    },
+    "sha256": {
+      "translations-story05-part12.jsonl": "8fe3fe4f646d53cfe08a811ba86b5391cc2f22f8a2a1b810c0a5a8f459aeb900",
+      "translations-story05-part13.jsonl": "3f3f091e926605d21d85241431a7c28929ee1c558bc4d0471704d92ff49762b5",
+      "segments.story05-complete.jsonl": "af903ca5c8a5c311edd341a9aa8dd8a53dc07a82d33f5257331ebb139479439c"
+    },
+    "passed": true
+  }
+}

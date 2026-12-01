@@ -1,0 +1,27 @@
+{
+  "path": "F:\\学习资料\\待翻译文件\\i-want-to-believe-posadism\\source\\I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+  "name": "I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+  "size_bytes": 28924547,
+  "sha256": "5f54ba8f29a7557a95b959ad5092a7c7d7d917fb6f5b11d16ce8fb14c8163f0c",
+  "format": "pdf",
+  "warnings": [
+    "representative pages do not have a reliable text layer; OCR may be required"
+  ],
+  "encrypted": false,
+  "pages": 264,
+  "text_samples": [
+    {
+      "page": 1,
+      "characters": 0
+    },
+    {
+      "page": 133,
+      "characters": 0
+    },
+    {
+      "page": 264,
+      "characters": 0
+    }
+  ],
+  "has_probable_text_layer": false
+}

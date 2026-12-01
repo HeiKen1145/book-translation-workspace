@@ -1,0 +1,18 @@
+[
+  {
+    "issue_id": "PR-BOOK01-067",
+    "id": "1-s0101",
+    "category": "temporal fidelity",
+    "old": "春季向农民提供信用，次年秋季偿还。",
+    "new": "春季向农民提供信用，当年秋季偿还。",
+    "evidence": "Authority says loans were repaid in the subsequent autumn, not the following year’s autumn."
+  },
+  {
+    "issue_id": "PR-BOOK01-068",
+    "id": "1-s0115",
+    "category": "conceptual fidelity",
+    "old": "追踪多种不同的经济实践方式；它们构成彼此竞争的知识储备，供20世纪80年代的改革者取用。",
+    "new": "追踪多种不同的经济学研究方式；它们为20世纪80年代的改革者提供彼此竞争的知识储备。",
+    "evidence": "Authority says ‘different ways of doing economics’, meaning approaches to economic inquiry rather than economic practice."
+  }
+]

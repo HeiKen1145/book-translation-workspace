@@ -1,0 +1,19 @@
+{
+  "source": "F:\\学习资料\\待翻译文件\\four-books-translation\\01-how-china-escaped-shock-therapy\\source\\How China Escaped Shock The_ (Z-Library)-1.epub",
+  "assets": 26,
+  "references": 22,
+  "roles": {
+    "support": 4,
+    "figure": 14,
+    "photo": 6,
+    "cover": 2
+  },
+  "dispositions": {
+    "exclude:unreferenced-renderer-support-asset": 4,
+    "include:content-figure": 14,
+    "include:content-photo": 6,
+    "exclude:source-cover-or-back-cover": 2
+  },
+  "included": 20,
+  "unresolved": []
+}

@@ -1,0 +1,155 @@
+{
+  "pdf_printed_page_offset": 13,
+  "sections": [
+    {
+      "id": "front-matter",
+      "label": "前置内容",
+      "pdf_start": 1,
+      "pdf_end": 13
+    },
+    {
+      "id": "introduction",
+      "label": "导言",
+      "pdf_start": 14,
+      "pdf_end": 31
+    },
+    {
+      "id": "ch01",
+      "label": "第一章：波萨达斯同志的童年札记",
+      "pdf_start": 32,
+      "pdf_end": 36
+    },
+    {
+      "id": "ch02",
+      "label": "第二章：革命青年还是爱国青年？",
+      "pdf_start": 37,
+      "pdf_end": 46
+    },
+    {
+      "id": "ch03",
+      "label": "第三章：资本主义的垂死挣扎",
+      "pdf_start": 47,
+      "pdf_end": 54
+    },
+    {
+      "id": "ch04",
+      "label": "第四章：波萨达主义的起源",
+      "pdf_start": 55,
+      "pdf_end": 68
+    },
+    {
+      "id": "ch05",
+      "label": "第五章：我们将走向何方？",
+      "pdf_start": 69,
+      "pdf_end": 83
+    },
+    {
+      "id": "part2-divider",
+      "label": "第二部：波萨达主义第四国际",
+      "pdf_start": 84,
+      "pdf_end": 84
+    },
+    {
+      "id": "blank-scan",
+      "label": "空白扫描页",
+      "pdf_start": 85,
+      "pdf_end": 85
+    },
+    {
+      "id": "ch06",
+      "label": "第六章：飞行中的国际",
+      "pdf_start": 86,
+      "pdf_end": 91
+    },
+    {
+      "id": "ch07",
+      "label": "第七章：反帝和革命活动家的作用、托洛茨基主义者的作用、纲领，以及原子战争期间和战后的任务",
+      "pdf_start": 92,
+      "pdf_end": 101
+    },
+    {
+      "id": "ch08",
+      "label": "第八章：关于格瓦拉所谓死亡的阴森闹剧",
+      "pdf_start": 102,
+      "pdf_end": 116
+    },
+    {
+      "id": "ch09",
+      "label": "第九章：飞碟、物质与能量的运动、科学、革命和工人阶级斗争，以及人类的社会主义未来",
+      "pdf_start": 117,
+      "pdf_end": 123
+    },
+    {
+      "id": "ch10",
+      "label": "第十章：事故",
+      "pdf_start": 124,
+      "pdf_end": 134
+    },
+    {
+      "id": "ch11",
+      "label": "第十一章：小人儿",
+      "pdf_start": 135,
+      "pdf_end": 141
+    },
+    {
+      "id": "ch12",
+      "label": "第十二章：归来",
+      "pdf_start": 142,
+      "pdf_end": 149
+    },
+    {
+      "id": "ch13",
+      "label": "第十三章：存在之物不可能为真",
+      "pdf_start": 150,
+      "pdf_end": 158
+    },
+    {
+      "id": "ch14",
+      "label": "第十四章：霍梅里塔同志来到家中",
+      "pdf_start": 159,
+      "pdf_end": 172
+    },
+    {
+      "id": "ch15",
+      "label": "第十五章：历史的真诚",
+      "pdf_start": 174,
+      "pdf_end": 177
+    },
+    {
+      "id": "ch16",
+      "label": "第十六章：为什么外星人不公开接触？",
+      "pdf_start": 178,
+      "pdf_end": 189
+    },
+    {
+      "id": "ch17",
+      "label": "第十七章：把不明飞行物交给人民",
+      "pdf_start": 190,
+      "pdf_end": 201
+    },
+    {
+      "id": "ch18",
+      "label": "第十八章：笑话与反讽在历史中的作用",
+      "pdf_start": 202,
+      "pdf_end": 213
+    },
+    {
+      "id": "timeline",
+      "label": "大事年表",
+      "pdf_start": 214,
+      "pdf_end": 220
+    },
+    {
+      "id": "notes",
+      "label": "注释",
+      "pdf_start": 221,
+      "pdf_end": 257
+    },
+    {
+      "id": "index",
+      "label": "索引",
+      "pdf_start": 258,
+      "pdf_end": 264
+    }
+  ]
+}

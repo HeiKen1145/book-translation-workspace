@@ -1,0 +1,26 @@
+[
+  {
+    "issue_id": "PR-BOOK01-127",
+    "id": "7-s0081",
+    "category": "personal name localization",
+    "old": "Lim（2016）回忆",
+    "new": "林重庚（2016）回忆",
+    "evidence": "Use the Chinese name form already established throughout the book."
+  },
+  {
+    "issue_id": "PR-BOOK01-128",
+    "id": "7-s0081",
+    "category": "personal name localization",
+    "old": "据Lim说",
+    "new": "据林重庚说",
+    "evidence": "Remove the second residual English surname in the same running paragraph."
+  },
+  {
+    "issue_id": "PR-BOOK01-129",
+    "id": "7-s0084",
+    "category": "citation localization",
+    "old": "（Hua, Zhang, and Luo，1993，第132页）",
+    "new": "（华生、张少杰、罗小朋，1993，第132页）",
+    "evidence": "The authors have established Chinese names in the book; use them consistently in Chinese running citations."
+  }
+]

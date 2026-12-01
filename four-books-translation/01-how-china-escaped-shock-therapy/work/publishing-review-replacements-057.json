@@ -1,0 +1,42 @@
+[
+  {
+    "issue_id": "PR-BOOK01-203",
+    "id": "6-s0122",
+    "category": "EPUB footnote continuation structure",
+    "old": "1981年，我们选取了1200类产品，其中包括100种农产品、40种矿产品、600种工业品、100种轻工业品、100种纺织品、200种批发零售商品以及50种公共服务收费。1983年，考虑到实际需要和数据处理的困难，我们把类别缩减到750类。",
+    "new": "",
+    "status": "excluded",
+    "exclusion_reason": "Source XHTML class EXT is a continuation of footnote 194, already merged into fn-0194; excluding prevents duplicate chapter-body text.",
+    "evidence": "In OEBPS/xhtml/c6.xhtml this paragraph follows the FN2 paragraph for note 27 and precedes its BS locator; it is not chapter body."
+  },
+  {
+    "issue_id": "PR-BOOK01-204",
+    "id": "6-s0123",
+    "category": "EPUB footnote continuation structure",
+    "old": "（第83页）",
+    "new": "",
+    "status": "excluded",
+    "exclusion_reason": "Source XHTML class BS is the locator continuation of footnote 194, already merged into fn-0194.",
+    "evidence": "In OEBPS/xhtml/c6.xhtml the locator immediately follows the EXT quotation inside note 27."
+  },
+  {
+    "issue_id": "PR-BOOK01-205",
+    "id": "7-s0171",
+    "category": "EPUB footnote continuation structure",
+    "old": "这项调查有二十一个单位参加，包括部委、研究机构和高等院校；投入统计人员、大学本科生和研究生等447人，收集数据一千四百万个，形成调查报告156篇，共计130万字。",
+    "new": "",
+    "status": "excluded",
+    "exclusion_reason": "Source XHTML class EXT is a continuation of footnote 232, already merged into fn-0232; excluding prevents duplicate chapter-body text.",
+    "evidence": "In OEBPS/xhtml/c7.xhtml this paragraph follows the FN2 paragraph for the note and is followed by its BS locator."
+  },
+  {
+    "issue_id": "PR-BOOK01-206",
+    "id": "7-s0172",
+    "category": "EPUB footnote continuation structure",
+    "old": "（1987，第xxv页）",
+    "new": "",
+    "status": "excluded",
+    "exclusion_reason": "Source XHTML class BS is the locator continuation of footnote 232, already merged into fn-0232.",
+    "evidence": "In OEBPS/xhtml/c7.xhtml the locator belongs to the preceding EXT quotation inside the footnote."
+  }
+]

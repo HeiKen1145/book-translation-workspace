@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-13",
+  "source_sha256": "5f54ba8f29a7557a95b959ad5092a7c7d7d917fb6f5b11d16ce8fb14c8163f0c",
+  "segment_snapshot": "work/segments-review-20261113-72.jsonl",
+  "segment_snapshot_sha256": "e6b8e5f46de75ef676cf4551a5d039483082c5c54a6e79b5ad9ed5fd2ea86df4",
+  "segments": 2157,
+  "status_counts": {
+    "draft": 947,
+    "retain_source": 535,
+    "excluded": 655,
+    "reviewed": 20
+  },
+  "structure_review": {
+    "ch18": {
+      "chapter_title_segment": "p202-s001",
+      "merged_continuation_segment": "p203-s002",
+      "body_segment": "p203-s001",
+      "source_pages_checked": [202, 203],
+      "structural_fixes_applied": true,
+      "chapter_gate": false
+    }
+  },
+  "ch18_notes": {
+    "source_note_count": 30,
+    "source_body_pages": [202, 213],
+    "source_note_pages": [255, 257],
+    "current_target_markers": [5, 6, 7, 9, 10],
+    "missing_target_markers": [1, 2, 3, 4, 8, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30],
+    "registry_created": false,
+    "chapter_gate": false
+  },
+  "source_hash_verified": true,
+  "publication_gate": false,
+  "formal_outputs": [],
+  "next": "按PDF204–213页图逐项恢复第十八章正文注11–30并核对已有注1–10落点；再建立30条注释注册表，完成全章双语忠实度和中文终审后继续全书制作。"
+}

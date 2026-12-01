@@ -1,0 +1,188 @@
+{
+  "date": "2026-11-16",
+  "source_sha256": "5f54ba8f29a7557a95b959ad5092a7c7d7d917fb6f5b11d16ce8fb14c8163f0c",
+  "segment_snapshot": "work/segments-review-20261116-94.jsonl",
+  "segment_snapshot_sha256": "22fdc6f6c3f80a80717443cf9a4d022c700fb6aae07cabdc351c5db33020369e",
+  "segments": 2158,
+  "status_counts": {
+    "draft": 856,
+    "retain_source": 511,
+    "excluded": 658,
+    "reviewed": 133
+  },
+  "chapter_review": {
+    "ch01": {
+      "body_pdf_pages_visual_checked": [
+        32,
+        33,
+        34,
+        35,
+        36
+      ],
+      "note_pdf_pages_visual_checked": [
+        222,
+        223
+      ],
+      "body_segments_reviewed": 16,
+      "chapter_title_segments_reviewed": 1,
+      "notes": 16,
+      "markers": [
+        1,
+        16
+      ],
+      "marker_sequence_verified": true,
+      "note_placement_page_images_compared": true,
+      "note_registry": "work/note-registry-ch01-20261116-90.jsonl",
+      "note_registry_sha256": "4d5d644fb548eda24fd09bc0e12755064be9bd99012b4d7e6b409e6baf0c2112",
+      "note_transcription_image_collation_complete": true,
+      "note_translation_review_complete": true,
+      "language_review_complete": true,
+      "open_high_issues": [],
+      "open_medium_issues": [
+        "IWBCH01-COUNTY-TYPO-90"
+      ],
+      "native_ooxml_validated": false,
+      "chapter_translation_review_gate": true,
+      "publication_gate": false,
+      "unfinished_in_scope_segments": [],
+      "notes_snapshot_sha256": "9bae5cc856fd940cff883cc98b0dca782c21e07110534f7d7bd3f3f9de62ea25"
+    },
+    "ch02": {
+      "body_pdf_pages_visual_checked": [
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "note_pdf_pages_visual_checked": [
+        223,
+        224,
+        225
+      ],
+      "body_segments_reviewed": 38,
+      "body_segments_excluded_with_mapping": 30,
+      "notes": 31,
+      "markers": [
+        1,
+        31
+      ],
+      "marker_sequence_verified": true,
+      "note_placement_page_images_compared": true,
+      "note_registry": "work/note-registry-ch02-20261116-92.jsonl",
+      "note_registry_sha256": "2420f295732d745982aca8a62677134c381a202d208c7f31a18aacff5fc910337",
+      "note_transcription_image_collation_complete": true,
+      "note_translation_review_complete": true,
+      "language_review_complete": true,
+      "open_high_issues": [],
+      "open_medium_issues": [
+        "IWBCH02-TROTSKY-QUOTE-ORIGINAL-92"
+      ],
+      "native_ooxml_validated": false,
+      "chapter_translation_review_gate": true,
+      "publication_gate": false,
+      "unfinished_in_scope_segments": [],
+      "pages_37_40_decisions_sha256": "3e51e84a02a6ad094415b7808e7ca9a397d19235389b9d0e62fc1f73b2647a6f",
+      "pages_41_46_decisions_sha256": "d9e73843dd76b73e3677fcf6427ac58415a57306bba76ba8715c4ffe5a29cc27",
+      "issues_sha256": "f2743ebdc3b5f296c68f3c978b1256e05bb44139d3c1ab1d012014aa7e44197b"
+    },
+    "ch03": {
+      "body_pdf_pages_visual_checked": [
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "note_pdf_pages_visual_checked": [
+        225,
+        226
+      ],
+      "body_segments_reviewed": 33,
+      "chapter_title_segments_reviewed": 1,
+      "notes": 24,
+      "markers": [
+        1,
+        24
+      ],
+      "marker_sequence_verified": true,
+      "note_placement_page_images_compared": true,
+      "note_registry": "work/note-registry-ch03-20261116-93.jsonl",
+      "note_registry_sha256": "9b3243178e3dafb2a3831909c4d4b32a156bfb68b066f52c1039d2e322580b33",
+      "note_transcription_image_collation_complete": true,
+      "note_translation_review_complete": true,
+      "language_review_complete": true,
+      "open_high_issues": [],
+      "open_medium_issues": [
+        "IWBCH03-TROTSKY-QUOTE-ORIGINAL-93",
+        "IWBCH03-TROTSKY-SPLINTER-ORIGINAL-93",
+        "IWBCH03-MARXISM-QUOTE-VARIANT-93"
+      ],
+      "native_ooxml_validated": false,
+      "chapter_translation_review_gate": true,
+      "publication_gate": false,
+      "unfinished_in_scope_segments": [],
+      "review_decisions": "work/review-decisions-ch03-20261116-93.jsonl",
+      "review_decisions_sha256": "30d3ea9017bf4ff0b6e63c1fc3e3a43c726e97a3c279d6f74922848f3d41592d",
+      "issues": "qa/publishing-review-issues-20261116-93.jsonl",
+      "issues_sha256": "e4fc2d8b988d6adc66d67d9706f1c4abe27164210d406ff6434ad2b2d7bc7171",
+      "source_transcription_anomalies": [
+        "PDF第54页印作execute all of them spot，中文按语境译作“就地处决”，已列接受风险。"
+      ]
+    },
+    "ch04": {
+      "body_pdf_pages_visual_checked": [
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ],
+      "body_segments_reviewed": 20,
+      "notes_markers_observed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "marker_sequence_verified": true,
+      "native_ooxml_validated": false,
+      "chapter_translation_review_gate": false,
+      "publication_gate": false,
+      "unfinished_in_scope_segments": [
+        "第四章PDF61页及后续正文",
+        "第四章尾注逐条核对与注册"
+      ],
+      "open_medium_issues": [
+        "IWBCH04-WORLD-SET-FREE-TITLE-56",
+        "IWBCH04-SKI-CORPS-CLAIM-56",
+        "IWBCH04-STALINGRAD-SIXTH-DIVISION-57"
+      ],
+      "review_decisions": "work/review-decisions-ch04-pages55-60-20261116-94.jsonl",
+      "issues": "qa/publishing-review-issues-20261116-94.jsonl",
+      "note_registry_complete": false,
+      "note_pages_mapping": "第四章尾注始于PDF226页，PDF229页进入第五章；226-228页尚未逐条核对或注册。"
+    }
+  },
+  "source_hash_verified": true,
+  "publication_gate": false,
+  "formal_outputs": [],
+  "next": "第四章PDF55–60页正文已从当前基线重新逐页审校；继续PDF61页及后续正文，并在章末逐项核对尾注。已完成部分不等于整章通过，出版门和正式DOCX/PDF/EPUB仍未完成。"
+}

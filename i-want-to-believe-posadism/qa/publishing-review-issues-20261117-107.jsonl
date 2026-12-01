@@ -1,0 +1,4 @@
+{"issue_id": "POS-OUT-001", "severity": "high", "category": "scholarly apparatus", "source_excerpt": "章末尾注", "question": "正式DOCX是否必须使用Word原生尾注部件？", "recommendation": "将结构化尾注转换为OOXML endnotes.xml并验证回链。", "decision": "保留当前结构化尾注作为快速交付版；原生尾注仍待修订。", "status": "open"}
+{"issue_id": "POS-OUT-002", "severity": "medium", "category": "index", "source_excerpt": "原书索引页码", "question": "索引页码是否已对应中文成品页码？", "recommendation": "按最终PDF分页重建索引页码与链接。", "decision": "当前保留源书页码，已在QA中明确标记。", "status": "open"}
+{"issue_id": "POS-OUT-003", "severity": "medium", "category": "navigation", "source_excerpt": "目录、书签和交叉引用", "question": "正式PDF是否需要出版级导航域？", "recommendation": "加入TOC、书签、交叉引用并重新渲染。", "decision": "当前文件可阅读但尚未宣称出版级导航完成。", "status": "open"}
+{"issue_id": "POS-OUT-004", "severity": "low", "category": "visual QA", "source_excerpt": "217页渲染PNG", "question": "是否完成逐页人工复核？", "recommendation": "在自动审计通过后，对章节开篇、图片页、尾注页和索引页逐页人工抽查。", "decision": "已抽查关键页，自动审计217/217通过；全量人工复核仍待。", "status": "open"}

@@ -1,0 +1,40 @@
+{
+  "format": "epub",
+  "source": "F:\\学习资料\\待翻译文件\\four-books-translation\\06-new-cold-war-niblett\\source\\The New Cold War How the Co_ (Z-Library).epub",
+  "sha256": "82217aac034339f28f5c94ccddea6dac4df53580b226135715b3c28a41cbb6fc",
+  "spine_documents": 23,
+  "segments": 1312,
+  "part_counts": {
+    "front-matter": 10,
+    "introduction": 26,
+    "1": 54,
+    "2": 69,
+    "3": 47,
+    "4": 54,
+    "5": 48,
+    "6": 49,
+    "7": 65,
+    "8": 42,
+    "9": 51,
+    "10": 58,
+    "11": 86,
+    "conclusion": 12,
+    "acknowledgements": 4,
+    "index": 637
+  },
+  "kind_counts": {
+    "front_matter": 14,
+    "heading": 56,
+    "paragraph": 398,
+    "chapter_title": 11,
+    "index_entry": 637,
+    "endnote": 196
+  },
+  "footnote_markers": 196,
+  "footnote_targets": 207,
+  "unreferenced_note_targets": 11,
+  "missing_note_targets": 0,
+  "images_referenced": 2,
+  "table_cells": 0,
+  "source_word_tokens": 52142
+}

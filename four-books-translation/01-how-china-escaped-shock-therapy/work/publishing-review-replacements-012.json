@@ -1,0 +1,26 @@
+[
+  {
+    "issue_id": "PR-BOOK01-056",
+    "id": "1-s0003",
+    "category": "established text title",
+    "old": "《管子》与盐铁之议",
+    "new": "《管子》与《盐铁论》",
+    "evidence": "The source itself identifies 盐铁论; use the established Chinese title rather than a stylistic paraphrase."
+  },
+  {
+    "issue_id": "PR-BOOK01-057",
+    "id": "1-s0004",
+    "category": "target-language original restoration",
+    "old": "夫物多则贱，寡则贵。散则轻，聚则重。人君知其然，故视国之羡不足而御其财物。谷贱则以币予食，布帛贱则以币予衣。视物之轻重而御之以准，故贵贱可调，而君得其利。",
+    "new": "夫物多则贱，寡则贵。……人君知其然，故视国之羡不足而御其财物。谷贱则以币予食。……视物之轻重而御之以准，故贵贱可调，而君得其利。",
+    "evidence": "Restore the verified Chinese original while preserving the English quotation’s two deliberate ellipses; do not silently expand omitted matter."
+  },
+  {
+    "issue_id": "PR-BOOK01-058",
+    "id": "1-s0020",
+    "category": "historical quotation fidelity",
+    "old": "在当时的20世纪以前，“中国历史上没有任何时期能与之相比”",
+    "new": "在20世纪以前的中国历史上，没有任何时期能与之相比",
+    "evidence": "Authority says ‘without equal in Chinese history before the present [twentieth] century’; repair the Chinese chronology and syntax."
+  }
+]

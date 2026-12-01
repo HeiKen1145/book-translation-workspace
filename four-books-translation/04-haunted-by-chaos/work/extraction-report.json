@@ -1,0 +1,93 @@
+{
+  "format": "pdf",
+  "source": "F:\\学习资料\\待翻译文件\\four-books-translation\\04-haunted-by-chaos\\source\\Haunted+by+Chaos+China’s+Gr_+(Z-Library).pdf",
+  "sha256": "7a6b03c987b20f4b86fd2dfe09aae01c4a562315670f2e32b668c8ca4365e16b",
+  "pages": 335,
+  "searchable_pages": 328,
+  "segments": 786,
+  "part_counts": {
+    "front-matter": 333,
+    "introduction": 12,
+    "1": 52,
+    "2": 83,
+    "3": 51,
+    "4": 47,
+    "5": 34,
+    "conclusion": 17,
+    "notes": 105,
+    "bibliography": 5,
+    "acknowledgements": 10,
+    "index": 37
+  },
+  "kind_counts": {
+    "paragraph": 431,
+    "heading": 231,
+    "endnote": 101,
+    "bibliography": 4,
+    "index_entry": 19
+  },
+  "footnote_markers": 0,
+  "outline_boundaries": {
+    "4": {
+      "part": "front-matter",
+      "title": "Title Page"
+    },
+    "5": {
+      "part": "front-matter",
+      "title": "Copyright"
+    },
+    "6": {
+      "part": "front-matter",
+      "title": "Dedication"
+    },
+    "8": {
+      "part": "front-matter",
+      "title": "Contents"
+    },
+    "16": {
+      "part": "introduction",
+      "title": "Introduction"
+    },
+    "24": {
+      "part": "1",
+      "title": "1. Forging Great China"
+    },
+    "68": {
+      "part": "2",
+      "title": "2. Mao Zedong and the Balance of Power"
+    },
+    "142": {
+      "part": "3",
+      "title": "3. Deng Xiaoping and Seeking Truth from Facts"
+    },
+    "185": {
+      "part": "4",
+      "title": "4. Jiang Zemin, Hu Jintao, and the Virtue of Dullness"
+    },
+    "224": {
+      "part": "5",
+      "title": "5. Xi Jinping and the Insecurity of Power"
+    },
+    "251": {
+      "part": "conclusion",
+      "title": "Conclusion"
+    },
+    "264": {
+      "part": "notes",
+      "title": "Notes"
+    },
+    "308": {
+      "part": "bibliography",
+      "title": "Further Reading"
+    },
+    "312": {
+      "part": "acknowledgements",
+      "title": "Acknowledgments"
+    },
+    "318": {
+      "part": "index",
+      "title": "Index"
+    }
+  },
+  "source_word_tokens": 101681
+}

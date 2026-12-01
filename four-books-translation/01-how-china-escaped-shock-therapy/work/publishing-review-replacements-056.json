@@ -1,0 +1,106 @@
+[
+  {
+    "issue_id": "PR-BOOK01-190",
+    "id": "conclusion-s0003",
+    "category": "personal name localization",
+    "old": "Antonio Machado",
+    "new": "安东尼奥·马查多",
+    "evidence": "Use the established Chinese name of the quoted Spanish poet."
+  },
+  {
+    "issue_id": "PR-BOOK01-191",
+    "id": "conclusion-s0014",
+    "category": "personal name localization",
+    "old": "Frank Hahn（1981，第2页）",
+    "new": "弗兰克·哈恩（1981，第2页）",
+    "evidence": "Use the standard Chinese rendering in running prose."
+  },
+  {
+    "issue_id": "PR-BOOK01-192",
+    "id": "conclusion-s0016",
+    "category": "personal name localization",
+    "old": "用Paul Samuelson的话说",
+    "new": "用保罗·萨缪尔森的话说",
+    "evidence": "Use the established mainland Chinese name in running prose."
+  },
+  {
+    "issue_id": "PR-BOOK01-193",
+    "id": "conclusion-s0019",
+    "category": "personal name consistency",
+    "old": "哈耶克和Robbins在社会主义经济计算争论中的判断",
+    "new": "哈耶克和罗宾斯在社会主义经济计算争论中的判断",
+    "evidence": "Use the Chinese surname already established in the book."
+  },
+  {
+    "issue_id": "PR-BOOK01-194",
+    "id": "conclusion-s0029",
+    "category": "target-language original attribution",
+    "old": "价格双轨制的实质，可以用《管子》“重者为准，轻者为辅”的思想来把握：管住“重”的即重要部分，放开“轻”的即次要部分（见第1章）。",
+    "new": "价格双轨制的实质，可以用《管子》轻重之术中控制重要部分、放开次要部分的原则来把握（见第1章）。",
+    "evidence": "The English source paraphrases a Guanzi principle; no exact canonical wording was established for ‘重者为准，轻者为辅’, so do not present an invented Chinese formula as a verbatim quotation."
+  },
+  {
+    "issue_id": "PR-BOOK01-195",
+    "id": "conclusion-s0032",
+    "category": "personal name localization",
+    "old": "John Kenneth Galbraith指出",
+    "new": "约翰·肯尼斯·加尔布雷思指出",
+    "evidence": "Use the established Chinese name in running prose."
+  },
+  {
+    "issue_id": "PR-BOOK01-196",
+    "id": "conclusion-s0032",
+    "category": "personal name localization",
+    "old": "Alex 凯恩克罗斯访华时介绍的",
+    "new": "亚历克·凯恩克罗斯访华时介绍的",
+    "evidence": "Remove the mixed English-Chinese personal name and use the Chinese form."
+  },
+  {
+    "issue_id": "PR-BOOK01-197",
+    "id": "conclusion-s0033",
+    "category": "country name localization",
+    "old": "没有像Russia和若干其他转型经济体",
+    "new": "没有像俄罗斯和若干其他转型经济体",
+    "evidence": "Use the standard Chinese country name."
+  },
+  {
+    "issue_id": "PR-BOOK01-198",
+    "id": "conclusion-s0035",
+    "category": "political framing fidelity",
+    "old": "时任中共中央总书记赵紫阳被软禁后",
+    "new": "时任中共中央总书记赵紫阳被囚禁后",
+    "evidence": "The source says imprisonment; preserve the author's stronger wording rather than weakening it to house arrest."
+  },
+  {
+    "issue_id": "PR-BOOK01-199",
+    "id": "conclusion-s0039",
+    "category": "personal name consistency",
+    "old": "Naughton在研究中国经济改革的经典著作中指出",
+    "new": "巴里·诺顿在研究中国经济改革的经典著作中指出",
+    "evidence": "Use the Chinese name already established in the book."
+  },
+  {
+    "issue_id": "PR-BOOK01-200",
+    "id": "conclusion-s0040",
+    "category": "country name localization",
+    "old": "席卷Russia的那种恶性通胀",
+    "new": "席卷俄罗斯的那种恶性通胀",
+    "evidence": "Use the standard Chinese country name."
+  },
+  {
+    "issue_id": "PR-BOOK01-201",
+    "id": "fn-0252",
+    "category": "personal name consistency",
+    "old": "Hayek（1935a、1935b）和Robbins（1934）不再坚持von Mises关于理性社会主义经济不可能存在的论断，而是退守“第二道防线”（Lange，1936，第36页）。",
+    "new": "哈耶克（1935a、1935b）和罗宾斯（1934）不再坚持米塞斯关于理性社会主义经济不可能存在的论断，而是退守“第二道防线”（兰格，1936，第36页）。",
+    "evidence": "Use the Chinese names already established in the body text for this discursive note."
+  },
+  {
+    "issue_id": "PR-BOOK01-202",
+    "id": "fn-0255",
+    "category": "omission and causal fidelity",
+    "old": "本表只列中国经济学家，因为其他国家经济学家的生平资料更容易获得。",
+    "new": "本表只列中国经济学家，因为他们的生平背景资料大多不易从英文资料中获得。本表无论如何都不可能做到完备，其目的只是向读者提供本书所涉及的20世纪80年代经济学家大致的生平背景。",
+    "evidence": "Restore the source's stated reason, non-comprehensiveness disclaimer, and intended scope; the previous target omitted two sentences and shifted the causal claim."
+  }
+]

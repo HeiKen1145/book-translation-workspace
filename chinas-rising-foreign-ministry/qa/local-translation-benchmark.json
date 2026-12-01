@@ -1,0 +1,366 @@
+{
+  "model": "Qwen2.5-14B-Instruct-GGUF Q4_K_M via llama.cpp Vulkan",
+  "purpose": "quality gate only; local output is not accepted without editorial review",
+  "sample_count": 10,
+  "results": [
+    {
+      "id": "ch01-s0011",
+      "source": "Beyond the sketch above of the main IR paradigms used to evaluate China, in the following sections I categorize the literature that describes Chinese foreign policy as voicing five broad themes: “assertive China”; “elite actors and bureaucratic politics”; “history, tradition, and culture”; “domestic politics and nationalism”; and “inconsis- tent foreign policy practices.” Through this exercise, I expand upon the three principal gaps in the IR literature that I broached in the introductory chapter—its state-centric focus, its tendency to stress the role of security actors in driving perceptions of Chi- nese foreign policy behavior as “assertive,” and its analytical inattention to MOFA. Finally, I will demonstrate how practice theory is best suited to fill the gaps identified.",
+      "approved": "在上述评估中国的国际关系主要范式概述之外，以下各节将把描述中国外交政策的文献归纳为五大主题：“强势中国”；“精英行动者与官僚政治”；“历史、传统与文化”；“国内政治与民族主义”；以及“前后不一的外交政策实践”。借此，我将进一步阐明导论中提到的国际关系文献的三项主要缺失：以国家为中心；倾向于强调安全部门行动者在促使人们把中国外交政策行为视为“强势”方面的作用；以及在分析中忽视外交部。最后，我将说明，实践理论最适合填补这些空白。",
+      "local_model": "除了上述对中国进行评估的主要国际关系（IR）范式概述之外，在接下来的部分中，我将把描述中国外交政策的文献归类为五个主要主题：“强势的中国”；“精英行动者和官僚政治”；“历史、传统和文化”；“国内政治和民族主义”；以及“不一致的外交政策实践”。通过这一过程，我将进一步探讨在第一章中提出的国际关系文献的三个主要缺口——其以国家为中心的关注点、倾向于强调安全行动者在塑造对中国外交政策行为的“强势”感知中的作用，以及对外交部（MOFA）的分析忽视。最后，我将展示实践理论如何最适合作为填补这些缺口的工具。",
+      "source_digits": {},
+      "approved_digits": {},
+      "local_digits": {},
+      "source_footnotes": {},
+      "approved_footnotes": {},
+      "local_footnotes": {},
+      "lengths": {
+        "source_chars": 785,
+        "approved_zh_chars": 214,
+        "local_zh_chars": 250
+      }
+    },
+    {
+      "id": "ch01-s0067",
+      "source": "This research draws on international practice theory to study Chinese diplomacy, its purported assertiveness, and how diplomacy evolved with Xi’s assumption of the presidency, with MOFA’s representational role accented. The purpose of this section is to introduce the key concepts and theoretical tools used to analyze Chinese diplo- macy and to demonstrate why these concepts and tools are necessary and how they both challenge and add value to the literature on Chinese foreign policy. I proceed by furnishing a broad overview of practice theory in IR and by introducing three concepts—practices, habitus, and field—that are central to my analysis of MOFA. I end this chapter by describing my research design.",
+      "approved": "本研究借助国际实践理论，考察中国外交、据称具有的强势性，以及习近平就任国家主席后外交如何演变，并突出外交部的表征作用。本节旨在介绍分析中国外交所使用的关键概念和理论工具，说明这些概念与工具何以必要，以及它们如何既挑战中国外交政策文献，又为其增添价值。下文首先概述国际关系中的实践理论，随后介绍本书分析外交部时居于核心的三个概念——实践、惯习和场域。本章最后将说明研究设计。",
+      "local_model": "本研究借鉴国际实践理论来研究中国外交、其声称的强势性以及随着习近平担任国家主席，外交如何演变，特别强调了中国外交部的表征作用。本节的目的是介绍用于分析中国外交的关键概念和理论工具，并说明为何这些概念和工具是必要的，以及它们如何既挑战又丰富了中国对外政策文献。我将首先提供实践理论在国际关系中的总体概述，并介绍三个核心概念——实践、惯习和场域——这些概念对于我对中国外交部的分析至关重要。本章最后将描述我的研究设计。",
+      "source_digits": {},
+      "approved_digits": {},
+      "local_digits": {},
+      "source_footnotes": {},
+      "approved_footnotes": {},
+      "local_footnotes": {},
+      "lengths": {
+        "source_chars": 711,
+        "approved_zh_chars": 186,
+        "local_zh_chars": 207
+      }
+    },
+    {
+      "id": "ch01-s0022",
+      "source": "Zhu (2011) alleges that there is an inconsistent quality in Chinese diplomacy, where different views send “mixed messages to the outside world.” He adds that “the Foreign Ministry is now perceived as just one of many government agencies, and not necessarily a very powerful one” (2011, p. 189). The People’s Liberation Army (PLA) is traditionally touted, more than MOFA, as the elite player in China’s international politics, which is unsurprising given the PLA’s decisive foreign policy role during the formative years of the PRC (A. D. Barnett, 1985, p. 96). Barnett also points to the ex- istence ofa “foreign policy community,” analogous to Bourdieu’sfield, writing: “One feature of the Chinese bureaucratic system that most impresses foreign observers is the degree to which Chinese organizations tend to function as ‘independent king- doms.’ It is true that, in the field of foreign affairs, as in other fields, the primary ori- entation and loyalty of most individuals is to their own ‘unit’” (1985, p. 135).",
+      "approved": "Zhu（2011）声称，中国外交具有前后不一的特征，不同意见会向“外部世界发出相互矛盾的信息”。他还说：“外交部如今被视为诸多政府机构中的一个，而且未必是权力很大的一个”（2011，第189页）。传统上，在中国国际政治中，中国人民解放军（People’s Liberation Army, PLA）比外交部更常被称为精英行动者；鉴于中华人民共和国成立初期解放军在外交政策中发挥了决定性作用，这并不令人意外（A. D. Barnett，1985，第96页）。Barnett 还指出，存在一个类似于布迪厄“场域”的“外交政策共同体”。他写道：“中国官僚体制最令外国观察者印象深刻的特征之一，是中国组织往往在很大程度上作为‘独立王国’运作。诚然，在外交领域和其他领域一样，多数人的首要归属与忠诚对象都是其所属的‘单位’”（1985，第135页）。",
+      "local_model": "朱（2011）认为，中国外交的质量不一，不同的观点向外界传递了“混杂的信息”。他还补充说，“外交部现在被认为只是众多政府部门之一，并不一定是一个非常强大的部门”（2011，第189页）。中国人民解放军（PLA）传统上被认为在中国国际政治中比中国外交部（MOFA）更为重要，这并不令人惊讶，因为在中华人民共和国成立初期，PLA在外交政策中发挥了决定性的作用（A. D. 巴奈特，1985，第96页）。巴奈特还指出了“外交政策共同体”的存在，类似于布迪厄的场域，他写道：“最令外国观察者印象深刻的是，中国的官僚体系中，组织倾向于作为‘独立王国’运作的程度。确实，在外交事务和其他领域中，大多数人的主要方向和忠诚度是他们自己的‘单位’”（1985，第135页）。",
+      "source_digits": {
+        "2011": 2,
+        "189": 1,
+        "1985": 2,
+        "96": 1,
+        "135": 1
+      },
+      "approved_digits": {
+        "2011": 2,
+        "189": 1,
+        "1985": 2,
+        "96": 1,
+        "135": 1
+      },
+      "local_digits": {
+        "2011": 2,
+        "189": 1,
+        "1985": 2,
+        "96": 1,
+        "135": 1
+      },
+      "source_footnotes": {},
+      "approved_footnotes": {},
+      "local_footnotes": {},
+      "lengths": {
+        "source_chars": 1015,
+        "approved_zh_chars": 370,
+        "local_zh_chars": 328
+      }
+    },
+    {
+      "id": "ch01-s0013",
+      "source": "As the “assertive China” discourse dominates discussions on contemporary Chinese foreign policy, it is important to address it from the outset. S. Zhao (2013a) contends that China has been increasingly assertive since 2008 and observes that this is appar- ent in its interactions with the United States, Europe, and countries in Asia-Pacific. One reason the author gives is that China is attempting to restore itself from a self- perceived state of“victimhood” in world affairs (2013a, p. 110). Meanwhile, for Åberg, assertiveness means “standing up for one’s needs, wants and rights” (2016, p. 1127). In contrast, Johnston (2013, p. 10) sees assertiveness as a form of foreign policy that threatens to impose costs on others. Yahuda perceives China’s “new” assertiveness as a result of“the growth of its military power, its ‘triumphalism’ in the wake of the West- ern financial crisis and its heightened nationalism” (2013, p. 446), and having a sense that China’s achievements across various domains are on par or nearing parity with",
+      "approved": "“强势中国”话语主导着当代中国外交政策讨论，因此有必要首先加以处理。S. Zhao（2013a）主张，自2008年以来，中国日益呈现强势，并指出这种趋势体现在中国与美国、欧洲及亚太国家的互动之中。该作者给出的一个理由是：中国正试图摆脱其自我认知中在世界事务里的“受害者”状态，恢复自身地位（2013a，第110页）。在 Åberg 看来，强势性（assertiveness）意味着“为自己的需要、愿望和权利挺身而出”（2016，第1127页）。相反，Johnston（2013，第10页）把强势性视为一种以对他者施加成本相威胁的外交政策。Yahuda 认为，中国的“新”强势性源于“其军事实力的增长、西方金融危机之后的‘胜利主义’，以及高涨的民族主义”（2013，第446页），也源于这样一种认识：中国在各个领域取得的成就已经能够比肩、或正在接近",
+      "local_model": "随着“强势中国”话语主导了当代中国外交政策的讨论，从一开始就对其进行分析是很重要的。S. Zhao（2013a）认为，自2008年以来，中国越来越表现出强势性，并观察到这种现象在与中国、欧洲以及亚太地区国家的互动中尤为明显。作者给出的一个原因是，中国试图从其自认为在国际事务中的“受害者”状态中恢复过来（2013a，第110页）。与此同时，Åberg认为，强势性意味着“为自己的需求、愿望和权利站出来”（2016，第1127页）。相比之下，Johnston（2013，第10页）认为，强势性是一种可能对其他国家造成威胁的外交政策。Yahuda认为，中国“新的”强势性是由于“其军事力量的增长、在西方金融危机之后的‘胜利主义’以及其民族主义情绪的高涨”（2013，第446页），并且认为中国在各个领域的成就已经与或接近于其他国家的水平。",
+      "source_digits": {
+        "2013": 4,
+        "2008": 1,
+        "110": 1,
+        "2016": 1,
+        "1127": 1,
+        "10": 1,
+        "446": 1
+      },
+      "approved_digits": {
+        "2013": 4,
+        "2008": 1,
+        "110": 1,
+        "2016": 1,
+        "1127": 1,
+        "10": 1,
+        "446": 1
+      },
+      "local_digits": {
+        "2013": 4,
+        "2008": 1,
+        "110": 1,
+        "2016": 1,
+        "1127": 1,
+        "10": 1,
+        "446": 1
+      },
+      "source_footnotes": {},
+      "approved_footnotes": {},
+      "local_footnotes": {},
+      "lengths": {
+        "source_chars": 1035,
+        "approved_zh_chars": 373,
+        "local_zh_chars": 367
+      }
+    },
+    {
+      "id": "ch01-s0062",
+      "source": "The Chinese bureaucratic landscape is vast and labyrinthine. Problems of bureau- cratic coordination in China have led to Schurmann’s observations (1968, pp. 188– 193) that the Chinese system uses “dual and vertical” rule to exert control. This is analogous to the Chinese terms of kuai (area 块) and tiao (branches 条) within the bureaucracy. Tiao “indicates that a ministry at the central level has control over all the units at the lower levels,” while kuai “indicates that the party committee at each level would be the primary point of authority coordinating the activities of the organiza- tions” (Saich, 2001, p. 109). Conceptually, the hierarchical structure and domains of control of both tiao and kuai are akin to Bourdieu’s notion offields. In this regard, the coming together of tiao and kuai and the struggle over authority and resources can be understood as the struggles within a field.",
+      "approved": "中国的官僚体系庞大而错综复杂。中国的官僚协调问题促使 Schurmann（1968，第188—193页）观察到，中国体制通过“双重与垂直”统辖实施控制。这类似于中国官僚体系中的“块”（地区）与“条”（部门）。条“表示中央层级的某个部委控制着下级所有单位”；块则“表示各层级党委是协调各组织活动的首要权威中心”（Saich，2001，第109页）。从概念上说，条与块的层级结构和控制范围，类似于布迪厄的场域概念。就此而言，条块结合以及围绕权威和资源的争夺，可以被理解为场域内部的斗争。",
+      "local_model": "中国的官僚体系庞大而复杂。中国官僚协调的问题导致了舒尔曼（1968，第188-193页）的观察，即中国系统使用“双重和垂直”的规则来施加控制。这类似于中国官僚体系中的“块”（kuai）和“条”（tiao）这两个术语。“条”表示中央部委对所有较低层级单位的控制，“块”则表示各级党委是协调组织活动的主要权威点（赛奇，2001，第109页）。从概念上讲，“条”和“块”的层级结构和控制领域类似于布迪厄的“场域”概念。因此，“条”和“块”的结合以及对权威和资源的争夺可以理解为场域内部的斗争。",
+      "source_digits": {
+        "1968": 1,
+        "188": 1,
+        "193": 1,
+        "2001": 1,
+        "109": 1
+      },
+      "approved_digits": {
+        "1968": 1,
+        "188": 1,
+        "193": 1,
+        "2001": 1,
+        "109": 1
+      },
+      "local_digits": {
+        "1968": 1,
+        "188": 1,
+        "193": 1,
+        "2001": 1,
+        "109": 1
+      },
+      "source_footnotes": {},
+      "approved_footnotes": {},
+      "local_footnotes": {},
+      "lengths": {
+        "source_chars": 899,
+        "approved_zh_chars": 241,
+        "local_zh_chars": 243
+      }
+    },
+    {
+      "id": "ch01-s0043",
+      "source": "Yet current indicators point to China’s pursuit of an increasingly assertive bilat- eral and multilateral diplomacy in Southeast Asia (Appendix A). Nationalism fails, in this regard, to account for cooperative behavior in Chinese foreign policy, especially in view of increasingly strident nationalistic voices (Mastro, 2015, p. 152). Indeed, the literature on nationalism and foreign policy does not show that foreign policy is di- rectly influenced by domestic nationalism in an unfiltered way. While Chinese for- eign policy is undeniably influenced in part by domestic pressure, nationalism cannot convincingly account for its fluctuations or for why Chinese diplomats have come to increasingly play a decisive representational role.",
+      "approved": "然而，现有指标表明，中国正在东南亚推行日益强势的双边与多边外交（附录A）。在民族主义声音越来越激进的情况下，民族主义无法解释中国外交政策中的合作行为（Mastro，2015，第152页）。事实上，民族主义与外交政策文献并未证明，国内民族主义未经任何中介便会直接影响外交政策。中国外交政策无疑部分受到国内压力影响，但民族主义不能令人信服地解释这种政策为何波动，也不能解释中国外交官为何日益发挥决定性的表征作用。",
+      "local_model": "然而，当前的指标表明，中国正在东南亚追求一种日益强势的双边和多边外交（附录A）。在这方面，民族主义无法解释中国对外政策中的合作行为，尤其是在国内民族主义声音日益激进的情况下（Mastro，2015，第152页）。事实上，关于民族主义和对外政策的文献并没有表明，对外政策会直接无过滤地受到国内民族主义的影响。虽然中国的对外政策无疑在一定程度上受到国内压力的影响，但民族主义无法令人信服地解释其波动，也无法解释为什么中国的外交官越来越扮演决定性的表征作用。",
+      "source_digits": {
+        "2015": 1,
+        "152": 1
+      },
+      "approved_digits": {
+        "2015": 1,
+        "152": 1
+      },
+      "local_digits": {
+        "2015": 1,
+        "152": 1
+      },
+      "source_footnotes": {},
+      "approved_footnotes": {},
+      "local_footnotes": {},
+      "lengths": {
+        "source_chars": 737,
+        "approved_zh_chars": 204,
+        "local_zh_chars": 226
+      }
+    },
+    {
+      "id": "ch01-s0110",
+      "source": "For practical reasons such as cost and accessibility, it remains difficult to conduct ethnography or use interview data with those involved directly in foreign policy even as scholarship on Chinese politics has been enlivened by these microsociologically sensitive works (albeit mostly conducted in pre-Xi time periods). Weiss’s contribu- tion to Chinese nationalism, for instance, draws on “more than I70 interviews with nationalist activists, students, protesters, journalists, analysts, and diplomats” (20I4, p. II). Likewise, Iza Ding’s (2022) extensive fieldwork and interviews with Chinese environmental bureaucrats was crucial in shedding light on the politics of environ- mental governance, revealing ubiquitous “performative governance.”17Rühlig (2022, p. I7), for his part, conducted over I50 interviews “with party cadres, policymakers, party-state officials” to examine contradictions in Chinese foreign policy. This re- search adds on to these works and adopts a similar methodological approach to re- construct the everyday world of agents’lived experiences in the diplomatic field. I also take my methodological cue from Pouliot, who emphasizes the importance of acquir- ing access to practices, as it forms the “raw material of social science” (20I3, p. 48). “Pure” ethnographic participant observation is most ideal but, as he rightly notes, is not always possible, particularly in authoritarian regimes. The next best option is to get “proxies” of participant observation—interviews, documents, and texts that give the researcher substitutive access to agents’practices. Interviews form the cornerstone of practice scholars. Pouliot advises: “Seek to trace practices indirectly through in- depth interviewing. Focus on what they talk from—the stock of unspoken assump- tions and tacit know-how that ought to be presumed in order to say what is being said. Use interviews to trace practices but also to interpret the context in which they are being performed” (20I6, p. 277).",
+      "approved": "出于成本和可接近性等现实原因，对直接参与外交政策的人士开展民族志研究或使用其访谈资料仍然困难；尽管如此，中国政治研究已因这些具有微观社会学敏感性的成果而更具活力（不过这些研究大多开展于习近平执政之前）。例如，Weiss 对中国民族主义研究的贡献，建立在“对民族主义活动人士、学生、抗议者、记者、分析人士和外交官开展的170余次访谈”之上（2014，第11页）。同样，Ding Iza（丁伊嘉，2022）对中国环保官僚开展的大量田野调查和访谈，对于揭示环境治理政治及无处不在的“表演式治理”至关重要。¹⁷ Rühlig（2022，第17页）则对150余名“党的干部、政策制定者和党国官员”进行了访谈，以考察中国外交政策中的矛盾。本研究承接这些工作，采用类似的方法论路径，重构外交场域中行动者日常生活经验的世界。我还从 Pouliot 那里获得方法论启发；他强调，研究者必须设法接近实践，因为实践构成“社会科学的原材料”（2013，第48页）。“纯粹的”民族志参与式观察最为理想，但正如他所言，这并非总是可行，尤其是在威权政体中。次优选择是获得参与式观察的“替代材料”——访谈、文献和文本，它们可使研究者间接接近行动者的实践。访谈是实践研究者的方法基石。Pouliot 建议：“应通过深度访谈间接追踪实践。关注他们据以言说的东西——为了说出已经说出的内容，必须预设哪些未明言的假定和默会的实践知识。既要用访谈追踪实践，也要用访谈解释实践得以展开的语境”（2016，第277页）。",
+      "local_model": "出于成本和可访问性等实际原因，即使有关中国政治的学术研究已经因这些微观社会学敏感的作品而活跃起来（尽管大多数研究是在习近平时期之前进行的），要对直接参与外交政策的人进行民族志研究或使用访谈数据仍然很困难。例如，魏斯对中国民族主义的研究就借鉴了“超过170次与民族主义活动家、学生、抗议者、记者、分析师和外交官的访谈”（2014，第11页）。同样，丁伊扎（2022）对中国环境官员的广泛田野调查和访谈，对于揭示环境治理中的政治和普遍存在的“表演性治理”至关重要。鲁利格（2022，第17页）则进行了超过150次的访谈，“与党干部、政策制定者、党政官员”交谈，以考察中国外交政策中的矛盾。这项研究补充了这些作品，并采用类似的方法来重构外交场域中代理人的日常生活经验。我也借鉴了普利奥的理论，他强调获取实践的访问权限的重要性，因为这是“社会科学的原始材料”（2013，第48页）。纯粹的参与观察民族志是最理想的，但正如他正确指出的那样，在专制政权下，这并不总是可能的。次优的选择是获得“参与观察的代理”——访谈、文件和文本，这些可以为研究人员提供替代访问代理实践的途径。访谈是实践学者的基石。普利奥建议：“通过深入访谈间接追踪实践。关注他们所谈论的内容——那些未言明的假设和隐含的知识，这些假设和知识应该被假定为说这些话的前提。利用访谈来追踪实践，同时也解释它们所处的背景”（2016，第277页）。",
+      "source_digits": {
+        "70": 1,
+        "20": 3,
+        "4": 1,
+        "2022": 2,
+        "17": 1,
+        "7": 1,
+        "50": 1,
+        "3": 1,
+        "48": 1,
+        "6": 1,
+        "277": 1
+      },
+      "approved_digits": {
+        "170": 1,
+        "2014": 1,
+        "11": 1,
+        "2022": 2,
+        "17": 1,
+        "150": 1,
+        "2013": 1,
+        "48": 1,
+        "2016": 1,
+        "277": 1
+      },
+      "local_digits": {
+        "170": 1,
+        "2014": 1,
+        "11": 1,
+        "2022": 2,
+        "17": 1,
+        "150": 1,
+        "2013": 1,
+        "48": 1,
+        "2016": 1,
+        "277": 1
+      },
+      "source_footnotes": {},
+      "approved_footnotes": {
+        "¹⁷": 1
+      },
+      "local_footnotes": {},
+      "lengths": {
+        "source_chars": 1992,
+        "approved_zh_chars": 637,
+        "local_zh_chars": 597
+      }
+    },
+    {
+      "id": "ch01-s0119",
+      "source": "Indeed, an extra analytic dimension was added when I confronted interviewees with these cases, such that I was able to obtain different articulations and percep- tions for the same case. In addition to interviews, I leveraged my time working as an analyst in a think tank in Singapore from 20I3 to 20I5. There I participated in and organized track-2 and track-I.5 events where Chinese interlocutors were sometimes present. These served as unique sites where I was able to participate and observe my Chinese counterparts. Additionally, I had the opportunity of working under a diplo- mat in the think tank to interact with Chinese interlocutors.20Beyond that, during my fieldwork I was able to insert myself into closed-door conferences where diplo- matic actors were present. The broad goal during these observations was to capture as much information as possible on the practices of diplomats. This was therefore a necessarily liberal approach. This yearly affair (20I6–20I8) culminated with a visit to MOFA headquarters to attend their daily press briefings. In these meetings, I was able to pose questions and observe diplomatic actors at work. With that in mind and going back to my earlier point on the “representativeness” of my MOFA interviewees, the plurality of methods that I used to support my interviews strengthens my account of MOFA’s contemporary diplomatic practices. This research design was also meant to mitigate against potential biases inherent in interviews where interlocutors might not give an accurate representation of diplomatic practices. First, I tried to triangulate oral testimonies by interviewing both non-Chinese diplomats (see Appendix B) and secondary diplomatic actors (think tank members, former Chinese diplomats, media personnel, PLA officials) so that they could corroborate and help me more robustly",
+      "approved": "事实上，当我把这些案例摆到受访者面前时，分析中便增加了一个维度，使我能够获得对同一案例的不同表述和认知。除访谈外，我还利用了2013至2015年间在新加坡一家智库担任分析员的工作经历。在那里，我参加并组织过有中国人士出席的二轨和“一点五轨”交流活动。这些活动构成独特的场域，使我能够参与其中并观察中方同行。此外，我曾在智库中为一位外交官工作，因而有机会与中国人士互动。²⁰ 不仅如此，在田野调查期间，我还设法进入有外交行动者出席的闭门会议。观察的总体目标是尽可能多地捕捉有关外交官实践的信息，因此这种方法必然较为开放。2016至2018年间，每年的田野调查都以访问外交部办公地点、参加例行记者会告一段落。在这些场合，我可以提出问题，并观察外交行动者如何开展工作。考虑到这一点，并回到前文关于外交部受访者“代表性”的讨论，我用来辅助访谈的多种方法增强了对外交部当代外交实践的论述力度。这一研究设计也意在减轻访谈中可能存在的偏差，因为受访者未必会准确呈现外交实践。第一，我力图通过同时访谈非中国籍外交官（见附录B）和次要外交行动者（智库成员、中国前外交官、媒体人士、解放军官员），对口述材料进行三角互证，由他们提供佐证，并帮助我更扎实地",
+      "local_model": "确实，在面对这些案例时，我增加了一个额外的分析维度，从而能够获得对同一案例的不同阐述和感知。除了访谈之外，我还利用了2013年至2015年在新加坡一家智库担任分析师期间的时间。在那里，我参与并组织了第二轨道和1.5轨道活动，有时中国方面的参与者也会出席。这些活动为我提供了独特的参与和观察中国同行的机会。此外，我还曾在智库中为一名外交官工作，有机会与中国的参与者互动。2016年至2018年期间，我在实地研究中还能够进入闭门会议，观察外交人员的工作。在这些观察中，我的主要目标是尽可能多地收集有关外交人员实践的信息。因此，这种方法是必要的。每年的活动（2016年至2018年）以访问中国外交部总部并参加他们的每日新闻发布会而告终。在这些会议中，我能够提出问题并观察外交人员的工作。考虑到这一点，回到我之前提到的“代表性”问题，我所采用的多种方法支持了访谈，从而增强了对中国外交部当前外交实践的描述。这种研究设计还旨在减轻访谈中可能存在的偏见，即参与者可能不会准确地反映外交实践。首先，我试图通过采访非中国外交官（见附录B）和次要外交参与者（智库成员、前中国外交官、媒体人员、解放军官员）来交叉验证口述证词，以便他们能够相互印证，并帮助我更全面地理解这些实践。",
+      "source_digits": {
+        "20": 5,
+        "3": 1,
+        "5": 2,
+        "2": 1,
+        "6": 1,
+        "8": 1
+      },
+      "approved_digits": {
+        "2013": 1,
+        "2015": 1,
+        "2016": 1,
+        "2018": 1
+      },
+      "local_digits": {
+        "2013": 1,
+        "2015": 1,
+        "1.5": 1,
+        "2016": 2,
+        "2018": 2
+      },
+      "source_footnotes": {},
+      "approved_footnotes": {
+        "²⁰": 1
+      },
+      "local_footnotes": {},
+      "lengths": {
+        "source_chars": 1841,
+        "approved_zh_chars": 516,
+        "local_zh_chars": 529
+      }
+    },
+    {
+      "id": "ch01-s0083",
+      "source": "Another strand of PT draws on Bruno Latour and Michel Callon’s actor-network theory (ANT). ANT attacks traditional social theories by rejecting substantialism12 (Latour, 2005, pp. I–I7); it does not ontologically privilege human associations and urges the incorporation of nonhuman agents or “actants” in social practices.13Indeed, examples such as automated computer trading in global finance (Porter, 20I3), disrup- tive new technologies, and the daily microinteractions humans have with comput- ers and machines (Giddens, personal communication, April 2I, 20I6) illustrate how actants interact with humans and are woven into social realities. It is important to highlight this because, as my empirical work shows, nonhumans play a substantive enabling role in Chinese diplomatic practices. For instance, chapter 5 underlines how Twitter, impelled by more assertive Chinese diplomacy in the online sphere, is having significant effects for more traditional, “face-to-face” diplomacy. In contrast, extant literature on China’s international politics tends to focus on nonhumans merely as vehicles that intervene to create certain international political effects: for example, interpreting China’s construction of aircraft carriers as a manifestation of its increas- ing naval ambition or describing how natural resources in Africa intervene in China’s foreign policy decisions (Y. Sun, 20I4). These approaches mask how actants can resist human agency and impel new practices. In this vein, things such as bookshelves, MOFA headquarters, architecture, seating arrangements in press conferences, diplo- mats’ Twitter activities, and so forth are significant coproducers of diplomatic prac- tices, as I will explain in the Conclusion to this book.",
+      "approved": "实践理论的另一支借鉴 Bruno Latour 和 Michel Callon 的行动者网络理论。行动者网络理论通过拒斥实体主义¹²来抨击传统社会理论（Latour，2005，第1—17页）；它在本体论上不赋予人类关联以优先地位，并主张把非人行动元（actant）纳入社会实践。¹³ 全球金融中的计算机自动交易（Porter，2013）、颠覆性新技术，以及人每天与计算机和机器发生的微观互动（Giddens，个人通信，2016年4月21日）等实例，都说明行动元如何与人互动并被编织进社会现实。之所以必须强调这一点，是因为我的经验研究表明，非人存在在中国外交实践中发挥着实质性的促成作用。例如，第五章着重说明，网络空间中更为强势的中国外交推动了 Twitter 的使用，而 Twitter 又在对更传统的“面对面”外交产生重大影响。相反，现有中国国际政治文献往往只把非人存在当作介入并造成某种国际政治后果的载体：例如，把中国建造航空母舰解释为其海军雄心日益增长的表现，或者描述非洲自然资源如何介入中国的外交政策决策（Y. Sun，2014）。这类方法掩盖了行动元如何抵抗人的能动性并推动新实践。循此思路，书架、外交部大楼、建筑、记者会座次、外交官的 Twitter 活动等，都是外交实践的重要共同生产者；本书结论将对此加以说明。",
+      "local_model": "另一种实践理论（PT）借鉴了布鲁诺·拉图尔（Bruno Latour）和米歇尔·卡龙（Michel Callon）的行动者网络理论（ANT）。ANT通过拒绝实在论（substantialism）来攻击传统社会理论（拉图尔，2005，第I-I7页）；它不从本体论上优先考虑人类关联，并敦促将非人类代理或“行动元”（actants）纳入社会实践中。确实，例如全球金融中的自动化计算机交易（波特，2013）、颠覆性新技术以及人类与计算机和机器的日常微互动（吉登斯，私人通信，2016年4月21日）等例子，说明了行动元如何与人类互动并融入社会现实中。这一点很重要，因为我的实证研究显示，非人类在中国外交实践中扮演了实质性的作用。例如，第五章强调了推特如何受到更强势的中国在线外交的推动，对更传统的“面对面”外交产生了显著影响。相比之下，关于中国国际政治的现有文献往往仅将非人类视为创造某些国际政治效应的工具：例如，将中国建造航空母舰解释为其海军野心日益增强的表现，或描述非洲自然资源如何干预中国的外交决策（孙杨，2014）。这些方法掩盖了行动元如何抵制人类的能动性并推动新的实践。在此背景下，书架、外交部总部、建筑、新闻发布会中的座位安排、外交官的推特活动等事物都是外交实践的重要共生产者，如本书结论部分所述。",
+      "source_digits": {
+        "12": 1,
+        "2005": 1,
+        "7": 1,
+        "13": 1,
+        "20": 3,
+        "3": 1,
+        "2": 1,
+        "6": 1,
+        "5": 1,
+        "4": 1
+      },
+      "approved_digits": {
+        "2005": 1,
+        "1": 1,
+        "17": 1,
+        "2013": 1,
+        "2016": 1,
+        "4": 1,
+        "21": 1,
+        "2014": 1
+      },
+      "local_digits": {
+        "2005": 1,
+        "7": 1,
+        "2013": 1,
+        "2016": 1,
+        "4": 1,
+        "21": 1,
+        "2014": 1
+      },
+      "source_footnotes": {},
+      "approved_footnotes": {
+        "¹²": 1,
+        "¹³": 1
+      },
+      "local_footnotes": {},
+      "lengths": {
+        "source_chars": 1745,
+        "approved_zh_chars": 563,
+        "local_zh_chars": 551
+      }
+    },
+    {
+      "id": "ch01-s0079",
+      "source": "Bourbeau, in his review of the state of PT, notes that there are four different forms of the approach in IR, which he labels “comprehensive, complementary, discursive, and relational forms” (2017, p. 170). According to him, the comprehensive approach places practices as the foundation from which all social practices unfold and accords them ontological priority, even though it is important to note that Adler and Pouliot emphasize that their approach is not a “universal, grand theory or totalizing ontology of everything social” (2011a, p. 3). The complementary approach, on the other hand, shies away from making priority claims and instead looks at “relationship among practices, norms, and discourses in a complementary way,” granting practices an im- portant but not superior position in the social world (Bourbeau, 2017, p. 171). Perhaps the most unclear is the “relational form,” where the attention is paid to how “relations are what makes the world hang together” (2017, p. 172). Bourbeau contends that this approach is concerned with the relations between actors and practices and how they recur. Bueger and Gadinger (2015, p. 22) describe five forms of PT: Bourdieu-inspired PT; the Wenger-inspired community of practice (CoP); the narrative approach; La- tour’s actor-network Theory (ANT); and Boltanski’s pragmatic sociology. The au- thors determine that these forms of PT share six “core commitments” despite their differences—“Practice theory implies emphasizing process, developing an account of knowledge as action, appreciating the collectivity of knowledge, recognizing the materiality of practice, embracing the multiplicity of orders, and working with a per- formative understanding of the world” (2015, pp. 449–450).",
+      "approved": "Bourbeau 回顾实践理论的研究状况时指出，国际关系中的这一方法有四种不同形式，他称之为“综合型、互补型、话语型和关系型”（2017，第170页）。依其所见，综合型方法把实践置于一切社会实践展开的根基，并赋予实践以本体论优先地位；不过必须注意，Adler 和 Pouliot 强调，他们的方法并非关于所有社会现象的“普遍宏大理论或总体化本体论”（2011a，第3页）。互补型方法则不主张优先性，而是“以互补方式考察实践、规范和话语之间的关系”，让实践在社会世界中占据重要、但并非高于其他要素的位置（Bourbeau，2017，第171页）。或许最不清楚的是“关系型”，它关注的是“关系如何使世界联结在一起”（2017，第172页）。Bourbeau 认为，这一方法关心行动者与实践之间的关系，以及这些关系如何反复出现。Bueger 和 Gadinger（2015，第22页）描述了五种实践理论：受布迪厄启发的实践理论；受 Wenger 启发的实践共同体（community of practice, CoP）；叙事方法；Latour 的行动者网络理论（actor-network theory, ANT）；以及 Boltanski 的实用主义社会学。两位作者认定，尽管存在差异，这些实践理论形式仍具有六项“核心承诺”：“实践理论意味着强调过程，把知识解释为行动，重视知识的集体性，承认实践的物质性，接纳秩序的多元性，并以展演性的方式理解世界”（2015，第449—450页）。",
+      "local_model": "博布尔在对实践理论（PT）现状的评论中指出，国际关系中有四种不同的实践理论方法，他将其分别称为“综合型、互补型、话语型和关系型”（2017，第170页）。根据他的观点，综合型方法将实践视为所有社会实践活动展开的基础，并赋予其本体论上的优先地位，尽管值得注意的是，阿德勒和波利奥强调他们的方法并不是一种“普遍的宏大理论或对一切社会现象的总体本体论”（2011a，第3页）。另一方面，互补型方法则避免提出优先主张，而是关注“实践、规范和话语之间的互补关系”，赋予实践在社会世界中重要但非优越的地位（博布尔，2017，第171页）。或许最不清楚的是“关系型”，其中关注的是“关系是如何使世界保持一致的”（2017，第172页）。博布尔认为，这种方法关注的是行动者与实践之间的关系以及这些关系的重复出现。布格尔和加丁格（2015，第22页）描述了五种形式的实践理论：受布尔迪厄启发的实践理论；温格启发的实践共同体（CoP）；叙事方法；拉图尔的行动者网络理论（ANT）；以及博塔斯基的实用主义社会学。作者确定，尽管这些形式的实践理论存在差异，但它们共享六个“核心承诺”——“实践理论意味着强调过程，发展知识作为行动的解释，欣赏知识的集体性，承认实践的物质性，接受秩序的多样性，并以表演性理解世界”（2015，第449-450页）。",
+      "source_digits": {
+        "2017": 3,
+        "170": 1,
+        "2011": 1,
+        "3": 1,
+        "171": 1,
+        "172": 1,
+        "2015": 2,
+        "22": 1,
+        "449": 1,
+        "450": 1
+      },
+      "approved_digits": {
+        "2017": 3,
+        "170": 1,
+        "2011": 1,
+        "3": 1,
+        "171": 1,
+        "172": 1,
+        "2015": 2,
+        "22": 1,
+        "449": 1,
+        "450": 1
+      },
+      "local_digits": {
+        "2017": 3,
+        "170": 1,
+        "2011": 1,
+        "3": 1,
+        "171": 1,
+        "172": 1,
+        "2015": 2,
+        "22": 1,
+        "449": 1,
+        "450": 1
+      },
+      "source_footnotes": {},
+      "approved_footnotes": {},
+      "local_footnotes": {},
+      "lengths": {
+        "source_chars": 1740,
+        "approved_zh_chars": 640,
+        "local_zh_chars": 560
+      }
+    }
+  ]
+}

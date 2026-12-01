@@ -1,0 +1,1639 @@
+{
+  "source_segments": 2158,
+  "index_changes": 203,
+  "continuation_lines_mapped": 0,
+  "mapped_source_pages": 207,
+  "segment_exact_hits": 652,
+  "changes": [
+    {
+      "segment_id": "p258-s001",
+      "label": "阿尔及利亚",
+      "before": "阿尔及利亚（Algeria）　66, 96, 172",
+      "after": "阿尔及利亚（Algeria）　67, 94, 165",
+      "continuation": false
+    },
+    {
+      "segment_id": "p258-s001",
+      "label": "外星人",
+      "before": "外星人（aliens）　1–2, 12–14, 43, 107–8, 55, 108–10, 166–7, 169, 170–4, 179–80, 184–6, 189",
+      "after": "外星人（aliens）　12, 13, 21–23, 45, 57, 104–106, 158, 162–167, 170, 171, 175, 176, 178, 181",
+      "continuation": false
+    },
+    {
+      "segment_id": "p258-s001",
+      "label": "吉列尔莫·阿尔梅拉",
+      "before": "吉列尔莫·阿尔梅拉（Almeyra, Guillermo）　x, 38, 45, 47–51, 54, 59–60, 63, 65, 69, 84, 108, 115–17, 127, 137, 139, 141–2, 154, 165",
+      "after": "吉列尔莫·阿尔梅拉（Almeyra, Guillermo）　x, 41, 47, 49–53, 56, 61, 64, 66, 70, 82, 105, 110–112, 123, 132, 134, 136, 149, 157",
+      "continuation": false
+    },
+    {
+      "segment_id": "p258-s001",
+      "label": "无政府主义",
+      "before": "无政府主义（anarchism）　4, 8, 19–22, 25–7, 30, 48–49, 83, 88, 175, 177, 181, 183, 186–187, 191, 192, 196, 200",
+      "after": "无政府主义（anarchism）　14, 17, 25, 27, 28, 30–32, 34, 50, 51, 81, 86, 168, 169, 172, 174, 178, 179, 183, 184, 187, 191",
+      "continuation": false
+    },
+    {
+      "segment_id": "p258-s001",
+      "label": "反法西斯主义",
+      "before": "反法西斯主义（antifascism）　28, 32, 57, 173, 177, 202",
+      "after": "反法西斯主义（antifascism）　32, 36, 59, 166, 169, 193",
+      "continuation": false
+    },
+    {
+      "segment_id": "p258-s001",
+      "label": "反帝国主义",
+      "before": "反帝国主义（anti-imperialism）　56, 58, 83, 89–90, 95, 99, 110–12, 115–16, 131, 134, 139–40, 155, 162, 170, 173",
+      "after": "反帝国主义（anti-imperialism）　58, 59, 81, 87, 88, 92, 97, 106–108, 110, 111, 126, 129, 134, 150, 154, 163, 166",
+      "continuation": false
+    },
+    {
+      "segment_id": "p258-s001",
+      "label": "末日",
+      "before": "末日（apocalypse）　186, 192",
+      "after": "末日（apocalypse）　178, 184",
+      "continuation": false
+    },
+    {
+      "segment_id": "p258-s001",
+      "label": "阿根廷",
+      "before": "阿根廷（Argentina）　15, 21, 24, 27, 30, 33, 47, 50, 56, 58–60, 62, 64, 81, 90, 106, 112, 117, 119–20, 127, 152, 162–5, 172–3, 183, 201–6",
+      "after": "阿根廷（Argentina）　23, 27, 29, 32, 34, 37, 49, 52, 58, 59, 61, 63, 66, 80, 88, 103, 108, 112, 115, 117, 123, 147, 154–157, 165, 166, 174, 192–197",
+      "continuation": false
+    },
+    {
+      "segment_id": "p258-s001",
+      "label": "阿根廷反共联盟",
+      "before": "　阿根廷反共联盟（AAA）（Argentina Anticommunist Alliance (AAA)）　132, 135",
+      "after": "　126, 130",
+      "continuation": false
+    },
+    {
+      "segment_id": "p258-s001",
+      "label": "殖民化",
+      "before": "　殖民化（colonization）　2–5",
+      "after": "　13–15",
+      "continuation": false
+    },
+    {
+      "segment_id": "p258-s001",
+      "label": "科尔多瓦",
+      "before": "　科尔多瓦（Córdoba）　28–31, 38–40, 54, 60, 64–5, 113",
+      "after": "　32–35, 41–43, 56, 61, 66, 108",
+      "continuation": false
+    },
+    {
+      "segment_id": "p258-s001",
+      "label": "埃塞萨大屠杀",
+      "before": "　埃塞萨大屠杀（Ezeiza massacre）　130–2",
+      "after": "　125, 126",
+      "continuation": false
+    },
+    {
+      "segment_id": "p258-s001",
+      "label": "马尔维纳斯群岛战争",
+      "before": "　马尔维纳斯群岛战争（Falklands War）　162",
+      "after": "　154",
+      "continuation": false
+    },
+    {
+      "segment_id": "p258-s001",
+      "label": "庇隆主义",
+      "before": "　庇隆主义（Peronism）　46–8, 50, 58, 60, 62, 64–5, 85, 112–3, 130–3, 163–4, 168",
+      "after": "　48–50, 52, 59, 61, 63, 66, 83, 108, 125–127, 155, 156, 161",
+      "continuation": false
+    },
+    {
+      "segment_id": "p258-s001",
+      "label": "“解放革命”",
+      "before": "　“解放革命”（Revolución Libertadora）　64, 130, 132, 204",
+      "after": "　66, 125, 126, 195",
+      "continuation": false
+    },
+    {
+      "segment_id": "p258-s001",
+      "label": "“悲惨周”",
+      "before": "　“悲惨周”（Semana Tragica）　19–20, 26, 46",
+      "after": "　25, 31, 48",
+      "continuation": false
+    },
+    {
+      "segment_id": "p258-s001",
+      "label": "不明飞行物现象",
+      "before": "　不明飞行物现象（UFO phenomenon）　54",
+      "after": "　56",
+      "continuation": false
+    },
+    {
+      "segment_id": "p258-s001",
+      "label": "第二次世界大战期间",
+      "before": "　第二次世界大战期间（World War II, during）　37–9, 43–4",
+      "after": "　40–42, 45, 47",
+      "continuation": false
+    },
+    {
+      "segment_id": "p258-s001",
+      "label": "尼尔·阿姆斯特朗",
+      "before": "尼尔·阿姆斯特朗（Armstrong, Neil）　128",
+      "after": "尼尔·阿姆斯特朗（Armstrong, Neil）　123",
+      "continuation": false
+    },
+    {
+      "segment_id": "p258-s001",
+      "label": "复兴党主义",
+      "before": "复兴党主义（Ba’athism）　139, 168, 205",
+      "after": "复兴党主义（Ba’athism）　134, 161, 196",
+      "continuation": false
+    },
+    {
+      "segment_id": "p258-s001",
+      "label": "米哈伊尔·巴枯宁",
+      "before": "米哈伊尔·巴枯宁（Bakunin, Mikhail）　19, 175",
+      "after": "米哈伊尔·巴枯宁（Bakunin, Mikhail）　25, 168",
+      "continuation": false
+    },
+    {
+      "segment_id": "p258-s001",
+      "label": "比利时",
+      "before": "比利时（Belgium）　19, 37, 53, 76, 80, 112, 162",
+      "after": "比利时（Belgium）　25, 40, 55, 74, 78, 108, 154",
+      "continuation": false
+    },
+    {
+      "segment_id": "p258-s001",
+      "label": "瓦尔特·本雅明",
+      "before": "瓦尔特·本雅明（Benjamin, Walter）　199",
+      "after": "瓦尔特·本雅明（Benjamin, Walter）　190",
+      "continuation": false
+    },
+    {
+      "segment_id": "p258-s001",
+      "label": "亚历山大·波格丹诺夫",
+      "before": "亚历山大·波格丹诺夫（Bogdanov, Alexander）　5–6, 8, 107, 174, 201",
+      "after": "亚历山大·波格丹诺夫（Bogdanov, Alexander）　15–17, 104, 167, 192",
+      "continuation": false
+    },
+    {
+      "segment_id": "p258-s001",
+      "label": "玻利维亚",
+      "before": "玻利维亚（Bolivia）　51, 53–4, 56, 60–2, 77, 81, 99, 110, 162",
+      "after": "玻利维亚（Bolivia）　53, 55, 56, 58, 61, 63, 75, 80, 97, 106, 154",
+      "continuation": false
+    },
+    {
+      "segment_id": "p258-s001",
+      "label": "巴西",
+      "before": "巴西（Brazil）　15, 54, 59–62, 80, 88, 90, 104–6, 117, 121, 134–5, 155, 162, 164–5, 204–5, 207",
+      "after": "巴西（Brazil）　23, 56, 61, 63, 78, 86, 88, 101–103, 112, 117, 129, 130, 150, 154, 156, 157, 195, 196, 198",
+      "continuation": false
+    },
+    {
+      "segment_id": "p258-s001",
+      "label": "英国",
+      "before": "英国（Britain）　x–xi, 5, 15, 35, 37, 42–3, 45, 47, 62–3, 68, 70, 82–4, 100, 118, 121, 155, 161, 183, 184",
+      "after": "英国（Britain）　15, 23, 39, 40, 45, 47, 49, 63, 64, 69, 70, 80–82, 97, 114, 117, 150, 153, 174, 175",
+      "continuation": false
+    },
+    {
+      "segment_id": "p258-s001",
+      "label": "布基纳法索",
+      "before": "布基纳法索（Burkina Faso）　162",
+      "after": "布基纳法索（Burkina Faso）　154",
+      "continuation": false
+    },
+    {
+      "segment_id": "p258-s001",
+      "label": "干部学校",
+      "before": "干部学校（cadre school）　84, 95, 117, 138, 141, 151, 205, 229",
+      "after": "干部学校（cadre school）　82, 92, 112, 133, 136, 146, 196, 198",
+      "continuation": false
+    },
+    {
+      "segment_id": "p258-s001",
+      "label": "彼得·卡梅霍",
+      "before": "彼得·卡梅霍（Camejo, Peter）　104–5",
+      "after": "彼得·卡梅霍（Camejo, Peter）　101, 102",
+      "continuation": false
+    },
+    {
+      "segment_id": "p258-s001",
+      "label": "詹姆斯·坎农",
+      "before": "詹姆斯·坎农（Cannon, James）　62",
+      "after": "詹姆斯·坎农（Cannon, James）　63",
+      "continuation": false
+    },
+    {
+      "segment_id": "p258-s001",
+      "label": "拉萨罗·卡德纳斯",
+      "before": "拉萨罗·卡德纳斯（Cárdenas, Lázaro）　29, 46, 114",
+      "after": "拉萨罗·卡德纳斯（Cárdenas, Lázaro）　33, 48, 109",
+      "continuation": false
+    },
+    {
+      "segment_id": "p258-s001",
+      "label": "菲德尔·卡斯特罗",
+      "before": "菲德尔·卡斯特罗（Castro, Fidel）　15, 63, 65, 73, 76, 89–93, 95, 97–101, 106, 115",
+      "after": "菲德尔·卡斯特罗（Castro, Fidel）　23, 64, 66, 72, 74, 87–92, 95–98, 103, 110",
+      "continuation": false
+    },
+    {
+      "segment_id": "p258-s001",
+      "label": "灾变论",
+      "before": "灾变论（catastrophism）　2, 14, 67, 110, 187, 189, 203–4",
+      "after": "灾变论（catastrophism）　13, 23, 68, 106, 179, 181, 194, 195",
+      "continuation": false
+    },
+    {
+      "segment_id": "p258-s001",
+      "label": "阿根廷劳工总联合会",
+      "before": "阿根廷劳工总联合会（CGT）（CGT (General Confederation of Labor, Argentinian trade union)）　24–5, 44–5, 60, 65, 131–2, 135, 184, 203–4",
+      "after": "阿根廷劳工总联合会（CGT）（CGT (General Confederation of Labor, Argentinian trade union)）　29, 30, 47, 61, 66, 126, 130, 175, 194, 195",
+      "continuation": false
+    },
+    {
+      "segment_id": "p258-s001",
+      "label": "伊戈尔·恰尔科夫斯基",
+      "before": "伊戈尔·恰尔科夫斯基（Charkovsky, Igor）　150, 206",
+      "after": "伊戈尔·恰尔科夫斯基（Charkovsky, Igor）　144, 197",
+      "continuation": false
+    },
+    {
+      "segment_id": "p258-s001",
+      "label": "乌戈·查韦斯",
+      "before": "乌戈·查韦斯（Chavez, Hugo）　163–4, 207",
+      "after": "乌戈·查韦斯（Chavez, Hugo）　155, 156, 198",
+      "continuation": false
+    },
+    {
+      "segment_id": "p258-s001",
+      "label": "智利",
+      "before": "智利（Chile）　1, 56, 61–2, 89, 117, 120–1, 130, 132, 135, 139, 165, 191, 198, 206",
+      "after": "智利（Chile）　12, 58, 63, 87, 112, 117, 125, 126, 130, 134, 157, 183, 189, 197",
+      "continuation": false
+    },
+    {
+      "segment_id": "p259-s001",
+      "label": "殖民地革命",
+      "before": "殖民地革命（colonial revolution）　19, 46, 50–54, 56, 66–7, 70, 74–8, 82, 85–6, 124",
+      "after": "殖民地革命（colonial revolution）　25, 48, 52–56, 58, 67, 68, 70, 73–76, 80, 83, 84, 120",
+      "continuation": false
+    },
+    {
+      "segment_id": "p259-s001",
+      "label": "群众共产国际",
+      "before": "群众共产国际（Communist International of Masses）　124, 126, 139, 146",
+      "after": "群众共产国际（Communist International of Masses）　120, 122, 134, 140",
+      "continuation": false
+    },
+    {
+      "segment_id": "p259-s001",
+      "label": "阿根廷共产党",
+      "before": "　阿根廷共产党（of Argentina）　26–8, 31, 37, 39, 65, 162, 202",
+      "after": "　31, 32, 35, 40, 42, 66, 154, 193",
+      "continuation": false
+    },
+    {
+      "segment_id": "p259-s001",
+      "label": "巴西共产党",
+      "before": "　巴西共产党（of Brazil）　105",
+      "after": "　102",
+      "continuation": false
+    },
+    {
+      "segment_id": "p259-s001",
+      "label": "中国共产党",
+      "before": "　中国共产党（of China）　56, 204",
+      "after": "　58, 195",
+      "continuation": false
+    },
+    {
+      "segment_id": "p259-s001",
+      "label": "古巴共产党",
+      "before": "　古巴共产党（人民社会党）（of Cuba (Popular Socialist Party)）　63, 89, 90–1, 93–4, 97",
+      "after": "　64, 87–89, 91, 95",
+      "continuation": false
+    },
+    {
+      "segment_id": "p259-s001",
+      "label": "法国共产党",
+      "before": "　法国共产党（of France）　112",
+      "after": "　108",
+      "continuation": false
+    },
+    {
+      "segment_id": "p259-s001",
+      "label": "危地马拉共产党",
+      "before": "　危地马拉共产党（危地马拉劳动党）（of Guatemala (Guatemalan Labor Party)）　95, 97, 101",
+      "after": "　92, 95, 98",
+      "continuation": false
+    },
+    {
+      "segment_id": "p259-s001",
+      "label": "意大利共产党",
+      "before": "　意大利共产党（of Italy）　40, 82, 121, 123, 154",
+      "after": "　43, 80, 117, 120, 149",
+      "continuation": false
+    },
+    {
+      "segment_id": "p259-s001",
+      "label": "苏联共产党",
+      "before": "　苏联共产党（of the USSR）　125",
+      "after": "　121",
+      "continuation": false
+    },
+    {
+      "segment_id": "p259-s001",
+      "label": "乌拉圭共产党",
+      "before": "　乌拉圭共产党（of Uruguay）　120",
+      "after": "　117",
+      "continuation": false
+    },
+    {
+      "segment_id": "p259-s001",
+      "label": "传播员同志",
+      "before": "传播员同志（Comrade Communicator）　185–8",
+      "after": "传播员同志（Comrade Communicator）　176, 178–180",
+      "continuation": false
+    },
+    {
+      "segment_id": "p259-s001",
+      "label": "宇宙主义",
+      "before": "宇宙主义（Cosmism）　9–10, 34, 55, 68, 107, 166–8, 183, 192, 201",
+      "after": "宇宙主义（Cosmism）　18, 19, 38, 57, 69, 104, 158, 161, 174, 184, 192",
+      "continuation": false
+    },
+    {
+      "segment_id": "p259-s001",
+      "label": "委员会",
+      "before": "委员会（苏维埃）（councils (soviets)）　6, 8, 19, 96, 101, 112, 187, 201",
+      "after": "委员会（苏维埃）（councils (soviets)）　16, 17, 25, 94, 98, 108, 179, 192",
+      "continuation": false
+    },
+    {
+      "segment_id": "p259-s001",
+      "label": "奥梅罗·克里斯塔利",
+      "before": "奥梅罗·克里斯塔利（Cristalli, Homero）　19–39, 45, 49, 119, 121–2, 132, 161, 199, 202–3",
+      "after": "奥梅罗·克里斯塔利（Cristalli, Homero）　25, 27–42, 47, 51, 115, 117, 119, 126, 153, 190, 193, 194",
+      "continuation": false
+    },
+    {
+      "segment_id": "p259-s001",
+      "label": "莱昂·克里斯塔利",
+      "before": "莱昂·克里斯塔利（Cristalli, León）　38–9, 49, 56, 88, 162, 166–7, 180, 186, 189",
+      "after": "莱昂·克里斯塔利（Cristalli, León）　41, 42, 51, 58, 86, 154, 158, 171, 178, 181",
+      "continuation": false
+    },
+    {
+      "segment_id": "p259-s001",
+      "label": "西蒙·克里奇利",
+      "before": "西蒙·克里奇利（Critchley, Simon）　190",
+      "after": "西蒙·克里奇利（Critchley, Simon）　182",
+      "continuation": false
+    },
+    {
+      "segment_id": "p259-s001",
+      "label": "古巴",
+      "before": "古巴（Cuba）　10, 15, 65–6, 70, 74, 80–2, 88–95, 97–101, 106, 119, 127, 130, 155, 163, 183, 204–5",
+      "after": "古巴（Cuba）　19, 23, 66, 67, 70, 73, 78, 80, 86–92, 95–98, 103, 115, 123, 125, 150, 155, 174, 195, 196",
+      "continuation": false
+    },
+    {
+      "segment_id": "p259-s001",
+      "label": "教派主义",
+      "before": "教派主义（cultism）　1–2, 61, 87, 109–10, 113, 135, 142, 152, 183, 197",
+      "after": "教派主义（cultism）　12, 13, 63, 85, 105, 106, 108, 130, 136, 147, 174, 188",
+      "continuation": false
+    },
+    {
+      "segment_id": "p259-s001",
+      "label": "捷克斯洛伐克",
+      "before": "捷克斯洛伐克（Czechoslovakia）　35, 66, 115–16",
+      "after": "捷克斯洛伐克（Czechoslovakia）　39, 67, 110, 111",
+      "continuation": false
+    },
+    {
+      "segment_id": "p259-s001",
+      "label": "民主集中制",
+      "before": "民主集中制（democratic centralism）　50, 61, 87",
+      "after": "民主集中制（democratic centralism）　52, 63, 85",
+      "continuation": false
+    },
+    {
+      "segment_id": "p259-s001",
+      "label": "美国民主社会主义者组织",
+      "before": "美国民主社会主义者组织（Democratic Socialists of America）　187",
+      "after": "美国民主社会主义者组织（Democratic Socialists of America）　179",
+      "continuation": false
+    },
+    {
+      "segment_id": "p259-s001",
+      "label": "辩证法",
+      "before": "辩证法（dialectics）　1, 63, 107, 144",
+      "after": "辩证法（dialectics）　12, 64, 104, 138",
+      "continuation": false
+    },
+    {
+      "segment_id": "p259-s001",
+      "label": "海豚",
+      "before": "海豚（dolphins）　2, 11, 15, 150–1, 156, 184, 186, 205–6",
+      "after": "海豚（dolphins）　13, 20, 23, 144, 146, 150, 175, 178, 196, 197",
+      "continuation": false
+    },
+    {
+      "segment_id": "p259-s001",
+      "label": "安·德鲁扬",
+      "before": "安·德鲁扬（Druyan, Ann）　13, 15",
+      "after": "安·德鲁扬（Druyan, Ann）　22, 23",
+      "continuation": false
+    },
+    {
+      "segment_id": "p259-s001",
+      "label": "厄瓜多尔",
+      "before": "厄瓜多尔（Ecuador）　1, 51, 137, 162, 198, 206",
+      "after": "厄瓜多尔（Ecuador）　12, 53, 132, 154, 189, 197",
+      "continuation": false
+    },
+    {
+      "segment_id": "p259-s001",
+      "label": "弗里德里希·恩格斯",
+      "before": "弗里德里希·恩格斯（Engels, Friedrich）　31, 36, 53, 106–7, 174, 201, 238",
+      "after": "弗里德里希·恩格斯（Engels, Friedrich）　35, 40, 55, 103, 104, 156–158, 161–164, 167, 192",
+      "continuation": false
+    },
+    {
+      "segment_id": "p259-s001",
+      "label": "打入主义",
+      "before": "打入主义（entryism）　29–31, 57, 62, 86, 123, 127, 171",
+      "after": "打入主义（entryism）　33–35, 59, 63, 84, 120, 123, 164",
+      "continuation": false
+    },
+    {
+      "segment_id": "p259-s001",
+      "label": "法西斯主义",
+      "before": "法西斯主义（fascism）　1, 10, 20, 22, 25, 27–8, 30, 32, 34, 36–7, 39, 43, 45, 47, 123, 131–2, 139, 186, 192–3, 196, 231",
+      "after": "法西斯主义（fascism）　12, 19, 25, 28, 30, 32, 34, 36, 38, 40, 42, 45, 47, 49, 120, 126–130, 134, 178, 184, 185, 187",
+      "continuation": false
+    },
+    {
+      "segment_id": "p259-s001",
+      "label": "第五国际",
+      "before": "第五国际（Fifth International）　164",
+      "after": "第五国际（Fifth International）　156",
+      "continuation": false
+    },
+    {
+      "segment_id": "p259-s001",
+      "label": "最后清算",
+      "before": "最后清算（final settlements of accounts）　2, 57, 67, 83, 92, 98, 112, 189",
+      "after": "最后清算（final settlements of accounts）　13, 59, 68, 81, 90, 96, 108, 181",
+      "continuation": false
+    },
+    {
+      "segment_id": "p259-s001",
+      "label": "第一国际",
+      "before": "第一国际（First International）　106, 175, 201",
+      "after": "第一国际（First International）　103, 168, 192",
+      "continuation": false
+    },
+    {
+      "segment_id": "p259-s001",
+      "label": "阿尔及利亚民族解放阵线",
+      "before": "阿尔及利亚民族解放阵线（FLN）（FLN (National Liberation Front, Algeria)）　66, 74, 119, 172",
+      "after": "阿尔及利亚民族解放阵线（FLN）（FLN (National Liberation Front, Algeria)）　67, 73, 115, 165",
+      "continuation": false
+    },
+    {
+      "segment_id": "p259-s001",
+      "label": "阿根廷地区工人联合会",
+      "before": "阿根廷地区工人联合会（FORA）（FORA (Argentine Regional Workers’ Federation)）　4, 20, 22, 24–26, 201",
+      "after": "阿根廷地区工人联合会（FORA）（FORA (Argentine Regional Workers’ Federation)）　14, 25, 28–31, 192",
+      "continuation": false
+    },
+    {
+      "segment_id": "p259-s001",
+      "label": "第四国际",
+      "before": "第四国际（Fourth International）　10, 33, 38, 40, 48, 50–1, 55–7, 74–5, 78, 99, 107, 126, 130, 133, 146, 152, 161, 191, 198, 199, 202–6",
+      "after": "第四国际（Fourth International）　19, 37, 41, 43, 50, 52, 53, 57–59, 73, 74, 76, 97, 104, 122, 125, 127, 140, 147, 153, 183, 189, 190, 193–197",
+      "continuation": false
+    },
+    {
+      "segment_id": "p259-s001",
+      "label": "成立大会",
+      "before": "　成立大会（Foundational Congress）　35–7",
+      "after": "　39, 40",
+      "continuation": false
+    },
+    {
+      "segment_id": "p259-s001",
+      "label": "国际委员会",
+      "before": "　国际委员会（International Committee）　62–3, 67, 95, 204–5",
+      "after": "　63, 64, 68, 92, 195, 196",
+      "continuation": false
+    },
+    {
+      "segment_id": "p259-s001",
+      "label": "国际书记处",
+      "before": "　国际书记处（巴勃罗派）（International Secretariat (Pabloite)）　38, 53–5, 58–9, 61, 63, 67, 73–8, 81, 192, 204–5",
+      "after": "　41, 55–57, 59, 61, 63, 64, 68, 72–76, 80, 184, 195, 196",
+      "continuation": false
+    },
+    {
+      "segment_id": "p259-s001",
+      "label": "期刊",
+      "before": "　期刊（journal）　59, 65, 68",
+      "after": "　61, 66, 69",
+      "continuation": false
+    },
+    {
+      "segment_id": "p259-s001",
+      "label": "拉丁美洲局",
+      "before": "　拉丁美洲局（BLA）（Latin American Bureau (BLA)）　10, 54, 58–63, 65–6, 68, 73–9, 84, 86, 89, 92, 104–6, 112, 117, 122, 127, 140, 152, 163–6, 204–6",
+      "after": "　19, 56, 59, 61, 63, 64, 66, 67, 69, 72–76, 78, 82, 84, 87, 90, 101–103, 108, 112, 119, 123, 134, 147, 155–158, 195–197",
+      "continuation": false
+    },
+    {
+      "segment_id": "p259-s001",
+      "label": "法国",
+      "before": "法国（France）　7, 15, 19, 35, 37, 51, 53, 61–2, 66, 68, 75, 77, 80, 111–2, 114, 119–21, 129, 133–4, 137, 140, 149, 155, 162, 164–5, 182, 198, 203–6",
+      "after": "法国（France）　17, 23, 25, 39, 40, 53, 55, 63, 67, 69, 74, 75, 78, 107–109, 115, 117, 124, 127, 129, 132, 134, 144, 150, 154, 156, 157, 173, 189, 194–197",
+      "continuation": false
+    },
+    {
+      "segment_id": "p259-s001",
+      "label": "弗朗西斯科·佛朗哥",
+      "before": "弗朗西斯科·佛朗哥（Franco, Francisco）　25, 30, 64, 80",
+      "after": "弗朗西斯科·佛朗哥（Franco, Francisco）　30, 34, 66, 78",
+      "continuation": false
+    },
+    {
+      "segment_id": "p259-s001",
+      "label": "皮埃尔·弗朗克",
+      "before": "皮埃尔·弗朗克（Frank, Pierre）　61, 63, 67, 75, 77–8, 168",
+      "after": "皮埃尔·弗朗克（Frank, Pierre）　63, 64, 68, 74–76, 161",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "法国大革命",
+      "before": "法国大革命（French Revolution）　4, 46, 196, 201",
+      "after": "法国大革命（French Revolution）　14, 48, 187, 192",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "正统托洛茨基主义拉丁美洲书记处",
+      "before": "　正统托洛茨基主义拉丁美洲书记处（SLATO）（Latin American Secretariat of Orthodox Trotskyism (SLATO)）　62–3",
+      "after": "　63, 64",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "波萨达斯派第四国际",
+      "before": "　波萨达斯派第四国际（Posadist Fourth International）　70, 78–88, 90–1, 96, 99–103, 118, 126–7, 133–41, 145–8, 152–3, 155, 158, 161–2, 164–6, 205–6",
+      "after": "　70, 76, 78, 80–86, 88, 89, 94, 97, 98, 100, 114, 122, 123, 127, 129, 130, 132–134, 136, 139, 140, 143, 147, 148, 150, 151, 153, 154, 156–158, 196, 197",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "第二次世界代表大会",
+      "before": "　第二次世界代表大会（Second World Congress）　52–3",
+      "after": "　54, 55",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "第三次世界代表大会",
+      "before": "　第三次世界代表大会（Third World Congress）　58–9, 204",
+      "after": "　59, 61, 195",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "第四次世界代表大会",
+      "before": "　第四次世界代表大会（Fourth World Congress）　62–3",
+      "after": "　63, 64",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "第六次世界代表大会",
+      "before": "　第六次世界代表大会（Sixth World Congress）　74–6",
+      "after": "　73, 74",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "统一书记处",
+      "before": "　统一书记处（Unified Secretariat）　100, 112",
+      "after": "　97, 108",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "西尔维奥·弗龙迪西",
+      "before": "西尔维奥·弗龙迪西（Frondizi, Silvio）　65, 132",
+      "after": "西尔维奥·弗龙迪西（Frondizi, Silvio）　66, 126",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "完全共产主义",
+      "before": "完全共产主义（full communism）　4, 23, 197",
+      "after": "完全共产主义（full communism）　14, 28, 188",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "全自动奢华共产主义",
+      "before": "全自动奢华共产主义（Fully Automated Luxury Communism）　14, 184",
+      "after": "全自动奢华共产主义（Fully Automated Luxury Communism）　23, 175",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "穆阿迈尔·卡扎菲",
+      "before": "穆阿迈尔·卡扎菲（Gaddafi, Muammar）　139",
+      "after": "穆阿迈尔·卡扎菲（Gaddafi, Muammar）　134",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "尤里·加加林",
+      "before": "尤里·加加林（Gagarin, Yuri）　68, 205",
+      "after": "尤里·加加林（Gagarin, Yuri）　69, 196",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "阿道夫·吉利",
+      "before": "阿道夫·吉利（Gilly, Adolfo）　48–9, 51, 62, 74–5, 77, 78, 84, 90, 92–3, 96, 99, 101–2, 137–8, 142–3, 161, 203–4, 206",
+      "after": "阿道夫·吉利（Gilly, Adolfo）　50, 51, 53, 63, 73–76, 82, 88, 90, 91, 94, 97, 98, 100, 132, 133, 136, 137, 153, 194, 195, 197",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "泰德·格兰特",
+      "before": "泰德·格兰特（Grant, Ted）　63",
+      "after": "泰德·格兰特（Grant, Ted）　64",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "希腊",
+      "before": "希腊（Greece）　41, 80, 123, 139, 162, 165",
+      "after": "希腊（Greece）　44, 78, 120, 134, 154, 157",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "第四国际小组",
+      "before": "第四国际小组（GCI）（Grupo Cuarta Internacional (GCI)）　46–50, 52, 58–61, 85, 106–7, 168, 172, 203–4",
+      "after": "第四国际小组（GCI）（Grupo Cuarta Internacional (GCI)）　48–52, 54, 59, 61, 63, 83, 103, 104, 161, 165, 194, 195",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "危地马拉",
+      "before": "危地马拉（Guatemala）　15, 88, 91, 94–7, 99–104, 165",
+      "after": "危地马拉（Guatemala）　23, 86, 89, 91, 92, 94, 95, 97, 98, 100, 101, 157",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "十一月十三日革命运动",
+      "before": "　十一月十三日革命运动（MR-13）（MR-13）　94–101, 119",
+      "after": "　91, 92, 94–98, 115",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "切·格瓦拉",
+      "before": "切·格瓦拉（Guevara, Che）　65, 76, 81, 89–93, 98–9, 123, 155, 205",
+      "after": "切·格瓦拉（Guevara, Che）　66, 74, 80, 87–91, 96, 97, 120, 150, 196",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "古拉格",
+      "before": "古拉格（Gulags）　10, 34–5",
+      "after": "古拉格（Gulags）　19, 38, 39",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "海地",
+      "before": "海地（Haiti）　1, 196, 198",
+      "after": "海地（Haiti）　12, 187, 189",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "约瑟夫·汉森",
+      "before": "约瑟夫·汉森（Hansen, Josef）　41, 81, 140",
+      "after": "约瑟夫·汉森（Hansen, Josef）　44, 80, 134",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "格奥尔格·威廉·弗里德里希·黑格尔",
+      "before": "格奥尔格·威廉·弗里德里希·黑格尔（Hegel, Georg Wilhelm Friedrich）　60, 63, 130, 137, 187, 196",
+      "after": "格奥尔格·威廉·弗里德里希·黑格尔（Hegel, Georg Wilhelm Friedrich）　61, 64, 125, 132, 179, 187",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "萨达姆·侯赛因",
+      "before": "萨达姆·侯赛因（Hussein, Sadaam）　139",
+      "after": "萨达姆·侯赛因（Hussein, Sadaam）　134",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "伊拉克",
+      "before": "伊拉克（Iraq）　1, 56, 139, 183, 198",
+      "after": "伊拉克（Iraq）　12, 58, 134, 174, 189",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "意大利",
+      "before": "意大利（Italy）　19–20, 35, 40, 92, 112, 121–5, 127, 140, 142, 162, 164, 177, 180, 205–6",
+      "after": "意大利（Italy）　25, 39, 43, 90, 108, 117, 119–121, 123, 134, 136, 154, 156, 169, 171, 196, 197",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "笑话",
+      "before": "笑话（jokes）　14, 133, 151, 191",
+      "after": "笑话（jokes）　23, 127, 146, 183",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "利沃里奥·胡斯托",
+      "before": "利沃里奥·胡斯托（克夫拉乔）（Justo, Liborio (Quebracho)）　25, 27–30, 37–9, 48, 63",
+      "after": "利沃里奥·胡斯托（克夫拉乔）（Justo, Liborio (Quebracho)）　30, 32–34, 40–42, 50, 64",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "尼基塔·赫鲁晓夫",
+      "before": "尼基塔·赫鲁晓夫（Khrushchev, Nikita）　68, 87, 92–3, 204",
+      "after": "尼基塔·赫鲁晓夫（Khrushchev, Nikita）　69, 85, 90, 91, 195",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "朝鲜",
+      "before": "朝鲜（Korea）　56, 63–4, 67, 82, 163",
+      "after": "朝鲜（Korea）　58, 64, 66, 68, 80, 155",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "谢尔盖·科罗廖夫",
+      "before": "谢尔盖·科罗廖夫（Korolev, Sergei）　34–35, 68",
+      "after": "谢尔盖·科罗廖夫（Korolev, Sergei）　38, 39, 69",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "阿兰·克里文",
+      "before": "阿兰·克里文（Krivine, Alain）　112",
+      "after": "阿兰·克里文（Krivine, Alain）　108",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "喀琅施塔得起义",
+      "before": "喀琅施塔得起义（Kronstadt uprising）　8–9, 197, 200, 202",
+      "after": "喀琅施塔得起义（Kronstadt uprising）　17, 18, 188, 191, 193",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "莱卡",
+      "before": "莱卡（Laika）　68",
+      "after": "莱卡（Laika）　69",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "弗拉基米尔·伊里奇·列宁",
+      "before": "弗拉基米尔·伊里奇·列宁（Lenin, Vladimir Ilych）　5–10, 31, 48, 50, 57, 85, 107, 126, 135, 137, 163, 168, 174–5, 191",
+      "after": "弗拉基米尔·伊里奇·列宁（Lenin, Vladimir Ilych）　15–19, 35, 50, 52, 59, 83, 104, 122, 130, 132, 155, 161, 167, 168, 183",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "列宁主义",
+      "before": "列宁主义（Leninism）　2, 26, 31, 37, 78, 88, 87, 147, 166, 175, 177, 186–7, 192, 197–9",
+      "after": "列宁主义（Leninism）　13, 31, 35, 40, 76, 85, 86, 140, 158, 168, 169, 178, 179, 184, 188–190",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "马里乔·莱奥内",
+      "before": "马里乔·莱奥内（Leone, Marijo）　124, 140–1, 144, 148",
+      "after": "马里乔·莱奥内（Leone, Marijo）　120, 134, 136, 138, 143",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "皮耶罗·莱奥内",
+      "before": "皮耶罗·莱奥内（Leone, Piero）　61, 78–9, 82, 84, 87, 111, 121–5, 127, 138–40, 142–5, 148, 180, 205",
+      "after": "皮耶罗·莱奥内（Leone, Piero）　63, 76, 78, 80, 82, 85, 107, 117, 119–121, 123, 133, 134, 136–139, 143, 171, 196",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "约翰·利利",
+      "before": "约翰·利利（Lilly, John）　11",
+      "after": "约翰·利利（Lilly, John）　20",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "吉列尔莫·洛拉",
+      "before": "吉列尔莫·洛拉（Lora, Guillermo）　53, 62, 110",
+      "after": "吉列尔莫·洛拉（Lora, Guillermo）　55, 63, 106",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "利维奥·迈坦",
+      "before": "利维奥·迈坦（Maitan, Livio）　63, 67, 73–5, 77–9, 81, 100–1, 123, 125, 204",
+      "after": "利维奥·迈坦（Maitan, Livio）　64, 68, 72–76, 78, 80, 97, 98, 120, 121, 195",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "欧内斯特·曼德尔",
+      "before": "欧内斯特·曼德尔（Mandel, Ernest）　63, 67, 75–7, 82, 85, 115, 186",
+      "after": "欧内斯特·曼德尔（Mandel, Ernest）　64, 68, 74, 75, 80, 83, 110, 178",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "特伦斯·曼根",
+      "before": "特伦斯·曼根（Mangan, Terrance）　38–9, 51, 76–7",
+      "after": "特伦斯·曼根（Mangan, Terrance）　41, 42, 53, 74, 75",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "曼哈顿计划",
+      "before": "曼哈顿计划（Manhattan Project）　12, 43, 203",
+      "after": "曼哈顿计划（Manhattan Project）　21, 45, 194",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "卡尔·马克思",
+      "before": "卡尔·马克思（Marx, Karl）　13, 31, 36, 53, 106, 123, 125, 130, 137, 169, 174–5, 187, 193, 196–9",
+      "after": "卡尔·马克思（Marx, Karl）　22, 35, 40, 55, 103, 120, 121, 125, 132, 162, 167, 168, 179, 185, 187–190",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "网络迷因",
+      "before": "网络迷因（memes）　14, 184–6, 190, 199",
+      "after": "网络迷因（memes）　23, 175, 176, 178, 182, 190",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "黑衣人",
+      "before": "黑衣人（Men in Black）　173, 179",
+      "after": "黑衣人（Men in Black）　166, 170",
+      "continuation": false
+    },
+    {
+      "segment_id": "p260-s001",
+      "label": "红衣人",
+      "before": "红衣人（Men in Red）　179–80, 206",
+      "after": "红衣人（Men in Red）　170, 171, 197",
+      "continuation": false
+    },
+    {
+      "segment_id": "p261-s001",
+      "label": "墨西哥",
+      "before": "墨西哥（Mexico）　15, 19, 28, 29, 30, 46, 54, 80, 85, 94–5, 100–2, 112, 114, 127, 137, 165, 182",
+      "after": "墨西哥（Mexico）　23, 25, 32–34, 48, 56, 78, 83, 91, 92, 97, 98, 100, 108, 109, 123, 132, 157, 173",
+      "continuation": false
+    },
+    {
+      "segment_id": "p261-s001",
+      "label": "米开朗琪罗",
+      "before": "米开朗琪罗（Michelangelo）　73, 79, 149",
+      "after": "米开朗琪罗（Michelangelo）　72, 78, 144",
+      "continuation": false
+    },
+    {
+      "segment_id": "p261-s001",
+      "label": "但丁·米纳佐利",
+      "before": "但丁·米纳佐利（Minazzoli, Dante）　49, 55, 77, 79, 106–7, 143, 154, 166–71, 173–5, 178, 183",
+      "after": "但丁·米纳佐利（Minazzoli, Dante）　51, 57, 75, 78, 103, 104, 137, 149, 158, 161–164, 166–169, 174",
+      "continuation": false
+    },
+    {
+      "segment_id": "p261-s001",
+      "label": "一元化",
+      "before": "一元化（monolothism）　5, 63, 87, 105, 107, 142",
+      "after": "一元化（monolothism）　15, 64, 85, 102, 104, 136",
+      "continuation": false
+    },
+    {
+      "segment_id": "p261-s001",
+      "label": "纳韦尔·莫雷诺",
+      "before": "纳韦尔·莫雷诺（Moreno, Nahuel）　48, 52–4, 58–9, 62–4, 67, 110, 132–3, 164, 186",
+      "after": "纳韦尔·莫雷诺（Moreno, Nahuel）　50, 54–56, 59, 61, 63, 64, 66, 68, 106, 126, 127, 156, 178",
+      "continuation": false
+    },
+    {
+      "segment_id": "p261-s001",
+      "label": "埃隆·马斯克",
+      "before": "埃隆·马斯克（Musk, Elon）　184",
+      "after": "埃隆·马斯克（Musk, Elon）　175",
+      "continuation": false
+    },
+    {
+      "segment_id": "p261-s001",
+      "label": "美国国家航空航天局",
+      "before": "美国国家航空航天局（NASA）（National Aeronautics and Space Administration (NASA)）　13, 109, 128, 205",
+      "after": "美国国家航空航天局（NASA）（National Aeronautics and Space Administration (NASA)）　22, 105, 123, 196",
+      "continuation": false
+    },
+    {
+      "segment_id": "p261-s001",
+      "label": "新波萨达主义",
+      "before": "新波萨达主义（neo-Posadism）　2, 14, 184–190, 193, 195, 199",
+      "after": "新波萨达主义（neo-Posadism）　13, 23, 175, 176, 178–182, 185, 187, 190",
+      "continuation": false
+    },
+    {
+      "segment_id": "p261-s001",
+      "label": "核战争",
+      "before": "核战争（Nuclear war）　2, 14, 43, 54, 67–8, 81–3, 90, 98, 113, 146, 150, 156, 164, 170, 174, 184, 187, 189, 195, 197",
+      "after": "核战争（Nuclear war）　13, 23, 45, 56, 68, 69, 80, 81, 88, 96, 108, 140, 144, 150, 156, 163, 167, 175, 179, 181, 187, 188",
+      "continuation": false
+    },
+    {
+      "segment_id": "p261-s001",
+      "label": "米歇尔·巴勃罗",
+      "before": "米歇尔·巴勃罗（Pablo, Michel）　52–9, 62–3, 65–7, 74–8, 116, 161, 192, 204",
+      "after": "米歇尔·巴勃罗（Pablo, Michel）　54–59, 61, 63, 64, 66–68, 73–76, 111, 153, 184, 195",
+      "continuation": false
+    },
+    {
+      "segment_id": "p261-s001",
+      "label": "教育学",
+      "before": "教育学（Pedagogy）　148, 150",
+      "after": "教育学（Pedagogy）　143, 144",
+      "continuation": false
+    },
+    {
+      "segment_id": "p261-s001",
+      "label": "秘鲁",
+      "before": "秘鲁（Peru）　51, 54, 62, 84, 88",
+      "after": "秘鲁（Peru）　53, 56, 63, 82, 86",
+      "continuation": false
+    },
+    {
+      "segment_id": "p261-s001",
+      "label": "埃娃·庇隆",
+      "before": "埃娃·庇隆（Perón, Eva）　48, 135",
+      "after": "埃娃·庇隆（Perón, Eva）　50, 130",
+      "continuation": false
+    },
+    {
+      "segment_id": "p261-s001",
+      "label": "伊莎贝尔·庇隆",
+      "before": "伊莎贝尔·庇隆（Perón, Isabel）　130, 135",
+      "after": "伊莎贝尔·庇隆（Perón, Isabel）　125, 130",
+      "continuation": false
+    },
+    {
+      "segment_id": "p261-s001",
+      "label": "胡安·多明戈·庇隆",
+      "before": "胡安·多明戈·庇隆（Perón, Juan Domingo）　43–8, 60, 64–5, 113, 130, 135, 163, 203–4, 206",
+      "after": "胡安·多明戈·庇隆（Perón, Juan Domingo）　45, 47–50, 61, 66, 108, 125, 130, 155, 194, 195, 197",
+      "continuation": false
+    },
+    {
+      "segment_id": "p261-s001",
+      "label": "鲍里斯·波诺马廖夫",
+      "before": "鲍里斯·波诺马廖夫（Ponomarev, Boris）　125–6",
+      "after": "鲍里斯·波诺马廖夫（Ponomarev, Boris）　121, 122",
+      "continuation": false
+    },
+    {
+      "segment_id": "p261-s001",
+      "label": "马克思主义统一工人党",
+      "before": "马克思主义统一工人党（POUM）（POUM）　26–30",
+      "after": "马克思主义统一工人党（POUM）（POUM）　31–34",
+      "continuation": false
+    },
+    {
+      "segment_id": "p261-s001",
+      "label": "J.波萨达斯",
+      "before": "J.波萨达斯（Posadas, J.）　x, 1–2, 10, 14–15, 19, 20–1, 27–30, 39–40, 46–56, 58–9, 61–7, 69–71, 73, 75–88, 91, 93–6, 99–106, 108–12, 114–22, 124–7, 129, 133–5, 137–64, 165–6, 168–9, 171–3, 175–6, 183–4, 186, 189–92, 195, 197–9, 201, 203–7",
+      "after": "J.波萨达斯（Posadas, J.）　x, 12, 13, 19, 23, 25, 27, 32–34, 42, 43, 48–59, 61, 63, 64, 66–68, 70–72, 74–76, 78, 80–86, 89, 91, 92, 94, 97, 98, 100–103, 105–112, 114, 115, 117, 119–124, 127, 129, 130, 132–134, 136–140, 143, 144, 146–158, 161, 162, 164–166, 168, 174, 175, 178, 181–184, 187–190, 192, 194–198",
+      "continuation": false
+    },
+    {
+      "segment_id": "p261-s001",
+      "label": "坎迪达·普雷维特拉",
+      "before": "坎迪达·普雷维特拉（谢拉）（Previtera, Candida (Sierra)）　x, 43, 77, 87, 117, 120–2, 143, 148, 154, 168",
+      "after": "坎迪达·普雷维特拉（谢拉）（Previtera, Candida (Sierra)）　x, 45, 75, 85, 112, 117, 119, 137, 143, 149, 161",
+      "continuation": false
+    },
+    {
+      "segment_id": "p261-s001",
+      "label": "无产阶级文化协会",
+      "before": "无产阶级文化协会（Proletkult）　6, 9",
+      "after": "无产阶级文化协会（Proletkult）　16, 18",
+      "continuation": false
+    },
+    {
+      "segment_id": "p261-s001",
+      "label": "洛佩斯·雷加",
+      "before": "洛佩斯·雷加（Rega, Lopez）　130–3, 135, 206",
+      "after": "洛佩斯·雷加（Rega, Lopez）　125–127, 130, 197",
+      "continuation": false
+    },
+    {
+      "segment_id": "p261-s001",
+      "label": "革命道德",
+      "before": "革命道德（revolutionary morality）　32, 84, 96–7, 138, 143, 145, 151–3, 168, 206",
+      "after": "革命道德（revolutionary morality）　36, 82, 94, 95, 133, 137, 139, 146–148, 161, 197",
+      "continuation": false
+    },
+    {
+      "segment_id": "p261-s001",
+      "label": "埃斯特万·雷伊",
+      "before": "埃斯特万·雷伊（Rey, Esteban）　29, 31, 39, 48–9, 51",
+      "after": "埃斯特万·雷伊（Rey, Esteban）　33, 35, 42, 50, 51, 53",
+      "continuation": false
+    },
+    {
+      "segment_id": "p261-s001",
+      "label": "迭戈·里维拉",
+      "before": "迭戈·里维拉（Rivera, Diego）　28–9, 49",
+      "after": "迭戈·里维拉（Rivera, Diego）　32, 33, 51",
+      "continuation": false
+    },
+    {
+      "segment_id": "p261-s001",
+      "label": "俄罗斯国家航天集团",
+      "before": "俄罗斯国家航天集团（Roscosmos）　150, 187",
+      "after": "俄罗斯国家航天集团（Roscosmos）　144, 179",
+      "continuation": false
+    },
+    {
+      "segment_id": "p261-s001",
+      "label": "罗斯韦尔事件",
+      "before": "罗斯韦尔事件（Roswell incident）　1, 54, 170, 179",
+      "after": "罗斯韦尔事件（Roswell incident）　12, 56, 163, 170",
+      "continuation": false
+    },
+    {
+      "segment_id": "p261-s001",
+      "label": "俄国／俄罗斯",
+      "before": "俄国／俄罗斯（Russia）　5–9, 13, 15, 19–20, 27–8, 35, 42–4, 130, 150, 163, 167, 170, 179, 183–4, 186, 196, 201–2, 206",
+      "after": "俄国／俄罗斯（Russia）　15–18, 22, 23, 25, 32, 39, 45, 47, 125, 144, 155, 158, 163, 170, 174, 175, 178, 187, 192, 193, 197",
+      "continuation": false
+    },
+    {
+      "segment_id": "p261-s001",
+      "label": "卡尔·萨根",
+      "before": "卡尔·萨根（Sagan, Carl）　12–15, 169, 189, 205",
+      "after": "卡尔·萨根（Sagan, Carl）　21–23, 162, 181, 196",
+      "continuation": false
+    },
+    {
+      "segment_id": "p261-s001",
+      "label": "马克斯·沙赫特曼",
+      "before": "马克斯·沙赫特曼（Shachtman, Max）　53",
+      "after": "马克斯·沙赫特曼（Shachtman, Max）　55",
+      "continuation": false
+    },
+    {
+      "segment_id": "p261-s001",
+      "label": "保罗·舒尔茨",
+      "before": "保罗·舒尔茨（Schulz, Paul）　51, 66, 166, 172–5, 183, 206",
+      "after": "保罗·舒尔茨（Schulz, Paul）　53, 67, 158, 165–168, 174, 197",
+      "continuation": false
+    },
+    {
+      "segment_id": "p261-s001",
+      "label": "搜寻地外生命",
+      "before": "搜寻地外生命（SETI）（Search for Extraterrestrial Life (SETI)）　11–14, 169, 186, 205",
+      "after": "搜寻地外生命（SETI）（Search for Extraterrestrial Life (SETI)）　20–23, 162, 178, 196",
+      "continuation": false
+    },
+    {
+      "segment_id": "p261-s001",
+      "label": "第二国际",
+      "before": "第二国际（Second International）　36, 201",
+      "after": "第二国际（Second International）　40, 192",
+      "continuation": false
+    },
+    {
+      "segment_id": "p261-s001",
+      "label": "阿尔韦托·森迪克",
+      "before": "阿尔韦托·森迪克（Sendic, Alberto）　52–4, 56, 58–9, 61, 77, 80, 84, 125–6, 140, 154, 204",
+      "after": "阿尔韦托·森迪克（Sendic, Alberto）　54–56, 58, 59, 61, 63, 75, 78, 82, 121, 122, 134, 149, 195",
+      "continuation": false
+    },
+    {
+      "segment_id": "p261-s001",
+      "label": "劳尔·森迪克",
+      "before": "劳尔·森迪克（Sendic, Raul）　117, 119",
+      "after": "劳尔·森迪克（Sendic, Raul）　112, 115",
+      "continuation": false
+    },
+    {
+      "segment_id": "p261-s001",
+      "label": "约瑟夫·什克洛夫斯基",
+      "before": "约瑟夫·什克洛夫斯基（Shklovsky, Josef）　12–13, 205",
+      "after": "约瑟夫·什克洛夫斯基（Shklovsky, Josef）　21, 22, 196",
+      "continuation": false
+    },
+    {
+      "segment_id": "p261-s001",
+      "label": "制鞋",
+      "before": "制鞋（shoemaking）　24, 28–9, 31, 39, 45, 81, 202",
+      "after": "制鞋（shoemaking）　29, 32, 33, 35, 42, 47, 80, 193",
+      "continuation": false
+    },
+    {
+      "segment_id": "p261-s001",
+      "label": "足球",
+      "before": "足球（soccer）　21–4, 29, 49, 80, 88, 129, 140, 156, 202",
+      "after": "足球（soccer）　27–29, 33, 51, 78, 86, 124, 134, 150, 193",
+      "continuation": false
+    },
+    {
+      "segment_id": "p261-s001",
+      "label": "苏联",
+      "before": "苏联（Soviet Union (USSR)）　9–10, 12, 15, 25, 27, 30, 34–5, 37–40, 43, 54, 57, 69, 81, 83, 87, 89–92, 95–6, 98, 100, 109, 112, 115–16, 121, 125–6, 130, 148, 150, 158, 161, 167–8, 173, 175, 184, 186–7, 201, 204, 206",
+      "after": "苏联（Soviet Union (USSR)）　18, 19, 21, 23, 30, 32, 34, 38–43, 45, 56, 59, 70, 80, 81, 85, 87–90, 92, 94, 96, 97, 105, 108, 110, 111, 117, 121, 122, 125, 143, 144, 151, 153, 158, 161, 166, 168, 175, 178, 179, 192, 195, 197",
+      "continuation": false
+    },
+    {
+      "segment_id": "p261-s001",
+      "label": "阿根廷社会党",
+      "before": "　阿根廷社会党（of Argentina）　4, 20, 24–5, 27–29, 31, 46–9, 63, 202",
+      "after": "　14, 25, 29, 30, 32, 33, 35, 48–51, 64, 193",
+      "continuation": false
+    },
+    {
+      "segment_id": "p261-s001",
+      "label": "意大利社会党",
+      "before": "　意大利社会党（of Italy）　123, 229",
+      "after": "　120, 198",
+      "continuation": false
+    },
+    {
+      "segment_id": "p261-s001",
+      "label": "瑞典社会党",
+      "before": "　瑞典社会党（of Sweden）　121, 161",
+      "after": "　117, 153",
+      "continuation": false
+    },
+    {
+      "segment_id": "p262-s001",
+      "label": "美国社会主义工人党",
+      "before": "美国社会主义工人党（SWP）（Socialist Workers Party (SWP)）　30, 51–3, 61–2, 67, 104, 115, 202",
+      "after": "美国社会主义工人党（SWP）（Socialist Workers Party (SWP)）　34, 53–55, 63, 68, 101, 110, 193",
+      "continuation": false
+    },
+    {
+      "segment_id": "p262-s001",
+      "label": "西班牙",
+      "before": "西班牙（Spain）　23, 25–6, 30, 64, 80, 162, 164–5, 175, 201",
+      "after": "西班牙（Spain）　28, 30, 31, 34, 66, 78, 154, 156, 157, 168, 192",
+      "continuation": false
+    },
+    {
+      "segment_id": "p262-s001",
+      "label": "分裂",
+      "before": "分裂（splits）　10, 31, 36, 39, 58, 62–63, 74–8, 81, 85, 101, 105, 111, 116, 152, 164, 175, 204–5, 228",
+      "after": "分裂（splits）　19, 35, 40, 42, 59, 63, 64, 73–76, 80, 83, 98, 102, 107, 111, 112, 115–118, 147, 156, 168, 195, 196",
+      "continuation": false
+    },
+    {
+      "segment_id": "p262-s001",
+      "label": "斯普特尼克卫星",
+      "before": "斯普特尼克卫星（Sputnik）　10, 68–9, 204",
+      "after": "斯普特尼克卫星（Sputnik）　19, 69, 70, 195",
+      "continuation": false
+    },
+    {
+      "segment_id": "p262-s001",
+      "label": "约瑟夫·斯大林",
+      "before": "约瑟夫·斯大林（Stalin, Josef）　10, 15, 27–8, 30, 34–5, 37, 39–41, 44, 55, 87, 123, 175, 191, 203–4",
+      "after": "约瑟夫·斯大林（Stalin, Josef）　19, 23, 32, 34, 38–40, 42–44, 47, 57, 85, 120, 168, 183, 194, 195",
+      "continuation": false
+    },
+    {
+      "segment_id": "p262-s001",
+      "label": "斯大林主义",
+      "before": "斯大林主义（Stalinism）　26, 27–8, 30, 37, 39–41, 56–7, 62–3, 67, 80, 92, 97, 115, 166, 187, 190, 192, 205",
+      "after": "斯大林主义（Stalinism）　31, 32, 34, 40, 42–44, 58, 59, 63, 64, 68, 78, 90, 95, 110, 158, 179, 182, 184, 196",
+      "continuation": false
+    },
+    {
+      "segment_id": "p262-s001",
+      "label": "《星际迷航》",
+      "before": "《星际迷航》（Star Trek）　178–9",
+      "after": "《星际迷航》（Star Trek）　169, 170",
+      "continuation": false
+    },
+    {
+      "segment_id": "p262-s001",
+      "label": "太阳神阿克斯特拉乐团",
+      "before": "太阳神阿克斯特拉乐团（Sun Ra Arkestra）　183",
+      "after": "太阳神阿克斯特拉乐团（Sun Ra Arkestra）　174",
+      "continuation": false
+    },
+    {
+      "segment_id": "p262-s001",
+      "label": "探戈",
+      "before": "探戈（tango）　21–2, 27, 38, 54, 88, 129",
+      "after": "探戈（tango）　27, 28, 32, 41, 56, 86, 124",
+      "continuation": false
+    },
+    {
+      "segment_id": "p262-s001",
+      "label": "第三国际",
+      "before": "第三国际（共产国际）（Third International (Communist International, or Comintern)）　10, 28, 30, 36, 107, 146, 191–2, 202",
+      "after": "第三国际（共产国际）（Third International (Communist International, or Comintern)）　19, 32, 34, 40, 104, 140, 183, 184, 193",
+      "continuation": false
+    },
+    {
+      "segment_id": "p262-s001",
+      "label": "列昂·托洛茨基",
+      "before": "列昂·托洛茨基（Trotsky, Leon）　6, 8–10, 26–41, 42–3, 46–8, 53, 55–7, 78, 85–6, 114, 137, 158, 167, 175, 191, 198, 200, 202–3",
+      "after": "列昂·托洛茨基（Trotsky, Leon）　16–19, 31–45, 48–50, 55, 57–59, 76, 83, 84, 109, 132, 151, 158, 168, 183, 189, 191, 193, 194",
+      "continuation": false
+    },
+    {
+      "segment_id": "p262-s001",
+      "label": "《俄国革命史》",
+      "before": "　《俄国革命史》（History of the Russian Revolution）　15",
+      "after": "　23",
+      "continuation": false
+    },
+    {
+      "segment_id": "p262-s001",
+      "label": "《保卫马克思主义》",
+      "before": "　《保卫马克思主义》（In Defense of Marxism）　85",
+      "after": "　83",
+      "continuation": false
+    },
+    {
+      "segment_id": "p262-s001",
+      "label": "左翼反对派",
+      "before": "　左翼反对派（Left Opposition）　10, 27, 31, 35–6",
+      "after": "　19, 32, 35, 39, 40",
+      "continuation": false
+    },
+    {
+      "segment_id": "p262-s001",
+      "label": "不断革命",
+      "before": "　不断革命（permanent revolution）　6, 9, 28, 91, 161",
+      "after": "　16, 18, 32, 89, 153",
+      "continuation": false
+    },
+    {
+      "segment_id": "p262-s001",
+      "label": "《过渡纲领》",
+      "before": "　《过渡纲领》（Transitional Program）　31, 36–7",
+      "after": "　35, 40",
+      "continuation": false
+    },
+    {
+      "segment_id": "p262-s001",
+      "label": "唐纳德·特朗普",
+      "before": "唐纳德·特朗普（Trump, Donald）　163, 186, 193",
+      "after": "唐纳德·特朗普（Trump, Donald）　155, 178, 185",
+      "continuation": false
+    },
+    {
+      "segment_id": "p262-s001",
+      "label": "康斯坦丁·齐奥尔科夫斯基",
+      "before": "康斯坦丁·齐奥尔科夫斯基（Tsiolkovsky, Konstantine）　9, 34, 68, 167, 201",
+      "after": "康斯坦丁·齐奥尔科夫斯基（Tsiolkovsky, Konstantine）　18, 38, 69, 158, 192",
+      "continuation": false
+    },
+    {
+      "segment_id": "p262-s001",
+      "label": "不明飞行物",
+      "before": "不明飞行物（UFOs）　1, 42–3, 54–55, 108–9, 113, 164, 170–1, 174, 179–80, 183–7, 205",
+      "after": "不明飞行物（UFOs）　12, 45, 56, 57, 105, 108, 156, 163, 164, 167, 170, 171, 174–176, 178, 179, 196",
+      "continuation": false
+    },
+    {
+      "segment_id": "p262-s001",
+      "label": "不明飞行物学",
+      "before": "不明飞行物学（ufology）　15, 168–71, 173–4, 178–80, 206",
+      "after": "不明飞行物学（ufology）　23, 161–164, 166, 167, 169–171, 197",
+      "continuation": false
+    },
+    {
+      "segment_id": "p262-s001",
+      "label": "乌拉圭",
+      "before": "乌拉圭（Uruguay）　15, 38, 56, 58–9, 61–2, 75, 77, 86, 91, 106, 116–21, 135, 141, 162, 165, 189, 205–7",
+      "after": "乌拉圭（Uruguay）　23, 41, 58, 59, 61, 63, 74, 75, 84, 89, 103, 111, 112, 114, 115, 117, 130, 136, 154, 157, 181, 196–198",
+      "continuation": false
+    },
+    {
+      "segment_id": "p262-s001",
+      "label": "广泛阵线",
+      "before": "　广泛阵线（Frente Amplio (Broad Front, Uruguay)）　127, 162, 207",
+      "after": "　123, 154, 198",
+      "continuation": false
+    },
+    {
+      "segment_id": "p262-s001",
+      "label": "雅克·瓦莱",
+      "before": "雅克·瓦莱（Vallee, Jacques）　174",
+      "after": "雅克·瓦莱（Vallee, Jacques）　167",
+      "continuation": false
+    },
+    {
+      "segment_id": "p262-s001",
+      "label": "越南",
+      "before": "越南（Vietnam）　67, 82, 98, 111, 114, 148, 170, 204",
+      "after": "越南（Vietnam）　68, 80, 96, 107, 109, 143, 163, 195",
+      "continuation": false
+    },
+    {
+      "segment_id": "p262-s001",
+      "label": "韦尔纳·冯·布劳恩",
+      "before": "韦尔纳·冯·布劳恩（Von Braun, Werner）　42, 68",
+      "after": "韦尔纳·冯·布劳恩（Von Braun, Werner）　45, 69",
+      "continuation": false
+    },
+    {
+      "segment_id": "p262-s001",
+      "label": "《无产阶级之声》",
+      "before": "《无产阶级之声》（Voz Proletaria）　47–8, 50–1, 91, 106, 116, 134, 162, 165, 203",
+      "after": "《无产阶级之声》（Voz Proletaria）　49, 50, 52, 53, 89, 103, 111, 129, 154, 157, 194",
+      "continuation": false
+    },
+    {
+      "segment_id": "p262-s001",
+      "label": "赫伯特·乔治·威尔斯",
+      "before": "赫伯特·乔治·威尔斯（Wells, H.G.）　4–5, 9, 43, 168",
+      "after": "赫伯特·乔治·威尔斯（Wells, H.G.）　14, 15, 18, 45, 161",
+      "continuation": false
+    },
+    {
+      "segment_id": "p262-s001",
+      "label": "马黛茶",
+      "before": "马黛茶（yerba mate）　40, 88, 120, 129, 143, 151, 153",
+      "after": "马黛茶（yerba mate）　43, 86, 117, 124, 137, 146, 148",
+      "continuation": false
+    },
+    {
+      "segment_id": "p262-s001",
+      "label": "马尔科·安东尼奥·约恩·索萨",
+      "before": "马尔科·安东尼奥·约恩·索萨（Yon Sosa, Marco Antonio）　15, 205, 94–7, 99–101",
+      "after": "马尔科·安东尼奥·约恩·索萨（Yon Sosa, Marco Antonio）　23, 91, 92, 94, 95, 97, 98, 196",
+      "continuation": false
+    },
+    {
+      "segment_id": "p262-s001",
+      "label": "伊波利托·伊里戈延",
+      "before": "伊波利托·伊里戈延（Yrigoyen, Hipólito）　19–20, 22, 25, 31, 201–2",
+      "after": "伊波利托·伊里戈延（Yrigoyen, Hipólito）　25, 28, 30, 35, 192, 193",
+      "continuation": false
+    },
+    {
+      "segment_id": "p262-s001",
+      "label": "南斯拉夫",
+      "before": "南斯拉夫（Yugoslavia）　66, 121, 137, 153",
+      "after": "南斯拉夫（Yugoslavia）　67, 117, 132, 148",
+      "continuation": false
+    },
+    {
+      "segment_id": "p262-s001",
+      "label": "萨帕塔主义者",
+      "before": "萨帕塔主义者（Zapatistas）　182",
+      "after": "萨帕塔主义者（Zapatistas）　173",
+      "continuation": false
+    }
+  ],
+  "page_map": {
+    "14": 12,
+    "15": 13,
+    "16": 13,
+    "17": 14,
+    "18": 15,
+    "19": 16,
+    "20": 17,
+    "21": 17,
+    "22": 18,
+    "23": 19,
+    "24": 20,
+    "25": 21,
+    "26": 22,
+    "27": 23,
+    "28": 23,
+    "29": 24,
+    "30": 24,
+    "31": 24,
+    "32": 25,
+    "33": 25,
+    "34": 27,
+    "35": 28,
+    "36": 28,
+    "37": 29,
+    "38": 30,
+    "39": 31,
+    "40": 32,
+    "41": 32,
+    "42": 33,
+    "43": 34,
+    "44": 35,
+    "45": 36,
+    "46": 37,
+    "47": 38,
+    "48": 39,
+    "49": 40,
+    "50": 40,
+    "51": 41,
+    "52": 42,
+    "53": 43,
+    "54": 44,
+    "55": 45,
+    "56": 45,
+    "57": 47,
+    "58": 47,
+    "59": 48,
+    "60": 49,
+    "61": 50,
+    "62": 51,
+    "63": 52,
+    "64": 53,
+    "65": 54,
+    "66": 55,
+    "67": 56,
+    "68": 57,
+    "69": 58,
+    "70": 59,
+    "71": 59,
+    "72": 61,
+    "73": 61,
+    "74": 63,
+    "75": 63,
+    "76": 64,
+    "77": 66,
+    "78": 66,
+    "79": 67,
+    "80": 68,
+    "81": 69,
+    "82": 70,
+    "83": 70,
+    "84": 71,
+    "85": 71,
+    "86": 72,
+    "87": 73,
+    "88": 74,
+    "89": 74,
+    "90": 75,
+    "91": 76,
+    "92": 78,
+    "93": 78,
+    "94": 80,
+    "95": 80,
+    "96": 81,
+    "97": 82,
+    "98": 83,
+    "99": 84,
+    "100": 85,
+    "101": 86,
+    "102": 87,
+    "103": 88,
+    "104": 89,
+    "105": 90,
+    "106": 91,
+    "107": 91,
+    "108": 92,
+    "109": 94,
+    "110": 95,
+    "111": 96,
+    "112": 97,
+    "113": 97,
+    "114": 98,
+    "115": 100,
+    "116": 100,
+    "117": 101,
+    "118": 102,
+    "119": 103,
+    "120": 104,
+    "121": 105,
+    "122": 105,
+    "123": 106,
+    "124": 107,
+    "125": 108,
+    "126": 108,
+    "127": 109,
+    "128": 110,
+    "129": 111,
+    "130": 112,
+    "131": 114,
+    "132": 115,
+    "133": 117,
+    "134": 117,
+    "135": 119,
+    "136": 120,
+    "137": 120,
+    "138": 121,
+    "139": 122,
+    "140": 123,
+    "141": 123,
+    "142": 124,
+    "143": 125,
+    "144": 126,
+    "145": 126,
+    "146": 127,
+    "147": 129,
+    "148": 130,
+    "149": 130,
+    "150": 132,
+    "151": 133,
+    "152": 134,
+    "153": 134,
+    "154": 136,
+    "155": 136,
+    "156": 137,
+    "157": 138,
+    "158": 139,
+    "159": 140,
+    "160": 140,
+    "161": 143,
+    "162": 144,
+    "163": 144,
+    "164": 146,
+    "165": 147,
+    "166": 148,
+    "167": 149,
+    "168": 150,
+    "169": 150,
+    "170": 150,
+    "171": 151,
+    "172": 152,
+    "173": 152,
+    "174": 153,
+    "175": 154,
+    "176": 155,
+    "177": 156,
+    "178": 157,
+    "179": 158,
+    "180": 158,
+    "181": 161,
+    "182": 162,
+    "183": 163,
+    "184": 164,
+    "185": 165,
+    "186": 166,
+    "187": 167,
+    "188": 168,
+    "189": 168,
+    "190": 169,
+    "191": 169,
+    "192": 170,
+    "193": 171,
+    "194": 172,
+    "195": 173,
+    "196": 174,
+    "197": 175,
+    "198": 176,
+    "199": 178,
+    "200": 179,
+    "201": 180,
+    "202": 181,
+    "203": 182,
+    "204": 183,
+    "205": 184,
+    "206": 185,
+    "207": 186,
+    "208": 187,
+    "209": 187,
+    "210": 188,
+    "211": 189,
+    "212": 190,
+    "213": 191,
+    "214": 192,
+    "215": 193,
+    "216": 194,
+    "217": 195,
+    "218": 196,
+    "219": 197,
+    "220": 198
+  }
+}

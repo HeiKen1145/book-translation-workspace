@@ -1,0 +1,10 @@
+* text=auto
+*.pdf -text
+*.docx -text
+*.epub -text
+*.zip -text
+*.png -text
+*.jpg -text
+*.jpeg -text
+*.xlsx -text
+*.jar -text

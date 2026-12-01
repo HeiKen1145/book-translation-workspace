@@ -1,0 +1,4 @@
+[
+  {"issue_id":"CTI-SRC-001","segment_id":"1-s0006","severity":"medium","category":"source extraction","source_excerpt":"12 nuclear The Economist submarines","question":"PDF文本层把刊名置入句中，原排版阅读顺序应为脚注式刊名或括注。","recommendation":"翻译时按页面语法恢复为“12艘核潜艇”，并把《经济学人》引文放回其对应括注位置。","decision":"逐段结合页面与语法校正，不对全书盲目替换。","status":"resolved"},
+  {"issue_id":"CTI-STYLE-001","segment_id":"front-matter-s0003","severity":"low","category":"title","source_excerpt":"Territorial Empire and Postmodern Global Power","question":"尚无可核实的大陆正式中译本。","recommendation":"采用能保持理论对举的工作书名。","decision":"书名冻结为《中国的双重身份：领土帝国与后现代全球力量》。","status":"resolved"}
+]

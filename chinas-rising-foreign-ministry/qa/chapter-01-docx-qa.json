@@ -1,0 +1,135 @@
+{
+  "semantic_groups": 108,
+  "review": {
+    "path": "F:\\学习资料\\待翻译文件\\chinas-rising-foreign-ministry\\review\\第一章_双语审校稿_待审.docx",
+    "zip_corrupt_member": null,
+    "paragraphs": 329,
+    "sections": 1,
+    "page_mm": [
+      170.0,
+      239.99
+    ],
+    "margins_mm": {
+      "left": 24.01,
+      "right": 19.0,
+      "top": 20.0,
+      "bottom": 22.0
+    },
+    "mirror_margins": true,
+    "style_sizes_pt": {
+      "Normal": 10.0,
+      "Heading 1": 15.0,
+      "Source Text": 8.5,
+      "Target Text": 10.0
+    },
+    "missing_target_group_ids": [],
+    "source_groups_checked": 105,
+    "missing_source_group_ids": [],
+    "content_complete": true,
+    "footnotes": {
+      "reference_ids": [],
+      "definition_ids": [],
+      "unsplittable_ids": [],
+      "unresolved_markers": 0,
+      "matched": true
+    }
+  },
+  "proof": {
+    "path": "F:\\学习资料\\待翻译文件\\chinas-rising-foreign-ministry\\output\\第一章_中文清样_待审.docx",
+    "zip_corrupt_member": null,
+    "paragraphs": 88,
+    "sections": 1,
+    "page_mm": [
+      170.0,
+      239.99
+    ],
+    "margins_mm": {
+      "left": 24.01,
+      "right": 19.0,
+      "top": 20.0,
+      "bottom": 22.0
+    },
+    "mirror_margins": true,
+    "style_sizes_pt": {
+      "Normal": 10.5,
+      "Heading 1": 14.0,
+      "Footnote Text": 9.0,
+      "Footnote Reference": 8.0
+    },
+    "missing_target_group_ids": [],
+    "source_groups_checked": 0,
+    "missing_source_group_ids": [],
+    "content_complete": true,
+    "footnotes": {
+      "reference_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "definition_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "unsplittable_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "unresolved_markers": 0,
+      "matched": true
+    }
+  },
+  "passed": true
+}

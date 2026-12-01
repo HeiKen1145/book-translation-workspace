@@ -1,0 +1,13 @@
+{
+  "InventoryVersion": 1,
+  "Scope": "Translation project; private GitHub repository only",
+  "IncludedFiles": 3070,
+  "IncludedBytes": 3011547230.0,
+  "ExcludedFiles": 43879,
+  "ExcludedBytes": 7345833331.0,
+  "LargestIncludedBytes": 28924547.0,
+  "HashAlgorithm": "SHA-256 of local file bytes before Git text normalization",
+  "ManifestSelfExclusion": "sync-audit/* is generated inventory and is omitted from its own hashes; these reports are committed separately",
+  "PublicationQA": "Not performed again by this synchronization task",
+  "RemoteUpload": "Pending authentication, private repository creation and push verification"
+}

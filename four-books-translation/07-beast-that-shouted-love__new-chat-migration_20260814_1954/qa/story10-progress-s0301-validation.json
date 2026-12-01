@@ -1,0 +1,17 @@
+{
+    "generated_at":  "2026-08-14T23:46:22.1489951+08:00",
+    "story":  "story_10",
+    "total_segments":  518,
+    "reviewed":  301,
+    "untranslated":  217,
+    "latest_translated_id":  "story_10-s0301",
+    "next_id":  "story_10-s0302",
+    "parts":  12,
+    "translation_records":  300,
+    "all_translation_files":  53,
+    "all_translation_records":  1328,
+    "duplicate_ids":  0,
+    "empty_reviewed":  0,
+    "checkpoint_sha256":  "7d6f7bd6031cda80f3bdbe8ac520dd9363b7bc5d5100493dc1da39514541b631",
+    "passed":  true
+}

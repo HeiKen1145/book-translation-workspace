@@ -1,0 +1,19 @@
+﻿{
+  "story": "story_13",
+  "segments": 313,
+  "reviewed": 313,
+  "translation_parts": 13,
+  "translation_records": 312,
+  "corrections_applied": [
+    "story_13-s0060",
+    "story_13-s0062",
+    "story_13-s0092",
+    "story_13-s0240"
+  ],
+  "complete_sha256": "0195b0fbcb5c28b3cae5829b1b8ea3fef80738048c0e9acc48cecb28e4244138",
+  "next_chapter": "story_14",
+  "next_chapter_segments": 122,
+  "next_id": "story_14-s0002",
+  "qa_number_warnings": "four regex-format warnings only: ordinal suffix removal and time formatting; translated numeric information preserved",
+  "passed": true
+}

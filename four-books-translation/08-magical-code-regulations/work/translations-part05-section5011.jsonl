@@ -1,0 +1,52 @@
+{"id":"part-5-s0001","target_text":"第五编　法术持续时间与终止","status":"reviewed"}
+{"id":"part-5-s0002","target_text":"§ 501.1 法术持续时间与效果","status":"reviewed"}
+{"id":"part-5-s0003","target_text":"（a）一般规定。","status":"reviewed"}
+{"id":"part-5-s0004","target_text":"任何法术的持续期间、持久性和运行效果，均应依本条确定并接受本条规范。任何人不得允许法术持续超过获准期间，也不得允许其产生实质超出本法典许可范围的效果。","status":"reviewed"}
+{"id":"part-5-s0005","target_text":"（b）持续法术和延长持续时间法术的声明要求。","status":"reviewed"}
+{"id":"part-5-s0006","target_text":"（1）一般规定。具有下列情形的任何法术——","status":"reviewed"}
+{"id":"part-5-s0007","target_text":"（A）具有持续性；","status":"reviewed"}
+{"id":"part-5-s0008","target_text":"（B）维持时间超过一次连续施法行为；或者","status":"reviewed"}
+{"id":"part-5-s0009","target_text":"（C）预定生效时间超过短暂或瞬间期间的，均应依本款适用声明要求。","status":"reviewed"}
+{"id":"part-5-s0010","target_text":"（2）声明时间。所需声明应当——","status":"reviewed"}
+{"id":"part-5-s0011","target_text":"（A）与施法同时作出；或者","status":"reviewed"}
+{"id":"part-5-s0012","target_text":"（B）无法同时声明的，应在此后合理可行的最短时间内作出，但在任何情况下均不得迟于本法典规定的时间。","status":"reviewed"}
+{"id":"part-5-s0013","target_text":"（3）必备内容。声明应列明——","status":"reviewed"}
+{"id":"part-5-s0014","target_text":"（A）本法典中授权该法术的条款；","status":"reviewed"}
+{"id":"part-5-s0015","target_text":"（B）预定持续期间或终止条件；以及","status":"reviewed"}
+{"id":"part-5-s0016","target_text":"（C）足以进行行政审查的预定效果说明。","status":"reviewed"}
+{"id":"part-5-s0017","target_text":"（4）声明形式。除另有规定外，声明应与下列表述实质相同：“依据《魔法监管法典》第［适用条款］条，名为［法术名称］的法术获准持续［指定期间或条件］。”","status":"reviewed"}
+{"id":"part-5-s0018","target_text":"（5）未作声明。适用本款却未作出合规声明的法术，应视为授权不当，并依§ 501.2予以终止。","status":"reviewed"}
+{"id":"part-5-s0019","target_text":"（c）允许的持续时间分类。","status":"reviewed"}
+{"id":"part-5-s0020","target_text":"（1）类别。法术应分为——","status":"reviewed"}
+{"id":"part-5-s0021","target_text":"（A）瞬时型；","status":"reviewed"}
+{"id":"part-5-s0022","target_text":"（B）固定期限型；","status":"reviewed"}
+{"id":"part-5-s0023","target_text":"（C）条件型；","status":"reviewed"}
+{"id":"part-5-s0024","target_text":"（D）维持型；或者","status":"reviewed"}
+{"id":"part-5-s0025","target_text":"（E）持续型。","status":"reviewed"}
+{"id":"part-5-s0026","target_text":"（2）禁止期限不明。除本法典明确授权外，不得施放或维持持续时间未定义或无法确定的法术。","status":"reviewed"}
+{"id":"part-5-s0027","target_text":"（3）行政重新定性。法术所声明的持续时间分类不反映其实际运行的，魔法事务部可以对其持续时间分类重新定性。","status":"reviewed"}
+{"id":"part-5-s0028","target_text":"（d）效果的明确说明与限制。","status":"reviewed"}
+{"id":"part-5-s0029","target_text":"（1）所需说明。施法者应以足够具体的方式界定适用（b）款之法术的预定效果，以便依§ 102.1进行评估，并适用§ 401.5项下任何相关日志要求。","status":"reviewed"}
+{"id":"part-5-s0030","target_text":"（2）范围限制。法术不得合法产生实质超出所声明效果或所声明目的合理涵盖范围的效果。","status":"reviewed"}
+{"id":"part-5-s0031","target_text":"（3）过度宽泛。声明内容含糊、循环论证，或为涵盖未明确的未来结果而起草的，应视为不合规。","status":"reviewed"}
+{"id":"part-5-s0032","target_text":"（e）最长期限与续期。","status":"reviewed"}
+{"id":"part-5-s0033","target_text":"（1）一般规则。法术不得持续超过其分类或规范该法术的授权所允许的最长期限。","status":"reviewed"}
+{"id":"part-5-s0034","target_text":"（2）续期。法术续期必须作出符合（b）款的新声明。","status":"reviewed"}
+{"id":"part-5-s0035","target_text":"（3）禁止连续重施安排。任何人不得通过安排反复或重叠施法，以规避适用持续时间限制的方式实现不间断效果。","status":"reviewed"}
+{"id":"part-5-s0036","target_text":"（f）条件法术与触发式法术。","status":"reviewed"}
+{"id":"part-5-s0037","target_text":"（1）客观条件。任何终止条件或启动条件均应以能够客观认定的方式界定。","status":"reviewed"}
+{"id":"part-5-s0038","target_text":"（2）无效条件。无法核验、测量或合理解释的条件，致使法术应依§ 501.2予以终止。","status":"reviewed"}
+{"id":"part-5-s0039","target_text":"（3）条件失效。某项条件变得无法确定的，应将法术视为附加条件不当。","status":"reviewed"}
+{"id":"part-5-s0040","target_text":"（g）持续效果与自我维持效果。","status":"reviewed"}
+{"id":"part-5-s0041","target_text":"（1）终止机制。任何持续型或自我维持型法术均应包括明确的终止或消解方法。","status":"reviewed"}
+{"id":"part-5-s0042","target_text":"（2）责任。原始施法者仍应对该法术的持续运行和终止负责。","status":"reviewed"}
+{"id":"part-5-s0043","target_text":"（3）登记。该等法术应在§ 401.5或第二编要求的任何适用记录中予以列明。","status":"reviewed"}
+{"id":"part-5-s0044","target_text":"（h）与其他法术的相互作用。","status":"reviewed"}
+{"id":"part-5-s0045","target_text":"（1）累积效果。多个法术同时运行的，为合规之目的，应综合评估其合并后的持续时间和效果。","status":"reviewed"}
+{"id":"part-5-s0046","target_text":"（2）行政干预。魔法事务部可以要求修改或终止一个或多个法术，以防止出现不允许的累积效果。","status":"reviewed"}
+{"id":"part-5-s0047","target_text":"（i）禁止规避。","status":"reviewed"}
+{"id":"part-5-s0048","target_text":"任何人不得设计、排序、叠加或以其他方式安排法术，以规避声明要求、掩盖实际持续时间或妨碍本法典项下审查。","status":"reviewed"}
+{"id":"part-5-s0049","target_text":"（j）交叉引用。","status":"reviewed"}
+{"id":"part-5-s0050","target_text":"关于法术终止和撤销规则，见§ 501.2。关于合理注意要求，见§ 101.7。关于法术风险和复杂度分类，见§ 401.2。关于施法日志和报告要求，见§ 401.5。关于行政权限和执法，见§ 102.1。","status":"reviewed"}
+{"id":"part-5-s0052","target_text":"（k）历史注释。","status":"reviewed"}
+{"id":"part-5-s0053","target_text":"最初依据1684年11日（星期二）C.C.D. 4810、13 MR 552制定。依据1709年6日（星期四）C.C.D. 5097、17 MR 203修订，纳入持续法术的声明要求。依据1792年19日（星期一）C.C.D. 5933、28 MR 761修订，以明确条件法术标准和反规避规定。","status":"reviewed"}

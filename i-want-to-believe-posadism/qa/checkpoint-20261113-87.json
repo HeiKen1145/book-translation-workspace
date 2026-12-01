@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-13",
+  "source_sha256": "5f54ba8f29a7557a95b959ad5092a7c7d7d917fb6f5b11d16ce8fb14c8163f0c",
+  "segment_snapshot": "work/segments-review-20261113-87.jsonl",
+  "segment_snapshot_sha256": "ecc32708f8279b3cede473753b4d6c44cc6c51153d0cde33bdbf9f09bac2c440",
+  "segments": 2157,
+  "status_counts": {
+    "draft": 967,
+    "retain_source": 515,
+    "excluded": 655,
+    "reviewed": 20
+  },
+  "chapter_review": {
+    "ch18": {
+      "body_pdf_pages_visual_checked": [
+        202,
+        213
+      ],
+      "note_pdf_pages_visual_checked": [
+        255,
+        257
+      ],
+      "notes": 30,
+      "markers": [
+        1,
+        30
+      ],
+      "marker_sequence_verified": true,
+      "note_placement_page_images_compared": true,
+      "note_registry": "work/note-registry-ch18-20261113-87.jsonl",
+      "note_registry_sha256": "b58a8070ef0f615b84919834667110de028db6e4ec546573b140fefb8e10a1f6",
+      "note_transcription_image_collation_complete": true,
+      "note_translation_review_complete": false,
+      "structural_repairs": true,
+      "language_review_complete": false,
+      "open_high_issues": [
+        "IWB18-HEGEL-ORIGINAL-82"
+      ],
+      "open_medium_issues": [
+        "IWB18-SECURITY-STATES-82"
+      ],
+      "native_ooxml_validated": false,
+      "publication_gate": false
+    }
+  },
+  "source_hash_verified": true,
+  "publication_gate": false,
+  "formal_outputs": [],
+  "next": "完成第十八章全段及30条注释语言终审；从王造时译《历史哲学》原页核定第二处屠场引文，全文检索并冻结security state术语；随后按章节继续审校、补齐生产档案并生成DOCX/PDF/EPUB。"
+}

@@ -1,0 +1,23 @@
+[
+  {"source_term":"Bureaucratic Market Participation","preferred_zh":"官僚机构参与市场","variants":"官僚参与市场","category":"chapter title","evidence":"第一章围绕历代官僚机构参与市场调节的制度与思想展开","source_url":"","first_segment":"1-s0002","status":"candidate","notes":"样章审核通过后冻结"},
+  {"source_term":"Guanzi","preferred_zh":"《管子》","variants":"管子","category":"classical text","evidence":"中国大陆学术出版通行书名","source_url":"","first_segment":"1-s0003","status":"verified","notes":"指典籍时使用书名号"},
+  {"source_term":"Salt and Iron Debate","preferred_zh":"盐铁之议","variants":"《盐铁论》","category":"historical debate","evidence":"指会议与论争时译为盐铁之议，指桓宽记录文本时用《盐铁论》","source_url":"","first_segment":"1-s0003","status":"verified","notes":"按所指对象区分"},
+  {"source_term":"light–heavy principles","preferred_zh":"轻重原则","variants":"轻重之术；轻重论","category":"economic thought","evidence":"中国经济思想史惯用表达","source_url":"","first_segment":"1-s0008","status":"verified","notes":"保留先秦概念的历史语义"},
+  {"source_term":"statecraft","preferred_zh":"经世","variants":"整饬天下；治国之术","category":"political economy","evidence":"结合中国思想史语境，不机械译为国家技艺","source_url":"","first_segment":"1-s0007","status":"candidate","notes":"依具体句法灵活处理"},
+  {"source_term":"price stabilization","preferred_zh":"稳定价格","variants":"平抑价格；稳定物价","category":"economic policy","evidence":"根据古代粮价调节语境选用","source_url":"","first_segment":"1-s0008","status":"verified","notes":"制度目标可用平抑价格"},
+  {"source_term":"state commerce","preferred_zh":"国家商业活动","variants":"国家经商；官营商业","category":"economic policy","evidence":"避免把所有国家市场参与都窄化为国营企业","source_url":"","first_segment":"1-s0010","status":"candidate","notes":"全书结合历史时期复核"},
+  {"source_term":"demand shock","preferred_zh":"需求冲击","variants":"需求震荡","category":"economics","evidence":"大陆经济学通行术语","source_url":"","first_segment":"1-s0020","status":"verified","notes":""},
+  {"source_term":"quantity theory of money","preferred_zh":"货币数量论","variants":"货币数量学说","category":"economics","evidence":"大陆经济思想史通行术语","source_url":"","first_segment":"1-s0020","status":"verified","notes":""},
+  {"source_term":"countercyclical fiscal policy","preferred_zh":"逆周期财政政策","variants":"反周期财政政策","category":"economics","evidence":"大陆宏观经济学和政策文本通行术语","source_url":"","first_segment":"1-s0020","status":"verified","notes":""},
+  {"source_term":"state monopoly","preferred_zh":"国家专卖","variants":"国家垄断；官营专卖","category":"economic institution","evidence":"盐铁等古代制度语境采用国家专卖","source_url":"","first_segment":"1-s0045","status":"verified","notes":"现代竞争政策语境另行判断"},
+  {"source_term":"equable marketing","preferred_zh":"均输法","variants":"均输","category":"historical institution","evidence":"汉代财政制度固定译名","source_url":"","first_segment":"1-s0068","status":"verified","notes":""},
+  {"source_term":"balanced standard","preferred_zh":"平准","variants":"平准法","category":"historical institution","evidence":"汉代价格调节制度固定译名","source_url":"","first_segment":"1-s0068","status":"verified","notes":""},
+  {"source_term":"literati","preferred_zh":"文士","variants":"士人；儒生","category":"social group","evidence":"盐铁之议中不把所有与会批评者一概定性为儒家","source_url":"","first_segment":"1-s0083","status":"candidate","notes":"按上下文选择文士或士人"},
+  {"source_term":"imperial counselor","preferred_zh":"大夫","variants":"御史大夫","category":"historical office","evidence":"《盐铁论》对桑弘羊一方的角色称谓","source_url":"","first_segment":"1-s0083","status":"verified","notes":"不泛化为现代顾问"},
+  {"source_term":"natural monopoly","preferred_zh":"自然垄断","variants":"","category":"economics","evidence":"大陆经济学通行术语","source_url":"","first_segment":"1-s0091","status":"verified","notes":""},
+  {"source_term":"New Policies","preferred_zh":"新法","variants":"新政","category":"historical policy","evidence":"王安石变法语境固定称谓","source_url":"","first_segment":"1-s0095","status":"verified","notes":"指具体措施时使用相应制度名"},
+  {"source_term":"Green Sprout Loans","preferred_zh":"青苗法","variants":"青苗钱；青苗贷款","category":"historical institution","evidence":"王安石变法制度固定称谓","source_url":"","first_segment":"1-s0097","status":"verified","notes":""},
+  {"source_term":"Ever Normal Granary","preferred_zh":"常平仓","variants":"常平仓制度","category":"historical institution","evidence":"中国财政史固定称谓","source_url":"","first_segment":"1-s0096","status":"verified","notes":""},
+  {"source_term":"self-strengthening","preferred_zh":"自强","variants":"自强运动","category":"historical concept","evidence":"晚清语境使用中国史通行表达","source_url":"","first_segment":"1-s0107","status":"verified","notes":"若特指洋务运动则依原文判断"},
+  {"source_term":"laissez-faire","preferred_zh":"自由放任","variants":"放任主义","category":"economics","evidence":"大陆经济学通行术语","source_url":"","first_segment":"1-s0105","status":"verified","notes":""}
+]

@@ -1,0 +1,25 @@
+{
+  "title": "《我想相信：波萨达主义、不明飞行物与末日共产主义》",
+  "updated": "2026-11-16",
+  "source_sha256": "5f54ba8f29a7557a95b959ad5092a7c7d7d917fb6f5b11d16ce8fb14c8163f0c",
+  "segments": "work/segments-native-notes-20261117-109.jsonl",
+  "segment_count": 2158,
+  "footnote_references": 601,
+  "footnote_definitions": 601,
+  "pdf_pages": 205,
+  "pdf_page_size_mm": "170x240",
+  "figures": 6,
+  "epub_images": 6,
+  "epub_noteref_links": 601,
+  "epubcheck": "5.4.0: 0 errors, 0 warnings",
+  "visual_audit": "205/205 passed",
+  "deliverables": {
+    "pdf_sha256": "E1A842DD42F892BEE3AFCE6BDEF0DB8A2AF2A3EC1D7B058B21253A853FC69BEA",
+    "docx_sha256": "D1359ADA63AC0467F561DC78B5AB9234FE7481165718BA6D9FB6488EB28531FC",
+    "epub_sha256": "D0A1B1260928FCDE2A2CD90B10A8A84B772A4AA767AF52BBF1DAF629503A5428"
+  },
+  "open_issues": [
+    "index page references require final pagination rebuild",
+    "DOCX TOC field refresh varies by editor"
+  ]
+}

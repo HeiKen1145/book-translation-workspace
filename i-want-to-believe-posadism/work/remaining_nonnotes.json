@@ -1,0 +1,2564 @@
+[
+  {
+    "id": "p001-s001",
+    "chapter": "front-matter",
+    "kind": "paragraph",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 1,
+      "ocr_confidence": 57,
+      "section": "前置内容"
+    },
+    "source_text": "I WANT TO\nCPELIKVE\na we\neye?\nPosadism\nUFOs and\nApocalypse\nCOMMURISH",
+    "normalized_text": "I WANT TO\nCPELIKVE\na we\neye?\nPosadism\nUFOs and\nApocalypse\nCOMMURISH",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": [
+      "OCR-derived; verify against page image before approval."
+    ]
+  },
+  {
+    "id": "p002-s001",
+    "chapter": "front-matter",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 2,
+      "ocr_confidence": 96,
+      "section": "前置内容"
+    },
+    "source_text": "I Want to Believe",
+    "normalized_text": "I Want to Believe",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p003-s001",
+    "chapter": "front-matter",
+    "kind": "paragraph",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 3,
+      "ocr_confidence": 94,
+      "section": "前置内容"
+    },
+    "source_text": "“This book has it all: Trotskyist drama, South American revolutions and\naliens from inner and outer space. What’s not to like?”",
+    "normalized_text": "“This book has it all: Trotskyist drama, South American revolutions and\naliens from inner and outer space. What’s not to like?”",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p003-s002",
+    "chapter": "front-matter",
+    "kind": "paragraph",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 3,
+      "ocr_confidence": 94,
+      "section": "前置内容"
+    },
+    "source_text": "McKenzie Wark, author of Capital is Dead: Is This Something Worse?\n“A provocative and clear-eyed account of communist lunacy, its costs,\nand why we might need it anyway.”",
+    "normalized_text": "McKenzie Wark, author of Capital is Dead: Is This Something Worse?\n“A provocative and clear-eyed account of communist lunacy, its costs,\nand why we might need it anyway.”",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p003-s003",
+    "chapter": "front-matter",
+    "kind": "paragraph",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 3,
+      "ocr_confidence": 94,
+      "section": "前置内容"
+    },
+    "source_text": "Malcolm Harris, author of Kids These Days: Human Capital and the\nMaking of Millennials",
+    "normalized_text": "Malcolm Harris, author of Kids These Days: Human Capital and the\nMaking of Millennials",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p003-s004",
+    "chapter": "front-matter",
+    "kind": "paragraph",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 3,
+      "ocr_confidence": 94,
+      "section": "前置内容"
+    },
+    "source_text": "“An absolute treat. As well as a brilliantly researched biography of\nPosadas, and a very witty one, it does far more than lampoon him.\nRather, it uses his story (and its legendarization in meme culture) to\nprovide really valuable reflection on revolutionary hope, cults, and the\nrole of irony and despair in the millennial-left milieu”",
+    "normalized_text": "“An absolute treat. As well as a brilliantly researched biography of\nPosadas, and a very witty one, it does far more than lampoon him.\nRather, it uses his story (and its legendarization in meme culture) to\nprovide really valuable reflection on revolutionary hope, cults, and the\nrole of irony and despair in the millennial-left milieu”",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p003-s005",
+    "chapter": "front-matter",
+    "kind": "paragraph",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 3,
+      "ocr_confidence": 94,
+      "section": "前置内容"
+    },
+    "source_text": "David Broder, author of First They Took Rome: How the Populist Right\nConquered Italy",
+    "normalized_text": "David Broder, author of First They Took Rome: How the Populist Right\nConquered Italy",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p003-s006",
+    "chapter": "front-matter",
+    "kind": "paragraph",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 3,
+      "ocr_confidence": 94,
+      "section": "前置内容"
+    },
+    "source_text": "“A deeply researched, intricate look at a moment of profound flux in the\nhistory of Marxism, and the eccentric movement that was born out of it.\nWhile Posadism is often treated as a political curiosity, quickly set aside,\nGittlitz skillfully paints J. Posadas and his followers in all their depth\nand complexity: paranoid, idealistic, cultish, fractious, bizarre, proud,\nfar-reaching dreamers. In their own ways — sometimes bizarre and\nsometimes revolutionary — they fought for a more just world, one that\ncould finally join the ranks of a far more advanced fraternity awaiting\nthem in the galaxy”",
+    "normalized_text": "“A deeply researched, intricate look at a moment of profound flux in the\nhistory of Marxism, and the eccentric movement that was born out of it.\nWhile Posadism is often treated as a political curiosity, quickly set aside,\nGittlitz skillfully paints J. Posadas and his followers in all their depth\nand complexity: paranoid, idealistic, cultish, fractious, bizarre, proud,\nfar-reaching dreamers. In their own ways — sometimes bizarre and\nsometimes revolutionary — they fought for a more just world, one that\ncould finally join the ranks of a far more advanced fraternity awaiting\nthem in the galaxy”",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p003-s007",
+    "chapter": "front-matter",
+    "kind": "paragraph",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 3,
+      "ocr_confidence": 94,
+      "section": "前置内容"
+    },
+    "source_text": "Anna Merlan, author of Republic of Lies: American Conspiracy\nTheorists and Their Surprising Rise to Power",
+    "normalized_text": "Anna Merlan, author of Republic of Lies: American Conspiracy\nTheorists and Their Surprising Rise to Power",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p004-s001",
+    "chapter": "front-matter",
+    "kind": "paragraph",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 4,
+      "ocr_confidence": 93,
+      "section": "前置内容"
+    },
+    "source_text": "I Want to Believe\nPosadism, UFOs, and\nApocalypse Communism\nAM. Gittlitz\nPLUTO Ar PRESS",
+    "normalized_text": "I Want to Believe\nPosadism, UFOs, and\nApocalypse Communism\nAM. Gittlitz\nPLUTO Ar PRESS",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p005-s001",
+    "chapter": "front-matter",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 5,
+      "ocr_confidence": 94,
+      "section": "前置内容"
+    },
+    "source_text": "First published 2020 by Pluto Press",
+    "normalized_text": "First published 2020 by Pluto Press",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p005-s002",
+    "chapter": "front-matter",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 5,
+      "ocr_confidence": 94,
+      "section": "前置内容"
+    },
+    "source_text": "345 Archway Road, London N6 5AA",
+    "normalized_text": "345 Archway Road, London N6 5AA",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p005-s003",
+    "chapter": "front-matter",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 5,
+      "ocr_confidence": 94,
+      "section": "前置内容"
+    },
+    "source_text": "www.plutobooks.com",
+    "normalized_text": "www.plutobooks.com",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p005-s004",
+    "chapter": "front-matter",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 5,
+      "ocr_confidence": 94,
+      "section": "前置内容"
+    },
+    "source_text": "Copyright © A.M. Gittlitz 2020",
+    "normalized_text": "Copyright © A.M. Gittlitz 2020",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p005-s005",
+    "chapter": "front-matter",
+    "kind": "paragraph",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 5,
+      "ocr_confidence": 94,
+      "section": "前置内容"
+    },
+    "source_text": "Every effort has been made to trace copyright holders and to obtain their\npermission for the use of copyright material in this book. The publisher\napologises for any errors or omissions in this respect and would be grateful if\nnotified of any corrections that should be incorporated in future reprints or\neditions.",
+    "normalized_text": "Every effort has been made to trace copyright holders and to obtain their\npermission for the use of copyright material in this book. The publisher\napologises for any errors or omissions in this respect and would be grateful if\nnotified of any corrections that should be incorporated in future reprints or\neditions.",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p005-s006",
+    "chapter": "front-matter",
+    "kind": "paragraph",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 5,
+      "ocr_confidence": 94,
+      "section": "前置内容"
+    },
+    "source_text": "The right of A.M. Gittlitz to be identified as the author of this work has been\nasserted by him in accordance with the Copyright, Designs and Patents Act\n1988.",
+    "normalized_text": "The right of A.M. Gittlitz to be identified as the author of this work has been\nasserted by him in accordance with the Copyright, Designs and Patents Act\n1988.",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p005-s007",
+    "chapter": "front-matter",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 5,
+      "ocr_confidence": 94,
+      "section": "前置内容"
+    },
+    "source_text": "British Library Cataloguing in Publication Data",
+    "normalized_text": "British Library Cataloguing in Publication Data",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p005-s008",
+    "chapter": "front-matter",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 5,
+      "ocr_confidence": 94,
+      "section": "前置内容"
+    },
+    "source_text": "A catalogue record for this book is available from the British Library",
+    "normalized_text": "A catalogue record for this book is available from the British Library",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p005-s009",
+    "chapter": "front-matter",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 5,
+      "ocr_confidence": 94,
+      "section": "前置内容"
+    },
+    "source_text": "ISBN 97807453 40760 Hardback",
+    "normalized_text": "ISBN 97807453 40760 Hardback",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p005-s010",
+    "chapter": "front-matter",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 5,
+      "ocr_confidence": 94,
+      "section": "前置内容"
+    },
+    "source_text": "ISBN 97807453 40777 Paperback",
+    "normalized_text": "ISBN 97807453 40777 Paperback",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p005-s011",
+    "chapter": "front-matter",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 5,
+      "ocr_confidence": 94,
+      "section": "前置内容"
+    },
+    "source_text": "ISBN 978 17868 06192 PDF eBook",
+    "normalized_text": "ISBN 978 17868 06192 PDF eBook",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p005-s012",
+    "chapter": "front-matter",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 5,
+      "ocr_confidence": 94,
+      "section": "前置内容"
+    },
+    "source_text": "ISBN 9781786806215 Kindle eBook",
+    "normalized_text": "ISBN 9781786806215 Kindle eBook",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p005-s013",
+    "chapter": "front-matter",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 5,
+      "ocr_confidence": 94,
+      "section": "前置内容"
+    },
+    "source_text": "ISBN 978 1 7868 06208 EPUB eBook",
+    "normalized_text": "ISBN 978 1 7868 06208 EPUB eBook",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p005-s014",
+    "chapter": "front-matter",
+    "kind": "paragraph",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 5,
+      "ocr_confidence": 94,
+      "section": "前置内容"
+    },
+    "source_text": "This book is printed on paper suitable for recycling and made from fully\nmanaged and sustained forest sources. Logging, pulping and manufacturing\nprocesses are expected to conform to the environmental standards of the\ncountry of origin.",
+    "normalized_text": "This book is printed on paper suitable for recycling and made from fully\nmanaged and sustained forest sources. Logging, pulping and manufacturing\nprocesses are expected to conform to the environmental standards of the\ncountry of origin.",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p005-s015",
+    "chapter": "front-matter",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 5,
+      "ocr_confidence": 94,
+      "section": "前置内容"
+    },
+    "source_text": "Typeset by Stanford DTP Services, Northampton, England",
+    "normalized_text": "Typeset by Stanford DTP Services, Northampton, England",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p006-s001",
+    "chapter": "front-matter",
+    "kind": "paragraph",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 6,
+      "ocr_confidence": 94,
+      "section": "前置内容"
+    },
+    "source_text": "Contents\nList of Illustrations vii\nList of Abbreviations viii\nAcknowledgements x\nIntroduction 1\nPART I: THE TRAGIC CENTURY\n1. Commentaries on the Infancy of Comrade Posadas 19\n2. Revolutionary Youth or Patriotic Youth? 24\n3. The Death Throes of Capitalism 34\n4. The Origins of Posadism 42\n5. Where are we Going? 56\nPART II: THE POSADIST FOURTH INTERNATIONAL\n6. The Flying International 73\n7. The Role of Anti-Imperialist and Revolutionary Militants,\nthe Role of Trotskyists, the Program, and Tasks During and\nAfter the Atomic War 79\n8. The Macabre Farce of the Supposed Death of Guevara 89\n9. Flying Saucers, the Process of Matter and Energy, Science,\nthe Revolutionary and Working-Class Struggle, and the\nSocialist Future of Mankind 104\n10. The Accident 111\n11. Hombrecitos 122\n12. Volver 129\n13. What Exists Cannot Be True 137\n14. Arrival of Comrade Homerita to the House 146",
+    "normalized_text": "Contents\nList of Illustrations vii\nList of Abbreviations viii\nAcknowledgements x\nIntroduction 1\nPART I: THE TRAGIC CENTURY\n1. Commentaries on the Infancy of Comrade Posadas 19\n2. Revolutionary Youth or Patriotic Youth? 24\n3. The Death Throes of Capitalism 34\n4. The Origins of Posadism 42\n5. Where are we Going? 56\nPART II: THE POSADIST FOURTH INTERNATIONAL\n6. The Flying International 73\n7. The Role of Anti-Imperialist and Revolutionary Militants,\nthe Role of Trotskyists, the Program, and Tasks During and\nAfter the Atomic War 79\n8. The Macabre Farce of the Supposed Death of Guevara 89\n9. Flying Saucers, the Process of Matter and Energy, Science,\nthe Revolutionary and Working-Class Struggle, and the\nSocialist Future of Mankind 104\n10. The Accident 111\n11. Hombrecitos 122\n12. Volver 129\n13. What Exists Cannot Be True 137\n14. Arrival of Comrade Homerita to the House 146",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p007-s001",
+    "chapter": "front-matter",
+    "kind": "paragraph",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 7,
+      "ocr_confidence": 94,
+      "section": "前置内容"
+    },
+    "source_text": "I WANT TO BELIEVE\nPART II: NEO-POSADISM\n15. Historical Sincerity 161\n16. Why Don't Extraterrestrials Make Public Contact? 166\n17. UFOs to the People 177\n18. On the Function of the Joke and Irony in History 189\nTimeline 201\nNotes 208\nIndex 245\nvi",
+    "normalized_text": "I WANT TO BELIEVE\nPART II: NEO-POSADISM\n15. Historical Sincerity 161\n16. Why Don't Extraterrestrials Make Public Contact? 166\n17. UFOs to the People 177\n18. On the Function of the Joke and Irony in History 189\nTimeline 201\nNotes 208\nIndex 245\nvi",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p008-s001",
+    "chapter": "front-matter",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 8,
+      "ocr_confidence": 94,
+      "section": "前置内容"
+    },
+    "source_text": "Illustrations",
+    "normalized_text": "Illustrations",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p008-s002",
+    "chapter": "front-matter",
+    "kind": "chapter_title",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 8,
+      "ocr_confidence": 94,
+      "section": "前置内容"
+    },
+    "source_text": "1. Excerpt from December 10, 1968 edition of Red Flag,",
+    "normalized_text": "1. Excerpt from December 10, 1968 edition of Red Flag,",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p008-s003",
+    "chapter": "front-matter",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 8,
+      "ocr_confidence": 94,
+      "section": "前置内容"
+    },
+    "source_text": "newspaper of the Revolutionary Workers’ Party (Trotskyist),",
+    "normalized_text": "newspaper of the Revolutionary Workers’ Party (Trotskyist),",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p008-s004",
+    "chapter": "front-matter",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 8,
+      "ocr_confidence": 94,
+      "section": "前置内容"
+    },
+    "source_text": "British Section of the Posadist Fourth International.",
+    "normalized_text": "British Section of the Posadist Fourth International.",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p008-s005",
+    "chapter": "front-matter",
+    "kind": "paragraph",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 8,
+      "ocr_confidence": 94,
+      "section": "前置内容"
+    },
+    "source_text": "Courtesy of the Encyclopedia of Trotskyism Online. 118\n2. Angel Fanjul at a march for human rights in France, 1978.",
+    "normalized_text": "Courtesy of the Encyclopedia of Trotskyism Online. 118\n2. Angel Fanjul at a march for human rights in France, 1978.",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p008-s006",
+    "chapter": "front-matter",
+    "kind": "paragraph",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 8,
+      "ocr_confidence": 94,
+      "section": "前置内容"
+    },
+    "source_text": "Courtesy of Factor el Blog 119\n3. The Partido Comunista Rivoluzionario (Trotskyista), Italian",
+    "normalized_text": "Courtesy of Factor el Blog 119\n3. The Partido Comunista Rivoluzionario (Trotskyista), Italian",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p008-s007",
+    "chapter": "front-matter",
+    "kind": "paragraph",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 8,
+      "ocr_confidence": 94,
+      "section": "前置内容"
+    },
+    "source_text": "section of the Posadist Fourth International, in 1973 126\n4. J. Posadas. Published in the Fortean Times, August 2003 147\n5. Dante Minazzoli, 1994 167\n6. Memes. All courtesy of Comrade Communicator of the",
+    "normalized_text": "section of the Posadist Fourth International, in 1973 126\n4. J. Posadas. Published in the Fortean Times, August 2003 147\n5. Dante Minazzoli, 1994 167\n6. Memes. All courtesy of Comrade Communicator of the",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p008-s008",
+    "chapter": "front-matter",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 8,
+      "ocr_confidence": 94,
+      "section": "前置内容"
+    },
+    "source_text": "Intergalactic Workers’ League - Posadist. “You Live Like This”",
+    "normalized_text": "Intergalactic Workers’ League - Posadist. “You Live Like This”",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p008-s009",
+    "chapter": "front-matter",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 8,
+      "ocr_confidence": 94,
+      "section": "前置内容"
+    },
+    "source_text": "meme based on illustration by Instagram user @__eboni 185",
+    "normalized_text": "meme based on illustration by Instagram user @__eboni 185",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p008-s010",
+    "chapter": "front-matter",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 8,
+      "ocr_confidence": 94,
+      "section": "前置内容"
+    },
+    "source_text": "vii",
+    "normalized_text": "vii",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p009-s001",
+    "chapter": "front-matter",
+    "kind": "paragraph",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 9,
+      "ocr_confidence": 94,
+      "section": "前置内容"
+    },
+    "source_text": "Abbreviations\nAAA Argentine Anti-Communist Alliance\nAAA Association of Autonomous Astronauts\nCGT General Confederation of Labor (Argentina)\nCNT/FAI National Confederation of Labor/Iberian Anarchist",
+    "normalized_text": "Abbreviations\nAAA Argentine Anti-Communist Alliance\nAAA Association of Autonomous Astronauts\nCGT General Confederation of Labor (Argentina)\nCNT/FAI National Confederation of Labor/Iberian Anarchist",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p009-s002",
+    "chapter": "front-matter",
+    "kind": "paragraph",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 9,
+      "ocr_confidence": 94,
+      "section": "前置内容"
+    },
+    "source_text": "Federation\nCOB Bolivian Workers’ Union\nDFS Federal Security Directorate (Mexico)\nERP People’s Revolutionary Army (Argentina)\nFA Broad Front (Uruguay)\nFALC Fully Automated Luxury Communism\nFAR Rebel Armed Forces (Guatemala)\nFIGU Free Community of Interests for the Border and Spiritual\nSciences and Ufological Studies\nFLN National Liberation Front (Algeria)\nFORA Regional Workers’ Federation of Argentina\nFRAL Broad Front Coalition (Argentina)\nGCR Revolutionary Communist Group (Italy)\nGIRD Reactive Engines and Reactive Flight\nGOM Marxist Workers’ Group (Argentina)\nGOU United Officers Group (Argentina)\nIWL-P Intergalactic Workers’ League - Posadist\nJP Peronist Youth\nLCI International Communist League\nLOM League of Marxist Laborers (Mexico)\nMAS Movement to Socialism (Argentina)\nMNR Revolutionary Nationalist Movement (Bolivia)\nMR-13 Revolutionary Movement 13 November (Guatemala)\nMUFON Mutual UFO Network\nPCA Argentine Communist Party\nPCF Communist Party of France\nPCI Communist Party of Italy\nPGT Guatemalan Labor Party\nviii",
+    "normalized_text": "Federation\nCOB Bolivian Workers’ Union\nDFS Federal Security Directorate (Mexico)\nERP People’s Revolutionary Army (Argentina)\nFA Broad Front (Uruguay)\nFALC Fully Automated Luxury Communism\nFAR Rebel Armed Forces (Guatemala)\nFIGU Free Community of Interests for the Border and Spiritual\nSciences and Ufological Studies\nFLN National Liberation Front (Algeria)\nFORA Regional Workers’ Federation of Argentina\nFRAL Broad Front Coalition (Argentina)\nGCR Revolutionary Communist Group (Italy)\nGIRD Reactive Engines and Reactive Flight\nGOM Marxist Workers’ Group (Argentina)\nGOU United Officers Group (Argentina)\nIWL-P Intergalactic Workers’ League - Posadist\nJP Peronist Youth\nLCI International Communist League\nLOM League of Marxist Laborers (Mexico)\nMAS Movement to Socialism (Argentina)\nMNR Revolutionary Nationalist Movement (Bolivia)\nMR-13 Revolutionary Movement 13 November (Guatemala)\nMUFON Mutual UFO Network\nPCA Argentine Communist Party\nPCF Communist Party of France\nPCI Communist Party of Italy\nPGT Guatemalan Labor Party\nviii",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p010-s001",
+    "chapter": "front-matter",
+    "kind": "paragraph",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 10,
+      "ocr_confidence": 93,
+      "section": "前置内容"
+    },
+    "source_text": "ABBREVIATIONS\nPOR(T) Workers’ Revolutionary Party (Trotskyist) (Various\ncountries)\nPORS Socialist Revolutionary Workers Party (Argentina)\nPRI Institutional Revolutionary Party (Mexico)\nPRT Workers’ Revolutionary Party (Argentina)\nPSI Socialist Party of Italy\nPSO Workers’ Socialist Party (Argentina)\nPSP Popular Socialist Party (Cuba)\nPT Workers’ Party (Brazil)\nRWP Posadist Revolutionary Workers Party (UK)\nSLATO Latin American Secretariat of Orthodox Trotskyism\nSWP Socialist Workers Party (US)\nUSEC Unified Secretariat of the Fourth International\nix",
+    "normalized_text": "ABBREVIATIONS\nPOR(T) Workers’ Revolutionary Party (Trotskyist) (Various\ncountries)\nPORS Socialist Revolutionary Workers Party (Argentina)\nPRI Institutional Revolutionary Party (Mexico)\nPRT Workers’ Revolutionary Party (Argentina)\nPSI Socialist Party of Italy\nPSO Workers’ Socialist Party (Argentina)\nPSP Popular Socialist Party (Cuba)\nPT Workers’ Party (Brazil)\nRWP Posadist Revolutionary Workers Party (UK)\nSLATO Latin American Secretariat of Orthodox Trotskyism\nSWP Socialist Workers Party (US)\nUSEC Unified Secretariat of the Fourth International\nix",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p011-s001",
+    "chapter": "front-matter",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 11,
+      "ocr_confidence": 94,
+      "section": "前置内容"
+    },
+    "source_text": "Acknowledgements",
+    "normalized_text": "Acknowledgements",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p011-s002",
+    "chapter": "front-matter",
+    "kind": "paragraph",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 11,
+      "ocr_confidence": 94,
+      "section": "前置内容"
+    },
+    "source_text": "Organizing beneath and against the murderous repression of numerous\nanti-communist regimes, the Posadist movement shrouded itself in the\nclandestine organization style pioneered by the Bolsheviks. There are\nstill many mysteries about the Posadists, including the International's\nfull reach and structure, as well as the identity of militants referred to in\ncirculars by a single initial corresponding to their pseudonymous “party\nname,’ which itself changed with context or over time. My decoding of\nthousands of internal documents from the movement, many transcribed\nfrom Lunfardo-inflicted Argentine Spanish by an Italian secretary, was\naided by a number of memoirs and interviews that got me closer to\nthe full story. I am especially indebted to the assistance of ex-Posadists\nLuciano Dondero, Guillermo Almeyra, and Héctor Menéndez, and the\nresearchers Alejandro Agostinelli, Carlos Mignon, Constanza Bosch,\nand Horacio Tarcus.",
+    "normalized_text": "Organizing beneath and against the murderous repression of numerous\nanti-communist regimes, the Posadist movement shrouded itself in the\nclandestine organization style pioneered by the Bolsheviks. There are\nstill many mysteries about the Posadists, including the International's\nfull reach and structure, as well as the identity of militants referred to in\ncirculars by a single initial corresponding to their pseudonymous “party\nname,’ which itself changed with context or over time. My decoding of\nthousands of internal documents from the movement, many transcribed\nfrom Lunfardo-inflicted Argentine Spanish by an Italian secretary, was\naided by a number of memoirs and interviews that got me closer to\nthe full story. I am especially indebted to the assistance of ex-Posadists\nLuciano Dondero, Guillermo Almeyra, and Héctor Menéndez, and the\nresearchers Alejandro Agostinelli, Carlos Mignon, Constanza Bosch,\nand Horacio Tarcus.",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p011-s003",
+    "chapter": "front-matter",
+    "kind": "paragraph",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 11,
+      "ocr_confidence": 94,
+      "section": "前置内容"
+    },
+    "source_text": "Since most of the contemporary Posadist movement declined to\nbe interviewed, however, myths may at times overtake the reality. As\na result there is less attention to the life and militancy of the women\nof the movement than I would ideally have liked, especially Posadas’s\nwife Candida Previtera, his oldest daughter Elvira, his partner in the\nlast years of life, known only by the party name “Ines”, and his second\ndaughter’s tutor, Rene. I hope that as a result of this book their stories\ncan be told, if they wish them to be.",
+    "normalized_text": "Since most of the contemporary Posadist movement declined to\nbe interviewed, however, myths may at times overtake the reality. As\na result there is less attention to the life and militancy of the women\nof the movement than I would ideally have liked, especially Posadas’s\nwife Candida Previtera, his oldest daughter Elvira, his partner in the\nlast years of life, known only by the party name “Ines”, and his second\ndaughter’s tutor, Rene. I hope that as a result of this book their stories\ncan be told, if they wish them to be.",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p011-s004",
+    "chapter": "front-matter",
+    "kind": "paragraph",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 11,
+      "ocr_confidence": 94,
+      "section": "前置内容"
+    },
+    "source_text": "All translations are mine, unless otherwise noted. I attempted a\nstandard translation for texts not written by Posadas with significant\nhelp from translation software and native speakers.",
+    "normalized_text": "All translations are mine, unless otherwise noted. I attempted a\nstandard translation for texts not written by Posadas with significant\nhelp from translation software and native speakers.",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p011-s005",
+    "chapter": "front-matter",
+    "kind": "paragraph",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 11,
+      "ocr_confidence": 94,
+      "section": "前置内容"
+    },
+    "source_text": "Militants of the non-Spanish speaking International were told to leave\nPosadas’s Argentine idioms and heavy redundancies intact in order not\nto interfere with “the poetry” of Posadas. “We were told that Posadas in\nSpanish was a poet with much of his wisdom contained in his phrase,”\nBritish section member Dave Douglass wrote, “we couldn't just render\nit practical English, so we rendered it nonsense instead.” Readers of\nSpanish and English may bristle at the translation of words like preoccu-",
+    "normalized_text": "Militants of the non-Spanish speaking International were told to leave\nPosadas’s Argentine idioms and heavy redundancies intact in order not\nto interfere with “the poetry” of Posadas. “We were told that Posadas in\nSpanish was a poet with much of his wisdom contained in his phrase,”\nBritish section member Dave Douglass wrote, “we couldn't just render\nit practical English, so we rendered it nonsense instead.” Readers of\nSpanish and English may bristle at the translation of words like preoccu-",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p011-s006",
+    "chapter": "front-matter",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 11,
+      "ocr_confidence": 94,
+      "section": "前置内容"
+    },
+    "source_text": "x",
+    "normalized_text": "x",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p012-s001",
+    "chapter": "front-matter",
+    "kind": "paragraph",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 12,
+      "ocr_confidence": 93,
+      "section": "前置内容"
+    },
+    "source_text": "ACKNOWLEDGEMENTS\npacion to “preoccupation” instead of “worry” or “concern,” or “master”\ninstead of “teacher,” but quotes like these were either directly from the\nBritish section translations, or through use of their newspaper Red Flag\nas a type of style guide.",
+    "normalized_text": "ACKNOWLEDGEMENTS\npacion to “preoccupation” instead of “worry” or “concern,” or “master”\ninstead of “teacher,” but quotes like these were either directly from the\nBritish section translations, or through use of their newspaper Red Flag\nas a type of style guide.",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p012-s002",
+    "chapter": "front-matter",
+    "kind": "paragraph",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 12,
+      "ocr_confidence": 93,
+      "section": "前置内容"
+    },
+    "source_text": "I want to thank the following archives: the New York Public Library,\nthe Bibliothéque nationale de France in Paris, the International Institute\nfor Social History in Amsterdam, Senate House Library in London, the\nNational Archives of Uruguay in Montevideo, the CeDinCI in Buenos\nAires, the Hoover Institution in Stanford, Archivo General de la Nacion\nin Mexico, and all the patient and passionate archivists I met there.",
+    "normalized_text": "I want to thank the following archives: the New York Public Library,\nthe Bibliothéque nationale de France in Paris, the International Institute\nfor Social History in Amsterdam, Senate House Library in London, the\nNational Archives of Uruguay in Montevideo, the CeDinCI in Buenos\nAires, the Hoover Institution in Stanford, Archivo General de la Nacion\nin Mexico, and all the patient and passionate archivists I met there.",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p012-s003",
+    "chapter": "front-matter",
+    "kind": "paragraph",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 12,
+      "ocr_confidence": 93,
+      "section": "前置内容"
+    },
+    "source_text": "Finally I want to thank those who encouraged me to write the book,\nespecially Sebastien Budgen and McKenzie Wark, and those who\nassisted me with housing, advice, translation, and proofreading during\nmy two years of research (in no specific order): Eugene Lerner, Erik\nDavis, MJ Banias, Pablo Klappenbach, Frank Garcia Hernandez, S.\nSandor John, David Broder, Ben Mabie, Ross Wolfe, David Shulman,\nAniela Troglia, Maria Chehonadskih, Jacob Blumenfeld, Sarah Olle,\nAndy Battle, Julia Judge, Stephanie Monohan, Mitchell Verter, Alex\nGendler, Shyam Khanna, George MacBeth, Lily Probst, Lizzi Gage and\nfamily, Lucia Vazquez and family, Alex Cline and family, Camila and\nC.C., the Bricolage, Sean KB, Woodbine, mate, fernet, and my Dad.",
+    "normalized_text": "Finally I want to thank those who encouraged me to write the book,\nespecially Sebastien Budgen and McKenzie Wark, and those who\nassisted me with housing, advice, translation, and proofreading during\nmy two years of research (in no specific order): Eugene Lerner, Erik\nDavis, MJ Banias, Pablo Klappenbach, Frank Garcia Hernandez, S.\nSandor John, David Broder, Ben Mabie, Ross Wolfe, David Shulman,\nAniela Troglia, Maria Chehonadskih, Jacob Blumenfeld, Sarah Olle,\nAndy Battle, Julia Judge, Stephanie Monohan, Mitchell Verter, Alex\nGendler, Shyam Khanna, George MacBeth, Lily Probst, Lizzi Gage and\nfamily, Lucia Vazquez and family, Alex Cline and family, Camila and\nC.C., the Bricolage, Sean KB, Woodbine, mate, fernet, and my Dad.",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p012-s004",
+    "chapter": "front-matter",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 12,
+      "ocr_confidence": 93,
+      "section": "前置内容"
+    },
+    "source_text": "xi",
+    "normalized_text": "xi",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p013-s001",
+    "chapter": "front-matter",
+    "kind": "paragraph",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 13,
+      "ocr_confidence": 95,
+      "section": "前置内容"
+    },
+    "source_text": "The old world dug its own grave: it is now falling in. Let’s give it a little\nshove. Millions of men who were nothing are rising to life: they are unable\nnot to rise. We are those millions. Our only choice is to understand this\nand accomplish it with our eyes open. Through this consent, through this\nclear-sightedness, we escape from blind fate. All that was lost will be found\nagain.",
+    "normalized_text": "The old world dug its own grave: it is now falling in. Let’s give it a little\nshove. Millions of men who were nothing are rising to life: they are unable\nnot to rise. We are those millions. Our only choice is to understand this\nand accomplish it with our eyes open. Through this consent, through this\nclear-sightedness, we escape from blind fate. All that was lost will be found\nagain.",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p013-s002",
+    "chapter": "front-matter",
+    "kind": "paragraph",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 13,
+      "ocr_confidence": 95,
+      "section": "前置内容"
+    },
+    "source_text": "Victor Serge, Conquered City*\n* Victor Serge, Conquered City, trans. Richard Greeman, New York: New York Review\nof Books, 1975, p. 37-",
+    "normalized_text": "Victor Serge, Conquered City*\n* Victor Serge, Conquered City, trans. Richard Greeman, New York: New York Review\nof Books, 1975, p. 37-",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p019-s004",
+    "chapter": "introduction",
+    "kind": "paragraph",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 19,
+      "ocr_confidence": 94,
+      "section": "导言"
+    },
+    "source_text": "One appreciative reader of Bogdanov was the iconoclastic Leon\nTrotsky, who had his own unique ideas about the transition to social-\nism.* Like the Bolsheviks and all other social democrats, he believed\nfeudalism evolved into capitalism and then communism through a\nseries of definite stages. For most socialists this meant revolution should\nbe anticipated in the countries where capitalism was the most advanced,\nbut Trotsky believed that workers and peasants in backwards countries\ncould have a revolution that pushes it past the stage of liberal democracy\nto the sudden expropriation of the state and economy from the bour-\ngeoise — proletarian dictatorship. There was a glimpse of this in 1905\nwhen initially anti-Tsarist demonstrations in some Russian cities led to\nadvanced formations of insurrectionary proletarian struggle through-\nout the empire - workers councils, or soviets, outside of and against the\nstate. Trotsky called the internal social effect and its external radiation\n“permanent revolution,’ a “constant internal struggle [in which] all\nsocial relations are transformed ... the economy, technology, science,\nthe family, customs, develop in a complex reciprocal action which\ndoesn’t permit society to achieve equilibrium.”®",
+    "normalized_text": "One appreciative reader of Bogdanov was the iconoclastic Leon\nTrotsky, who had his own unique ideas about the transition to social-\nism.* Like the Bolsheviks and all other social democrats, he believed\nfeudalism evolved into capitalism and then communism through a\nseries of definite stages. For most socialists this meant revolution should\nbe anticipated in the countries where capitalism was the most advanced,\nbut Trotsky believed that workers and peasants in backwards countries\ncould have a revolution that pushes it past the stage of liberal democracy\nto the sudden expropriation of the state and economy from the bour-\ngeoise — proletarian dictatorship. There was a glimpse of this in 1905\nwhen initially anti-Tsarist demonstrations in some Russian cities led to\nadvanced formations of insurrectionary proletarian struggle through-\nout the empire - workers councils, or soviets, outside of and against the\nstate. Trotsky called the internal social effect and its external radiation\n“permanent revolution,’ a “constant internal struggle [in which] all\nsocial relations are transformed ... the economy, technology, science,\nthe family, customs, develop in a complex reciprocal action which\ndoesn’t permit society to achieve equilibrium.”®",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p019-s005",
+    "chapter": "introduction",
+    "kind": "paragraph",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 19,
+      "ocr_confidence": 94,
+      "section": "导言"
+    },
+    "source_text": "It was an unorthodox theory for the time, and many socialist leaders\nthought it overly optimistic. But Trotsky understood that capitalism’s",
+    "normalized_text": "It was an unorthodox theory for the time, and many socialist leaders\nthought it overly optimistic. But Trotsky understood that capitalism’s",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p019-s006",
+    "chapter": "introduction",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 19,
+      "ocr_confidence": 94,
+      "section": "导言"
+    },
+    "source_text": "6",
+    "normalized_text": "6",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p032-s004",
+    "chapter": "ch01",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 32,
+      "ocr_confidence": 95,
+      "section": "第一章：波萨达斯同志的童年札记"
+    },
+    "source_text": "19",
+    "normalized_text": "19",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p033-s001",
+    "chapter": "ch01",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 33,
+      "ocr_confidence": 95,
+      "section": "第一章：波萨达斯同志的童年札记"
+    },
+    "source_text": "I WANT TO BELIEVE",
+    "normalized_text": "I WANT TO BELIEVE",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p033-s006",
+    "chapter": "ch01",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 33,
+      "ocr_confidence": 95,
+      "section": "第一章：波萨达斯同志的童年札记"
+    },
+    "source_text": "20",
+    "normalized_text": "20",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p034-s005",
+    "chapter": "ch01",
+    "kind": "paragraph",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 34,
+      "ocr_confidence": 94,
+      "section": "第一章：波萨达斯同志的童年札记"
+    },
+    "source_text": "Too poor and restless for formal education, Homero left school after\ntwo years to pursue a career in the only criollo phenomenon more\npopular than poetry or tango — soccer. Here too was politicization. One\nteam was called the Martires de Chicago (today the Argentino Juniors) in\nhonor of the alleged bomb-throwers hanged after the 1886 Haymarket\nriots, and the Chacarita Juniors were founded by anarchists in a libertar-\nian bookstore on May Day.’? In later years, Homero would often write",
+    "normalized_text": "Too poor and restless for formal education, Homero left school after\ntwo years to pursue a career in the only criollo phenomenon more\npopular than poetry or tango — soccer. Here too was politicization. One\nteam was called the Martires de Chicago (today the Argentino Juniors) in\nhonor of the alleged bomb-throwers hanged after the 1886 Haymarket\nriots, and the Chacarita Juniors were founded by anarchists in a libertar-\nian bookstore on May Day.’? In later years, Homero would often write",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p034-s006",
+    "chapter": "ch01",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 34,
+      "ocr_confidence": 94,
+      "section": "第一章：波萨达斯同志的童年札记"
+    },
+    "source_text": "21",
+    "normalized_text": "21",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p035-s006",
+    "chapter": "ch01",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 35,
+      "ocr_confidence": 94,
+      "section": "第一章：波萨达斯同志的童年札记"
+    },
+    "source_text": "22",
+    "normalized_text": "22",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p058-s006",
+    "chapter": "ch04",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 58,
+      "ocr_confidence": 94,
+      "section": "第四章：波萨达主义的起源"
+    },
+    "source_text": "45",
+    "normalized_text": "45",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p070-s010",
+    "chapter": "ch05",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 70,
+      "ocr_confidence": 95,
+      "section": "第五章：我们将走向何方？"
+    },
+    "source_text": "57",
+    "normalized_text": "57",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p072-s006",
+    "chapter": "ch05",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 72,
+      "ocr_confidence": 94,
+      "section": "第五章：我们将走向何方？"
+    },
+    "source_text": "59",
+    "normalized_text": "59",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p107-s007",
+    "chapter": "ch08",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 107,
+      "ocr_confidence": 95,
+      "section": "第八章：关于格瓦拉所谓死亡的阴森闹剧"
+    },
+    "source_text": "94",
+    "normalized_text": "94",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p113-s008",
+    "chapter": "ch08",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 113,
+      "ocr_confidence": 94,
+      "section": "第八章：关于格瓦拉所谓死亡的阴森闹剧"
+    },
+    "source_text": "Posadista grouping. Everything else is crammed into the same sack",
+    "normalized_text": "Posadista grouping. Everything else is crammed into the same sack",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p113-s009",
+    "chapter": "ch08",
+    "kind": "paragraph",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 113,
+      "ocr_confidence": 94,
+      "section": "第八章：关于格瓦拉所谓死亡的阴森闹剧"
+    },
+    "source_text": "for factional purposes and in the interest of ideological terrorism.*\nPosadas claimed Castro's denunciation was only a smokescreen “to\nappear to publicly attack the MR-13 because he felt the pressure” from\nthe Soviets to do so. This typically optimistic spin was crushed by\nthe reality of the events on the battlefield, where, even before Castro’s\nspeech, the tide had turned harshly against the Guatemalan guerrillas.\nMora was arrested in May trying to cross from Mexico to Guatemala,\nwhere his comrades, including his pregnant wife Eunice, were waiting\nfor him at the front. He was sent to Mexico City to be tortured. After his\nrelease he went back posing as a journalist, only to be arrested again at\nthe border in December. Guatemalan police sent him to Zacapa to be\ntortured until he confessed to kidnapping government figures. After his\nexecution on 20 December, his body was thrown from a helicopter into\nthe Caribbean.**",
+    "normalized_text": "for factional purposes and in the interest of ideological terrorism.*\nPosadas claimed Castro's denunciation was only a smokescreen “to\nappear to publicly attack the MR-13 because he felt the pressure” from\nthe Soviets to do so. This typically optimistic spin was crushed by\nthe reality of the events on the battlefield, where, even before Castro’s\nspeech, the tide had turned harshly against the Guatemalan guerrillas.\nMora was arrested in May trying to cross from Mexico to Guatemala,\nwhere his comrades, including his pregnant wife Eunice, were waiting\nfor him at the front. He was sent to Mexico City to be tortured. After his\nrelease he went back posing as a journalist, only to be arrested again at\nthe border in December. Guatemalan police sent him to Zacapa to be\ntortured until he confessed to kidnapping government figures. After his\nexecution on 20 December, his body was thrown from a helicopter into\nthe Caribbean.**",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p113-s010",
+    "chapter": "ch08",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 113,
+      "ocr_confidence": 94,
+      "section": "第八章：关于格瓦拉所谓死亡的阴森闹剧"
+    },
+    "source_text": "100",
+    "normalized_text": "100",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p115-s008",
+    "chapter": "ch08",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 115,
+      "ocr_confidence": 94,
+      "section": "第八章：关于格瓦拉所谓死亡的阴森闹剧"
+    },
+    "source_text": "that they thought to bring him to the Guatemalan authorities at the",
+    "normalized_text": "that they thought to bring him to the Guatemalan authorities at the",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p115-s009",
+    "chapter": "ch08",
+    "kind": "paragraph",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 115,
+      "ocr_confidence": 94,
+      "section": "第八章：关于格瓦拉所谓死亡的阴森闹剧"
+    },
+    "source_text": "border, who would execute him immediately.\nAfter the initial interrogation he was taken to the general population\nat Mexico City’s federal prison Lecumberri - the most notorious in\nthe country. At his trial, it was revealed that the POR(T) had been\ndeeply infiltrated by agents from the Distrito Federal Seguridad (DFS).\nIn detailed notes on each meeting, agents reported how the group was\norganizing a “military vehicle” that included a few members of the\narmed forces and a training camp in the mountains of Veracruz.* They\nwere put in N-Block, the prison’s political wing, where they would stay\nfor six years until the prison was closed for its dangerous and inhumane\nconditions.",
+    "normalized_text": "border, who would execute him immediately.\nAfter the initial interrogation he was taken to the general population\nat Mexico City’s federal prison Lecumberri - the most notorious in\nthe country. At his trial, it was revealed that the POR(T) had been\ndeeply infiltrated by agents from the Distrito Federal Seguridad (DFS).\nIn detailed notes on each meeting, agents reported how the group was\norganizing a “military vehicle” that included a few members of the\narmed forces and a training camp in the mountains of Veracruz.* They\nwere put in N-Block, the prison’s political wing, where they would stay\nfor six years until the prison was closed for its dangerous and inhumane\nconditions.",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p173-s001",
+    "chapter": "ch15",
+    "kind": "front_matter",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 173,
+      "ocr_confidence": 0,
+      "section": "第十五章：历史的真诚"
+    },
+    "source_text": "",
+    "normalized_text": "",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": [
+      "OCR-derived; verify against page image before approval."
+    ]
+  },
+  {
+    "id": "p175-s005",
+    "chapter": "ch15",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 175,
+      "ocr_confidence": 94,
+      "section": "第十五章：历史的真诚"
+    },
+    "source_text": "162",
+    "normalized_text": "162",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p183-s005",
+    "chapter": "ch16",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 183,
+      "ocr_confidence": 95,
+      "section": "第十六章：为什么外星人不公开接触？"
+    },
+    "source_text": "170",
+    "normalized_text": "170",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p184-s005",
+    "chapter": "ch16",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 184,
+      "ocr_confidence": 93,
+      "section": "第十六章：为什么外星人不公开接触？"
+    },
+    "source_text": "171",
+    "normalized_text": "171",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p185-s005",
+    "chapter": "ch16",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 185,
+      "ocr_confidence": 94,
+      "section": "第十六章：为什么外星人不公开接触？"
+    },
+    "source_text": "172",
+    "normalized_text": "172",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p186-s005",
+    "chapter": "ch16",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 186,
+      "ocr_confidence": 94,
+      "section": "第十六章：为什么外星人不公开接触？"
+    },
+    "source_text": "173",
+    "normalized_text": "173",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p214-s003",
+    "chapter": "timeline",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 214,
+      "ocr_confidence": 92,
+      "section": "大事年表"
+    },
+    "source_text": "1789-99 — French Revolution.",
+    "normalized_text": "1789-99 — French Revolution.",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p214-s008",
+    "chapter": "timeline",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 214,
+      "ocr_confidence": 92,
+      "section": "大事年表"
+    },
+    "source_text": "1871 - Paris Commune established in March. Suppressed in May.",
+    "normalized_text": "1871 - Paris Commune established in March. Suppressed in May.",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p214-s010",
+    "chapter": "timeline",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 214,
+      "ocr_confidence": 92,
+      "section": "大事年表"
+    },
+    "source_text": "1886 — Haymarket Riots in Chicago.",
+    "normalized_text": "1886 — Haymarket Riots in Chicago.",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p214-s016",
+    "chapter": "timeline",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 214,
+      "ocr_confidence": 92,
+      "section": "大事年表"
+    },
+    "source_text": "1912 — Posadas born 20 January, Buenos Aires.",
+    "normalized_text": "1912 — Posadas born 20 January, Buenos Aires.",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p214-s017",
+    "chapter": "timeline",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 214,
+      "ocr_confidence": 92,
+      "section": "大事年表"
+    },
+    "source_text": "1914 — First World War begins.",
+    "normalized_text": "1914 — First World War begins.",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p214-s019",
+    "chapter": "timeline",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 214,
+      "ocr_confidence": 92,
+      "section": "大事年表"
+    },
+    "source_text": "201",
+    "normalized_text": "201",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p215-s001",
+    "chapter": "timeline",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 215,
+      "ocr_confidence": 93,
+      "section": "大事年表"
+    },
+    "source_text": "I WANT TO BELIEVE",
+    "normalized_text": "I WANT TO BELIEVE",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p215-s007",
+    "chapter": "timeline",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 215,
+      "ocr_confidence": 93,
+      "section": "大事年表"
+    },
+    "source_text": "1922 — Russian Civil War ends",
+    "normalized_text": "1922 — Russian Civil War ends",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p215-s011",
+    "chapter": "timeline",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 215,
+      "ocr_confidence": 93,
+      "section": "大事年表"
+    },
+    "source_text": "1931 — Soccer strike in Argentina.",
+    "normalized_text": "1931 — Soccer strike in Argentina.",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p215-s016",
+    "chapter": "timeline",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 215,
+      "ocr_confidence": 93,
+      "section": "大事年表"
+    },
+    "source_text": "202",
+    "normalized_text": "202",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p216-s001",
+    "chapter": "timeline",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 216,
+      "ocr_confidence": 93,
+      "section": "大事年表"
+    },
+    "source_text": "TIMELINE",
+    "normalized_text": "TIMELINE",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p216-s011",
+    "chapter": "timeline",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 216,
+      "ocr_confidence": 93,
+      "section": "大事年表"
+    },
+    "source_text": "203",
+    "normalized_text": "203",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p217-s001",
+    "chapter": "timeline",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 217,
+      "ocr_confidence": 93,
+      "section": "大事年表"
+    },
+    "source_text": "I WANT TO BELIEVE",
+    "normalized_text": "I WANT TO BELIEVE",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p217-s008",
+    "chapter": "timeline",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 217,
+      "ocr_confidence": 93,
+      "section": "大事年表"
+    },
+    "source_text": "1954 - GCI changes name to POR(T), later PO(T).",
+    "normalized_text": "1954 - GCI changes name to POR(T), later PO(T).",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p217-s009",
+    "chapter": "timeline",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 217,
+      "ocr_confidence": 93,
+      "section": "大事年表"
+    },
+    "source_text": "1955 — Peron overthrown in military junta. Peronist candidates banned.",
+    "normalized_text": "1955 — Peron overthrown in military junta. Peronist candidates banned.",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p217-s014",
+    "chapter": "timeline",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 217,
+      "ocr_confidence": 93,
+      "section": "大事年表"
+    },
+    "source_text": "204",
+    "normalized_text": "204",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p218-s010",
+    "chapter": "timeline",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 218,
+      "ocr_confidence": 94,
+      "section": "大事年表"
+    },
+    "source_text": "205",
+    "normalized_text": "205",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p219-s001",
+    "chapter": "timeline",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 219,
+      "ocr_confidence": 93,
+      "section": "大事年表"
+    },
+    "source_text": "I WANT TO BELIEVE",
+    "normalized_text": "I WANT TO BELIEVE",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p219-s011",
+    "chapter": "timeline",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 219,
+      "ocr_confidence": 93,
+      "section": "大事年表"
+    },
+    "source_text": "1981 — Posadas suffers second heart attack. Dies on 25 May.",
+    "normalized_text": "1981 — Posadas suffers second heart attack. Dies on 25 May.",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p219-s015",
+    "chapter": "timeline",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 219,
+      "ocr_confidence": 93,
+      "section": "大事年表"
+    },
+    "source_text": "206",
+    "normalized_text": "206",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p220-s006",
+    "chapter": "timeline",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 220,
+      "ocr_confidence": 92,
+      "section": "大事年表"
+    },
+    "source_text": "2004 - Leftist Frente Amplio wins elections in Uruguay.",
+    "normalized_text": "2004 - Leftist Frente Amplio wins elections in Uruguay.",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p220-s010",
+    "chapter": "timeline",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 220,
+      "ocr_confidence": 92,
+      "section": "大事年表"
+    },
+    "source_text": "2016 - Intergalactic Workers’ League — Posadist (IWL-P) forms.",
+    "normalized_text": "2016 - Intergalactic Workers’ League — Posadist (IWL-P) forms.",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p220-s011",
+    "chapter": "timeline",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 220,
+      "ocr_confidence": 92,
+      "section": "大事年表"
+    },
+    "source_text": "2019 - Guillermo Almeyra passes away in Marseille, France.",
+    "normalized_text": "2019 - Guillermo Almeyra passes away in Marseille, France.",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p220-s012",
+    "chapter": "timeline",
+    "kind": "heading",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 220,
+      "ocr_confidence": 92,
+      "section": "大事年表"
+    },
+    "source_text": "207",
+    "normalized_text": "207",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p258-s001",
+    "chapter": "index",
+    "kind": "index_entry",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 258,
+      "ocr_confidence": 87,
+      "section": "索引"
+    },
+    "source_text": "Index\nAlgeria 66, 96, 172 Armstrong, Neil 128\naliens 1-2, 12-14, 43, 107-8, 55,\n108-10, 166-7, 169, 170-4, Baathism 139, 168, 205\n179-80, 184-6, 189 Bakunin, Mikhail 19, 175\nAlmeyra, Guillermo x, 38, 45, Belgium 19, 37, 53, 76, 80, 112, 162\n47-51, 54, 59-60, 63, 65, 69, Benjamin, Walter 199\n84, 108, 115-17, 127, 137, 139,  Bogdanov, Alexander 5-6, 8, 107,\n141-2, 154, 165 174, 201\nanarchism 4, 8, 19-22, 25-7, 30, Bolivia 51, 53-4, 56, 60-2, 77, 81,\n48-49, 83, 88, 175, 177, 181, 99, 110, 162\n183, 186-187, 191, 192, 196, Brazil 15, 54, 59-62, 80, 88, 90,\n200 104-6, 117, 121, 134-5, 155,\nantifascism 28, 32, 57, 173, 177, 202 162, 164-5, 204-5, 207\nant nperialism 56. .* * ¢_ Britain x-xi, 5, 15, 35, 37, 42-3, 45,\nMi tan tae ‘o ie 47, 62-3, 68, 70, 82-4, 100,\npO 55, 162, 118, 121, 155, 161, 183, 184\n> Burkina F. 162\napocalypse 186, 192 arcing Faso\nArgentina 15, 21, 24, 27, 30, 33, 47,\n50, 56, 58-60, 62, 64, 81, 90, are See 117, 138, 141,\n106, 112, 117, 119-20, 127, Cc - D >\n152, 162-5, 172-3, 183, 201-6  Camejo, Peter 104-5\nArgentina Anticommunist Cannon, James 62\nAlliance (AAA) 132, 135 Cardenas, Lazaro 29, 46, 114,\ncolonization 2-5 Castro, Fidel 15, 63, 65, 73, 76,\nCérdoba 28-31, 38-40, 54, 60, 89-93, 95, 97-101, 106, 115\n64-5, 113 catastrophism 2, 14, 67, 110, 187,\nEzeiza massacre 130-2 189, 203-4\nFalklands War 162 CGT (General Confederation of\nPeronism 46-8, 50, 58, 60, 62, Labor, Argentinian trade\n64-5, 85, 112-3, 130-3, 163-4, union) 24-5, 44-5, 60, 65,\n168 131-2, 135, 184, 203-4\nRevolucion Libertadora 64, 130, Charkovsky, Igor 150, 206\n132, 204 Chavez, Hugo 163-4, 207\nSemana Tragica 19-20, 26, 46 Chile 1, 56, 61-2, 89, 117, 120-1,\nUFO phenomenon 54 130, 132, 135, 139, 165, 191,\nWorld War II, during 37-9, 43-4 198, 206\n245",
+    "normalized_text": "Index\nAlgeria 66, 96, 172 Armstrong, Neil 128\naliens 1-2, 12-14, 43, 107-8, 55,\n108-10, 166-7, 169, 170-4, Baathism 139, 168, 205\n179-80, 184-6, 189 Bakunin, Mikhail 19, 175\nAlmeyra, Guillermo x, 38, 45, Belgium 19, 37, 53, 76, 80, 112, 162\n47-51, 54, 59-60, 63, 65, 69, Benjamin, Walter 199\n84, 108, 115-17, 127, 137, 139,  Bogdanov, Alexander 5-6, 8, 107,\n141-2, 154, 165 174, 201\nanarchism 4, 8, 19-22, 25-7, 30, Bolivia 51, 53-4, 56, 60-2, 77, 81,\n48-49, 83, 88, 175, 177, 181, 99, 110, 162\n183, 186-187, 191, 192, 196, Brazil 15, 54, 59-62, 80, 88, 90,\n200 104-6, 117, 121, 134-5, 155,\nantifascism 28, 32, 57, 173, 177, 202 162, 164-5, 204-5, 207\nant nperialism 56. .* * ¢_ Britain x-xi, 5, 15, 35, 37, 42-3, 45,\nMi tan tae ‘o ie 47, 62-3, 68, 70, 82-4, 100,\npO 55, 162, 118, 121, 155, 161, 183, 184\n> Burkina F. 162\napocalypse 186, 192 arcing Faso\nArgentina 15, 21, 24, 27, 30, 33, 47,\n50, 56, 58-60, 62, 64, 81, 90, are See 117, 138, 141,\n106, 112, 117, 119-20, 127, Cc - D >\n152, 162-5, 172-3, 183, 201-6  Camejo, Peter 104-5\nArgentina Anticommunist Cannon, James 62\nAlliance (AAA) 132, 135 Cardenas, Lazaro 29, 46, 114,\ncolonization 2-5 Castro, Fidel 15, 63, 65, 73, 76,\nCérdoba 28-31, 38-40, 54, 60, 89-93, 95, 97-101, 106, 115\n64-5, 113 catastrophism 2, 14, 67, 110, 187,\nEzeiza massacre 130-2 189, 203-4\nFalklands War 162 CGT (General Confederation of\nPeronism 46-8, 50, 58, 60, 62, Labor, Argentinian trade\n64-5, 85, 112-3, 130-3, 163-4, union) 24-5, 44-5, 60, 65,\n168 131-2, 135, 184, 203-4\nRevolucion Libertadora 64, 130, Charkovsky, Igor 150, 206\n132, 204 Chavez, Hugo 163-4, 207\nSemana Tragica 19-20, 26, 46 Chile 1, 56, 61-2, 89, 117, 120-1,\nUFO phenomenon 54 130, 132, 135, 139, 165, 191,\nWorld War II, during 37-9, 43-4 198, 206\n245",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p259-s001",
+    "chapter": "index",
+    "kind": "index_entry",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 259,
+      "ocr_confidence": 91,
+      "section": "索引"
+    },
+    "source_text": "I WANT TO BELIEVE\ncolonial revolution 19, 46, 50-4, 56, Engels, Friedrich 31, 36, 53, 106-7,",
+    "normalized_text": "I WANT TO BELIEVE\ncolonial revolution 19, 46, 50-4, 56, Engels, Friedrich 31, 36, 53, 106-7,",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p259-s002",
+    "chapter": "index",
+    "kind": "index_entry",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 259,
+      "ocr_confidence": 91,
+      "section": "索引"
+    },
+    "source_text": "66-7, 70, 74-8, 82, 85-6, 124 174, 201, 238\nCommunist International of entryism 29-31, 57, 62, 86, 123,",
+    "normalized_text": "66-7, 70, 74-8, 82, 85-6, 124 174, 201, 238\nCommunist International of entryism 29-31, 57, 62, 86, 123,",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p259-s003",
+    "chapter": "index",
+    "kind": "index_entry",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 259,
+      "ocr_confidence": 91,
+      "section": "索引"
+    },
+    "source_text": "Masses 124, 126, 139, 146 127,171\nCommunist Party",
+    "normalized_text": "Masses 124, 126, 139, 146 127,171\nCommunist Party",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p259-s004",
+    "chapter": "index",
+    "kind": "index_entry",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 259,
+      "ocr_confidence": 91,
+      "section": "索引"
+    },
+    "source_text": "of Argentina 26-8, 31, 37, 39,65, fascism 1, 10, 20, 22, 25, 27-8, 30,",
+    "normalized_text": "of Argentina 26-8, 31, 37, 39,65, fascism 1, 10, 20, 22, 25, 27-8, 30,",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p259-s005",
+    "chapter": "index",
+    "kind": "index_entry",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 259,
+      "ocr_confidence": 91,
+      "section": "索引"
+    },
+    "source_text": "162, 202 32, 34, 36-7, 39, 43, 45, 47,",
+    "normalized_text": "162, 202 32, 34, 36-7, 39, 43, 45, 47,",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p259-s006",
+    "chapter": "index",
+    "kind": "index_entry",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 259,
+      "ocr_confidence": 91,
+      "section": "索引"
+    },
+    "source_text": "of Brazil 105 123, 131-2, 139, 186, 192-3,\nof China 56, 204 196, 231\nof Cuba (Popular Socialist Party) Fifth International 164\n63, 89, 90-1, 93-4, 97 final settlements of accounts 2, 57,\nof France 112 67, 83, 92, 98, 112, 189\nof Guatemala (Guatemalan Labor — Fir¢t International 106, 175, 201\nParty) 95, 97, 101 FLN (National Liberation Front,\nof Italy 40, 82, 121, 123, 154 Algeria) 66, 74, 119, 172\nof the USSR 125 FORA (Argentine Regional\n. of Uruguay 120 . Workers’ Federation) 4, 20, 22,\nComrade Communicator 185-8 24-26, 201\nCosmism 9-10, 34, 55, 68, 107, Fourth International 10, 33, 38, 40,\n166-8, 183, 192, 201\n: : 48, 50-1, 55-7, 74-5, 78, 99,\ncouncils (soviets) 6, 8, 19, 96, 101, 107, 126, 130, 133, 146, 152",
+    "normalized_text": "of Brazil 105 123, 131-2, 139, 186, 192-3,\nof China 56, 204 196, 231\nof Cuba (Popular Socialist Party) Fifth International 164\n63, 89, 90-1, 93-4, 97 final settlements of accounts 2, 57,\nof France 112 67, 83, 92, 98, 112, 189\nof Guatemala (Guatemalan Labor — Fir¢t International 106, 175, 201\nParty) 95, 97, 101 FLN (National Liberation Front,\nof Italy 40, 82, 121, 123, 154 Algeria) 66, 74, 119, 172\nof the USSR 125 FORA (Argentine Regional\n. of Uruguay 120 . Workers’ Federation) 4, 20, 22,\nComrade Communicator 185-8 24-26, 201\nCosmism 9-10, 34, 55, 68, 107, Fourth International 10, 33, 38, 40,\n166-8, 183, 192, 201\n: : 48, 50-1, 55-7, 74-5, 78, 99,\ncouncils (soviets) 6, 8, 19, 96, 101, 107, 126, 130, 133, 146, 152",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p259-s007",
+    "chapter": "index",
+    "kind": "index_entry",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 259,
+      "ocr_confidence": 91,
+      "section": "索引"
+    },
+    "source_text": "112, 187, 201 , , ? , ? >\nCristalli, Homero 19-39, 45, 49, 119, 161, 191, 198, 199, 202-6",
+    "normalized_text": "112, 187, 201 , , ? , ? >\nCristalli, Homero 19-39, 45, 49, 119, 161, 191, 198, 199, 202-6",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p259-s008",
+    "chapter": "index",
+    "kind": "index_entry",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 259,
+      "ocr_confidence": 91,
+      "section": "索引"
+    },
+    "source_text": "121-2, 132, 161, 199, 202-3 Foundational Congress 35-7\nCristalli, Leén 38-9, 49, 56, 88, 162, International Committee 62-3,",
+    "normalized_text": "121-2, 132, 161, 199, 202-3 Foundational Congress 35-7\nCristalli, Leén 38-9, 49, 56, 88, 162, International Committee 62-3,",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p259-s009",
+    "chapter": "index",
+    "kind": "index_entry",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 259,
+      "ocr_confidence": 91,
+      "section": "索引"
+    },
+    "source_text": "166-7, 180, 186, 189 67,95, 204-5\nCritchley, Simon 190 International Secretariat\nCuba 10, 15, 65-6, 70, 74, 80-2, (Pabloite) 38, 53-5, 58-9, 61,",
+    "normalized_text": "166-7, 180, 186, 189 67,95, 204-5\nCritchley, Simon 190 International Secretariat\nCuba 10, 15, 65-6, 70, 74, 80-2, (Pabloite) 38, 53-5, 58-9, 61,",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p259-s010",
+    "chapter": "index",
+    "kind": "index_entry",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 259,
+      "ocr_confidence": 91,
+      "section": "索引"
+    },
+    "source_text": "88-95, 97-101, 106, 119, 127, 63, 67, 73-8, 81, 192, 204-5",
+    "normalized_text": "88-95, 97-101, 106, 119, 127, 63, 67, 73-8, 81, 192, 204-5",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p259-s011",
+    "chapter": "index",
+    "kind": "index_entry",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 259,
+      "ocr_confidence": 91,
+      "section": "索引"
+    },
+    "source_text": "130, 155, 163, 183, 204-5 journal 59, 65, 68\ncultism 1-2, 61, 87, 109-10, 113, Latin American Bureau (BLA)",
+    "normalized_text": "130, 155, 163, 183, 204-5 journal 59, 65, 68\ncultism 1-2, 61, 87, 109-10, 113, Latin American Bureau (BLA)",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p259-s012",
+    "chapter": "index",
+    "kind": "index_entry",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 259,
+      "ocr_confidence": 91,
+      "section": "索引"
+    },
+    "source_text": "135, 142, 152, 183, 197 10, 54, 58-63, 65-6, 68, 73-9,\nCzechoslovakia 35, 66, 115-16 84, 86, 89, 92, 104-6, 112, 117,",
+    "normalized_text": "135, 142, 152, 183, 197 10, 54, 58-63, 65-6, 68, 73-9,\nCzechoslovakia 35, 66, 115-16 84, 86, 89, 92, 104-6, 112, 117,",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p259-s013",
+    "chapter": "index",
+    "kind": "index_entry",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 259,
+      "ocr_confidence": 91,
+      "section": "索引"
+    },
+    "source_text": "122, 127, 140, 152, 163-6,\ndemocratic centralism 50, 61, 87 204-6\nDemocratic Socialists of America France 7, 15, 19, 35, 37, 51, 53,",
+    "normalized_text": "122, 127, 140, 152, 163-6,\ndemocratic centralism 50, 61, 87 204-6\nDemocratic Socialists of America France 7, 15, 19, 35, 37, 51, 53,",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p259-s014",
+    "chapter": "index",
+    "kind": "index_entry",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 259,
+      "ocr_confidence": 91,
+      "section": "索引"
+    },
+    "source_text": "187 61-2, 66, 68, 75, 77, 80, 111-2,\ndialectics 1, 63, 107, 144 114, 119-21, 129, 133-4, 137,\ndolphins 2, 11, 15, 150-1, 156, 184, 140, 149, 155, 162, 164-5, 182,",
+    "normalized_text": "187 61-2, 66, 68, 75, 77, 80, 111-2,\ndialectics 1, 63, 107, 144 114, 119-21, 129, 133-4, 137,\ndolphins 2, 11, 15, 150-1, 156, 184, 140, 149, 155, 162, 164-5, 182,",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p259-s015",
+    "chapter": "index",
+    "kind": "index_entry",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 259,
+      "ocr_confidence": 91,
+      "section": "索引"
+    },
+    "source_text": "186, 205-6 198, 203-6\nDruyan, Ann 13, 15 Franco, Francisco 25, 30, 64, 80",
+    "normalized_text": "186, 205-6 198, 203-6\nDruyan, Ann 13, 15 Franco, Francisco 25, 30, 64, 80",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p259-s016",
+    "chapter": "index",
+    "kind": "index_entry",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 259,
+      "ocr_confidence": 91,
+      "section": "索引"
+    },
+    "source_text": "Frank, Pierre 61, 63, 67, 75, 77-8,\nEcuador 1, 51, 137, 162, 198, 206 168\n246",
+    "normalized_text": "Frank, Pierre 61, 63, 67, 75, 77-8,\nEcuador 1, 51, 137, 162, 198, 206 168\n246",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p260-s001",
+    "chapter": "index",
+    "kind": "index_entry",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 260,
+      "ocr_confidence": 91,
+      "section": "索引"
+    },
+    "source_text": "INDEX\nFrench Revolution 4, 46, 196, 201 Italy 19-20, 35, 40, 92, 112, 121-5,\nLatin American Secretariat of 127, 140, 142, 162, 164, 177,\nOrthodox Trotskyism 180, 205-6\n(SLATO) 62-3\nPosadist Fourth International 70, jokes 14, 133, 151, 191",
+    "normalized_text": "INDEX\nFrench Revolution 4, 46, 196, 201 Italy 19-20, 35, 40, 92, 112, 121-5,\nLatin American Secretariat of 127, 140, 142, 162, 164, 177,\nOrthodox Trotskyism 180, 205-6\n(SLATO) 62-3\nPosadist Fourth International 70, jokes 14, 133, 151, 191",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p260-s002",
+    "chapter": "index",
+    "kind": "index_entry",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 260,
+      "ocr_confidence": 91,
+      "section": "索引"
+    },
+    "source_text": "78-88, 90-1, 96, 99-103, 118, Justo, Liborio (Quebracho) 25,",
+    "normalized_text": "78-88, 90-1, 96, 99-103, 118, Justo, Liborio (Quebracho) 25,",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p260-s003",
+    "chapter": "index",
+    "kind": "index_entry",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 260,
+      "ocr_confidence": 91,
+      "section": "索引"
+    },
+    "source_text": "126-7, 133-41, 145-8, 152-3, 27-30, 37-9, 48, 63",
+    "normalized_text": "126-7, 133-41, 145-8, 152-3, 27-30, 37-9, 48, 63",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p260-s004",
+    "chapter": "index",
+    "kind": "index_entry",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 260,
+      "ocr_confidence": 91,
+      "section": "索引"
+    },
+    "source_text": "155, 158, 161-2, 164-6,",
+    "normalized_text": "155, 158, 161-2, 164-6,",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p260-s005",
+    "chapter": "index",
+    "kind": "index_entry",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 260,
+      "ocr_confidence": 91,
+      "section": "索引"
+    },
+    "source_text": "205-6 Khrushchev, Nikita 68, 87, 92-3,",
+    "normalized_text": "205-6 Khrushchev, Nikita 68, 87, 92-3,",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p260-s006",
+    "chapter": "index",
+    "kind": "index_entry",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 260,
+      "ocr_confidence": 91,
+      "section": "索引"
+    },
+    "source_text": "Second World Congress 52-3 204\nThird World Congress 58-9, Korea 56, 63-4, 67, 82, 163,\n204 Korolev, Sergei 34-35, 68\nFourth World Congress 62-3 Krivine, Alain 112\nSixth World Congress 74-6 Kronstadt uprising 8-9, 197, 200,\nUnified Secretariat 100, 112 202\nFrondizi, Silvio 65, 132\nfull communism 4, 23, 197 Laika 68\nFully Automated Luxury Lenin, Vladimir Ilych 5-10, 31, 48,\nCommunism 14, 184 50, 57, 85, 107, 126, 135, 137,\n163, 168, 174-5, 191\nGaddafi, Muammar 139 Leninism 2, 26, 31, 37, 78, 87, 147,\nGagarin, Yuri 68, 205 166, 175, 177, 186-7, 192\nGilly, Adolfo 48-9, 51, 62, 74-5, 77, 197-9 > ? ? >",
+    "normalized_text": "Second World Congress 52-3 204\nThird World Congress 58-9, Korea 56, 63-4, 67, 82, 163,\n204 Korolev, Sergei 34-35, 68\nFourth World Congress 62-3 Krivine, Alain 112\nSixth World Congress 74-6 Kronstadt uprising 8-9, 197, 200,\nUnified Secretariat 100, 112 202\nFrondizi, Silvio 65, 132\nfull communism 4, 23, 197 Laika 68\nFully Automated Luxury Lenin, Vladimir Ilych 5-10, 31, 48,\nCommunism 14, 184 50, 57, 85, 107, 126, 135, 137,\n163, 168, 174-5, 191\nGaddafi, Muammar 139 Leninism 2, 26, 31, 37, 78, 87, 147,\nGagarin, Yuri 68, 205 166, 175, 177, 186-7, 192\nGilly, Adolfo 48-9, 51, 62, 74-5, 77, 197-9 > ? ? >",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p260-s007",
+    "chapter": "index",
+    "kind": "index_entry",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 260,
+      "ocr_confidence": 91,
+      "section": "索引"
+    },
+    "source_text": "78, 84, 90, 92-3, 96, 99, 101-2, .",
+    "normalized_text": "78, 84, 90, 92-3, 96, 99, 101-2, .",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p260-s008",
+    "chapter": "index",
+    "kind": "index_entry",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 260,
+      "ocr_confidence": 91,
+      "section": "索引"
+    },
+    "source_text": "137-8, 142-3, 161, 203-4, 206 Leone, Marijo 124, 140-1, 144, 148\nGrant, Ted 63 Leone, Piero 61, 78-9, 82, 84, 87,\nGreece 41, 80, 123, 139, 162, 165 111, 121-5, 127, 138-40,\nGrupo Cuarta Internacional (GCI) ; 142-5, 148, 180, 205",
+    "normalized_text": "137-8, 142-3, 161, 203-4, 206 Leone, Marijo 124, 140-1, 144, 148\nGrant, Ted 63 Leone, Piero 61, 78-9, 82, 84, 87,\nGreece 41, 80, 123, 139, 162, 165 111, 121-5, 127, 138-40,\nGrupo Cuarta Internacional (GCI) ; 142-5, 148, 180, 205",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p260-s009",
+    "chapter": "index",
+    "kind": "index_entry",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 260,
+      "ocr_confidence": 91,
+      "section": "索引"
+    },
+    "source_text": "46-50, 52, 58-61, 85, 106-7, _ Filly, John 11",
+    "normalized_text": "46-50, 52, 58-61, 85, 106-7, _ Filly, John 11",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p260-s010",
+    "chapter": "index",
+    "kind": "index_entry",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 260,
+      "ocr_confidence": 91,
+      "section": "索引"
+    },
+    "source_text": "168, 172, 203-4 Lora, Guillermo 53, 62, 110\nGuatemala 15, 88, 91, 94-7,",
+    "normalized_text": "168, 172, 203-4 Lora, Guillermo 53, 62, 110\nGuatemala 15, 88, 91, 94-7,",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p260-s011",
+    "chapter": "index",
+    "kind": "index_entry",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 260,
+      "ocr_confidence": 91,
+      "section": "索引"
+    },
+    "source_text": "99-104, 165 Maitan, Livio 63, 67, 73-5, 77-9,",
+    "normalized_text": "99-104, 165 Maitan, Livio 63, 67, 73-5, 77-9,",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p260-s012",
+    "chapter": "index",
+    "kind": "index_entry",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 260,
+      "ocr_confidence": 91,
+      "section": "索引"
+    },
+    "source_text": "MR-13 94-101, 119 81, 100-1, 123, 125, 204\nGuevara, Che 65, 76, 81, 89-93, Mandel, Ernest 63, 67, 75-7, 82, 85,",
+    "normalized_text": "MR-13 94-101, 119 81, 100-1, 123, 125, 204\nGuevara, Che 65, 76, 81, 89-93, Mandel, Ernest 63, 67, 75-7, 82, 85,",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p260-s013",
+    "chapter": "index",
+    "kind": "index_entry",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 260,
+      "ocr_confidence": 91,
+      "section": "索引"
+    },
+    "source_text": "98-9, 123, 155, 205 115, 186",
+    "normalized_text": "98-9, 123, 155, 205 115, 186",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p260-s014",
+    "chapter": "index",
+    "kind": "index_entry",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 260,
+      "ocr_confidence": 91,
+      "section": "索引"
+    },
+    "source_text": "Gulags 10, 34-5 Mangan, Terrance 38-9, 51, 76-7",
+    "normalized_text": "Gulags 10, 34-5 Mangan, Terrance 38-9, 51, 76-7",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p260-s015",
+    "chapter": "index",
+    "kind": "index_entry",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 260,
+      "ocr_confidence": 91,
+      "section": "索引"
+    },
+    "source_text": "Manhattan Project 12, 43, 203\nHaiti 1, 196, 198 Marx, Karl 13, 31, 36, 53, 106, 123,\nHansen, Josef 41, 81, 140 125, 130, 137, 169, 174-5, 187,\nHegel, Georg Wilhem Friedrich 60, 193, 196-9",
+    "normalized_text": "Manhattan Project 12, 43, 203\nHaiti 1, 196, 198 Marx, Karl 13, 31, 36, 53, 106, 123,\nHansen, Josef 41, 81, 140 125, 130, 137, 169, 174-5, 187,\nHegel, Georg Wilhem Friedrich 60, 193, 196-9",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p260-s016",
+    "chapter": "index",
+    "kind": "index_entry",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 260,
+      "ocr_confidence": 91,
+      "section": "索引"
+    },
+    "source_text": "63, 130, 137, 187, 196 memes 14, 184-6, 190, 199\nHussein, Sadaam 139 Men in Black 173, 179\nIraq 1, 56, 139, 183, 198 Men in Red 179-80, 206",
+    "normalized_text": "63, 130, 137, 187, 196 memes 14, 184-6, 190, 199\nHussein, Sadaam 139 Men in Black 173, 179\nIraq 1, 56, 139, 183, 198 Men in Red 179-80, 206",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p260-s017",
+    "chapter": "index",
+    "kind": "index_entry",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 260,
+      "ocr_confidence": 91,
+      "section": "索引"
+    },
+    "source_text": "247",
+    "normalized_text": "247",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p261-s001",
+    "chapter": "index",
+    "kind": "index_entry",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 261,
+      "ocr_confidence": 93,
+      "section": "索引"
+    },
+    "source_text": "I WANT TO BELIEVE\nMexico 15, 19, 28, 29, 30, 46, 54, 80, Previtera, Candida (Sierra) x, 43,\n85, 94-5, 100-2, 112, 114, 127, 77, 87, 117, 120-2, 143, 148,\n137, 165, 182 154, 168\nMichelangelo 73, 79, 149 Proletkult 6, 9\nMinazzoli, Dante 49, 55, 77, 79,\n106-7, 143, 154, 166-71, Rega, Lopez 130-3, 135, 206\n173-5, 178, 183 revolutionary morality 32, 84, 96-7,\nmonolothism 5, 63, 87, 105, 107, 142 138, 143, 145, 151-3, 168, 206\nMoreno, Nahuel 48, 52-4, 58-9, Rey, Esteban 29, 31, 39, 48-9, 51\n62-4, 67, 110, 132-3, 164,186 Rivera, Diego 28-9, 49\nMusk, Elon 184 Roscosmos 150, 187\nRoswell incident 1, 54, 170, 179\nNational Aeronautics and Space Russia 5-9, 13, 15, 19-20, 27-8, 35,\nAdministration (NASA) 13, 42-4, 130, 150, 163, 167, 170,\n109, 128, 205 179, 183-4, 186, 196, 201-2,\nneo-Posadism 2, 14, 184-90, 193, 206\n195, 199 Sagan, Carl 12-15, 169, 189, 205\nNuclear war 2, 14, 43, 54, 67-8, Schachtman, Max 53\n81-3, 90, 98, 113, 146, 150, Schulz, Paul 51, 66, 166, 172-5,\n156, 164, 170, 174, 184, 187, 183, 206\n189, 195, 197 Search for Extraterrestrial Life\nsee also Final settlements of (SETI) 11-14, 169, 186, 205\naccounts Second International 36, 201\nSendic, Alberto 52-4, 56, 58-9, 61,\nPablo, Michel 52-9, 62-3, 65-7, 77, 80, 84, 125-6, 140, 154, 204\n74-8, 116, 161, 192, 204 Sendic, Raul 117, 119\nPedagogy 148, 150 Shklovksy, Iosef 12-13, 205\nPeru 51, 54, 62, 84, 88 shoemaking 24, 28-9, 31, 39, 45,\nPeron, Eva 48, 135 81, 202\nPeron, Isabel 130, 135 soccer 21-4, 29, 49, 80, 88, 129,\nPerén, Juan Domingo 43-8, 60, 140, 156, 202\n64-5, 113, 130, 135, 163, Soviet Union (USSR) 9-10, 12, 15,\n203-4, 206 25, 27, 30, 34-5, 37-40, 43, 54,\nPonomarey, Boris 125-6 57, 69, 81, 83, 87, 89-92, 95-6,\nPOUM 26-30 98, 100, 109, 112, 115-16, 121,\nPosadas, J. x, 1-2, 10, 14-15, 19, 125-6, 130, 148, 150, 158, 161,\n20-1, 27-30, 39-40, 46-56, 167-8, 173, 175, 184, 186-7,\n58-9, 61-7, 69-71, 73, 75-88, 201, 204, 206\n91, 93-6, 99-106, 108-12, Socialist Party\n114-22, 124-7, 129, 133-5, of Argentina 4, 20, 24-5, 27-29,\n137-64, 165-6, 168-9, 171-3, 31, 46-9, 63, 202\n175-6, 183-4, 186, 189-92, of Italy 123, 229\n195, 197-9, 201, 203-7 of Sweden 121, 161\n248",
+    "normalized_text": "I WANT TO BELIEVE\nMexico 15, 19, 28, 29, 30, 46, 54, 80, Previtera, Candida (Sierra) x, 43,\n85, 94-5, 100-2, 112, 114, 127, 77, 87, 117, 120-2, 143, 148,\n137, 165, 182 154, 168\nMichelangelo 73, 79, 149 Proletkult 6, 9\nMinazzoli, Dante 49, 55, 77, 79,\n106-7, 143, 154, 166-71, Rega, Lopez 130-3, 135, 206\n173-5, 178, 183 revolutionary morality 32, 84, 96-7,\nmonolothism 5, 63, 87, 105, 107, 142 138, 143, 145, 151-3, 168, 206\nMoreno, Nahuel 48, 52-4, 58-9, Rey, Esteban 29, 31, 39, 48-9, 51\n62-4, 67, 110, 132-3, 164,186 Rivera, Diego 28-9, 49\nMusk, Elon 184 Roscosmos 150, 187\nRoswell incident 1, 54, 170, 179\nNational Aeronautics and Space Russia 5-9, 13, 15, 19-20, 27-8, 35,\nAdministration (NASA) 13, 42-4, 130, 150, 163, 167, 170,\n109, 128, 205 179, 183-4, 186, 196, 201-2,\nneo-Posadism 2, 14, 184-90, 193, 206\n195, 199 Sagan, Carl 12-15, 169, 189, 205\nNuclear war 2, 14, 43, 54, 67-8, Schachtman, Max 53\n81-3, 90, 98, 113, 146, 150, Schulz, Paul 51, 66, 166, 172-5,\n156, 164, 170, 174, 184, 187, 183, 206\n189, 195, 197 Search for Extraterrestrial Life\nsee also Final settlements of (SETI) 11-14, 169, 186, 205\naccounts Second International 36, 201\nSendic, Alberto 52-4, 56, 58-9, 61,\nPablo, Michel 52-9, 62-3, 65-7, 77, 80, 84, 125-6, 140, 154, 204\n74-8, 116, 161, 192, 204 Sendic, Raul 117, 119\nPedagogy 148, 150 Shklovksy, Iosef 12-13, 205\nPeru 51, 54, 62, 84, 88 shoemaking 24, 28-9, 31, 39, 45,\nPeron, Eva 48, 135 81, 202\nPeron, Isabel 130, 135 soccer 21-4, 29, 49, 80, 88, 129,\nPerén, Juan Domingo 43-8, 60, 140, 156, 202\n64-5, 113, 130, 135, 163, Soviet Union (USSR) 9-10, 12, 15,\n203-4, 206 25, 27, 30, 34-5, 37-40, 43, 54,\nPonomarey, Boris 125-6 57, 69, 81, 83, 87, 89-92, 95-6,\nPOUM 26-30 98, 100, 109, 112, 115-16, 121,\nPosadas, J. x, 1-2, 10, 14-15, 19, 125-6, 130, 148, 150, 158, 161,\n20-1, 27-30, 39-40, 46-56, 167-8, 173, 175, 184, 186-7,\n58-9, 61-7, 69-71, 73, 75-88, 201, 204, 206\n91, 93-6, 99-106, 108-12, Socialist Party\n114-22, 124-7, 129, 133-5, of Argentina 4, 20, 24-5, 27-29,\n137-64, 165-6, 168-9, 171-3, 31, 46-9, 63, 202\n175-6, 183-4, 186, 189-92, of Italy 123, 229\n195, 197-9, 201, 203-7 of Sweden 121, 161\n248",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p262-s001",
+    "chapter": "index",
+    "kind": "index_entry",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 262,
+      "ocr_confidence": 93,
+      "section": "索引"
+    },
+    "source_text": "INDEX\nSocialist Workers Party (SWP) 30, Trump, Donald 163, 186, 193\n51-3, 61-2, 67, 104, 115, 202 Tsiolkovsky, Konstantine 9, 34, 68,\nSpain 23, 25-6, 30, 64, 80, 162, 167, 201\n164-5, 175, 201\nsplits 10, 31, 36, 39, 58, 62-63, UFOs 1, 42-3, 54-55, 108-9, 113,\n74-8, 81, 85, 101, 105, 111, 164, 170-1, 174, 179-80,\n116, 152, 164, 175, 204-5, 228 183-7, 205\nSputnik 10, 68-9, 204 ufology 15, 168-71, 173-4, 178-80,\nStalin, Josef 10, 15, 27-8, 30, 34-5, 206\n37, 39-41, 44, 55, 87, 123,175, | Uruguay 15, 38, 56, 58-9, 61-2, 75,\n191, 203-4 77, 86, 91, 106, 116-21, 135,\nStalinism 26, 27-8, 30, 37, 39-41, 141, 162, 165, 189, 205-7\n56-7, 62-3, 67, 80, 92, 97, 115, Frente Amplio (Broad Front,\n166, 187, 190, 192, 205 Uruguay) 127, 162, 207\nStar Trek 178-9\nSun Ra Arkestra 183 Vallee, Jacques 174\nVietnam 67, 82, 98, 111, 114, 148,\ntango 21-2, 27, 38, 54, 88, 129 170, 204\nThird International (Communist Von Braun, Werner 42, 68\nInternational, or Comintern) Voz Proletaria 47-8, 50-1, 91, 106,\n10, 28, 30, 36, 107, 146, 191-2, 116, 134, 162, 165, 203\n202\nTrotsky, Leon 6, 8-10, 26-41, 42-3, Wells, H.G. 4-5, 9, 43, 168\n46-8, 53, 55-7, 78, 85-6, 114,\n137, 158, 167, 175, 191, 198, yerba mate 40, 88, 120, 129, 143,\n200, 202-3 151, 153\nHistory of the Russian Revolution Yon Sosa, Marco Antonio 15, 205,\n15 94-7, 99-101\nIn Defense of Marxism 85 Yrigoyen, Hipdlito 19-20, 22, 25,\nLeft Opposition 10, 27, 31, 35-6 31, 201-2\npermanent revolution 6, 9, 28, Yugoslavia 66, 121, 137, 153\n91, 161\nTransitional Program 31, 36-7 Zapatistas 182\n249",
+    "normalized_text": "INDEX\nSocialist Workers Party (SWP) 30, Trump, Donald 163, 186, 193\n51-3, 61-2, 67, 104, 115, 202 Tsiolkovsky, Konstantine 9, 34, 68,\nSpain 23, 25-6, 30, 64, 80, 162, 167, 201\n164-5, 175, 201\nsplits 10, 31, 36, 39, 58, 62-63, UFOs 1, 42-3, 54-55, 108-9, 113,\n74-8, 81, 85, 101, 105, 111, 164, 170-1, 174, 179-80,\n116, 152, 164, 175, 204-5, 228 183-7, 205\nSputnik 10, 68-9, 204 ufology 15, 168-71, 173-4, 178-80,\nStalin, Josef 10, 15, 27-8, 30, 34-5, 206\n37, 39-41, 44, 55, 87, 123,175, | Uruguay 15, 38, 56, 58-9, 61-2, 75,\n191, 203-4 77, 86, 91, 106, 116-21, 135,\nStalinism 26, 27-8, 30, 37, 39-41, 141, 162, 165, 189, 205-7\n56-7, 62-3, 67, 80, 92, 97, 115, Frente Amplio (Broad Front,\n166, 187, 190, 192, 205 Uruguay) 127, 162, 207\nStar Trek 178-9\nSun Ra Arkestra 183 Vallee, Jacques 174\nVietnam 67, 82, 98, 111, 114, 148,\ntango 21-2, 27, 38, 54, 88, 129 170, 204\nThird International (Communist Von Braun, Werner 42, 68\nInternational, or Comintern) Voz Proletaria 47-8, 50-1, 91, 106,\n10, 28, 30, 36, 107, 146, 191-2, 116, 134, 162, 165, 203\n202\nTrotsky, Leon 6, 8-10, 26-41, 42-3, Wells, H.G. 4-5, 9, 43, 168\n46-8, 53, 55-7, 78, 85-6, 114,\n137, 158, 167, 175, 191, 198, yerba mate 40, 88, 120, 129, 143,\n200, 202-3 151, 153\nHistory of the Russian Revolution Yon Sosa, Marco Antonio 15, 205,\n15 94-7, 99-101\nIn Defense of Marxism 85 Yrigoyen, Hipdlito 19-20, 22, 25,\nLeft Opposition 10, 27, 31, 35-6 31, 201-2\npermanent revolution 6, 9, 28, Yugoslavia 66, 121, 137, 153\n91, 161\nTransitional Program 31, 36-7 Zapatistas 182\n249",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p263-s001",
+    "chapter": "index",
+    "kind": "index_entry",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 263,
+      "ocr_confidence": 0,
+      "section": "索引"
+    },
+    "source_text": "",
+    "normalized_text": "",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": [
+      "OCR-derived; verify against page image before approval."
+    ]
+  },
+  {
+    "id": "p264-s001",
+    "chapter": "index",
+    "kind": "index_entry",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 264,
+      "ocr_confidence": 95,
+      "section": "索引"
+    },
+    "source_text": "The Pluto Press Newsletter\nHello friend of Pluto!\nWant to stay on top of the best radical books\nwe publish?",
+    "normalized_text": "The Pluto Press Newsletter\nHello friend of Pluto!\nWant to stay on top of the best radical books\nwe publish?",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p264-s002",
+    "chapter": "index",
+    "kind": "index_entry",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 264,
+      "ocr_confidence": 95,
+      "section": "索引"
+    },
+    "source_text": "Then sign up to be the first to hear about our\nnew books, as well as special events,\npodcasts and videos.",
+    "normalized_text": "Then sign up to be the first to hear about our\nnew books, as well as special events,\npodcasts and videos.",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p264-s003",
+    "chapter": "index",
+    "kind": "index_entry",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 264,
+      "ocr_confidence": 95,
+      "section": "索引"
+    },
+    "source_text": "You'll also get 50% off your first order with us\nwhen you sign up.",
+    "normalized_text": "You'll also get 50% off your first order with us\nwhen you sign up.",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p264-s004",
+    "chapter": "index",
+    "kind": "index_entry",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 264,
+      "ocr_confidence": 95,
+      "section": "索引"
+    },
+    "source_text": "Come and join us!",
+    "normalized_text": "Come and join us!",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  },
+  {
+    "id": "p264-s005",
+    "chapter": "index",
+    "kind": "index_entry",
+    "source_locator": {
+      "file": "source/I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+      "page": 264,
+      "ocr_confidence": 95,
+      "section": "索引"
+    },
+    "source_text": "Go to bit.ly/PlutoNewsletter",
+    "normalized_text": "Go to bit.ly/PlutoNewsletter",
+    "target_text": "",
+    "status": "untranslated",
+    "term_refs": [],
+    "target_language_original": null,
+    "notes": []
+  }
+]

@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-16",
+  "source_sha256": "5f54ba8f29a7557a95b959ad5092a7c7d7d917fb6f5b11d16ce8fb14c8163f0c",
+  "segment_snapshot": "work/segments-review-20261117-105.jsonl",
+  "segment_snapshot_sha256": "a49a9a24f0c55aac99c2a7271699c255c2e6ec0b805ad6b46b2673a97ac7eb3b",
+  "segments": 2158,
+  "status_counts": {
+    "reviewed": 901,
+    "retain_source": 600,
+    "excluded": 657
+  },
+  "formal_outputs": {
+    "docx": {
+      "path": "F:\\学习资料\\待翻译文件\\i-want-to-believe-posadism\\output\\《我想相信：波萨达主义、不明飞行物与末日共产主义》_可编辑.docx",
+      "sha256": "f5338d38c71f45ce6f641b1045797551bb84c6883e0d6279e5ed06954a2fc1ac",
+      "bytes": 3164341
+    },
+    "pdf": {
+      "path": "F:\\学习资料\\待翻译文件\\i-want-to-believe-posadism\\output\\《我想相信：波萨达主义、不明飞行物与末日共产主义》_印刷版.pdf",
+      "sha256": "90341defd5cd75414d0a2a11733ca780ef3702143a4770869edb56749c2f9762",
+      "bytes": 3551725
+    },
+    "epub": {
+      "path": "F:\\学习资料\\待翻译文件\\i-want-to-believe-posadism\\output\\《我想相信：波萨达主义、不明飞行物与末日共产主义》_阅读版.epub",
+      "sha256": "922738c18c366605e4b83d8c4c6fa65848077e7b7c89b365f2373f58f144c100",
+      "bytes": 3143980
+    }
+  },
+  "pdf": {
+    "pages": 217,
+    "page_size_pt": [
+      481.89,
+      680.287
+    ],
+    "searchable_pages": 217
+  },
+  "visual_audit": {
+    "pages": 217,
+    "passed": true,
+    "report": "qa/visual-audit-20261117-107.json"
+  },
+  "epubcheck": {
+    "version": "5.4.0",
+    "passed": true,
+    "report": "qa/epub-audit-20261117-107.json"
+  },
+  "figures": {
+    "declared": 6,
+    "inserted": 6,
+    "manifest": "work/assets/figures/manifest.json"
+  },
+  "notes": {
+    "current_registry": "work/note-registry-consolidated-20261117-105.jsonl",
+    "entries": 104,
+    "native_ooxml_validated": false,
+    "apparatus": "structured endnote section; body markers retained"
+  },
+  "open_gates": [
+    "索引页码尚未换算为中文版最终页码",
+    "DOCX未含Word原生footnotes/endnotes部件，当前为结构化尾注段落",
+    "目录/书签/交叉链接尚未完成出版级域更新",
+    "需完成最终逐页人工视觉复核（自动审计已通过）"
+  ],
+  "next": "修复并验证原生尾注、重建中文目录/书签/索引页码后再宣称出版级终稿。"
+}

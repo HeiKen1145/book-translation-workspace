@@ -1,0 +1,396 @@
+﻿{
+  "segments": 4125,
+  "scope_segments": 147,
+  "chapter_filter": "8",
+  "status_counts": {
+    "reviewed": 101,
+    "structure": 1,
+    "retain_source": 45
+  },
+  "kind_counts": {
+    "heading": 2,
+    "paragraph": 100,
+    "endnote": 45
+  },
+  "chapter_status_counts": {
+    "8": {
+      "reviewed": 101,
+      "structure": 1,
+      "retain_source": 45
+    }
+  },
+  "mojibake_ids": [],
+  "whitespace_ids": [
+    "fn-0169",
+    "fn-0170",
+    "fn-0171",
+    "fn-0172",
+    "fn-0173",
+    "fn-0174",
+    "fn-0175",
+    "fn-0176",
+    "fn-0177",
+    "fn-0178",
+    "fn-0179",
+    "fn-0180",
+    "fn-0181",
+    "fn-0182",
+    "fn-0183",
+    "fn-0184",
+    "fn-0185",
+    "fn-0186",
+    "fn-0187",
+    "fn-0188",
+    "fn-0189",
+    "fn-0190",
+    "fn-0191",
+    "fn-0192",
+    "fn-0193",
+    "fn-0194",
+    "fn-0195",
+    "fn-0196",
+    "fn-0197",
+    "fn-0198",
+    "fn-0199",
+    "fn-0200",
+    "fn-0201",
+    "fn-0202",
+    "fn-0203",
+    "fn-0204",
+    "fn-0205",
+    "fn-0206",
+    "fn-0207",
+    "fn-0208",
+    "fn-0209",
+    "fn-0210",
+    "fn-0211",
+    "fn-0212",
+    "fn-0213"
+  ],
+  "marker_mismatches": [],
+  "latin_heavy": [],
+  "number_mismatches": [
+    {
+      "id": "8-s0001",
+      "source_only": {
+        "8": 1
+      },
+      "target_only": {}
+    },
+    {
+      "id": "8-s0003",
+      "source_only": {},
+      "target_only": {
+        "7": 1,
+        "8": 1,
+        "9": 1
+      }
+    },
+    {
+      "id": "8-s0004",
+      "source_only": {},
+      "target_only": {
+        "6": 1
+      }
+    },
+    {
+      "id": "8-s0005",
+      "source_only": {},
+      "target_only": {
+        "8": 1
+      }
+    },
+    {
+      "id": "8-s0011",
+      "source_only": {},
+      "target_only": {
+        "4": 1
+      }
+    },
+    {
+      "id": "8-s0015",
+      "source_only": {},
+      "target_only": {
+        "8": 1
+      }
+    },
+    {
+      "id": "8-s0019",
+      "source_only": {
+        "9": 1,
+        "11": 1
+      },
+      "target_only": {}
+    },
+    {
+      "id": "8-s0020",
+      "source_only": {
+        "50": 1
+      },
+      "target_only": {
+        "500": 1
+      }
+    },
+    {
+      "id": "8-s0022",
+      "source_only": {},
+      "target_only": {
+        "11": 1
+      }
+    },
+    {
+      "id": "8-s0026",
+      "source_only": {},
+      "target_only": {
+        "2": 1
+      }
+    },
+    {
+      "id": "8-s0027",
+      "source_only": {},
+      "target_only": {
+        "5": 1
+      }
+    },
+    {
+      "id": "8-s0031",
+      "source_only": {},
+      "target_only": {
+        "2": 1
+      }
+    },
+    {
+      "id": "8-s0032",
+      "source_only": {},
+      "target_only": {
+        "5": 1
+      }
+    },
+    {
+      "id": "8-s0033",
+      "source_only": {},
+      "target_only": {
+        "1": 1
+      }
+    },
+    {
+      "id": "8-s0034",
+      "source_only": {},
+      "target_only": {
+        "2": 1
+      }
+    },
+    {
+      "id": "8-s0036",
+      "source_only": {},
+      "target_only": {
+        "3": 1
+      }
+    },
+    {
+      "id": "8-s0038",
+      "source_only": {},
+      "target_only": {
+        "4": 1,
+        "9": 1
+      }
+    },
+    {
+      "id": "8-s0039",
+      "source_only": {},
+      "target_only": {
+        "5": 2
+      }
+    },
+    {
+      "id": "8-s0043",
+      "source_only": {},
+      "target_only": {
+        "7": 1
+      }
+    },
+    {
+      "id": "8-s0044",
+      "source_only": {
+        "3.5": 1
+      },
+      "target_only": {
+        "350": 1
+      }
+    },
+    {
+      "id": "8-s0048",
+      "source_only": {},
+      "target_only": {
+        "4": 1
+      }
+    },
+    {
+      "id": "8-s0049",
+      "source_only": {},
+      "target_only": {
+        "7": 1
+      }
+    },
+    {
+      "id": "8-s0050",
+      "source_only": {},
+      "target_only": {
+        "8": 2
+      }
+    },
+    {
+      "id": "8-s0053",
+      "source_only": {},
+      "target_only": {
+        "8": 1
+      }
+    },
+    {
+      "id": "8-s0054",
+      "source_only": {},
+      "target_only": {
+        "90": 1
+      }
+    },
+    {
+      "id": "8-s0056",
+      "source_only": {
+        "8": 1
+      },
+      "target_only": {
+        "82": 1
+      }
+    },
+    {
+      "id": "8-s0058",
+      "source_only": {},
+      "target_only": {
+        "82": 1,
+        "52": 1
+      }
+    },
+    {
+      "id": "8-s0059",
+      "source_only": {
+        "199": 1
+      },
+      "target_only": {
+        "20": 1,
+        "90": 1
+      }
+    },
+    {
+      "id": "8-s0060",
+      "source_only": {
+        "8": 1
+      },
+      "target_only": {
+        "5": 1,
+        "82": 1
+      }
+    },
+    {
+      "id": "8-s0062",
+      "source_only": {
+        "7": 1
+      },
+      "target_only": {
+        "17": 1
+      }
+    },
+    {
+      "id": "8-s0065",
+      "source_only": {},
+      "target_only": {
+        "2": 1
+      }
+    },
+    {
+      "id": "8-s0066",
+      "source_only": {},
+      "target_only": {
+        "6": 1
+      }
+    },
+    {
+      "id": "8-s0067",
+      "source_only": {},
+      "target_only": {
+        "8": 1
+      }
+    },
+    {
+      "id": "8-s0068",
+      "source_only": {},
+      "target_only": {
+        "8": 1
+      }
+    },
+    {
+      "id": "8-s0069",
+      "source_only": {},
+      "target_only": {
+        "8": 1
+      }
+    },
+    {
+      "id": "8-s0072",
+      "source_only": {},
+      "target_only": {
+        "19": 1
+      }
+    },
+    {
+      "id": "8-s0074",
+      "source_only": {},
+      "target_only": {
+        "82": 1
+      }
+    },
+    {
+      "id": "8-s0080",
+      "source_only": {},
+      "target_only": {
+        "5": 1
+      }
+    },
+    {
+      "id": "8-s0085",
+      "source_only": {},
+      "target_only": {
+        "8": 1,
+        "25": 1
+      }
+    },
+    {
+      "id": "8-s0090",
+      "source_only": {},
+      "target_only": {
+        "8": 1
+      }
+    },
+    {
+      "id": "8-s0093",
+      "source_only": {},
+      "target_only": {
+        "7": 1
+      }
+    },
+    {
+      "id": "8-s0096",
+      "source_only": {},
+      "target_only": {
+        "7": 1,
+        "8": 1
+      }
+    },
+    {
+      "id": "8-s0099",
+      "source_only": {},
+      "target_only": {
+        "13": 1
+      }
+    }
+  ]
+}

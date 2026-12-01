@@ -1,0 +1,34 @@
+[
+  {
+    "issue_id": "PR-BOOK01-120",
+    "id": "7-s0043",
+    "category": "place-name localization",
+    "old": "20世纪70年代的Poland证明",
+    "new": "20世纪70年代的波兰证明",
+    "evidence": "Use the established mainland Chinese country name in running prose."
+  },
+  {
+    "issue_id": "PR-BOOK01-121",
+    "id": "7-s0043",
+    "category": "place-name localization",
+    "old": "Poland未能执行",
+    "new": "波兰未能执行",
+    "evidence": "Remove the second residual English country name in the same segment."
+  },
+  {
+    "issue_id": "PR-BOOK01-122",
+    "id": "7-s0058",
+    "category": "personal name localization",
+    "old": "Adrian Wood提供。",
+    "new": "阿德里安·伍德提供。",
+    "evidence": "Use the Chinese name form already established elsewhere in the book."
+  },
+  {
+    "issue_id": "PR-BOOK01-123",
+    "id": "7-s0059",
+    "category": "quotation fidelity",
+    "old": "中国应当比我们任何国家都做得更好，设计出新的制度。",
+    "new": "中国应当比我们任何一方都做得更好，设计出新的制度。",
+    "evidence": "Authority says ‘better than any of us’; 国家 is an unsupported narrowing of the quoted pronoun."
+  }
+]

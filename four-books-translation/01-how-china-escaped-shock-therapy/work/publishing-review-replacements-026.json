@@ -1,0 +1,18 @@
+[
+  {
+    "issue_id": "PR-BOOK01-081",
+    "id": "3-s0059",
+    "category": "Chinese academic style",
+    "old": "巨额军费就必须承担，恢复生产和财政收入也注定缓慢。",
+    "new": "就必须承担巨额军费开支，恢复生产和财政收入也注定缓慢。",
+    "evidence": "Repair the missing object of 承担 while preserving the authority’s causal sequence."
+  },
+  {
+    "issue_id": "PR-BOOK01-082",
+    "id": "3-s0059",
+    "category": "logical fidelity",
+    "old": "这既推翻了美国向国民党提供贷款所附条件的逻辑，也违背了诺贝尔经济学奖得主托马斯·萨金特（Thomas Sargent，1982）等著名新古典经济学家的论断。",
+    "new": "这既推翻了美国向国民党提供贷款所附条件的逻辑，也击破了诺贝尔经济学奖得主托马斯·萨金特（Thomas Sargent，1982）等著名新古典经济学家的论断。",
+    "evidence": "The successful stabilization disproved the claims; 违背 reverses the logical relation."
+  }
+]

@@ -1,0 +1,119 @@
+{
+  "path": "F:\\学习资料\\待翻译文件\\chinas-rising-foreign-ministry\\output\\第一章_中文清样_待审.pdf",
+  "pages": 27,
+  "page_sizes_points": [
+    [
+      481.89,
+      680.287
+    ]
+  ],
+  "encrypted": false,
+  "extracted_characters": 28350,
+  "semantic_groups": 108,
+  "missing_target_group_ids": [],
+  "subsequence_only_group_ids": [
+    "ch01-s0007",
+    "ch01-s0016",
+    "ch01-s0018",
+    "ch01-s0019",
+    "ch01-s0021",
+    "ch01-s0040",
+    "ch01-s0047",
+    "ch01-s0050",
+    "ch01-s0083",
+    "ch01-s0084",
+    "ch01-s0107",
+    "ch01-s0108",
+    "ch01-s0110",
+    "ch01-s0111",
+    "ch01-s0114",
+    "ch01-s0119"
+  ],
+  "body_sequence_complete": true,
+  "footnote_sequence_complete": true,
+  "footnote_page_map": {
+    "ch01-n0001": [
+      1
+    ],
+    "ch01-n0002": [
+      1
+    ],
+    "ch01-n0004": [
+      1
+    ],
+    "ch01-n0005": [
+      3
+    ],
+    "ch01-n0006": [
+      4
+    ],
+    "ch01-n0007": [
+      4
+    ],
+    "ch01-n0008": [
+      9
+    ],
+    "ch01-n0009": [
+      9
+    ],
+    "ch01-n0010": [
+      11
+    ],
+    "ch01-n0011": [
+      11
+    ],
+    "ch01-n0012": [
+      11
+    ],
+    "ch01-n0013": [
+      18
+    ],
+    "ch01-n0014": [
+      18
+    ],
+    "ch01-n0015": [
+      18
+    ],
+    "ch01-n0016": [
+      23
+    ],
+    "ch01-n0017": [
+      23
+    ],
+    "ch01-n0018": [
+      24
+    ],
+    "ch01-n0019": [
+      25
+    ],
+    "ch01-n0020": [
+      26
+    ],
+    "ch01-n0021": [
+      27
+    ]
+  },
+  "split_or_missing_footnote_ids": [],
+  "fonts": [
+    {
+      "base_font": "",
+      "subtype": "/Type3",
+      "embedded": true,
+      "renders_text": true
+    },
+    {
+      "base_font": "/DAAAAA+TimesNewRomanPSMT",
+      "subtype": "/TrueType",
+      "embedded": true,
+      "renders_text": true
+    }
+  ],
+  "all_rendering_fonts_embedded": true,
+  "link_annotations": {
+    "count": 40,
+    "valid_targets": 40,
+    "same_page_targets": 40,
+    "cross_page_links": []
+  },
+  "passed": true
+}

@@ -1,0 +1,162 @@
+[
+  {
+    "issue_id": "PR-BOOK01-232",
+    "id": "3-s0049",
+    "category": "quotation fidelity",
+    "old": "依薛暮桥之见，物资匮乏时期，粮食和棉花比金银更有价值，因为金银既不能充饥，也不能御寒（转引自Lai，2011，第159页）。",
+    "new": "薛暮桥说：“物资匮乏时期，粮食和棉花比金银更有价值，因为金银既不能充饥，也不能御寒。”（转引自Lai，2011，第159页）",
+    "evidence": "The source presents Xue's wording as a direct quotation; preserve quotation status."
+  },
+  {
+    "issue_id": "PR-BOOK01-233",
+    "id": "fn-0059",
+    "category": "quotation fidelity",
+    "old": "Liu和Wu（1986，第17页）估计，共产党接管政权时产出下降如下：同1937年以前的峰值年份相比，1949年农业产值下降20%以上，其中粮食产量下降22.1%，棉花产量下降48%，生猪数量下降26.1%；工业产值骤降50%，其中重工业产量下降70%，轻工业产量下降30%。",
+    "new": "Liu和Wu（1986，第17页）估计，共产党接管政权时产出下降如下：“同1937年以前的峰值年份相比，1949年农业产值下降20%以上，其中粮食产量下降22.1%，棉花产量下降48%，生猪数量下降26.1%；工业产值骤降50%，其中重工业产量下降70%，轻工业产量下降30%。”",
+    "evidence": "Preserve the long direct quotation and its statistical scope."
+  },
+  {
+    "issue_id": "PR-BOOK01-234",
+    "id": "4-s0006",
+    "category": "quotation fidelity",
+    "old": "谈到出访经历时，邓力群感慨说，西方国家如今繁荣富裕，社会文明有礼，根本看不出革命的迹象。",
+    "new": "谈到出访经历时，邓力群感慨说，西方国家如今繁荣富裕，社会文明有礼：“根本看不出革命的迹象。”",
+    "evidence": "Retain the quoted concluding sentence."
+  },
+  {
+    "issue_id": "PR-BOOK01-235",
+    "id": "4-s0015",
+    "category": "quotation fidelity",
+    "old": "认为，中国当时的物价是世界上最稳定的（2011［1984］，第109页）。但他也警告说，共产党执政期间，人们往往把稳定物价等同于冻结物价，没有认识到商品价格有升有降往往是经济发展的必要条件（同上）。",
+    "new": "认为：“中国当时的物价是世界上最稳定的。”（2011［1984］，第109页）但他也警告说：“共产党执政期间，人们往往把稳定物价等同于冻结物价，没有认识到商品价格有升有降往往是经济发展的必要条件。”（同上）",
+    "evidence": "The source marks both statements as direct quotations."
+  },
+  {
+    "issue_id": "PR-BOOK01-236",
+    "id": "4-s0102",
+    "category": "quotation fidelity",
+    "old": "在他看来，只能在工农业增长过程中加以解决，而且解决方式应当促进工农业增长。",
+    "new": "在他看来，这个问题“只能在工农业增长过程中加以解决，而且解决方式应当促进工农业增长”。",
+    "evidence": "Preserve the source's direct quoted formulation."
+  },
+  {
+    "issue_id": "PR-BOOK01-237",
+    "id": "fn-0084",
+    "category": "quotation fidelity",
+    "old": "薛暮桥（1981，第180页）也作了同样观察：1977年人均粮食产量与1957年大致相当，棉花总产量仍停留在1965年水平。",
+    "new": "薛暮桥（1981，第180页）也作了同样观察：“1977年人均粮食产量与1957年大致相当，棉花总产量仍停留在1965年水平。”",
+    "evidence": "Preserve the direct quotation."
+  },
+  {
+    "issue_id": "PR-BOOK01-238",
+    "id": "5-s0036",
+    "category": "quotation fidelity",
+    "old": "薛暮桥认为，社会主义国家经常有意识地运用价值规律调节生产，通过价格政策运用价值规律，调节各种产品的生产和销售（同上）。",
+    "new": "薛暮桥认为，社会主义国家“经常有意识地运用价值规律调节生产，通过价格政策运用价值规律，调节各种产品的生产和销售”（同上）。",
+    "evidence": "Preserve the quoted passage and its scope."
+  },
+  {
+    "issue_id": "PR-BOOK01-239",
+    "id": "5-s0057",
+    "category": "quotation fidelity",
+    "old": "陈云指出，当前经济形势是解放以来少有的好形势，但提醒政府必须关注物价上涨：",
+    "new": "陈云指出：“当前经济形势是解放以来少有的好形势。”但他提醒政府必须关注物价上涨：",
+    "evidence": "Preserve Chen Yun's quoted assessment before the following block quotation."
+  },
+  {
+    "issue_id": "PR-BOOK01-240",
+    "id": "5-s0061",
+    "category": "quotation fidelity",
+    "old": "他告诫必须保持物价基本稳定。他解释说，此前价格改革总体平稳，却也在市场上引起一些风波，有些地方风波还不小（同上，第335页）；尤其是烟酒提价后的反应被低估了（同上）。赵紫阳还说，价格变动后，一些地方群众紧张起来，抢购并囤积粮食、棉布、糖、毛料和火柴（同上）",
+    "new": "他告诫：“必须保持物价基本稳定。”他解释说，此前价格改革“总体平稳，却也在市场上引起一些风波，有些地方风波还不小”（同上，第335页）；尤其是烟酒提价后的反应被低估了（同上）。赵紫阳还说，价格变动后，“一些地方群众紧张起来，抢购并囤积粮食、棉布、糖、毛料和火柴”（同上）",
+    "evidence": "The source presents all three statements as direct quotations."
+  },
+  {
+    "issue_id": "PR-BOOK01-241",
+    "id": "5-s0084",
+    "category": "quotation fidelity",
+    "old": "被封住的压力迟早会冲破控制，通胀升到更高水平，价格和工资管制也不得不放弃（同上）。",
+    "new": "“被封住的压力迟早会冲破控制，通胀升到更高水平，价格和工资管制也不得不放弃”（同上）。",
+    "evidence": "Preserve Friedman's direct quotation."
+  },
+  {
+    "issue_id": "PR-BOOK01-242",
+    "id": "5-s0094",
+    "category": "quotation fidelity",
+    "old": "他告诉听众，有人考虑能否把市场同旧的指令性计划结合起来；他认为两套制度互不相容，不可能在保留指令性计划的同时采用市场调节（同上，第108页）。",
+    "new": "他告诉听众：“有人考虑能否把市场同旧的指令性计划结合起来。”他接着说：“我认为两套制度互不相容，不可能在保留指令性计划的同时采用市场调节。”（同上，第108页）",
+    "evidence": "Restore both direct quotations and the first-person stance."
+  },
+  {
+    "issue_id": "PR-BOOK01-243",
+    "id": "6-s0019",
+    "category": "quotation fidelity",
+    "old": "罗小朋说，他们由共同的朋友带进门，胡家门户开放，胡耀邦也愿意谈论任何问题。",
+    "new": "罗小朋说：“我们由共同的朋友带进门，胡家门户开放，胡耀邦也愿意谈论任何问题。”",
+    "evidence": "Preserve the interviewee's direct first-person quotation."
+  },
+  {
+    "issue_id": "PR-BOOK01-244",
+    "id": "6-s0103",
+    "category": "quotation fidelity",
+    "old": "还应按市场价格或浮动价格买卖其他物资，并利用信息、资金和外贸渠道方面的优势，为买卖双方牵线搭桥（同上）。",
+    "new": "还应“按市场价格或浮动价格买卖其他物资，并利用信息、资金和外贸渠道方面的优势，为买卖双方牵线搭桥”（同上）。",
+    "evidence": "Preserve the proposal's quoted wording."
+  },
+  {
+    "issue_id": "PR-BOOK01-245",
+    "id": "6-s0103",
+    "category": "quotation fidelity",
+    "old": "通过吞吐购销稳定价格（同上）。",
+    "new": "“通过吞吐购销稳定价格”（同上）。",
+    "evidence": "Preserve the second quoted policy formula."
+  },
+  {
+    "issue_id": "PR-BOOK01-246",
+    "id": "6-s0117",
+    "category": "quotation fidelity",
+    "old": "他相信，同其他价格改革方案相比，双重定价给人民造成的震动较小。",
+    "new": "他相信，同其他价格改革方案相比，双重定价“给人民造成的震动较小”。",
+    "evidence": "Preserve Zhao's quoted evaluation."
+  },
+  {
+    "issue_id": "PR-BOOK01-247",
+    "id": "7-s0038",
+    "category": "quotation fidelity",
+    "old": "当时主流观点是把商品分成不同类别，对部分关键商品实行国家定价，对次要商品实行市场调节价（同上）。",
+    "new": "当时主流观点是把商品分成不同类别，“对部分关键商品实行国家定价，对次要商品实行市场调节价”（同上）。",
+    "evidence": "Preserve the quoted policy formula."
+  },
+  {
+    "issue_id": "PR-BOOK01-248",
+    "id": "7-s0039",
+    "category": "quotation fidelity",
+    "old": "在他看来，真正理解马克思主义的社会价值理论，就应承认市场价值是社会价值唯一具体而现实的形式，因此市场定价是改革唯一正确的目标",
+    "new": "在他看来，“真正理解马克思主义的社会价值理论”，就应承认“市场价值是社会价值唯一具体而现实的形式”，因此市场定价是改革唯一正确的目标",
+    "evidence": "Preserve the two quoted formulations in Guo's argument."
+  },
+  {
+    "issue_id": "PR-BOOK01-249",
+    "id": "7-s0089",
+    "category": "quotation fidelity",
+    "old": "仍提醒说：这可以作为进一步改革的一种思路，也可以考虑其他思路；关键是把方案设计好，既周密又全面（同上）。",
+    "new": "仍提醒说：“这可以作为进一步改革的一种思路，也可以考虑其他思路……关键是把方案设计好，既周密又全面。”（同上）",
+    "evidence": "Preserve Zhao's direct quotation and the source ellipsis."
+  },
+  {
+    "issue_id": "PR-BOOK01-250",
+    "id": "8-s0056",
+    "category": "quotation fidelity",
+    "old": "他观察说，劳动密集型产业总是向劳动力成本最低的地方转移；从亚太地区看，这类产业先从美国转移到日本，后来又转移到台湾、韩国、香港和新加坡。他指出，在前两次大转移中，中国经济尚未开放；如今新的大转移正在发生，而此刻正是把这些生产吸引到中国的理想时机，中国沿海地区这一次应当很有吸引力。",
+    "new": "他观察说：“劳动密集型产业总是向劳动力成本最低的地方转移。从亚太地区看，这类产业先从美国转移到日本，后来又转移到台湾、韩国、香港和新加坡。”他指出：“在前两次大转移中，中国经济尚未开放；如今新的大转移正在发生。”而此刻正是把这些生产吸引到中国的理想时机；赵紫阳说：“中国沿海地区这一次应当很有吸引力。”",
+    "evidence": "The source contains four direct quotations; preserve quotation structure and attribution."
+  },
+  {
+    "issue_id": "PR-BOOK01-251",
+    "id": "8-s0067",
+    "category": "quotation fidelity",
+    "old": "李鹏总结国务院讨论的要点说，必须把注意力集中在物价问题上，因为所有经济难题都与物价有关，物价也影响经济的各个方面（同上，第291页）。面对迫近的通胀，他提出要稳定经济，同时坚持深化改革；不改革没有出路，改革步子太大又无法实现稳定（同上，第295页）。",
+    "new": "李鹏总结国务院讨论的要点说：“必须把注意力集中在物价问题上。所有经济难题都与物价有关，物价也影响经济的各个方面。”（同上，第291页）面对迫近的通胀，他提出：“要稳定经济，同时坚持深化改革。不改革没有出路，改革步子太大又无法实现稳定。”（同上，第295页）",
+    "evidence": "Preserve both direct quotations and their rhetorical force."
+  }
+]

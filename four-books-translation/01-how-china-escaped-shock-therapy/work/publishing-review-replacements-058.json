@@ -1,0 +1,38 @@
+[
+  {
+    "issue_id": "PR-BOOK01-207",
+    "id": "preface-s0093",
+    "category": "target-language personal-name restoration",
+    "old": "Hu Jiyan（2016）。北京，12月28日。",
+    "new": "胡冀燕（2016）。北京，12月28日。",
+    "evidence": "The Chinese publisher/catalog record for Hu Jiyan's coauthored work 《改革黄金年代：我们眼中的于光远》 identifies her as 胡冀燕.",
+    "target_language_original": {
+      "status": "verified",
+      "text": "胡冀燕",
+      "evidence": "中文书目《改革黄金年代：我们眼中的于光远》作者栏列‘胡冀燕’。",
+      "normalization": "采用简体中文原名。"
+    }
+  },
+  {
+    "issue_id": "PR-BOOK01-208",
+    "id": "preface-s0103",
+    "category": "target-language personal-name restoration",
+    "old": "Cyril Lin（2016）。英国牛津，1月19日、3月15日；北京，11月22日。",
+    "new": "林至人（2016）。英国牛津，1月19日、3月15日；北京，11月22日。",
+    "evidence": "The established Chinese edition of Ezra Vogel's Deng Xiaoping biography identifies Cyril Lin as 林至人.",
+    "target_language_original": {
+      "status": "verified",
+      "text": "林至人",
+      "evidence": "傅高义《邓小平时代》中文版相关人物条目采用‘林至人’。",
+      "normalization": "采用简体中文原名。"
+    }
+  },
+  {
+    "issue_id": "PR-BOOK01-209",
+    "id": "preface-s0116",
+    "category": "place name localization",
+    "old": "Gene Tidrick（2016）。Scotland的Edinburgh，6月28日。",
+    "new": "Gene Tidrick（2016）。苏格兰爱丁堡，6月28日。",
+    "evidence": "Remove mixed English-Chinese place names and use standard Chinese geographic names; retain the foreign interviewee's original name where no established Chinese form is required."
+  }
+]

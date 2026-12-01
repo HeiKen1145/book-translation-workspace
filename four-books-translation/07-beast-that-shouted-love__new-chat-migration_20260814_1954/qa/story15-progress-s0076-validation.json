@@ -1,0 +1,19 @@
+﻿{
+  "story": "story_15",
+  "title_source": "A BOYAND HIS DOG",
+  "title_target": "男孩和他的狗",
+  "scope_segments": 486,
+  "reviewed": 76,
+  "untranslated_remaining": 410,
+  "translation_parts": 3,
+  "translation_records": 75,
+  "progress_last_id": "story_15-s0076",
+  "next_id": "story_15-s0077",
+  "progress_checkpoint": "work/segments.story15-current-s0076.jsonl",
+  "progress_checkpoint_sha256": "27677e409a5bf7564a90641680a27b06631dba342b1b03864f588fb4bc59228e",
+  "qa_number_warnings": "none",
+  "qa_mojibake": [],
+  "qa_marker_mismatches": [],
+  "passed": true,
+  "completion_claim": false
+}

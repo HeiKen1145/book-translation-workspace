@@ -1,0 +1,155 @@
+{
+  "pdf": {
+    "path": "F:\\学习资料\\待翻译文件\\chinas-rising-foreign-ministry\\output\\《崛起中的中国外交部》_中文全书.pdf",
+    "file_size_bytes": 11493178,
+    "pages": 224,
+    "page_sizes_points": [
+      [
+        481.89,
+        680.287
+      ]
+    ],
+    "searchable_pages": 224,
+    "total_text_characters": 263524,
+    "annotations": 342,
+    "encrypted": false,
+    "has_acroform": false,
+    "has_javascript_names": false,
+    "fonts": [
+      {
+        "base_font": "/BAAAAA+MS-Gothic",
+        "subtype": "/TrueType",
+        "embedded": true,
+        "embedding_streams": [
+          "/FontFile2"
+        ],
+        "page_uses": 224
+      },
+      {
+        "base_font": "/CAAAAA+TimesNewRomanPS-ItalicMT",
+        "subtype": "/TrueType",
+        "embedded": true,
+        "embedding_streams": [
+          "/FontFile2"
+        ],
+        "page_uses": 224
+      },
+      {
+        "base_font": "/DAAAAA+TimesNewRomanPSMT",
+        "subtype": "/TrueType",
+        "embedded": true,
+        "embedding_streams": [
+          "/FontFile2"
+        ],
+        "page_uses": 224
+      },
+      {
+        "base_font": "/F10",
+        "subtype": "/Type3",
+        "embedded": true,
+        "embedding_streams": [
+          "/CharProcs"
+        ],
+        "page_uses": 224
+      },
+      {
+        "base_font": "/F11",
+        "subtype": "/Type3",
+        "embedded": true,
+        "embedding_streams": [
+          "/CharProcs"
+        ],
+        "page_uses": 224
+      },
+      {
+        "base_font": "/F12",
+        "subtype": "/Type3",
+        "embedded": true,
+        "embedding_streams": [
+          "/CharProcs"
+        ],
+        "page_uses": 224
+      },
+      {
+        "base_font": "/F13",
+        "subtype": "/Type3",
+        "embedded": true,
+        "embedding_streams": [
+          "/CharProcs"
+        ],
+        "page_uses": 224
+      },
+      {
+        "base_font": "/F14",
+        "subtype": "/Type3",
+        "embedded": true,
+        "embedding_streams": [
+          "/CharProcs"
+        ],
+        "page_uses": 224
+      },
+      {
+        "base_font": "/F4",
+        "subtype": "/Type3",
+        "embedded": true,
+        "embedding_streams": [
+          "/CharProcs"
+        ],
+        "page_uses": 224
+      },
+      {
+        "base_font": "/F5",
+        "subtype": "/Type3",
+        "embedded": true,
+        "embedding_streams": [
+          "/CharProcs"
+        ],
+        "page_uses": 224
+      },
+      {
+        "base_font": "/F6",
+        "subtype": "/Type3",
+        "embedded": true,
+        "embedding_streams": [
+          "/CharProcs"
+        ],
+        "page_uses": 224
+      },
+      {
+        "base_font": "/F8",
+        "subtype": "/Type3",
+        "embedded": true,
+        "embedding_streams": [
+          "/CharProcs"
+        ],
+        "page_uses": 224
+      },
+      {
+        "base_font": "/F9",
+        "subtype": "/Type3",
+        "embedded": true,
+        "embedding_streams": [
+          "/CharProcs"
+        ],
+        "page_uses": 224
+      },
+      {
+        "base_font": "/HAAAAA+TimesNewRomanPS-BoldMT",
+        "subtype": "/TrueType",
+        "embedded": true,
+        "embedding_streams": [
+          "/FontFile2"
+        ],
+        "page_uses": 224
+      }
+    ],
+    "all_fonts_embedded": true
+  },
+  "footnotes": {
+    "docx_path": "F:\\学习资料\\待翻译文件\\chinas-rising-foreign-ministry\\output\\《崛起中的中国外交部》_中文全书_可编辑.docx",
+    "footnotes": 171,
+    "all_single_paragraph": true,
+    "all_keep_lines": true,
+    "max_paragraphs_per_note": 1
+  }
+}

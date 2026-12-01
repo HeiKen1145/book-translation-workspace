@@ -1,0 +1,24 @@
+{
+  "book": "中国的双重身份：领土帝国与后现代全球力量",
+  "status": "frozen",
+  "segments": 707,
+  "segments_disposed": 707,
+  "pdf_pages": 272,
+  "page_size_mm": [170, 240],
+  "searchable_pages": 272,
+  "fonts_embedded": true,
+  "outline_top_level": 16,
+  "internal_links": 138,
+  "broken_links": 0,
+  "native_footnotes": 1,
+  "footnotes_continuous": true,
+  "footnotes_keep_lines": true,
+  "footnote_visual_check": {
+    "physical_page": 125,
+    "split_across_pages": false
+  },
+  "visual_pages_checked": 272,
+  "visual_findings": [],
+  "final_docx": "../output/《中国的双重身份：领土帝国与后现代全球力量》_可编辑.docx",
+  "final_pdf": "../output/《中国的双重身份：领土帝国与后现代全球力量》_印刷版.pdf"
+}

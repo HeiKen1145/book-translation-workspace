@@ -1,0 +1,45 @@
+{"id":"part-4-s0126","target_text":"§ 401.4 施法中使用魔法物件与器物","status":"reviewed"}
+{"id":"part-4-s0127","target_text":"（a）一般规则。","status":"reviewed"}
+{"id":"part-4-s0128","target_text":"任何人不得在施放受监管法术时使用、启动、部署任何魔法物件、器物、传导媒介、聚焦器、增幅装置、附魔器具、预载构造体或储存附魔，不得通过其导引能量，也不得对其产生实质依赖，除非该使用已依§ 401.1获得授权，并符合§ 401.2项下指定风险等级。就本条而言，“器物”包括具有下列任一功能的物件：","status":"reviewed"}
+{"id":"part-4-s0129","target_text":"（1）储存魔法能量；","status":"reviewed"}
+{"id":"part-4-s0130","target_text":"（2）放大法术输出；","status":"reviewed"}
+{"id":"part-4-s0131","target_text":"（3）自动执行法术；","status":"reviewed"}
+{"id":"part-4-s0132","target_text":"（4）以触发条件控制启动；或者","status":"reviewed"}
+{"id":"part-4-s0133","target_text":"（5）无需同时吟诵咒语即可复制法术效果。","status":"reviewed"}
+{"id":"part-4-s0134","target_text":"（b）实际风险重新分类。","status":"reviewed"}
+{"id":"part-4-s0135","target_text":"（1）使用器物增加法术的强度、持续时间、传播半径、持久性、波动性或次生相互作用潜力的，应按照增幅后的实际风险等级评估该法术。","status":"reviewed"}
+{"id":"part-4-s0136","target_text":"（2）原归为低风险或中等风险的法术，因器物实质增加下列因素的，应视为已经重新分类：","status":"reviewed"}
+{"id":"part-4-s0137","target_text":"（A）破坏能力；","status":"reviewed"}
+{"id":"part-4-s0138","target_text":"（B）发生不受控制释能的可能性；","status":"reviewed"}
+{"id":"part-4-s0139","target_text":"（C）跨位面或跨领域相互作用；","status":"reviewed"}
+{"id":"part-4-s0140","target_text":"（D）超出原获准参数的持续时间；或者","status":"reviewed"}
+{"id":"part-4-s0141","target_text":"（E）复制或自主启动能力。","status":"reviewed"}
+{"id":"part-4-s0142","target_text":"（3）认定实际风险等级时，应考虑全部事实和情形，包括可预见的连锁效果和环境背景。","status":"reviewed"}
+{"id":"part-4-s0143","target_text":"（4）证明使用器物不会提高实际风险分类的责任，由执照持有人承担。","status":"reviewed"}
+{"id":"part-4-s0144","target_text":"（c）自动化与附条件执行。","status":"reviewed"}
+{"id":"part-4-s0145","target_text":"（1）通过自动、延迟、附条件、反应式或预编程器物机制施放的法术，应视为在启动时发生。","status":"reviewed"}
+{"id":"part-4-s0146","target_text":"（2）将法术预先加载、编码或编程进器物，构成§ 401.1项下受监管施法活动。","status":"reviewed"}
+{"id":"part-4-s0147","target_text":"（3）自动机制反复启动，且每次启动均产生独立魔法效果的，不得作为单一事件处理。","status":"reviewed"}
+{"id":"part-4-s0148","target_text":"（4）将启动权限委托他人，不免除执照持有人的责任，但执照范围明确授权该项委托的除外。","status":"reviewed"}
+{"id":"part-4-s0149","target_text":"（d）改装与安全控制。","status":"reviewed"}
+{"id":"part-4-s0150","target_text":"（1）对器物作出改变其输出、封控完整性、启动参数或安全阈值的任何实质改装，必须在使用前重新评估风险分类。","status":"reviewed"}
+{"id":"part-4-s0151","target_text":"（2）使用未经重新评估的改装器物，构成独立于基础施法事件的违法行为。","status":"reviewed"}
+{"id":"part-4-s0152","target_text":"（3）拆除、绕过或停用内置封控或稳定机制的，产生构成鲁莽行为的可反驳推定。","status":"reviewed"}
+{"id":"part-4-s0153","target_text":"（4）在可以合理预见器物会发生退化、不稳定或魔法漂移时未予检查的，构成本条项下不合规。","status":"reviewed"}
+{"id":"part-4-s0154","target_text":"（e）分销与转让。","status":"reviewed"}
+{"id":"part-4-s0155","target_text":"（1）将储存有中等风险或高风险法术的器物转让给无照个人，构成本编项下的独立违法行为。","status":"reviewed"}
+{"id":"part-4-s0156","target_text":"（2）以商业方式制造、销售、出租、易货、出口或以其他有偿方式转让能够实施受监管法术的附魔物件，为本编之目的，应作为持续施法活动处理。","status":"reviewed"}
+{"id":"part-4-s0157","target_text":"（3）除承担本条项下责任外，分销此类器物还可能构成受监管的魔法资产交易，并适用第十编关于魔法商业、估值、披露和合法转让的相关规定。","status":"reviewed"}
+{"id":"part-4-s0158","target_text":"（4）任何人不得以规避风险分类或交易合规要求为主要目的，拆分器物、将其组件化、作错误标示，或以其他方式设计器物交易结构。","status":"reviewed"}
+{"id":"part-4-s0159","target_text":"（f）反规避规则。","status":"reviewed"}
+{"id":"part-4-s0160","target_text":"任何人不得以避免依§ 401.2重新指定风险等级或规避本编合规义务为主要目的，对器物辅助施法进行结构安排、拆分、自动化、错开实施或其他操纵。","status":"reviewed"}
+{"id":"part-4-s0161","target_text":"（g）不合规处罚。","status":"reviewed"}
+{"id":"part-4-s0162","target_text":"违反本条的主体应受到下列一项或多项处罚：","status":"reviewed"}
+{"id":"part-4-s0163","target_text":"（1）没收违法使用的器物；","status":"reviewed"}
+{"id":"part-4-s0164","target_text":"（2）暂停使用增幅装置的授权；","status":"reviewed"}
+{"id":"part-4-s0165","target_text":"（3）限制为仅可在不使用器物的情况下施法；","status":"reviewed"}
+{"id":"part-4-s0166","target_text":"（4）涉及鲁莽滥用、商业规模滥用或反复滥用的，吊销施法执照。","status":"reviewed"}
+{"id":"part-4-s0167","target_text":"（h）交叉引用。","status":"reviewed"}
+{"id":"part-4-s0168","target_text":"关于一般执照要求，参见§ 401.1。关于风险等级指定，参见§ 401.2。关于记录保存要求，见§ 401.5。关于魔法资产的交易监管，参见第十编。","status":"reviewed"}
+{"id":"part-4-s0169","target_text":"（i）历史注释。","status":"reviewed"}
+{"id":"part-4-s0170","target_text":"依据1887年21日（星期四）C.C.D. 7154、94 MR 4012制定，以规范增幅施法和自动施法。依据1891年4日（星期四）C.C.D. 7391、95 MR 621修订，纳入风险重新分类和反规避标准。依据1899年17日（星期三）C.C.D. 8022、96 MR 1448进一步修订，以处理附魔器物的商业分销以及与第九编项下交易规定的衔接。","status":"reviewed"}

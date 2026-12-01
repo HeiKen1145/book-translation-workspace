@@ -1,0 +1,43 @@
+{
+  "updated": "2026-11-12",
+  "project": "i-want-to-believe-posadism",
+  "title": "我想相信：波萨达主义、不明飞行物与末日共产主义",
+  "segments": "work/segments-review-20261112-18.jsonl",
+  "total": 2157,
+  "status_counts": {
+    "draft": 1073,
+    "retain_source": 610,
+    "excluded": 474,
+    "untranslated": 0,
+    "reviewed": 0,
+    "approved": 0
+  },
+  "publication_qa_passed": false,
+  "final_artifacts": [],
+  "completed": [
+    "source_sha256_and_ocr_inventory",
+    "full_segment_disposition",
+    "verified_marx_quote_restoration",
+    "chapter_02_pdf_pages_37_46_image_collation_and_repairs",
+    "chapter_03_pdf_pages_47_54_image_collation_and_repair_log",
+    "chapter_04_pdf_pages_55_58_partial_image_collation",
+    "chapter_11_boundary_verified_at_pdf_page_135",
+    "figure_extraction_and_legibility_audit"
+  ],
+  "active_snapshot_notes": [
+    "Snapshot 18 is a reversible working revision, not chapter approval.",
+    "Chapter 3 source collation is done but note-to-source mapping, target-language original screening, and Chinese style review remain open.",
+    "Chapter 4 only pages 55-58 were checked; snapshot 16 and 17 contained segment misalignment and snapshot 18 repairs pages 57-58 from snapshot 15. Re-read the merged result before using it for publication.",
+    "Chapter 11 begins at PDF page 135; PDF page 134 is chapter 10 body text. The segment chapter fields still need full reconciliation."
+  ],
+  "next": [
+    "reconcile_chapter_04_pages_55_58_against_source_after_snapshot_18",
+    "continue_chapter_04_page_image_collation_from_pdf_page_59",
+    "full_source_collation_remaining_chapters_and_front_matter",
+    "notes_citations_bibliography_and_index_reconciliation",
+    "terminology_and_name_consistency",
+    "figure_placement_and_image_text_review",
+    "docx_pdf_epub_build_render_and_epubcheck",
+    "sync_verified_deliverables_to_finished_books_folder"
+  ]
+}

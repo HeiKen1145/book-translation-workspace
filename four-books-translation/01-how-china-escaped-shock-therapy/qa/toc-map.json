@@ -1,0 +1,632 @@
+[
+  {
+    "title": "前言",
+    "level": 0,
+    "chapter": "preface",
+    "bookmark": "toc_preface",
+    "page": 1
+  },
+  {
+    "title": "中国重要改革经济学家",
+    "level": 1,
+    "chapter": "preface",
+    "bookmark": "toc_preface_h01",
+    "page": 3
+  },
+  {
+    "title": "注",
+    "level": 1,
+    "chapter": "preface",
+    "bookmark": "toc_preface_h02",
+    "page": 17
+  },
+  {
+    "title": "作者访谈",
+    "level": 1,
+    "chapter": "preface",
+    "bookmark": "toc_preface_h03",
+    "page": 17
+  },
+  {
+    "title": "缩略语",
+    "level": 0,
+    "chapter": "abbreviations",
+    "bookmark": "toc_abbreviations",
+    "page": 21
+  },
+  {
+    "title": "图表目录",
+    "level": 0,
+    "chapter": "illustrations",
+    "bookmark": "toc_illustrations",
+    "page": 23
+  },
+  {
+    "title": "插图目录",
+    "level": 1,
+    "chapter": "illustrations",
+    "bookmark": "toc_illustrations_h01",
+    "page": 23
+  },
+  {
+    "title": "导言",
+    "level": 0,
+    "chapter": "introduction",
+    "bookmark": "toc_introduction",
+    "page": 25
+  },
+  {
+    "title": "休克疗法的逻辑",
+    "level": 1,
+    "chapter": "introduction",
+    "bookmark": "toc_introduction_h01",
+    "page": 27
+  },
+  {
+    "title": "中国渐进市场化并摆脱休克疗法的思想基础",
+    "level": 1,
+    "chapter": "introduction",
+    "bookmark": "toc_introduction_h02",
+    "page": 30
+  },
+  {
+    "title": "本书的研究路径",
+    "level": 1,
+    "chapter": "introduction",
+    "bookmark": "toc_introduction_h03",
+    "page": 32
+  },
+  {
+    "title": "市场创造与价格调节的不同模式",
+    "level": 0,
+    "chapter": "part-1",
+    "bookmark": "toc_part_1",
+    "page": 37
+  },
+  {
+    "title": "官僚机构参与市场",
+    "level": 0,
+    "chapter": "1",
+    "bookmark": "toc_ch1",
+    "page": 39
+  },
+  {
+    "title": "导论",
+    "level": 1,
+    "chapter": "1",
+    "bookmark": "toc_ch1_h01",
+    "page": 39
+  },
+  {
+    "title": "《管子》调节价格的“轻重”原则",
+    "level": 1,
+    "chapter": "1",
+    "bookmark": "toc_ch1_h02",
+    "page": 41
+  },
+  {
+    "title": "历史背景",
+    "level": 1,
+    "chapter": "1",
+    "bookmark": "toc_ch1_h03",
+    "page": 41
+  },
+  {
+    "title": "轻重原则",
+    "level": 1,
+    "chapter": "1",
+    "bookmark": "toc_ch1_h04",
+    "page": 43
+  },
+  {
+    "title": "平抑粮价",
+    "level": 1,
+    "chapter": "1",
+    "bookmark": "toc_ch1_h05",
+    "page": 46
+  },
+  {
+    "title": "盐铁专卖",
+    "level": 1,
+    "chapter": "1",
+    "bookmark": "toc_ch1_h06",
+    "page": 49
+  },
+  {
+    "title": "《盐铁论》中文士的挑战",
+    "level": 1,
+    "chapter": "1",
+    "bookmark": "toc_ch1_h07",
+    "page": 51
+  },
+  {
+    "title": "历史背景",
+    "level": 1,
+    "chapter": "1",
+    "bookmark": "toc_ch1_h08",
+    "page": 51
+  },
+  {
+    "title": "论争：理想主义与现实主义的务实取向",
+    "level": 1,
+    "chapter": "1",
+    "bookmark": "toc_ch1_h09",
+    "page": 54
+  },
+  {
+    "title": "论争的结果、遗产与《管子》的治理逻辑",
+    "level": 1,
+    "chapter": "1",
+    "bookmark": "toc_ch1_h10",
+    "page": 56
+  },
+  {
+    "title": "结论",
+    "level": 1,
+    "chapter": "1",
+    "bookmark": "toc_ch1_h11",
+    "page": 60
+  },
+  {
+    "title": "从市场到战时经济，再回到市场",
+    "level": 0,
+    "chapter": "2",
+    "bookmark": "toc_ch2",
+    "page": 63
+  },
+  {
+    "title": "导论",
+    "level": 1,
+    "chapter": "2",
+    "bookmark": "toc_ch2_h01",
+    "page": 63
+  },
+  {
+    "title": "如何为战争筹资：关于价格管制的思考",
+    "level": 1,
+    "chapter": "2",
+    "bookmark": "toc_ch2_h02",
+    "page": 66
+  },
+  {
+    "title": "美国价格管制的实践尝试",
+    "level": 1,
+    "chapter": "2",
+    "bookmark": "toc_ch2_h03",
+    "page": 70
+  },
+  {
+    "title": "美国价格管制的成效",
+    "level": 1,
+    "chapter": "2",
+    "bookmark": "toc_ch2_h04",
+    "page": 74
+  },
+  {
+    "title": "向和平时期经济转型及战时经济的教训",
+    "level": 1,
+    "chapter": "2",
+    "bookmark": "toc_ch2_h05",
+    "page": 78
+  },
+  {
+    "title": "对价格管制的攻击及其反复出现",
+    "level": 1,
+    "chapter": "2",
+    "bookmark": "toc_ch2_h06",
+    "page": 82
+  },
+  {
+    "title": "结论",
+    "level": 1,
+    "chapter": "2",
+    "bookmark": "toc_ch2_h07",
+    "page": 87
+  },
+  {
+    "title": "重建经济",
+    "level": 0,
+    "chapter": "3",
+    "bookmark": "toc_ch3",
+    "page": 89
+  },
+  {
+    "title": "导论",
+    "level": 1,
+    "chapter": "3",
+    "bookmark": "toc_ch3_h01",
+    "page": 89
+  },
+  {
+    "title": "恶性通货膨胀与价格管制的失败",
+    "level": 1,
+    "chapter": "3",
+    "bookmark": "toc_ch3_h02",
+    "page": 92
+  },
+  {
+    "title": "共产党通过“经济战”稳定物价",
+    "level": 1,
+    "chapter": "3",
+    "bookmark": "toc_ch3_h03",
+    "page": 96
+  },
+  {
+    "title": "薛暮桥：革命经济学家与经济改革设计者",
+    "level": 1,
+    "chapter": "3",
+    "bookmark": "toc_ch3_h04",
+    "page": 97
+  },
+  {
+    "title": "革命与战胜恶性通货膨胀",
+    "level": 1,
+    "chapter": "3",
+    "bookmark": "toc_ch3_h05",
+    "page": 100
+  },
+  {
+    "title": "结论",
+    "level": 1,
+    "chapter": "3",
+    "bookmark": "toc_ch3_h06",
+    "page": 103
+  },
+  {
+    "title": "中国市场改革争论",
+    "level": 0,
+    "chapter": "part-2",
+    "bookmark": "toc_part_2",
+    "page": 107
+  },
+  {
+    "title": "起点",
+    "level": 0,
+    "chapter": "4",
+    "bookmark": "toc_ch4",
+    "page": 109
+  },
+  {
+    "title": "导言",
+    "level": 1,
+    "chapter": "4",
+    "bookmark": "toc_ch4_h01",
+    "page": 109
+  },
+  {
+    "title": "工业化、城乡分割与价格稳定",
+    "level": 1,
+    "chapter": "4",
+    "bookmark": "toc_ch4_h02",
+    "page": 111
+  },
+  {
+    "title": "毛泽东时代定价体系的基本运作",
+    "level": 1,
+    "chapter": "4",
+    "bookmark": "toc_ch4_h03",
+    "page": 120
+  },
+  {
+    "title": "商品分类与价格类型",
+    "level": 1,
+    "chapter": "4",
+    "bookmark": "toc_ch4_h04",
+    "page": 120
+  },
+  {
+    "title": "国营企业、财务指标与价格",
+    "level": 1,
+    "chapter": "4",
+    "bookmark": "toc_ch4_h05",
+    "page": 123
+  },
+  {
+    "title": "改革压力与价格的作用",
+    "level": 1,
+    "chapter": "4",
+    "bookmark": "toc_ch4_h06",
+    "page": 125
+  },
+  {
+    "title": "结论",
+    "level": 1,
+    "chapter": "4",
+    "bookmark": "toc_ch4_h07",
+    "page": 132
+  },
+  {
+    "title": "为市场恢复名誉",
+    "level": 0,
+    "chapter": "5",
+    "bookmark": "toc_ch5",
+    "page": 135
+  },
+  {
+    "title": "导言",
+    "level": 1,
+    "chapter": "5",
+    "bookmark": "toc_ch5_h01",
+    "page": 135
+  },
+  {
+    "title": "改变价格体系的最初步骤",
+    "level": 1,
+    "chapter": "5",
+    "bookmark": "toc_ch5_h02",
+    "page": 139
+  },
+  {
+    "title": "价格改革的基本原则——《管子》视角下的价值规律",
+    "level": 1,
+    "chapter": "5",
+    "bookmark": "toc_ch5_h03",
+    "page": 140
+  },
+  {
+    "title": "中国官员向世界银行解释价格改革",
+    "level": 1,
+    "chapter": "5",
+    "bookmark": "toc_ch5_h04",
+    "page": 141
+  },
+  {
+    "title": "同外国经济学家的交流：引入“大爆炸”逻辑",
+    "level": 1,
+    "chapter": "5",
+    "bookmark": "toc_ch5_h05",
+    "page": 146
+  },
+  {
+    "title": "改革即制度变迁：布鲁斯",
+    "level": 1,
+    "chapter": "5",
+    "bookmark": "toc_ch5_h06",
+    "page": 146
+  },
+  {
+    "title": "在中国传播“艾哈德奇迹”：弗里德曼",
+    "level": 1,
+    "chapter": "5",
+    "bookmark": "toc_ch5_h07",
+    "page": 150
+  },
+  {
+    "title": "以价格放开为目标、以计算为方法：锡克",
+    "level": 1,
+    "chapter": "5",
+    "bookmark": "toc_ch5_h08",
+    "page": 152
+  },
+  {
+    "title": "莫干山世界银行会议：提出“大爆炸”方案",
+    "level": 1,
+    "chapter": "5",
+    "bookmark": "toc_ch5_h09",
+    "page": 157
+  },
+  {
+    "title": "结论",
+    "level": 1,
+    "chapter": "5",
+    "bookmark": "toc_ch5_h10",
+    "page": 167
+  },
+  {
+    "title": "市场创造与价格放开",
+    "level": 0,
+    "chapter": "6",
+    "bookmark": "toc_ch6",
+    "page": 169
+  },
+  {
+    "title": "导言",
+    "level": 1,
+    "chapter": "6",
+    "bookmark": "toc_ch6_h01",
+    "page": 169
+  },
+  {
+    "title": "农村改革与青年知识分子的崛起",
+    "level": 1,
+    "chapter": "6",
+    "bookmark": "toc_ch6_h02",
+    "page": 171
+  },
+  {
+    "title": "从实践到政策：莫干山青年会议与价格双轨制",
+    "level": 1,
+    "chapter": "6",
+    "bookmark": "toc_ch6_h03",
+    "page": 182
+  },
+  {
+    "title": "1984年的《决定》",
+    "level": 1,
+    "chapter": "6",
+    "bookmark": "toc_ch6_h04",
+    "page": 192
+  },
+  {
+    "title": "结论",
+    "level": 1,
+    "chapter": "6",
+    "bookmark": "toc_ch6_h05",
+    "page": 194
+  },
+  {
+    "title": "破除休克疗法",
+    "level": 0,
+    "chapter": "7",
+    "bookmark": "toc_ch7",
+    "page": 195
+  },
+  {
+    "title": "导言",
+    "level": 1,
+    "chapter": "7",
+    "bookmark": "toc_ch7_h01",
+    "page": 195
+  },
+  {
+    "title": "为“大步走”作准备",
+    "level": 1,
+    "chapter": "7",
+    "bookmark": "toc_ch7_h02",
+    "page": 198
+  },
+  {
+    "title": "为价格改革“大爆炸”搭台",
+    "level": 1,
+    "chapter": "7",
+    "bookmark": "toc_ch7_h03",
+    "page": 198
+  },
+  {
+    "title": "外来助力：巴山轮会议",
+    "level": 1,
+    "chapter": "7",
+    "bookmark": "toc_ch7_h04",
+    "page": 206
+  },
+  {
+    "title": "1986年方案办公室",
+    "level": 1,
+    "chapter": "7",
+    "bookmark": "toc_ch7_h05",
+    "page": 214
+  },
+  {
+    "title": "破除“大爆炸”",
+    "level": 1,
+    "chapter": "7",
+    "bookmark": "toc_ch7_h06",
+    "page": 219
+  },
+  {
+    "title": "价格改革“大爆炸”解决不了结构性失衡：厉以宁的挑战",
+    "level": 1,
+    "chapter": "7",
+    "bookmark": "toc_ch7_h07",
+    "page": 221
+  },
+  {
+    "title": "来自改革实践的经验：经济体制改革研究所在中国、匈牙利和南斯拉夫的调查",
+    "level": 1,
+    "chapter": "7",
+    "bookmark": "toc_ch7_h08",
+    "page": 224
+  },
+  {
+    "title": "给赵紫阳的警告",
+    "level": 1,
+    "chapter": "7",
+    "bookmark": "toc_ch7_h09",
+    "page": 231
+  },
+  {
+    "title": "结论",
+    "level": 1,
+    "chapter": "7",
+    "bookmark": "toc_ch7_h10",
+    "page": 234
+  },
+  {
+    "title": "摆脱休克疗法",
+    "level": 0,
+    "chapter": "8",
+    "bookmark": "toc_ch8",
+    "page": 235
+  },
+  {
+    "title": "导言",
+    "level": 1,
+    "chapter": "8",
+    "bookmark": "toc_ch8_h01",
+    "page": 235
+  },
+  {
+    "title": "改革的僵局",
+    "level": 1,
+    "chapter": "8",
+    "bookmark": "toc_ch8_h02",
+    "page": 237
+  },
+  {
+    "title": "迫近的通货膨胀、腐败与相互竞争的改革范式",
+    "level": 1,
+    "chapter": "8",
+    "bookmark": "toc_ch8_h03",
+    "page": 240
+  },
+  {
+    "title": "赵紫阳的立场及其受到的批评",
+    "level": 1,
+    "chapter": "8",
+    "bookmark": "toc_ch8_h04",
+    "page": 247
+  },
+  {
+    "title": "拉丁美洲联系",
+    "level": 1,
+    "chapter": "8",
+    "bookmark": "toc_ch8_h05",
+    "page": 251
+  },
+  {
+    "title": "强行推进价格改革",
+    "level": 1,
+    "chapter": "8",
+    "bookmark": "toc_ch8_h06",
+    "page": 255
+  },
+  {
+    "title": "结论",
+    "level": 1,
+    "chapter": "8",
+    "bookmark": "toc_ch8_h07",
+    "page": 262
+  },
+  {
+    "title": "结论",
+    "level": 0,
+    "chapter": "conclusion",
+    "bookmark": "toc_conclusion",
+    "page": 265
+  },
+  {
+    "title": "配套改革的理想主义",
+    "level": 1,
+    "chapter": "conclusion",
+    "bookmark": "toc_conclusion_h01",
+    "page": 266
+  },
+  {
+    "title": "双轨制改革者的实用主义",
+    "level": 1,
+    "chapter": "conclusion",
+    "bookmark": "toc_conclusion_h02",
+    "page": 270
+  },
+  {
+    "title": "道路就此铺开",
+    "level": 1,
+    "chapter": "conclusion",
+    "bookmark": "toc_conclusion_h03",
+    "page": 273
+  },
+  {
+    "title": "参考文献",
+    "level": 0,
+    "chapter": "bibliography",
+    "bookmark": "toc_bibliography",
+    "page": 275
+  },
+  {
+    "title": "索引",
+    "level": 0,
+    "chapter": "index",
+    "bookmark": "toc_index",
+    "page": 321
+  }
+]

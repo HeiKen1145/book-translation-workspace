@@ -1,0 +1,14 @@
+{
+    "story":  "story_12",
+    "segments":  117,
+    "reviewed":  117,
+    "translation_parts":  5,
+    "translation_records":  116,
+    "complete_sha256":  "22f1d5a2165ab2c4f3d0dcd333dafc9b894493d1939f1c7ac0cf9b469e1791dc",
+    "duplicate_ids":  0,
+    "next_chapter":  "story_13",
+    "next_chapter_segments":  313,
+    "next_id":  "story_13-s0002",
+    "qa_number_note":  "story_12-s0100 warning is a regex false positive around source ordinals 45th/46th; translated content preserves 45号街 and46号街",
+    "passed":  true
+}

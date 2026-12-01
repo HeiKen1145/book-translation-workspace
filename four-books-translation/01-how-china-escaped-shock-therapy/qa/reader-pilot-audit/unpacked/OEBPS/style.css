@@ -1,0 +1,40 @@
+
+        :root { color-scheme: light dark; }
+        html { writing-mode: horizontal-tb; }
+        body { max-width: 42em; margin: 0 auto; padding: 0 1em; color: inherit; font-family: "Noto Serif CJK SC", "Noto Serif SC", "Source Han Serif SC", "Songti SC", SimSun, serif; font-size: 1em; line-height: 1.75; text-align: justify; }
+        main { margin: 0; }
+        p { margin: 0; text-indent: 2em; line-height: 1.75; text-align: justify; orphans: 2; widows: 2; }
+        .front p { text-indent: 0; }
+        h1, h2, h3 { font-family: "Noto Sans CJK SC", "Noto Sans SC", "Source Han Sans SC", "Microsoft YaHei", sans-serif; line-height: 1.45; text-indent: 0; break-after: avoid; page-break-after: avoid; }
+        .book-title { font-family: "Noto Serif CJK SC", "Noto Serif SC", "Source Han Serif SC", "Songti SC", SimSun, serif; font-size: 1.8em; font-weight: 700; line-height: 1.4; margin: 18vh 0 1em; text-align: center; }
+        .subtitle { font-size: 1.2em; line-height: 1.5; margin: 0 0 3em; text-align: center; }
+        .author { font-size: 1.05em; margin: 0; text-align: center; }
+        .small-note { font-size: .88em; line-height: 1.65; text-align: left; text-indent: 0; margin: 0 0 .45em; }
+        .caption { font-size: .92em; line-height: 1.6; text-align: left; text-indent: 0; margin: .4em 0 .8em; }
+        .figure { max-width: 100%; break-inside: avoid; page-break-inside: avoid; text-align: center; margin: 1.25em auto .75em; }
+        .figure img { display: block; max-width: 100%; max-height: 80vh; width: auto; height: auto; margin: 0 auto; }
+        .chapter-title { font-size: 1.55em; font-weight: 700; line-height: 1.45; text-align: center; text-indent: 0; margin: 0 0 1.15em; break-before: page; page-break-before: always; }
+        .chapter-number { font-family: "Noto Sans CJK SC", "Noto Sans SC", "Source Han Sans SC", "Microsoft YaHei", sans-serif; font-size: 1.18em; font-weight: 500; line-height: 1.45; text-align: center; text-indent: 0; margin: 12vh 0 1.2em; break-before: page; page-break-before: always; }
+        .chapter-number + .chapter-title { break-before: avoid; page-break-before: avoid; margin-top: 0; }
+        .part-number { font-size: 1.1em; font-weight: 500; margin-top: 14vh; }
+        .section-heading { font-size: 1.18em; font-weight: 700; line-height: 1.5; text-align: center; text-indent: 0; margin: 1.8em 0 .9em; break-after: avoid; page-break-after: avoid; }
+        .noteref { font-size: .72em; line-height: 0; vertical-align: super; text-decoration: none; margin-left: .08em; }
+        .index-entry { font-size: .9em; line-height: 1.55; text-indent: 0; text-align: left; margin: 0; }
+        .notes { break-before: page; page-break-before: always; }
+        .notes-title { font-size: 1.55em; font-weight: 700; text-align: center; margin: 14vh 0 2em; }
+        .endnote-chapter { margin: 0 0 2.2em; }
+        .endnote-chapter h2 { font-size: 1.1em; font-weight: 700; margin: 1.5em 0 .7em; text-align: left; }
+        .endnote-chapter ol { margin: 0; padding-left: 2.4em; }
+        .endnote-chapter li { font-size: .9em; line-height: 1.6; margin: 0 0 .7em; padding-left: .25em; }
+        .note-text { font-size: 1em; line-height: 1.6; margin: 0; text-indent: 0; text-align: justify; }
+        .note-number { margin-right: .3em; }
+        .backlink { display: inline-block; font-size: .82em; margin-left: .6em; text-indent: 0; }
+        .navigation main { max-width: 42em; }
+        .navigation h1 { font-size: 1.55em; font-weight: 700; text-align: center; margin: 12vh 0 1.5em; }
+        .navigation ol { font-size: 1em; line-height: 1.8; padding-left: 1.5em; }
+        .toc-level-2 { margin-left: 1.3em; }
+        blockquote { margin: 1em 2em; }
+        table { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; margin: 1.2em auto; }
+        th, td { border: 1px solid currentColor; padding: .35em .5em; vertical-align: top; }
+        img { height: auto; max-width: 100%; }
+        

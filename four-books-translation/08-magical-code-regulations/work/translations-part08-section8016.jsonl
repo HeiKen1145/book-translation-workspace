@@ -1,0 +1,72 @@
+{"id":"part-8-s0272","target_text":"§ 801.6 地牢作为魔法构造体的规制","status":"reviewed"}
+{"id":"part-8-s0273","target_text":"（a）一般规定。","status":"reviewed"}
+{"id":"part-8-s0274","target_text":"任何通过魔法手段创造、维护或运营的地牢、迷宫、收容综合体或类似结构，均应依本条作为魔法构造体分类并受到规制。除遵守本法典外，任何人不得设计、生成、运营或实质改变该等构造体。","status":"reviewed"}
+{"id":"part-8-s0275","target_text":"（b）定义和范围。","status":"reviewed"}
+{"id":"part-8-s0276","target_text":"（1）地牢构造体。地牢构造体是指符合下列条件的任何封闭或半封闭环境：","status":"reviewed"}
+{"id":"part-8-s0277","target_text":"（A）通过魔法手段生成、维持或修改；并且","status":"reviewed"}
+{"id":"part-8-s0278","target_text":"（B）设计用于拘禁、挑战、阻吓、测试或以其他方式限制个人或生物的行动或生存。","status":"reviewed"}
+{"id":"part-8-s0279","target_text":"（2）包括的特征。地牢构造体包括下列任何集成系统：","status":"reviewed"}
+{"id":"part-8-s0280","target_text":"（A）陷阱、危险或环境效应；","status":"reviewed"}
+{"id":"part-8-s0281","target_text":"（B）活动的或召唤的守卫者；","status":"reviewed"}
+{"id":"part-8-s0282","target_text":"（C）不断变化的布局、维度改变或递归路径；","status":"reviewed"}
+{"id":"part-8-s0283","target_text":"（D）影响感知、行动或存活能力的内置附魔。","status":"reviewed"}
+{"id":"part-8-s0284","target_text":"（3）排除。普通结构仅因包含魔法物件，不应被视为地牢构造体，除非该等结构符合第（1）项的标准。","status":"reviewed"}
+{"id":"part-8-s0285","target_text":"（c）分类。","status":"reviewed"}
+{"id":"part-8-s0286","target_text":"（1）一般规则。地牢构造体应依§ 801.1根据其合并风险、持续性和运行复杂程度分类。","status":"reviewed"}
+{"id":"part-8-s0287","target_text":"（2）最低分类。","status":"reviewed"}
+{"id":"part-8-s0288","target_text":"（A）包含活动危险或自主要素的任何构造体，分类不得低于第二类；","status":"reviewed"}
+{"id":"part-8-s0289","target_text":"（B）能够造成严重损害、困缚或维度位移的任何构造体，应分类为第三类或更高类别。","status":"reviewed"}
+{"id":"part-8-s0290","target_text":"（3）复合处理。尽管存在多个组成部分，就分类而言，地牢构造体应作为一个集成物件处理。","status":"reviewed"}
+{"id":"part-8-s0291","target_text":"（d）设计和运行要求。","status":"reviewed"}
+{"id":"part-8-s0292","target_text":"（1）控制机制。所有地牢构造体均应包括能够：","status":"reviewed"}
+{"id":"part-8-s0293","target_text":"（A）启动、暂停或终止运行；","status":"reviewed"}
+{"id":"part-8-s0294","target_text":"（B）覆盖或停用危险特征；","status":"reviewed"}
+{"id":"part-8-s0295","target_text":"（C）允许受控进入和退出的机制。","status":"reviewed"}
+{"id":"part-8-s0296","target_text":"（2）稳定性。构造体应设计为在合理可预见的使用条件下保持结构和魔法稳定性。","status":"reviewed"}
+{"id":"part-8-s0297","target_text":"（3）可预测性。","status":"reviewed"}
+{"id":"part-8-s0298","target_text":"（A）危险和效应的行为应具有足够可预测性，以便遵守本法典；","status":"reviewed"}
+{"id":"part-8-s0299","target_text":"（B）在完全随机或无界限的危险生成妨碍实质控制或终止的情况下，应予禁止。","status":"reviewed"}
+{"id":"part-8-s0300","target_text":"（e）使用和进入限制。","status":"reviewed"}
+{"id":"part-8-s0301","target_text":"（1）授权使用。地牢构造体仅得用于合法目的，包括培训、测试、收容或受控探索。","status":"reviewed"}
+{"id":"part-8-s0302","target_text":"（2）禁止使用。任何人不得：","status":"reviewed"}
+{"id":"part-8-s0303","target_text":"（A）将地牢构造体部署于非法拘留或胁迫；","status":"reviewed"}
+{"id":"part-8-s0304","target_text":"（B）使用该等构造体便利§ 701.2项下的禁止实践；","status":"reviewed"}
+{"id":"part-8-s0305","target_text":"（C）使个人或生物暴露于超出构造体分类参数的条件。","status":"reviewed"}
+{"id":"part-8-s0306","target_text":"（3）进入条件。","status":"reviewed"}
+{"id":"part-8-s0307","target_text":"（A）进入为自愿的，应告知参与者重大风险；","status":"reviewed"}
+{"id":"part-8-s0308","target_text":"（B）进入并非自愿的，使用应依本法典适用条款获得授权。","status":"reviewed"}
+{"id":"part-8-s0309","target_text":"（f）监测与维护。","status":"reviewed"}
+{"id":"part-8-s0310","target_text":"（1）一般规则。地牢构造体应接受足以确保持续合规的持续监测。","status":"reviewed"}
+{"id":"part-8-s0311","target_text":"（2）必需行动。责任人应：","status":"reviewed"}
+{"id":"part-8-s0312","target_text":"（A）维护运行日志；","status":"reviewed"}
+{"id":"part-8-s0313","target_text":"（B）检查失稳、退化或意外行为；","status":"reviewed"}
+{"id":"part-8-s0314","target_text":"（C）在合理期间内纠正已发现的缺陷。","status":"reviewed"}
+{"id":"part-8-s0315","target_text":"（3）失效情形。","status":"reviewed"}
+{"id":"part-8-s0316","target_text":"（A）表现出不受控制或不稳定行为的任何构造体，应予停用；","status":"reviewed"}
+{"id":"part-8-s0317","target_text":"（B）在该等条件下继续运行，构成违规。","status":"reviewed"}
+{"id":"part-8-s0318","target_text":"（g）修改与扩建。","status":"reviewed"}
+{"id":"part-8-s0319","target_text":"（1）一般规则。对地牢构造体的任何重大修改、扩建或重新配置，应依§ 801.1作为新物件或经修改的物件处理。","status":"reviewed"}
+{"id":"part-8-s0320","target_text":"（2）重新分类。该等改变可能要求重新分类并重新取得授权。","status":"reviewed"}
+{"id":"part-8-s0321","target_text":"（h）战利品生成和报告要求。","status":"reviewed"}
+{"id":"part-8-s0322","target_text":"（1）战利品的定义。就本条而言，“战利品”包括在地牢构造体内生成、发现或取得的任何魔法物件、器物、货币、消耗品或其他有价值物品。","status":"reviewed"}
+{"id":"part-8-s0323","target_text":"（2）一般规则。任何人从地牢构造体取得战利品，具有下列情形之一的，应报告该取得：","status":"reviewed"}
+{"id":"part-8-s0324","target_text":"（A）该物品达到§ 801.1项下的分类阈值；","status":"reviewed"}
+{"id":"part-8-s0325","target_text":"（B）该物品将构成应报告资产；或者","status":"reviewed"}
+{"id":"part-8-s0326","target_text":"（C）该物品依本法典受限制、登记或授权要求约束。","status":"reviewed"}
+{"id":"part-8-s0327","target_text":"（3）地牢来源推定。","status":"reviewed"}
+{"id":"part-8-s0328","target_text":"（A）从地牢构造体取得的任何物品，除非证明并非如此，均推定为须分类的魔法物件；","status":"reviewed"}
+{"id":"part-8-s0329","target_text":"（B）无论物品表面上的性质或状态如何，均适用该推定。","status":"reviewed"}
+{"id":"part-8-s0330","target_text":"（4）报告时限。应在物品从构造体中移出后的合理期间内报告。","status":"reviewed"}
+{"id":"part-8-s0331","target_text":"（5）运营人的义务。","status":"reviewed"}
+{"id":"part-8-s0332","target_text":"（A）在战利品生成机制受到控制或具有可预测性的情况下，地牢构造体运营人应保存该等机制的记录；","status":"reviewed"}
+{"id":"part-8-s0333","target_text":"（B）运营人不得为产生无法追踪或无需报告的资产而设计构造体。","status":"reviewed"}
+{"id":"part-8-s0334","target_text":"（6）禁止行为。任何人不得：","status":"reviewed"}
+{"id":"part-8-s0335","target_text":"（A）隐瞒、错误陈述或不报告本款所涉战利品；","status":"reviewed"}
+{"id":"part-8-s0336","target_text":"（B）安排战利品的取回或分发以规避报告要求；","status":"reviewed"}
+{"id":"part-8-s0337","target_text":"（C）为规避分类或发现而改变或降低战利品的品质。","status":"reviewed"}
+{"id":"part-8-s0338","target_text":"（i）防篡改与完整性。","status":"reviewed"}
+{"id":"part-8-s0339","target_text":"地牢构造体应遵守§ 801.5项下的防篡改要求。任何未经授权改变控制系统、危险参数、战利品生成机制或结构要素的行为，均构成违规。","status":"reviewed"}
+{"id":"part-8-s0340","target_text":"（j）交叉引用。","status":"reviewed"}
+{"id":"part-8-s0341","target_text":"关于魔法物件的分类，见§ 801.1；关于登记和检查，见§ 801.2；关于防篡改规程，见§ 801.5；关于规制拘留的伦理标准，见§ 701.4；关于行政权限，见§ 102.1。","status":"reviewed"}
+{"id":"part-8-s0342","target_text":"（k）历史注释。","status":"reviewed"}
+{"id":"part-8-s0343","target_text":"最初依据1740年2日（星期一）C.C.D. 5401、20 MR 118制定，以规制用于培训和拘禁的早期迷宫构造体。依据1812年9日（星期三）C.C.D. 6222、31 MR 442修订，以处理地牢的自主特征。依据2003年18日（星期二）C.C.D. 9550、65 MR 771修订，纳入稳定性、监测和防篡改要求。又依据2021年22日（星期四）C.C.D. 10088、73 MR 771修订，纳入战利品报告和反规避规定。","status":"reviewed"}

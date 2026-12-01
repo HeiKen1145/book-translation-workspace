@@ -1,0 +1,51 @@
+{"id":"part-8-s0063","target_text":"§ 801.2 魔法物件的登记与检查","status":"reviewed"}
+{"id":"part-8-s0064","target_text":"（a）范围。","status":"reviewed"}
+{"id":"part-8-s0065","target_text":"本条适用于能够产生、维持、放大、引导、储存、修改或自主显现魔法效应的所有附魔物件，无论其通过意志、咒语、接近、环境触发、内置附魔、条件逻辑、被动魔法存在或延迟执行启动。","status":"reviewed"}
+{"id":"part-8-s0066","target_text":"就本条而言，“附魔物件”包括任何器物、器具、构造体、装置、容器、信物、铭文、符文阵列、符印矩阵、受束缚实体、混合奥术机制或其他有形或半有形工具，其运行功能全部或部分依赖魔法力量。","status":"reviewed"}
+{"id":"part-8-s0067","target_text":"（b）登记要求。","status":"reviewed"}
+{"id":"part-8-s0068","target_text":"除非在使用前已经登记，任何附魔物件不得为分销而被创造、投入流通、部署于机构或商业环境，或维持持续启动状态。","status":"reviewed"}
+{"id":"part-8-s0069","target_text":"登记应包括：","status":"reviewed"}
+{"id":"part-8-s0070","target_text":"（1）创造者、附魔者或施加束缚的权力主体的身份（如已知）；","status":"reviewed"}
+{"id":"part-8-s0071","target_text":"（2）附魔的日期、方法和所属学派；","status":"reviewed"}
+{"id":"part-8-s0072","target_text":"（3）预定功能以及所有合理可预见运行模式的说明；","status":"reviewed"}
+{"id":"part-8-s0073","target_text":"（4）已知运行限制和控制机制；","status":"reviewed"}
+{"id":"part-8-s0074","target_text":"（5）已知的失稳历史、故障事件或此前采取的整改措施；","status":"reviewed"}
+{"id":"part-8-s0075","target_text":"（6）是否具有自主、条件触发、延迟、自我维持或自我修改功能；","status":"reviewed"}
+{"id":"part-8-s0076","target_text":"（7）登记时物件内置的任何保障措施；","status":"reviewed"}
+{"id":"part-8-s0077","target_text":"（8）与§ 401.2相一致的预期风险分类。","status":"reviewed"}
+{"id":"part-8-s0078","target_text":"未登记的，推定该物件不合规且不适于合法部署；但有相反证据的除外。","status":"reviewed"}
+{"id":"part-8-s0079","target_text":"（c）运行分类原则。","status":"reviewed"}
+{"id":"part-8-s0080","target_text":"规制义务应根据物件在合理可预见范围内的最高运行能力确定，而不应根据其标签、惯常用途、营销说明、使用说明的表述或所称限制确定。","status":"reviewed"}
+{"id":"part-8-s0081","target_text":"物件能够以多种模式运行的，其义务应与在通常条件下可实现的最高风险功能能力相对应。","status":"reviewed"}
+{"id":"part-8-s0082","target_text":"通过政策、标识、合同限制或非正式指示人为限制使用的，在技术上仍可能实现更高风险功能的情况下，不得减轻规制负担。该等行为依适用条款构成规避。","status":"reviewed"}
+{"id":"part-8-s0083","target_text":"（d）检查与稳定性核验。","status":"reviewed"}
+{"id":"part-8-s0084","target_text":"受本条约束的所有附魔物件均应接受足以核验其持续运行稳定性以及与登记特征相符情况的定期检查。","status":"reviewed"}
+{"id":"part-8-s0085","target_text":"检查至少应包括：","status":"reviewed"}
+{"id":"part-8-s0086","target_text":"（1）核验附魔完整性和结构凝聚性；","status":"reviewed"}
+{"id":"part-8-s0087","target_text":"（2）确认运行功能与登记说明相符；","status":"reviewed"}
+{"id":"part-8-s0088","target_text":"（3）发现衰退、漂移、放大、变异或涌现属性；","status":"reviewed"}
+{"id":"part-8-s0089","target_text":"（4）核验对预定控制机制的响应情况；","status":"reviewed"}
+{"id":"part-8-s0090","target_text":"（5）确认内置保障措施、失效保护机制和终止功能仍然有效；","status":"reviewed"}
+{"id":"part-8-s0091","target_text":"（6）审查上次检查以来有文档记录的事件或异常行为。","status":"reviewed"}
+{"id":"part-8-s0092","target_text":"检查频次应根据物件依§ 401.2的可预见风险分类按比例增加。","status":"reviewed"}
+{"id":"part-8-s0093","target_text":"（e）缺陷推定。","status":"reviewed"}
+{"id":"part-8-s0094","target_text":"附魔物件具有下列情形的，推定存在缺陷：","status":"reviewed"}
+{"id":"part-8-s0095","target_text":"（1）产生与登记特征实质不一致的效应；","status":"reviewed"}
+{"id":"part-8-s0096","target_text":"（2）未能响应通常的控制或终止机制；","status":"reviewed"}
+{"id":"part-8-s0097","target_text":"（3）以登记时未披露的方式自主启动；","status":"reviewed"}
+{"id":"part-8-s0098","target_text":"（4）在没有故意启动的情况下产生级联、自我传播或累积效应；","status":"reviewed"}
+{"id":"part-8-s0099","target_text":"（5）在合理可预见的使用过程中造成身体伤害、结构损坏、生态扰乱或形而上失稳。","status":"reviewed"}
+{"id":"part-8-s0100","target_text":"反驳缺陷推定的举证责任由登记人、所有人、操作人或控制方承担，并且必须有同期检查文档和技术分析支持。","status":"reviewed"}
+{"id":"part-8-s0101","target_text":"（f）持续义务。","status":"reviewed"}
+{"id":"part-8-s0102","target_text":"本条项下的登记产生持续监测运行能力、风险状况或保障措施完整性之重大变化并予以报告的义务。","status":"reviewed"}
+{"id":"part-8-s0103","target_text":"在发生重大修改、强化、退化、混合化或可预见用途变化后未更新登记的，构成不合规，并应按未登记处理。","status":"reviewed"}
+{"id":"part-8-s0104","target_text":"（g）合并与集成系统。","status":"reviewed"}
+{"id":"part-8-s0105","target_text":"多个附魔物件被设计、营销、配置或拟以协调、相互依赖或连续启动方式运行的，就登记和检查而言，该等物件集合应作为一个附魔物件处理。","status":"reviewed"}
+{"id":"part-8-s0106","target_text":"对既有附魔物件的修改使其依§ 401.2的风险状况发生重大变化的，在重新部署前必须更新登记并接受检查。","status":"reviewed"}
+{"id":"part-8-s0107","target_text":"（h）证据推定。","status":"reviewed"}
+{"id":"part-8-s0108","target_text":"缺少本条要求的登记、检查记录、保障措施核验或文档的，可以在任何民事、行政或执法程序中作为不合规的证据采纳。","status":"reviewed"}
+{"id":"part-8-s0109","target_text":"文档不完整、存在重大不一致或逾期的，推定物件不合规。","status":"reviewed"}
+{"id":"part-8-s0110","target_text":"（i）交叉引用。","status":"reviewed"}
+{"id":"part-8-s0111","target_text":"关于风险分类标准，见§ 401.2；关于适用于部署的保障措施要求，见§ 401.6；关于合理注意义务，见§ 101.7；关于日志和记录保存要求，见§ 401.5；关于处罚和执法，见§ 102.2。","status":"reviewed"}
+{"id":"part-8-s0112","target_text":"（j）历史注释。","status":"reviewed"}
+{"id":"part-8-s0113","target_text":"依据1998年14日（星期三）C.C.D. 4217、87 MR 908制定。依据2009年3日（星期四）C.C.D. 4899、91 MR 2214修订。依据2016年十月6日C.C.D. 5324、94 MR 2147修订。","status":"reviewed"}

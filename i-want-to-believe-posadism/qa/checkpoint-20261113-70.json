@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-13",
+  "source_sha256": "5f54ba8f29a7557a95b959ad5092a7c7d7d917fb6f5b11d16ce8fb14c8163f0c",
+  "segment_snapshot": "work/segments-review-20261113-70.jsonl",
+  "segment_snapshot_sha256": "e0b0b27398148bf3b0862ba2cf0d66eff8901f36a383962dd59db5e703c0f624",
+  "segments": 2157,
+  "status_counts": {
+    "draft": 947,
+    "retain_source": 535,
+    "excluded": 655,
+    "reviewed": 20
+  },
+  "chapter_review": {
+    "ch16": {
+      "body_pdf_pages": [
+        179,
+        189
+      ],
+      "first_pass_reviewed_segments": 20,
+      "status_counts": {
+        "excluded": 12,
+        "draft": 29,
+        "reviewed": 20
+      },
+      "figures_checked": [
+        "fig-05"
+      ],
+      "note_registry": "work/note-registry-ch16-20261113-70.jsonl",
+      "notes": 31,
+      "markers": [
+        1,
+        31
+      ],
+      "marker_sequence_verified": true,
+      "native_ooxml_validated": false,
+      "publication_gate": false
+    }
+  },
+  "source_hash_verified": true,
+  "publication_gate": false,
+  "formal_outputs": [],
+  "next": "继续完成第十六章余下翻译审校和未完成章节；随后逐章复核注释、索引、前置内容，再制作并渲染DOCX/PDF/EPUB。"
+}

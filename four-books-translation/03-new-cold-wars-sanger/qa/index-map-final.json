@@ -1,0 +1,3550 @@
+[
+  {
+    "term_id": "patriot",
+    "label": "“爱国者”防空系统",
+    "pages": [
+      {
+        "page": 67,
+        "physical_page": 66,
+        "bookmark": "idx_patriot_01"
+      }
+    ]
+  },
+  {
+    "term_id": "himars",
+    "label": "“海马斯”火箭炮系统",
+    "pages": [
+      {
+        "page": 232,
+        "physical_page": 224,
+        "bookmark": "idx_himars_01"
+      },
+      {
+        "page": 235,
+        "physical_page": 227,
+        "bookmark": "idx_himars_02"
+      },
+      {
+        "page": 281,
+        "physical_page": 271,
+        "bookmark": "idx_himars_03"
+      },
+      {
+        "page": 317,
+        "physical_page": 306,
+        "bookmark": "idx_himars_04"
+      },
+      {
+        "page": 337,
+        "physical_page": 325,
+        "bookmark": "idx_himars_05"
+      },
+      {
+        "page": 360,
+        "physical_page": 347,
+        "bookmark": "idx_himars_06"
+      }
+    ]
+  },
+  {
+    "term_id": "solarwinds",
+    "label": "“太阳风”网络攻击",
+    "pages": [
+      {
+        "page": 138,
+        "physical_page": 133,
+        "bookmark": "idx_solarwinds_01"
+      },
+      {
+        "page": 139,
+        "physical_page": 134,
+        "bookmark": "idx_solarwinds_02"
+      },
+      {
+        "page": 277,
+        "physical_page": 268,
+        "bookmark": "idx_solarwinds_03"
+      }
+    ]
+  },
+  {
+    "term_id": "small_yard",
+    "label": "“小院高墙”",
+    "pages": [
+      {
+        "page": 281,
+        "physical_page": 271,
+        "bookmark": "idx_small_yard_01"
+      },
+      {
+        "page": 363,
+        "physical_page": 350,
+        "bookmark": "idx_small_yard_02"
+      }
+    ]
+  },
+  {
+    "term_id": "starlink",
+    "label": "“星链”系统",
+    "pages": [
+      {
+        "page": 219,
+        "physical_page": 211,
+        "bookmark": "idx_starlink_01"
+      },
+      {
+        "page": 343,
+        "physical_page": 331,
+        "bookmark": "idx_starlink_03"
+      },
+      {
+        "page": 345,
+        "physical_page": 333,
+        "bookmark": "idx_starlink_04"
+      }
+    ]
+  },
+  {
+    "term_id": "belt_road",
+    "label": "“一带一路”倡议",
+    "pages": [
+      {
+        "page": 15,
+        "physical_page": 17,
+        "bookmark": "idx_belt_road_01"
+      },
+      {
+        "page": 59,
+        "physical_page": 59,
+        "bookmark": "idx_belt_road_02"
+      },
+      {
+        "page": 307,
+        "physical_page": 297,
+        "bookmark": "idx_belt_road_03"
+      }
+    ]
+  },
+  {
+    "term_id": "new_start",
+    "label": "《新削减战略武器条约》",
+    "pages": [
+      {
+        "page": 42,
+        "physical_page": 43,
+        "bookmark": "idx_new_start_01"
+      },
+      {
+        "page": 43,
+        "physical_page": 44,
+        "bookmark": "idx_new_start_02"
+      },
+      {
+        "page": 179,
+        "physical_page": 173,
+        "bookmark": "idx_new_start_03"
+      },
+      {
+        "page": 261,
+        "physical_page": 252,
+        "bookmark": "idx_new_start_04"
+      },
+      {
+        "page": 328,
+        "physical_page": 317,
+        "bookmark": "idx_new_start_06"
+      }
+    ]
+  },
+  {
+    "term_id": "afghanistan",
+    "label": "阿富汗战争与撤军",
+    "pages": [
+      {
+        "page": 21,
+        "physical_page": 23,
+        "bookmark": "idx_afghanistan_01"
+      },
+      {
+        "page": 25,
+        "physical_page": 26,
+        "bookmark": "idx_afghanistan_02"
+      },
+      {
+        "page": 29,
+        "physical_page": 30,
+        "bookmark": "idx_afghanistan_03"
+      },
+      {
+        "page": 54,
+        "physical_page": 54,
+        "bookmark": "idx_afghanistan_04"
+      },
+      {
+        "page": 63,
+        "physical_page": 63,
+        "bookmark": "idx_afghanistan_05"
+      },
+      {
+        "page": 80,
+        "physical_page": 79,
+        "bookmark": "idx_afghanistan_06"
+      },
+      {
+        "page": 83,
+        "physical_page": 81,
+        "bookmark": "idx_afghanistan_07"
+      },
+      {
+        "page": 89,
+        "physical_page": 87,
+        "bookmark": "idx_afghanistan_08"
+      },
+      {
+        "page": 113,
+        "physical_page": 109,
+        "bookmark": "idx_afghanistan_09"
+      },
+      {
+        "page": 115,
+        "physical_page": 111,
+        "bookmark": "idx_afghanistan_10"
+      },
+      {
+        "page": 121,
+        "physical_page": 117,
+        "bookmark": "idx_afghanistan_11"
+      },
+      {
+        "page": 122,
+        "physical_page": 118,
+        "bookmark": "idx_afghanistan_12"
+      },
+      {
+        "page": 143,
+        "physical_page": 138,
+        "bookmark": "idx_afghanistan_13"
+      },
+      {
+        "page": 145,
+        "physical_page": 140,
+        "bookmark": "idx_afghanistan_14"
+      },
+      {
+        "page": 175,
+        "physical_page": 169,
+        "bookmark": "idx_afghanistan_16"
+      },
+      {
+        "page": 183,
+        "physical_page": 177,
+        "bookmark": "idx_afghanistan_17"
+      },
+      {
+        "page": 203,
+        "physical_page": 196,
+        "bookmark": "idx_afghanistan_18"
+      },
+      {
+        "page": 217,
+        "physical_page": 209,
+        "bookmark": "idx_afghanistan_19"
+      },
+      {
+        "page": 220,
+        "physical_page": 212,
+        "bookmark": "idx_afghanistan_20"
+      },
+      {
+        "page": 232,
+        "physical_page": 224,
+        "bookmark": "idx_afghanistan_21"
+      },
+      {
+        "page": 238,
+        "physical_page": 230,
+        "bookmark": "idx_afghanistan_22"
+      },
+      {
+        "page": 243,
+        "physical_page": 234,
+        "bookmark": "idx_afghanistan_23"
+      },
+      {
+        "page": 245,
+        "physical_page": 236,
+        "bookmark": "idx_afghanistan_24"
+      }
+    ]
+  },
+  {
+    "term_id": "blinken",
+    "label": "安东尼·布林肯",
+    "pages": [
+      {
+        "page": 41,
+        "physical_page": 42,
+        "bookmark": "idx_blinken_01"
+      },
+      {
+        "page": 43,
+        "physical_page": 44,
+        "bookmark": "idx_blinken_02"
+      },
+      {
+        "page": 75,
+        "physical_page": 74,
+        "bookmark": "idx_blinken_03"
+      },
+      {
+        "page": 112,
+        "physical_page": 108,
+        "bookmark": "idx_blinken_04"
+      },
+      {
+        "page": 117,
+        "physical_page": 113,
+        "bookmark": "idx_blinken_05"
+      },
+      {
+        "page": 118,
+        "physical_page": 114,
+        "bookmark": "idx_blinken_06"
+      },
+      {
+        "page": 136,
+        "physical_page": 131,
+        "bookmark": "idx_blinken_07"
+      },
+      {
+        "page": 145,
+        "physical_page": 140,
+        "bookmark": "idx_blinken_08"
+      },
+      {
+        "page": 156,
+        "physical_page": 151,
+        "bookmark": "idx_blinken_09"
+      },
+      {
+        "page": 173,
+        "physical_page": 167,
+        "bookmark": "idx_blinken_10"
+      },
+      {
+        "page": 174,
+        "physical_page": 168,
+        "bookmark": "idx_blinken_11"
+      },
+      {
+        "page": 187,
+        "physical_page": 181,
+        "bookmark": "idx_blinken_12"
+      },
+      {
+        "page": 209,
+        "physical_page": 201,
+        "bookmark": "idx_blinken_14"
+      },
+      {
+        "page": 226,
+        "physical_page": 218,
+        "bookmark": "idx_blinken_15"
+      },
+      {
+        "page": 230,
+        "physical_page": 222,
+        "bookmark": "idx_blinken_16"
+      },
+      {
+        "page": 269,
+        "physical_page": 260,
+        "bookmark": "idx_blinken_17"
+      },
+      {
+        "page": 312,
+        "physical_page": 302,
+        "bookmark": "idx_blinken_19"
+      },
+      {
+        "page": 313,
+        "physical_page": 303,
+        "bookmark": "idx_blinken_20"
+      },
+      {
+        "page": 317,
+        "physical_page": 306,
+        "bookmark": "idx_blinken_21"
+      },
+      {
+        "page": 357,
+        "physical_page": 344,
+        "bookmark": "idx_blinken_23"
+      },
+      {
+        "page": 364,
+        "physical_page": 351,
+        "bookmark": "idx_blinken_24"
+      }
+    ]
+  },
+  {
+    "term_id": "merkel",
+    "label": "安格拉·默克尔",
+    "pages": [
+      {
+        "page": 67,
+        "physical_page": 66,
+        "bookmark": "idx_merkel_01"
+      },
+      {
+        "page": 137,
+        "physical_page": 132,
+        "bookmark": "idx_merkel_03"
+      }
+    ]
+  },
+  {
+    "term_id": "semiconductors",
+    "label": "半导体与芯片竞争",
+    "pages": [
+      {
+        "page": 61,
+        "physical_page": 61,
+        "bookmark": "idx_semiconductors_01"
+      },
+      {
+        "page": 92,
+        "physical_page": 90,
+        "bookmark": "idx_semiconductors_03"
+      },
+      {
+        "page": 126,
+        "physical_page": 122,
+        "bookmark": "idx_semiconductors_04"
+      },
+      {
+        "page": 172,
+        "physical_page": 166,
+        "bookmark": "idx_semiconductors_05"
+      },
+      {
+        "page": 248,
+        "physical_page": 239,
+        "bookmark": "idx_semiconductors_06"
+      },
+      {
+        "page": 252,
+        "physical_page": 243,
+        "bookmark": "idx_semiconductors_07"
+      },
+      {
+        "page": 281,
+        "physical_page": 271,
+        "bookmark": "idx_semiconductors_08"
+      },
+      {
+        "page": 362,
+        "physical_page": 349,
+        "bookmark": "idx_semiconductors_10"
+      },
+      {
+        "page": 363,
+        "physical_page": 350,
+        "bookmark": "idx_semiconductors_11"
+      }
+    ]
+  },
+  {
+    "term_id": "nato",
+    "label": "北大西洋公约组织（北约）",
+    "pages": [
+      {
+        "page": 16,
+        "physical_page": 18,
+        "bookmark": "idx_nato_01"
+      },
+      {
+        "page": 17,
+        "physical_page": 19,
+        "bookmark": "idx_nato_02"
+      },
+      {
+        "page": 27,
+        "physical_page": 28,
+        "bookmark": "idx_nato_03"
+      },
+      {
+        "page": 31,
+        "physical_page": 32,
+        "bookmark": "idx_nato_04"
+      },
+      {
+        "page": 51,
+        "physical_page": 51,
+        "bookmark": "idx_nato_05"
+      },
+      {
+        "page": 72,
+        "physical_page": 71,
+        "bookmark": "idx_nato_06"
+      },
+      {
+        "page": 73,
+        "physical_page": 72,
+        "bookmark": "idx_nato_07"
+      },
+      {
+        "page": 85,
+        "physical_page": 83,
+        "bookmark": "idx_nato_08"
+      },
+      {
+        "page": 89,
+        "physical_page": 87,
+        "bookmark": "idx_nato_09"
+      },
+      {
+        "page": 111,
+        "physical_page": 107,
+        "bookmark": "idx_nato_10"
+      },
+      {
+        "page": 112,
+        "physical_page": 108,
+        "bookmark": "idx_nato_11"
+      },
+      {
+        "page": 123,
+        "physical_page": 119,
+        "bookmark": "idx_nato_12"
+      },
+      {
+        "page": 137,
+        "physical_page": 132,
+        "bookmark": "idx_nato_13"
+      },
+      {
+        "page": 138,
+        "physical_page": 133,
+        "bookmark": "idx_nato_14"
+      },
+      {
+        "page": 173,
+        "physical_page": 167,
+        "bookmark": "idx_nato_15"
+      },
+      {
+        "page": 179,
+        "physical_page": 173,
+        "bookmark": "idx_nato_16"
+      },
+      {
+        "page": 182,
+        "physical_page": 176,
+        "bookmark": "idx_nato_17"
+      },
+      {
+        "page": 217,
+        "physical_page": 209,
+        "bookmark": "idx_nato_18"
+      },
+      {
+        "page": 220,
+        "physical_page": 212,
+        "bookmark": "idx_nato_19"
+      },
+      {
+        "page": 226,
+        "physical_page": 218,
+        "bookmark": "idx_nato_20"
+      },
+      {
+        "page": 249,
+        "physical_page": 240,
+        "bookmark": "idx_nato_22"
+      },
+      {
+        "page": 255,
+        "physical_page": 246,
+        "bookmark": "idx_nato_23"
+      },
+      {
+        "page": 261,
+        "physical_page": 252,
+        "bookmark": "idx_nato_24"
+      }
+    ]
+  },
+  {
+    "term_id": "obama",
+    "label": "贝拉克·奥巴马",
+    "pages": [
+      {
+        "page": 16,
+        "physical_page": 18,
+        "bookmark": "idx_obama_01"
+      },
+      {
+        "page": 39,
+        "physical_page": 40,
+        "bookmark": "idx_obama_03"
+      },
+      {
+        "page": 40,
+        "physical_page": 41,
+        "bookmark": "idx_obama_04"
+      },
+      {
+        "page": 55,
+        "physical_page": 55,
+        "bookmark": "idx_obama_05"
+      },
+      {
+        "page": 56,
+        "physical_page": 56,
+        "bookmark": "idx_obama_06"
+      },
+      {
+        "page": 69,
+        "physical_page": 68,
+        "bookmark": "idx_obama_07"
+      },
+      {
+        "page": 70,
+        "physical_page": 69,
+        "bookmark": "idx_obama_08"
+      },
+      {
+        "page": 84,
+        "physical_page": 82,
+        "bookmark": "idx_obama_09"
+      },
+      {
+        "page": 86,
+        "physical_page": 84,
+        "bookmark": "idx_obama_10"
+      },
+      {
+        "page": 109,
+        "physical_page": 105,
+        "bookmark": "idx_obama_11"
+      },
+      {
+        "page": 111,
+        "physical_page": 107,
+        "bookmark": "idx_obama_12"
+      },
+      {
+        "page": 120,
+        "physical_page": 116,
+        "bookmark": "idx_obama_13"
+      },
+      {
+        "page": 134,
+        "physical_page": 129,
+        "bookmark": "idx_obama_15"
+      },
+      {
+        "page": 135,
+        "physical_page": 130,
+        "bookmark": "idx_obama_16"
+      },
+      {
+        "page": 146,
+        "physical_page": 141,
+        "bookmark": "idx_obama_17"
+      },
+      {
+        "page": 148,
+        "physical_page": 143,
+        "bookmark": "idx_obama_18"
+      },
+      {
+        "page": 180,
+        "physical_page": 174,
+        "bookmark": "idx_obama_19"
+      },
+      {
+        "page": 188,
+        "physical_page": 182,
+        "bookmark": "idx_obama_20"
+      },
+      {
+        "page": 229,
+        "physical_page": 221,
+        "bookmark": "idx_obama_21"
+      },
+      {
+        "page": 263,
+        "physical_page": 254,
+        "bookmark": "idx_obama_22"
+      },
+      {
+        "page": 265,
+        "physical_page": 256,
+        "bookmark": "idx_obama_23"
+      },
+      {
+        "page": 290,
+        "physical_page": 280,
+        "bookmark": "idx_obama_24"
+      }
+    ]
+  },
+  {
+    "term_id": "industrial_policy",
+    "label": "产业政策",
+    "pages": [
+      {
+        "page": 19,
+        "physical_page": 21,
+        "bookmark": "idx_industrial_policy_01"
+      },
+      {
+        "page": 62,
+        "physical_page": 62,
+        "bookmark": "idx_industrial_policy_03"
+      },
+      {
+        "page": 96,
+        "physical_page": 94,
+        "bookmark": "idx_industrial_policy_04"
+      },
+      {
+        "page": 127,
+        "physical_page": 123,
+        "bookmark": "idx_industrial_policy_05"
+      },
+      {
+        "page": 290,
+        "physical_page": 280,
+        "bookmark": "idx_industrial_policy_06"
+      },
+      {
+        "page": 291,
+        "physical_page": 281,
+        "bookmark": "idx_industrial_policy_07"
+      }
+    ]
+  },
+  {
+    "term_id": "export_controls",
+    "label": "出口管制",
+    "pages": [
+      {
+        "page": 19,
+        "physical_page": 21,
+        "bookmark": "idx_export_controls_01"
+      },
+      {
+        "page": 96,
+        "physical_page": 94,
+        "bookmark": "idx_export_controls_02"
+      },
+      {
+        "page": 295,
+        "physical_page": 285,
+        "bookmark": "idx_export_controls_03"
+      },
+      {
+        "page": 296,
+        "physical_page": 286,
+        "bookmark": "idx_export_controls_04"
+      },
+      {
+        "page": 309,
+        "physical_page": 299,
+        "bookmark": "idx_export_controls_05"
+      },
+      {
+        "page": 363,
+        "physical_page": 350,
+        "bookmark": "idx_export_controls_06"
+      }
+    ]
+  },
+  {
+    "term_id": "engagement",
+    "label": "对华接触政策",
+    "pages": [
+      {
+        "page": 120,
+        "physical_page": 116,
+        "bookmark": "idx_engagement_01"
+      },
+      {
+        "page": 122,
+        "physical_page": 118,
+        "bookmark": "idx_engagement_02"
+      }
+    ]
+  },
+  {
+    "term_id": "russia",
+    "label": "俄罗斯",
+    "pages": [
+      {
+        "page": 15,
+        "physical_page": 17,
+        "bookmark": "idx_russia_01"
+      },
+      {
+        "page": 25,
+        "physical_page": 26,
+        "bookmark": "idx_russia_03"
+      },
+      {
+        "page": 50,
+        "physical_page": 50,
+        "bookmark": "idx_russia_05"
+      },
+      {
+        "page": 54,
+        "physical_page": 54,
+        "bookmark": "idx_russia_06"
+      },
+      {
+        "page": 67,
+        "physical_page": 66,
+        "bookmark": "idx_russia_07"
+      },
+      {
+        "page": 83,
+        "physical_page": 81,
+        "bookmark": "idx_russia_09"
+      },
+      {
+        "page": 105,
+        "physical_page": 101,
+        "bookmark": "idx_russia_11"
+      },
+      {
+        "page": 124,
+        "physical_page": 120,
+        "bookmark": "idx_russia_13"
+      },
+      {
+        "page": 131,
+        "physical_page": 126,
+        "bookmark": "idx_russia_14"
+      },
+      {
+        "page": 132,
+        "physical_page": 127,
+        "bookmark": "idx_russia_15"
+      },
+      {
+        "page": 147,
+        "physical_page": 142,
+        "bookmark": "idx_russia_16"
+      },
+      {
+        "page": 166,
+        "physical_page": 160,
+        "bookmark": "idx_russia_17"
+      },
+      {
+        "page": 169,
+        "physical_page": 163,
+        "bookmark": "idx_russia_18"
+      },
+      {
+        "page": 179,
+        "physical_page": 173,
+        "bookmark": "idx_russia_19"
+      },
+      {
+        "page": 197,
+        "physical_page": 190,
+        "bookmark": "idx_russia_21"
+      },
+      {
+        "page": 198,
+        "physical_page": 191,
+        "bookmark": "idx_russia_22"
+      },
+      {
+        "page": 209,
+        "physical_page": 201,
+        "bookmark": "idx_russia_23"
+      },
+      {
+        "page": 210,
+        "physical_page": 202,
+        "bookmark": "idx_russia_24"
+      }
+    ]
+  },
+  {
+    "term_id": "putin",
+    "label": "弗拉基米尔·普京",
+    "pages": [
+      {
+        "page": 15,
+        "physical_page": 17,
+        "bookmark": "idx_putin_01"
+      },
+      {
+        "page": 16,
+        "physical_page": 18,
+        "bookmark": "idx_putin_02"
+      },
+      {
+        "page": 25,
+        "physical_page": 26,
+        "bookmark": "idx_putin_03"
+      },
+      {
+        "page": 59,
+        "physical_page": 59,
+        "bookmark": "idx_putin_05"
+      },
+      {
+        "page": 67,
+        "physical_page": 66,
+        "bookmark": "idx_putin_06"
+      },
+      {
+        "page": 68,
+        "physical_page": 67,
+        "bookmark": "idx_putin_07"
+      },
+      {
+        "page": 83,
+        "physical_page": 81,
+        "bookmark": "idx_putin_08"
+      },
+      {
+        "page": 106,
+        "physical_page": 102,
+        "bookmark": "idx_putin_10"
+      },
+      {
+        "page": 107,
+        "physical_page": 103,
+        "bookmark": "idx_putin_11"
+      },
+      {
+        "page": 119,
+        "physical_page": 115,
+        "bookmark": "idx_putin_12"
+      },
+      {
+        "page": 125,
+        "physical_page": 121,
+        "bookmark": "idx_putin_13"
+      },
+      {
+        "page": 132,
+        "physical_page": 127,
+        "bookmark": "idx_putin_14"
+      },
+      {
+        "page": 134,
+        "physical_page": 129,
+        "bookmark": "idx_putin_15"
+      },
+      {
+        "page": 147,
+        "physical_page": 142,
+        "bookmark": "idx_putin_16"
+      },
+      {
+        "page": 163,
+        "physical_page": 158,
+        "bookmark": "idx_putin_17"
+      },
+      {
+        "page": 171,
+        "physical_page": 165,
+        "bookmark": "idx_putin_18"
+      },
+      {
+        "page": 179,
+        "physical_page": 173,
+        "bookmark": "idx_putin_20"
+      },
+      {
+        "page": 197,
+        "physical_page": 190,
+        "bookmark": "idx_putin_22"
+      },
+      {
+        "page": 209,
+        "physical_page": 201,
+        "bookmark": "idx_putin_24"
+      }
+    ]
+  },
+  {
+    "term_id": "zelensky",
+    "label": "弗拉基米尔·泽连斯基",
+    "pages": [
+      {
+        "page": 67,
+        "physical_page": 66,
+        "bookmark": "idx_zelensky_01"
+      },
+      {
+        "page": 97,
+        "physical_page": 95,
+        "bookmark": "idx_zelensky_03"
+      },
+      {
+        "page": 98,
+        "physical_page": 96,
+        "bookmark": "idx_zelensky_04"
+      },
+      {
+        "page": 136,
+        "physical_page": 131,
+        "bookmark": "idx_zelensky_05"
+      },
+      {
+        "page": 137,
+        "physical_page": 132,
+        "bookmark": "idx_zelensky_06"
+      },
+      {
+        "page": 180,
+        "physical_page": 174,
+        "bookmark": "idx_zelensky_07"
+      },
+      {
+        "page": 182,
+        "physical_page": 176,
+        "bookmark": "idx_zelensky_08"
+      },
+      {
+        "page": 211,
+        "physical_page": 203,
+        "bookmark": "idx_zelensky_09"
+      },
+      {
+        "page": 227,
+        "physical_page": 219,
+        "bookmark": "idx_zelensky_11"
+      },
+      {
+        "page": 229,
+        "physical_page": 221,
+        "bookmark": "idx_zelensky_12"
+      },
+      {
+        "page": 266,
+        "physical_page": 257,
+        "bookmark": "idx_zelensky_13"
+      },
+      {
+        "page": 317,
+        "physical_page": 306,
+        "bookmark": "idx_zelensky_15"
+      },
+      {
+        "page": 320,
+        "physical_page": 309,
+        "bookmark": "idx_zelensky_16"
+      },
+      {
+        "page": 345,
+        "physical_page": 333,
+        "bookmark": "idx_zelensky_17"
+      },
+      {
+        "page": 348,
+        "physical_page": 336,
+        "bookmark": "idx_zelensky_18"
+      },
+      {
+        "page": 357,
+        "physical_page": 344,
+        "bookmark": "idx_zelensky_19"
+      }
+    ]
+  },
+  {
+    "term_id": "georgia",
+    "label": "格鲁吉亚战争",
+    "pages": [
+      {
+        "page": 15,
+        "physical_page": 17,
+        "bookmark": "idx_georgia_01"
+      },
+      {
+        "page": 39,
+        "physical_page": 40,
+        "bookmark": "idx_georgia_02"
+      },
+      {
+        "page": 69,
+        "physical_page": 68,
+        "bookmark": "idx_georgia_04"
+      },
+      {
+        "page": 74,
+        "physical_page": 73,
+        "bookmark": "idx_georgia_05"
+      },
+      {
+        "page": 193,
+        "physical_page": 187,
+        "bookmark": "idx_georgia_06"
+      },
+      {
+        "page": 204,
+        "physical_page": 197,
+        "bookmark": "idx_georgia_07"
+      },
+      {
+        "page": 223,
+        "physical_page": 215,
+        "bookmark": "idx_georgia_08"
+      },
+      {
+        "page": 274,
+        "physical_page": 265,
+        "bookmark": "idx_georgia_09"
+      }
+    ]
+  },
+  {
+    "term_id": "supply_chains",
+    "label": "供应链",
+    "pages": [
+      {
+        "page": 19,
+        "physical_page": 21,
+        "bookmark": "idx_supply_chains_01"
+      },
+      {
+        "page": 55,
+        "physical_page": 55,
+        "bookmark": "idx_supply_chains_02"
+      },
+      {
+        "page": 62,
+        "physical_page": 62,
+        "bookmark": "idx_supply_chains_03"
+      },
+      {
+        "page": 127,
+        "physical_page": 123,
+        "bookmark": "idx_supply_chains_04"
+      },
+      {
+        "page": 229,
+        "physical_page": 221,
+        "bookmark": "idx_supply_chains_05"
+      },
+      {
+        "page": 244,
+        "physical_page": 235,
+        "bookmark": "idx_supply_chains_06"
+      },
+      {
+        "page": 277,
+        "physical_page": 268,
+        "bookmark": "idx_supply_chains_07"
+      },
+      {
+        "page": 282,
+        "physical_page": 272,
+        "bookmark": "idx_supply_chains_08"
+      },
+      {
+        "page": 283,
+        "physical_page": 273,
+        "bookmark": "idx_supply_chains_09"
+      }
+    ]
+  },
+  {
+    "term_id": "nuclear",
+    "label": "核武器与核威慑",
+    "pages": [
+      {
+        "page": 17,
+        "physical_page": 19,
+        "bookmark": "idx_nuclear_01"
+      },
+      {
+        "page": 19,
+        "physical_page": 21,
+        "bookmark": "idx_nuclear_02"
+      },
+      {
+        "page": 27,
+        "physical_page": 28,
+        "bookmark": "idx_nuclear_03"
+      },
+      {
+        "page": 171,
+        "physical_page": 165,
+        "bookmark": "idx_nuclear_05"
+      },
+      {
+        "page": 175,
+        "physical_page": 169,
+        "bookmark": "idx_nuclear_06"
+      },
+      {
+        "page": 186,
+        "physical_page": 180,
+        "bookmark": "idx_nuclear_07"
+      },
+      {
+        "page": 193,
+        "physical_page": 187,
+        "bookmark": "idx_nuclear_08"
+      },
+      {
+        "page": 202,
+        "physical_page": 195,
+        "bookmark": "idx_nuclear_09"
+      },
+      {
+        "page": 204,
+        "physical_page": 197,
+        "bookmark": "idx_nuclear_10"
+      },
+      {
+        "page": 220,
+        "physical_page": 212,
+        "bookmark": "idx_nuclear_11"
+      },
+      {
+        "page": 225,
+        "physical_page": 217,
+        "bookmark": "idx_nuclear_12"
+      },
+      {
+        "page": 250,
+        "physical_page": 241,
+        "bookmark": "idx_nuclear_13"
+      },
+      {
+        "page": 260,
+        "physical_page": 251,
+        "bookmark": "idx_nuclear_14"
+      },
+      {
+        "page": 303,
+        "physical_page": 293,
+        "bookmark": "idx_nuclear_16"
+      },
+      {
+        "page": 328,
+        "physical_page": 317,
+        "bookmark": "idx_nuclear_17"
+      },
+      {
+        "page": 353,
+        "physical_page": 340,
+        "bookmark": "idx_nuclear_18"
+      },
+      {
+        "page": 366,
+        "physical_page": 353,
+        "bookmark": "idx_nuclear_19"
+      }
+    ]
+  },
+  {
+    "term_id": "sullivan",
+    "label": "杰克·沙利文",
+    "pages": [
+      {
+        "page": 71,
+        "physical_page": 70,
+        "bookmark": "idx_sullivan_01"
+      },
+      {
+        "page": 114,
+        "physical_page": 110,
+        "bookmark": "idx_sullivan_02"
+      },
+      {
+        "page": 115,
+        "physical_page": 111,
+        "bookmark": "idx_sullivan_03"
+      },
+      {
+        "page": 117,
+        "physical_page": 113,
+        "bookmark": "idx_sullivan_04"
+      },
+      {
+        "page": 132,
+        "physical_page": 127,
+        "bookmark": "idx_sullivan_06"
+      },
+      {
+        "page": 134,
+        "physical_page": 129,
+        "bookmark": "idx_sullivan_07"
+      },
+      {
+        "page": 145,
+        "physical_page": 140,
+        "bookmark": "idx_sullivan_08"
+      },
+      {
+        "page": 177,
+        "physical_page": 171,
+        "bookmark": "idx_sullivan_10"
+      },
+      {
+        "page": 185,
+        "physical_page": 179,
+        "bookmark": "idx_sullivan_11"
+      },
+      {
+        "page": 186,
+        "physical_page": 180,
+        "bookmark": "idx_sullivan_12"
+      },
+      {
+        "page": 209,
+        "physical_page": 201,
+        "bookmark": "idx_sullivan_13"
+      },
+      {
+        "page": 212,
+        "physical_page": 204,
+        "bookmark": "idx_sullivan_14"
+      },
+      {
+        "page": 226,
+        "physical_page": 218,
+        "bookmark": "idx_sullivan_15"
+      },
+      {
+        "page": 228,
+        "physical_page": 220,
+        "bookmark": "idx_sullivan_16"
+      },
+      {
+        "page": 244,
+        "physical_page": 235,
+        "bookmark": "idx_sullivan_17"
+      },
+      {
+        "page": 269,
+        "physical_page": 260,
+        "bookmark": "idx_sullivan_19"
+      },
+      {
+        "page": 277,
+        "physical_page": 268,
+        "bookmark": "idx_sullivan_20"
+      },
+      {
+        "page": 281,
+        "physical_page": 271,
+        "bookmark": "idx_sullivan_21"
+      },
+      {
+        "page": 295,
+        "physical_page": 285,
+        "bookmark": "idx_sullivan_22"
+      },
+      {
+        "page": 299,
+        "physical_page": 289,
+        "bookmark": "idx_sullivan_23"
+      },
+      {
+        "page": 326,
+        "physical_page": 315,
+        "bookmark": "idx_sullivan_24"
+      }
+    ]
+  },
+  {
+    "term_id": "sanctions",
+    "label": "经济制裁",
+    "pages": [
+      {
+        "page": 20,
+        "physical_page": 22,
+        "bookmark": "idx_sanctions_01"
+      },
+      {
+        "page": 42,
+        "physical_page": 43,
+        "bookmark": "idx_sanctions_02"
+      },
+      {
+        "page": 43,
+        "physical_page": 44,
+        "bookmark": "idx_sanctions_03"
+      },
+      {
+        "page": 53,
+        "physical_page": 53,
+        "bookmark": "idx_sanctions_04"
+      },
+      {
+        "page": 60,
+        "physical_page": 60,
+        "bookmark": "idx_sanctions_05"
+      },
+      {
+        "page": 74,
+        "physical_page": 73,
+        "bookmark": "idx_sanctions_06"
+      },
+      {
+        "page": 75,
+        "physical_page": 74,
+        "bookmark": "idx_sanctions_07"
+      },
+      {
+        "page": 86,
+        "physical_page": 84,
+        "bookmark": "idx_sanctions_08"
+      },
+      {
+        "page": 93,
+        "physical_page": 91,
+        "bookmark": "idx_sanctions_09"
+      },
+      {
+        "page": 119,
+        "physical_page": 115,
+        "bookmark": "idx_sanctions_10"
+      },
+      {
+        "page": 135,
+        "physical_page": 130,
+        "bookmark": "idx_sanctions_11"
+      },
+      {
+        "page": 194,
+        "physical_page": 188,
+        "bookmark": "idx_sanctions_13"
+      },
+      {
+        "page": 198,
+        "physical_page": 191,
+        "bookmark": "idx_sanctions_14"
+      },
+      {
+        "page": 214,
+        "physical_page": 206,
+        "bookmark": "idx_sanctions_15"
+      },
+      {
+        "page": 230,
+        "physical_page": 222,
+        "bookmark": "idx_sanctions_17"
+      },
+      {
+        "page": 237,
+        "physical_page": 229,
+        "bookmark": "idx_sanctions_18"
+      },
+      {
+        "page": 262,
+        "physical_page": 253,
+        "bookmark": "idx_sanctions_19"
+      },
+      {
+        "page": 284,
+        "physical_page": 274,
+        "bookmark": "idx_sanctions_20"
+      },
+      {
+        "page": 292,
+        "physical_page": 282,
+        "bookmark": "idx_sanctions_21"
+      },
+      {
+        "page": 301,
+        "physical_page": 291,
+        "bookmark": "idx_sanctions_22"
+      },
+      {
+        "page": 309,
+        "physical_page": 299,
+        "bookmark": "idx_sanctions_23"
+      },
+      {
+        "page": 318,
+        "physical_page": 307,
+        "bookmark": "idx_sanctions_24"
+      }
+    ]
+  },
+  {
+    "term_id": "arms_control",
+    "label": "军备控制",
+    "pages": [
+      {
+        "page": 17,
+        "physical_page": 19,
+        "bookmark": "idx_arms_control_01"
+      },
+      {
+        "page": 26,
+        "physical_page": 27,
+        "bookmark": "idx_arms_control_02"
+      },
+      {
+        "page": 86,
+        "physical_page": 84,
+        "bookmark": "idx_arms_control_04"
+      },
+      {
+        "page": 142,
+        "physical_page": 137,
+        "bookmark": "idx_arms_control_05"
+      },
+      {
+        "page": 143,
+        "physical_page": 138,
+        "bookmark": "idx_arms_control_06"
+      },
+      {
+        "page": 176,
+        "physical_page": 170,
+        "bookmark": "idx_arms_control_07"
+      },
+      {
+        "page": 179,
+        "physical_page": 173,
+        "bookmark": "idx_arms_control_08"
+      },
+      {
+        "page": 202,
+        "physical_page": 195,
+        "bookmark": "idx_arms_control_09"
+      },
+      {
+        "page": 232,
+        "physical_page": 224,
+        "bookmark": "idx_arms_control_10"
+      },
+      {
+        "page": 240,
+        "physical_page": 232,
+        "bookmark": "idx_arms_control_11"
+      },
+      {
+        "page": 366,
+        "physical_page": 353,
+        "bookmark": "idx_arms_control_12"
+      }
+    ]
+  },
+  {
+    "term_id": "crimea",
+    "label": "克里米亚",
+    "pages": [
+      {
+        "page": 15,
+        "physical_page": 17,
+        "bookmark": "idx_crimea_01"
+      },
+      {
+        "page": 16,
+        "physical_page": 18,
+        "bookmark": "idx_crimea_02"
+      },
+      {
+        "page": 39,
+        "physical_page": 40,
+        "bookmark": "idx_crimea_03"
+      },
+      {
+        "page": 40,
+        "physical_page": 41,
+        "bookmark": "idx_crimea_04"
+      },
+      {
+        "page": 67,
+        "physical_page": 66,
+        "bookmark": "idx_crimea_05"
+      },
+      {
+        "page": 68,
+        "physical_page": 67,
+        "bookmark": "idx_crimea_06"
+      },
+      {
+        "page": 83,
+        "physical_page": 81,
+        "bookmark": "idx_crimea_07"
+      },
+      {
+        "page": 85,
+        "physical_page": 83,
+        "bookmark": "idx_crimea_08"
+      },
+      {
+        "page": 136,
+        "physical_page": 131,
+        "bookmark": "idx_crimea_09"
+      },
+      {
+        "page": 181,
+        "physical_page": 175,
+        "bookmark": "idx_crimea_11"
+      },
+      {
+        "page": 182,
+        "physical_page": 176,
+        "bookmark": "idx_crimea_12"
+      },
+      {
+        "page": 198,
+        "physical_page": 191,
+        "bookmark": "idx_crimea_13"
+      },
+      {
+        "page": 204,
+        "physical_page": 197,
+        "bookmark": "idx_crimea_14"
+      },
+      {
+        "page": 221,
+        "physical_page": 213,
+        "bookmark": "idx_crimea_15"
+      },
+      {
+        "page": 223,
+        "physical_page": 215,
+        "bookmark": "idx_crimea_16"
+      },
+      {
+        "page": 229,
+        "physical_page": 221,
+        "bookmark": "idx_crimea_17"
+      },
+      {
+        "page": 235,
+        "physical_page": 227,
+        "bookmark": "idx_crimea_18"
+      },
+      {
+        "page": 261,
+        "physical_page": 252,
+        "bookmark": "idx_crimea_19"
+      },
+      {
+        "page": 345,
+        "physical_page": 333,
+        "bookmark": "idx_crimea_21"
+      },
+      {
+        "page": 346,
+        "physical_page": 334,
+        "bookmark": "idx_crimea_22"
+      },
+      {
+        "page": 359,
+        "physical_page": 346,
+        "bookmark": "idx_crimea_23"
+      },
+      {
+        "page": 360,
+        "physical_page": 347,
+        "bookmark": "idx_crimea_24"
+      }
+    ]
+  },
+  {
+    "term_id": "campbell",
+    "label": "库尔特·坎贝尔",
+    "pages": [
+      {
+        "page": 96,
+        "physical_page": 94,
+        "bookmark": "idx_campbell_01"
+      },
+      {
+        "page": 117,
+        "physical_page": 113,
+        "bookmark": "idx_campbell_02"
+      },
+      {
+        "page": 120,
+        "physical_page": 116,
+        "bookmark": "idx_campbell_03"
+      },
+      {
+        "page": 174,
+        "physical_page": 168,
+        "bookmark": "idx_campbell_04"
+      },
+      {
+        "page": 187,
+        "physical_page": 181,
+        "bookmark": "idx_campbell_06"
+      },
+      {
+        "page": 197,
+        "physical_page": 190,
+        "bookmark": "idx_campbell_07"
+      },
+      {
+        "page": 205,
+        "physical_page": 198,
+        "bookmark": "idx_campbell_08"
+      },
+      {
+        "page": 244,
+        "physical_page": 235,
+        "bookmark": "idx_campbell_09"
+      },
+      {
+        "page": 304,
+        "physical_page": 294,
+        "bookmark": "idx_campbell_11"
+      }
+    ]
+  },
+  {
+    "term_id": "austin",
+    "label": "劳埃德·奥斯汀",
+    "pages": [
+      {
+        "page": 136,
+        "physical_page": 131,
+        "bookmark": "idx_austin_01"
+      },
+      {
+        "page": 146,
+        "physical_page": 141,
+        "bookmark": "idx_austin_02"
+      },
+      {
+        "page": 184,
+        "physical_page": 178,
+        "bookmark": "idx_austin_04"
+      },
+      {
+        "page": 234,
+        "physical_page": 226,
+        "bookmark": "idx_austin_05"
+      },
+      {
+        "page": 277,
+        "physical_page": 268,
+        "bookmark": "idx_austin_06"
+      },
+      {
+        "page": 319,
+        "physical_page": 308,
+        "bookmark": "idx_austin_08"
+      },
+      {
+        "page": 361,
+        "physical_page": 348,
+        "bookmark": "idx_austin_10"
+      }
+    ]
+  },
+  {
+    "term_id": "ransomware",
+    "label": "勒索软件攻击",
+    "pages": [
+      {
+        "page": 106,
+        "physical_page": 102,
+        "bookmark": "idx_ransomware_01"
+      },
+      {
+        "page": 131,
+        "physical_page": 126,
+        "bookmark": "idx_ransomware_02"
+      },
+      {
+        "page": 132,
+        "physical_page": 127,
+        "bookmark": "idx_ransomware_03"
+      },
+      {
+        "page": 179,
+        "physical_page": 173,
+        "bookmark": "idx_ransomware_04"
+      }
+    ]
+  },
+  {
+    "term_id": "cold_war",
+    "label": "冷战",
+    "pages": [
+      {
+        "page": 15,
+        "physical_page": 17,
+        "bookmark": "idx_cold_war_01"
+      },
+      {
+        "page": 26,
+        "physical_page": 27,
+        "bookmark": "idx_cold_war_03"
+      },
+      {
+        "page": 51,
+        "physical_page": 51,
+        "bookmark": "idx_cold_war_05"
+      },
+      {
+        "page": 56,
+        "physical_page": 56,
+        "bookmark": "idx_cold_war_06"
+      },
+      {
+        "page": 73,
+        "physical_page": 72,
+        "bookmark": "idx_cold_war_07"
+      },
+      {
+        "page": 83,
+        "physical_page": 81,
+        "bookmark": "idx_cold_war_09"
+      },
+      {
+        "page": 112,
+        "physical_page": 108,
+        "bookmark": "idx_cold_war_11"
+      },
+      {
+        "page": 117,
+        "physical_page": 113,
+        "bookmark": "idx_cold_war_13"
+      },
+      {
+        "page": 122,
+        "physical_page": 118,
+        "bookmark": "idx_cold_war_14"
+      },
+      {
+        "page": 140,
+        "physical_page": 135,
+        "bookmark": "idx_cold_war_15"
+      },
+      {
+        "page": 142,
+        "physical_page": 137,
+        "bookmark": "idx_cold_war_16"
+      },
+      {
+        "page": 174,
+        "physical_page": 168,
+        "bookmark": "idx_cold_war_17"
+      },
+      {
+        "page": 199,
+        "physical_page": 192,
+        "bookmark": "idx_cold_war_19"
+      },
+      {
+        "page": 201,
+        "physical_page": 194,
+        "bookmark": "idx_cold_war_20"
+      },
+      {
+        "page": 221,
+        "physical_page": 213,
+        "bookmark": "idx_cold_war_21"
+      },
+      {
+        "page": 260,
+        "physical_page": 251,
+        "bookmark": "idx_cold_war_22"
+      },
+      {
+        "page": 263,
+        "physical_page": 254,
+        "bookmark": "idx_cold_war_23"
+      },
+      {
+        "page": 295,
+        "physical_page": 285,
+        "bookmark": "idx_cold_war_24"
+      }
+    ]
+  },
+  {
+    "term_id": "un",
+    "label": "联合国",
+    "pages": [
+      {
+        "page": 18,
+        "physical_page": 20,
+        "bookmark": "idx_un_01"
+      },
+      {
+        "page": 32,
+        "physical_page": 33,
+        "bookmark": "idx_un_02"
+      },
+      {
+        "page": 43,
+        "physical_page": 44,
+        "bookmark": "idx_un_03"
+      },
+      {
+        "page": 48,
+        "physical_page": 48,
+        "bookmark": "idx_un_04"
+      },
+      {
+        "page": 71,
+        "physical_page": 70,
+        "bookmark": "idx_un_05"
+      },
+      {
+        "page": 86,
+        "physical_page": 84,
+        "bookmark": "idx_un_06"
+      },
+      {
+        "page": 165,
+        "physical_page": 159,
+        "bookmark": "idx_un_07"
+      },
+      {
+        "page": 187,
+        "physical_page": 181,
+        "bookmark": "idx_un_08"
+      },
+      {
+        "page": 251,
+        "physical_page": 242,
+        "bookmark": "idx_un_09"
+      },
+      {
+        "page": 264,
+        "physical_page": 255,
+        "bookmark": "idx_un_10"
+      },
+      {
+        "page": 266,
+        "physical_page": 257,
+        "bookmark": "idx_un_11"
+      },
+      {
+        "page": 323,
+        "physical_page": 312,
+        "bookmark": "idx_un_12"
+      },
+      {
+        "page": 359,
+        "physical_page": 346,
+        "bookmark": "idx_un_13"
+      },
+      {
+        "page": 371,
+        "physical_page": 358,
+        "bookmark": "idx_un_14"
+      }
+    ]
+  },
+  {
+    "term_id": "milley",
+    "label": "马克·米利",
+    "pages": [
+      {
+        "page": 136,
+        "physical_page": 131,
+        "bookmark": "idx_milley_01"
+      },
+      {
+        "page": 145,
+        "physical_page": 140,
+        "bookmark": "idx_milley_02"
+      },
+      {
+        "page": 167,
+        "physical_page": 161,
+        "bookmark": "idx_milley_04"
+      },
+      {
+        "page": 183,
+        "physical_page": 177,
+        "bookmark": "idx_milley_06"
+      },
+      {
+        "page": 215,
+        "physical_page": 207,
+        "bookmark": "idx_milley_08"
+      },
+      {
+        "page": 216,
+        "physical_page": 208,
+        "bookmark": "idx_milley_09"
+      },
+      {
+        "page": 269,
+        "physical_page": 260,
+        "bookmark": "idx_milley_10"
+      },
+      {
+        "page": 273,
+        "physical_page": 264,
+        "bookmark": "idx_milley_11"
+      },
+      {
+        "page": 324,
+        "physical_page": 313,
+        "bookmark": "idx_milley_12"
+      }
+    ]
+  },
+  {
+    "term_id": "united_states",
+    "label": "美国",
+    "pages": [
+      {
+        "page": 15,
+        "physical_page": 17,
+        "bookmark": "idx_united_states_01"
+      },
+      {
+        "page": 25,
+        "physical_page": 26,
+        "bookmark": "idx_united_states_03"
+      },
+      {
+        "page": 47,
+        "physical_page": 47,
+        "bookmark": "idx_united_states_05"
+      },
+      {
+        "page": 68,
+        "physical_page": 67,
+        "bookmark": "idx_united_states_07"
+      },
+      {
+        "page": 69,
+        "physical_page": 68,
+        "bookmark": "idx_united_states_08"
+      },
+      {
+        "page": 83,
+        "physical_page": 81,
+        "bookmark": "idx_united_states_09"
+      },
+      {
+        "page": 105,
+        "physical_page": 101,
+        "bookmark": "idx_united_states_11"
+      },
+      {
+        "page": 117,
+        "physical_page": 113,
+        "bookmark": "idx_united_states_13"
+      },
+      {
+        "page": 131,
+        "physical_page": 126,
+        "bookmark": "idx_united_states_15"
+      },
+      {
+        "page": 145,
+        "physical_page": 140,
+        "bookmark": "idx_united_states_17"
+      },
+      {
+        "page": 146,
+        "physical_page": 141,
+        "bookmark": "idx_united_states_18"
+      },
+      {
+        "page": 165,
+        "physical_page": 159,
+        "bookmark": "idx_united_states_19"
+      },
+      {
+        "page": 166,
+        "physical_page": 160,
+        "bookmark": "idx_united_states_20"
+      },
+      {
+        "page": 179,
+        "physical_page": 173,
+        "bookmark": "idx_united_states_21"
+      },
+      {
+        "page": 197,
+        "physical_page": 190,
+        "bookmark": "idx_united_states_23"
+      }
+    ]
+  },
+  {
+    "term_id": "aukus",
+    "label": "美英澳三边安全伙伴关系（AUKUS）",
+    "pages": [
+      {
+        "page": 172,
+        "physical_page": 166,
+        "bookmark": "idx_aukus_01"
+      },
+      {
+        "page": 303,
+        "physical_page": 293,
+        "bookmark": "idx_aukus_02"
+      }
+    ]
+  },
+  {
+    "term_id": "democracy_autocracy",
+    "label": "民主与威权之争",
+    "pages": [
+      {
+        "page": 20,
+        "physical_page": 22,
+        "bookmark": "idx_democracy_autocracy_01"
+      },
+      {
+        "page": 128,
+        "physical_page": 124,
+        "bookmark": "idx_democracy_autocracy_02"
+      },
+      {
+        "page": 371,
+        "physical_page": 358,
+        "bookmark": "idx_democracy_autocracy_03"
+      }
+    ]
+  },
+  {
+    "term_id": "south_china_sea",
+    "label": "南海",
+    "pages": [
+      {
+        "page": 16,
+        "physical_page": 18,
+        "bookmark": "idx_south_china_sea_01"
+      },
+      {
+        "page": 50,
+        "physical_page": 50,
+        "bookmark": "idx_south_china_sea_02"
+      },
+      {
+        "page": 59,
+        "physical_page": 59,
+        "bookmark": "idx_south_china_sea_03"
+      },
+      {
+        "page": 89,
+        "physical_page": 87,
+        "bookmark": "idx_south_china_sea_04"
+      },
+      {
+        "page": 126,
+        "physical_page": 122,
+        "bookmark": "idx_south_china_sea_06"
+      },
+      {
+        "page": 176,
+        "physical_page": 170,
+        "bookmark": "idx_south_china_sea_07"
+      },
+      {
+        "page": 204,
+        "physical_page": 197,
+        "bookmark": "idx_south_china_sea_08"
+      },
+      {
+        "page": 257,
+        "physical_page": 248,
+        "bookmark": "idx_south_china_sea_09"
+      }
+    ]
+  },
+  {
+    "term_id": "pelosi",
+    "label": "南希·佩洛西",
+    "pages": [
+      {
+        "page": 110,
+        "physical_page": 106,
+        "bookmark": "idx_pelosi_01"
+      },
+      {
+        "page": 243,
+        "physical_page": 234,
+        "bookmark": "idx_pelosi_02"
+      },
+      {
+        "page": 285,
+        "physical_page": 275,
+        "bookmark": "idx_pelosi_04"
+      }
+    ]
+  },
+  {
+    "term_id": "eu",
+    "label": "欧洲联盟（欧盟）",
+    "pages": [
+      {
+        "page": 16,
+        "physical_page": 18,
+        "bookmark": "idx_eu_01"
+      },
+      {
+        "page": 27,
+        "physical_page": 28,
+        "bookmark": "idx_eu_02"
+      },
+      {
+        "page": 37,
+        "physical_page": 38,
+        "bookmark": "idx_eu_03"
+      },
+      {
+        "page": 67,
+        "physical_page": 66,
+        "bookmark": "idx_eu_04"
+      },
+      {
+        "page": 68,
+        "physical_page": 67,
+        "bookmark": "idx_eu_05"
+      },
+      {
+        "page": 138,
+        "physical_page": 133,
+        "bookmark": "idx_eu_06"
+      },
+      {
+        "page": 179,
+        "physical_page": 173,
+        "bookmark": "idx_eu_07"
+      },
+      {
+        "page": 180,
+        "physical_page": 174,
+        "bookmark": "idx_eu_08"
+      },
+      {
+        "page": 323,
+        "physical_page": 312,
+        "bookmark": "idx_eu_09"
+      },
+      {
+        "page": 330,
+        "physical_page": 319,
+        "bookmark": "idx_eu_10"
+      }
+    ]
+  },
+  {
+    "term_id": "biden",
+    "label": "乔·拜登",
+    "pages": [
+      {
+        "page": 16,
+        "physical_page": 18,
+        "bookmark": "idx_biden_01"
+      },
+      {
+        "page": 17,
+        "physical_page": 19,
+        "bookmark": "idx_biden_02"
+      },
+      {
+        "page": 41,
+        "physical_page": 42,
+        "bookmark": "idx_biden_03"
+      },
+      {
+        "page": 56,
+        "physical_page": 56,
+        "bookmark": "idx_biden_05"
+      },
+      {
+        "page": 69,
+        "physical_page": 68,
+        "bookmark": "idx_biden_07"
+      },
+      {
+        "page": 84,
+        "physical_page": 82,
+        "bookmark": "idx_biden_09"
+      },
+      {
+        "page": 92,
+        "physical_page": 90,
+        "bookmark": "idx_biden_10"
+      },
+      {
+        "page": 107,
+        "physical_page": 103,
+        "bookmark": "idx_biden_11"
+      },
+      {
+        "page": 108,
+        "physical_page": 104,
+        "bookmark": "idx_biden_12"
+      },
+      {
+        "page": 117,
+        "physical_page": 113,
+        "bookmark": "idx_biden_13"
+      },
+      {
+        "page": 118,
+        "physical_page": 114,
+        "bookmark": "idx_biden_14"
+      },
+      {
+        "page": 131,
+        "physical_page": 126,
+        "bookmark": "idx_biden_15"
+      },
+      {
+        "page": 145,
+        "physical_page": 140,
+        "bookmark": "idx_biden_17"
+      },
+      {
+        "page": 146,
+        "physical_page": 141,
+        "bookmark": "idx_biden_18"
+      },
+      {
+        "page": 172,
+        "physical_page": 166,
+        "bookmark": "idx_biden_19"
+      },
+      {
+        "page": 179,
+        "physical_page": 173,
+        "bookmark": "idx_biden_21"
+      },
+      {
+        "page": 197,
+        "physical_page": 190,
+        "bookmark": "idx_biden_23"
+      },
+      {
+        "page": 203,
+        "physical_page": 196,
+        "bookmark": "idx_biden_24"
+      }
+    ]
+  },
+  {
+    "term_id": "artificial_intelligence",
+    "label": "人工智能",
+    "pages": [
+      {
+        "page": 19,
+        "physical_page": 21,
+        "bookmark": "idx_artificial_intelligence_01"
+      },
+      {
+        "page": 61,
+        "physical_page": 61,
+        "bookmark": "idx_artificial_intelligence_03"
+      },
+      {
+        "page": 125,
+        "physical_page": 121,
+        "bookmark": "idx_artificial_intelligence_04"
+      },
+      {
+        "page": 172,
+        "physical_page": 166,
+        "bookmark": "idx_artificial_intelligence_05"
+      },
+      {
+        "page": 205,
+        "physical_page": 198,
+        "bookmark": "idx_artificial_intelligence_06"
+      },
+      {
+        "page": 282,
+        "physical_page": 272,
+        "bookmark": "idx_artificial_intelligence_07"
+      },
+      {
+        "page": 283,
+        "physical_page": 273,
+        "bookmark": "idx_artificial_intelligence_08"
+      },
+      {
+        "page": 340,
+        "physical_page": 328,
+        "bookmark": "idx_artificial_intelligence_09"
+      },
+      {
+        "page": 341,
+        "physical_page": 329,
+        "bookmark": "idx_artificial_intelligence_10"
+      },
+      {
+        "page": 363,
+        "physical_page": 350,
+        "bookmark": "idx_artificial_intelligence_11"
+      }
+    ]
+  },
+  {
+    "term_id": "quad",
+    "label": "四方安全对话",
+    "pages": [
+      {
+        "page": 173,
+        "physical_page": 167,
+        "bookmark": "idx_quad_01"
+      },
+      {
+        "page": 303,
+        "physical_page": 293,
+        "bookmark": "idx_quad_02"
+      }
+    ]
+  },
+  {
+    "term_id": "solomon_islands",
+    "label": "所罗门群岛",
+    "pages": [
+      {
+        "page": 304,
+        "physical_page": 294,
+        "bookmark": "idx_solomon_islands_01"
+      }
+    ]
+  },
+  {
+    "term_id": "taiwan",
+    "label": "台湾问题",
+    "pages": [
+      {
+        "page": 16,
+        "physical_page": 18,
+        "bookmark": "idx_taiwan_01"
+      },
+      {
+        "page": 50,
+        "physical_page": 50,
+        "bookmark": "idx_taiwan_02"
+      },
+      {
+        "page": 54,
+        "physical_page": 54,
+        "bookmark": "idx_taiwan_03"
+      },
+      {
+        "page": 90,
+        "physical_page": 88,
+        "bookmark": "idx_taiwan_04"
+      },
+      {
+        "page": 95,
+        "physical_page": 93,
+        "bookmark": "idx_taiwan_05"
+      },
+      {
+        "page": 123,
+        "physical_page": 119,
+        "bookmark": "idx_taiwan_06"
+      },
+      {
+        "page": 126,
+        "physical_page": 122,
+        "bookmark": "idx_taiwan_07"
+      },
+      {
+        "page": 163,
+        "physical_page": 158,
+        "bookmark": "idx_taiwan_08"
+      },
+      {
+        "page": 167,
+        "physical_page": 161,
+        "bookmark": "idx_taiwan_09"
+      },
+      {
+        "page": 175,
+        "physical_page": 169,
+        "bookmark": "idx_taiwan_10"
+      },
+      {
+        "page": 181,
+        "physical_page": 175,
+        "bookmark": "idx_taiwan_11"
+      },
+      {
+        "page": 199,
+        "physical_page": 192,
+        "bookmark": "idx_taiwan_12"
+      },
+      {
+        "page": 202,
+        "physical_page": 195,
+        "bookmark": "idx_taiwan_13"
+      },
+      {
+        "page": 233,
+        "physical_page": 225,
+        "bookmark": "idx_taiwan_14"
+      },
+      {
+        "page": 243,
+        "physical_page": 234,
+        "bookmark": "idx_taiwan_15"
+      },
+      {
+        "page": 281,
+        "physical_page": 271,
+        "bookmark": "idx_taiwan_17"
+      },
+      {
+        "page": 304,
+        "physical_page": 294,
+        "bookmark": "idx_taiwan_19"
+      },
+      {
+        "page": 306,
+        "physical_page": 296,
+        "bookmark": "idx_taiwan_20"
+      },
+      {
+        "page": 362,
+        "physical_page": 349,
+        "bookmark": "idx_taiwan_21"
+      },
+      {
+        "page": 366,
+        "physical_page": 353,
+        "bookmark": "idx_taiwan_22"
+      }
+    ]
+  },
+  {
+    "term_id": "trump",
+    "label": "唐纳德·特朗普",
+    "pages": [
+      {
+        "page": 16,
+        "physical_page": 18,
+        "bookmark": "idx_trump_01"
+      },
+      {
+        "page": 35,
+        "physical_page": 36,
+        "bookmark": "idx_trump_03"
+      },
+      {
+        "page": 61,
+        "physical_page": 61,
+        "bookmark": "idx_trump_04"
+      },
+      {
+        "page": 64,
+        "physical_page": 64,
+        "bookmark": "idx_trump_05"
+      },
+      {
+        "page": 69,
+        "physical_page": 68,
+        "bookmark": "idx_trump_06"
+      },
+      {
+        "page": 80,
+        "physical_page": 79,
+        "bookmark": "idx_trump_07"
+      },
+      {
+        "page": 83,
+        "physical_page": 81,
+        "bookmark": "idx_trump_08"
+      },
+      {
+        "page": 108,
+        "physical_page": 104,
+        "bookmark": "idx_trump_10"
+      },
+      {
+        "page": 109,
+        "physical_page": 105,
+        "bookmark": "idx_trump_11"
+      },
+      {
+        "page": 119,
+        "physical_page": 115,
+        "bookmark": "idx_trump_12"
+      },
+      {
+        "page": 140,
+        "physical_page": 135,
+        "bookmark": "idx_trump_14"
+      },
+      {
+        "page": 141,
+        "physical_page": 136,
+        "bookmark": "idx_trump_15"
+      },
+      {
+        "page": 149,
+        "physical_page": 144,
+        "bookmark": "idx_trump_16"
+      },
+      {
+        "page": 165,
+        "physical_page": 159,
+        "bookmark": "idx_trump_18"
+      },
+      {
+        "page": 167,
+        "physical_page": 161,
+        "bookmark": "idx_trump_19"
+      },
+      {
+        "page": 182,
+        "physical_page": 176,
+        "bookmark": "idx_trump_20"
+      },
+      {
+        "page": 217,
+        "physical_page": 209,
+        "bookmark": "idx_trump_22"
+      },
+      {
+        "page": 221,
+        "physical_page": 213,
+        "bookmark": "idx_trump_23"
+      },
+      {
+        "page": 229,
+        "physical_page": 221,
+        "bookmark": "idx_trump_24"
+      }
+    ]
+  },
+  {
+    "term_id": "wagner",
+    "label": "瓦格纳集团",
+    "pages": [
+      {
+        "page": 218,
+        "physical_page": 210,
+        "bookmark": "idx_wagner_01"
+      },
+      {
+        "page": 353,
+        "physical_page": 340,
+        "bookmark": "idx_wagner_03"
+      },
+      {
+        "page": 354,
+        "physical_page": 341,
+        "bookmark": "idx_wagner_04"
+      }
+    ]
+  },
+  {
+    "term_id": "zaluzhny",
+    "label": "瓦列里·扎卢日内",
+    "pages": [
+      {
+        "page": 236,
+        "physical_page": 228,
+        "bookmark": "idx_zaluzhny_01"
+      },
+      {
+        "page": 269,
+        "physical_page": 260,
+        "bookmark": "idx_zaluzhny_02"
+      },
+      {
+        "page": 361,
+        "physical_page": 348,
+        "bookmark": "idx_zaluzhny_03"
+      }
+    ]
+  },
+  {
+    "term_id": "cyberwarfare",
+    "label": "网络战与网络安全",
+    "pages": [
+      {
+        "page": 15,
+        "physical_page": 17,
+        "bookmark": "idx_cyberwarfare_01"
+      },
+      {
+        "page": 16,
+        "physical_page": 18,
+        "bookmark": "idx_cyberwarfare_02"
+      },
+      {
+        "page": 40,
+        "physical_page": 41,
+        "bookmark": "idx_cyberwarfare_03"
+      },
+      {
+        "page": 61,
+        "physical_page": 61,
+        "bookmark": "idx_cyberwarfare_04"
+      },
+      {
+        "page": 86,
+        "physical_page": 84,
+        "bookmark": "idx_cyberwarfare_05"
+      },
+      {
+        "page": 89,
+        "physical_page": 87,
+        "bookmark": "idx_cyberwarfare_06"
+      },
+      {
+        "page": 105,
+        "physical_page": 101,
+        "bookmark": "idx_cyberwarfare_07"
+      },
+      {
+        "page": 106,
+        "physical_page": 102,
+        "bookmark": "idx_cyberwarfare_08"
+      },
+      {
+        "page": 134,
+        "physical_page": 129,
+        "bookmark": "idx_cyberwarfare_09"
+      },
+      {
+        "page": 135,
+        "physical_page": 130,
+        "bookmark": "idx_cyberwarfare_10"
+      },
+      {
+        "page": 209,
+        "physical_page": 201,
+        "bookmark": "idx_cyberwarfare_11"
+      },
+      {
+        "page": 249,
+        "physical_page": 240,
+        "bookmark": "idx_cyberwarfare_13"
+      },
+      {
+        "page": 253,
+        "physical_page": 244,
+        "bookmark": "idx_cyberwarfare_14"
+      },
+      {
+        "page": 308,
+        "physical_page": 298,
+        "bookmark": "idx_cyberwarfare_15"
+      },
+      {
+        "page": 339,
+        "physical_page": 327,
+        "bookmark": "idx_cyberwarfare_16"
+      }
+    ]
+  },
+  {
+    "term_id": "burns",
+    "label": "威廉·伯恩斯",
+    "pages": [
+      {
+        "page": 25,
+        "physical_page": 26,
+        "bookmark": "idx_burns_01"
+      },
+      {
+        "page": 34,
+        "physical_page": 35,
+        "bookmark": "idx_burns_02"
+      },
+      {
+        "page": 65,
+        "physical_page": 65,
+        "bookmark": "idx_burns_03"
+      },
+      {
+        "page": 68,
+        "physical_page": 67,
+        "bookmark": "idx_burns_04"
+      },
+      {
+        "page": 71,
+        "physical_page": 70,
+        "bookmark": "idx_burns_05"
+      },
+      {
+        "page": 125,
+        "physical_page": 121,
+        "bookmark": "idx_burns_06"
+      },
+      {
+        "page": 159,
+        "physical_page": 154,
+        "bookmark": "idx_burns_07"
+      },
+      {
+        "page": 160,
+        "physical_page": 155,
+        "bookmark": "idx_burns_08"
+      },
+      {
+        "page": 179,
+        "physical_page": 173,
+        "bookmark": "idx_burns_09"
+      },
+      {
+        "page": 184,
+        "physical_page": 178,
+        "bookmark": "idx_burns_10"
+      },
+      {
+        "page": 199,
+        "physical_page": 192,
+        "bookmark": "idx_burns_11"
+      },
+      {
+        "page": 200,
+        "physical_page": 193,
+        "bookmark": "idx_burns_12"
+      },
+      {
+        "page": 215,
+        "physical_page": 207,
+        "bookmark": "idx_burns_13"
+      },
+      {
+        "page": 225,
+        "physical_page": 217,
+        "bookmark": "idx_burns_14"
+      },
+      {
+        "page": 227,
+        "physical_page": 219,
+        "bookmark": "idx_burns_15"
+      },
+      {
+        "page": 255,
+        "physical_page": 246,
+        "bookmark": "idx_burns_16"
+      },
+      {
+        "page": 277,
+        "physical_page": 268,
+        "bookmark": "idx_burns_18"
+      },
+      {
+        "page": 311,
+        "physical_page": 301,
+        "bookmark": "idx_burns_20"
+      },
+      {
+        "page": 353,
+        "physical_page": 340,
+        "bookmark": "idx_burns_21"
+      },
+      {
+        "page": 356,
+        "physical_page": 343,
+        "bookmark": "idx_burns_22"
+      }
+    ]
+  },
+  {
+    "term_id": "nuland",
+    "label": "维多利亚·纽兰",
+    "pages": [
+      {
+        "page": 73,
+        "physical_page": 72,
+        "bookmark": "idx_nuland_01"
+      },
+      {
+        "page": 75,
+        "physical_page": 74,
+        "bookmark": "idx_nuland_02"
+      },
+      {
+        "page": 109,
+        "physical_page": 105,
+        "bookmark": "idx_nuland_03"
+      },
+      {
+        "page": 135,
+        "physical_page": 130,
+        "bookmark": "idx_nuland_04"
+      },
+      {
+        "page": 179,
+        "physical_page": 173,
+        "bookmark": "idx_nuland_06"
+      },
+      {
+        "page": 246,
+        "physical_page": 237,
+        "bookmark": "idx_nuland_08"
+      }
+    ]
+  },
+  {
+    "term_id": "ukraine",
+    "label": "乌克兰",
+    "pages": [
+      {
+        "page": 15,
+        "physical_page": 17,
+        "bookmark": "idx_ukraine_01"
+      },
+      {
+        "page": 16,
+        "physical_page": 18,
+        "bookmark": "idx_ukraine_02"
+      },
+      {
+        "page": 25,
+        "physical_page": 26,
+        "bookmark": "idx_ukraine_03"
+      },
+      {
+        "page": 34,
+        "physical_page": 35,
+        "bookmark": "idx_ukraine_04"
+      },
+      {
+        "page": 67,
+        "physical_page": 66,
+        "bookmark": "idx_ukraine_05"
+      },
+      {
+        "page": 85,
+        "physical_page": 83,
+        "bookmark": "idx_ukraine_07"
+      },
+      {
+        "page": 86,
+        "physical_page": 84,
+        "bookmark": "idx_ukraine_08"
+      },
+      {
+        "page": 135,
+        "physical_page": 130,
+        "bookmark": "idx_ukraine_09"
+      },
+      {
+        "page": 136,
+        "physical_page": 131,
+        "bookmark": "idx_ukraine_10"
+      },
+      {
+        "page": 179,
+        "physical_page": 173,
+        "bookmark": "idx_ukraine_11"
+      },
+      {
+        "page": 199,
+        "physical_page": 192,
+        "bookmark": "idx_ukraine_13"
+      },
+      {
+        "page": 209,
+        "physical_page": 201,
+        "bookmark": "idx_ukraine_15"
+      },
+      {
+        "page": 225,
+        "physical_page": 217,
+        "bookmark": "idx_ukraine_17"
+      },
+      {
+        "page": 246,
+        "physical_page": 237,
+        "bookmark": "idx_ukraine_19"
+      },
+      {
+        "page": 260,
+        "physical_page": 251,
+        "bookmark": "idx_ukraine_21"
+      },
+      {
+        "page": 288,
+        "physical_page": 278,
+        "bookmark": "idx_ukraine_23"
+      },
+      {
+        "page": 291,
+        "physical_page": 281,
+        "bookmark": "idx_ukraine_24"
+      }
+    ]
+  },
+  {
+    "term_id": "ukraine_counteroffensive",
+    "label": "乌克兰反攻",
+    "pages": [
+      {
+        "page": 28,
+        "physical_page": 29,
+        "bookmark": "idx_ukraine_counteroffensive_01"
+      },
+      {
+        "page": 235,
+        "physical_page": 227,
+        "bookmark": "idx_ukraine_counteroffensive_02"
+      },
+      {
+        "page": 261,
+        "physical_page": 252,
+        "bookmark": "idx_ukraine_counteroffensive_03"
+      },
+      {
+        "page": 269,
+        "physical_page": 260,
+        "bookmark": "idx_ukraine_counteroffensive_04"
+      },
+      {
+        "page": 319,
+        "physical_page": 308,
+        "bookmark": "idx_ukraine_counteroffensive_05"
+      },
+      {
+        "page": 348,
+        "physical_page": 336,
+        "bookmark": "idx_ukraine_counteroffensive_07"
+      },
+      {
+        "page": 359,
+        "physical_page": 346,
+        "bookmark": "idx_ukraine_counteroffensive_08"
+      },
+      {
+        "page": 361,
+        "physical_page": 348,
+        "bookmark": "idx_ukraine_counteroffensive_09"
+      }
+    ]
+  },
+  {
+    "term_id": "xi",
+    "label": "习近平",
+    "pages": [
+      {
+        "page": 15,
+        "physical_page": 17,
+        "bookmark": "idx_xi_01"
+      },
+      {
+        "page": 16,
+        "physical_page": 18,
+        "bookmark": "idx_xi_02"
+      },
+      {
+        "page": 53,
+        "physical_page": 53,
+        "bookmark": "idx_xi_03"
+      },
+      {
+        "page": 56,
+        "physical_page": 56,
+        "bookmark": "idx_xi_04"
+      },
+      {
+        "page": 89,
+        "physical_page": 87,
+        "bookmark": "idx_xi_05"
+      },
+      {
+        "page": 90,
+        "physical_page": 88,
+        "bookmark": "idx_xi_06"
+      },
+      {
+        "page": 118,
+        "physical_page": 114,
+        "bookmark": "idx_xi_07"
+      },
+      {
+        "page": 147,
+        "physical_page": 142,
+        "bookmark": "idx_xi_09"
+      },
+      {
+        "page": 163,
+        "physical_page": 158,
+        "bookmark": "idx_xi_10"
+      },
+      {
+        "page": 168,
+        "physical_page": 162,
+        "bookmark": "idx_xi_11"
+      },
+      {
+        "page": 171,
+        "physical_page": 165,
+        "bookmark": "idx_xi_12"
+      },
+      {
+        "page": 197,
+        "physical_page": 190,
+        "bookmark": "idx_xi_13"
+      },
+      {
+        "page": 198,
+        "physical_page": 191,
+        "bookmark": "idx_xi_14"
+      },
+      {
+        "page": 243,
+        "physical_page": 234,
+        "bookmark": "idx_xi_15"
+      },
+      {
+        "page": 244,
+        "physical_page": 235,
+        "bookmark": "idx_xi_16"
+      },
+      {
+        "page": 278,
+        "physical_page": 269,
+        "bookmark": "idx_xi_17"
+      },
+      {
+        "page": 282,
+        "physical_page": 272,
+        "bookmark": "idx_xi_19"
+      },
+      {
+        "page": 283,
+        "physical_page": 273,
+        "bookmark": "idx_xi_20"
+      },
+      {
+        "page": 300,
+        "physical_page": 290,
+        "bookmark": "idx_xi_21"
+      },
+      {
+        "page": 353,
+        "physical_page": 340,
+        "bookmark": "idx_xi_23"
+      },
+      {
+        "page": 356,
+        "physical_page": 343,
+        "bookmark": "idx_xi_24"
+      }
+    ]
+  },
+  {
+    "term_id": "lavrov",
+    "label": "谢尔盖·拉夫罗夫",
+    "pages": [
+      {
+        "page": 33,
+        "physical_page": 34,
+        "bookmark": "idx_lavrov_01"
+      },
+      {
+        "page": 42,
+        "physical_page": 43,
+        "bookmark": "idx_lavrov_02"
+      },
+      {
+        "page": 72,
+        "physical_page": 71,
+        "bookmark": "idx_lavrov_03"
+      },
+      {
+        "page": 180,
+        "physical_page": 174,
+        "bookmark": "idx_lavrov_04"
+      },
+      {
+        "page": 192,
+        "physical_page": 186,
+        "bookmark": "idx_lavrov_05"
+      },
+      {
+        "page": 230,
+        "physical_page": 222,
+        "bookmark": "idx_lavrov_06"
+      }
+    ]
+  },
+  {
+    "term_id": "new_cold_war",
+    "label": "新冷战",
+    "pages": [
+      {
+        "page": 17,
+        "physical_page": 19,
+        "bookmark": "idx_new_cold_war_01"
+      },
+      {
+        "page": 18,
+        "physical_page": 20,
+        "bookmark": "idx_new_cold_war_02"
+      },
+      {
+        "page": 60,
+        "physical_page": 60,
+        "bookmark": "idx_new_cold_war_03"
+      },
+      {
+        "page": 126,
+        "physical_page": 122,
+        "bookmark": "idx_new_cold_war_04"
+      },
+      {
+        "page": 142,
+        "physical_page": 137,
+        "bookmark": "idx_new_cold_war_05"
+      },
+      {
+        "page": 174,
+        "physical_page": 168,
+        "bookmark": "idx_new_cold_war_06"
+      },
+      {
+        "page": 309,
+        "physical_page": 299,
+        "bookmark": "idx_new_cold_war_08"
+      },
+      {
+        "page": 310,
+        "physical_page": 300,
+        "bookmark": "idx_new_cold_war_09"
+      }
+    ]
+  },
+  {
+    "term_id": "prigozhin",
+    "label": "叶夫根尼·普里戈任",
+    "pages": [
+      {
+        "page": 25,
+        "physical_page": 26,
+        "bookmark": "idx_prigozhin_01"
+      },
+      {
+        "page": 218,
+        "physical_page": 210,
+        "bookmark": "idx_prigozhin_02"
+      },
+      {
+        "page": 353,
+        "physical_page": 340,
+        "bookmark": "idx_prigozhin_03"
+      }
+    ]
+  },
+  {
+    "term_id": "indo_pacific",
+    "label": "印太地区",
+    "pages": [
+      {
+        "page": 117,
+        "physical_page": 113,
+        "bookmark": "idx_indo_pacific_01"
+      },
+      {
+        "page": 120,
+        "physical_page": 116,
+        "bookmark": "idx_indo_pacific_02"
+      },
+      {
+        "page": 197,
+        "physical_page": 190,
+        "bookmark": "idx_indo_pacific_03"
+      },
+      {
+        "page": 254,
+        "physical_page": 245,
+        "bookmark": "idx_indo_pacific_04"
+      },
+      {
+        "page": 305,
+        "physical_page": 295,
+        "bookmark": "idx_indo_pacific_05"
+      }
+    ]
+  },
+  {
+    "term_id": "strategic_ambiguity",
+    "label": "战略模糊",
+    "pages": [
+      {
+        "page": 248,
+        "physical_page": 239,
+        "bookmark": "idx_strategic_ambiguity_01"
+      },
+      {
+        "page": 249,
+        "physical_page": 240,
+        "bookmark": "idx_strategic_ambiguity_02"
+      }
+    ]
+  },
+  {
+    "term_id": "no_limits",
+    "label": "中俄“无上限”伙伴关系",
+    "pages": [
+      {
+        "page": 199,
+        "physical_page": 192,
+        "bookmark": "idx_no_limits_01"
+      }
+    ]
+  },
+  {
+    "term_id": "china",
+    "label": "中国",
+    "pages": [
+      {
+        "page": 15,
+        "physical_page": 17,
+        "bookmark": "idx_china_01"
+      },
+      {
+        "page": 27,
+        "physical_page": 28,
+        "bookmark": "idx_china_03"
+      },
+      {
+        "page": 29,
+        "physical_page": 30,
+        "bookmark": "idx_china_04"
+      },
+      {
+        "page": 47,
+        "physical_page": 47,
+        "bookmark": "idx_china_05"
+      },
+      {
+        "page": 69,
+        "physical_page": 68,
+        "bookmark": "idx_china_07"
+      },
+      {
+        "page": 85,
+        "physical_page": 83,
+        "bookmark": "idx_china_08"
+      },
+      {
+        "page": 87,
+        "physical_page": 85,
+        "bookmark": "idx_china_09"
+      },
+      {
+        "page": 105,
+        "physical_page": 101,
+        "bookmark": "idx_china_10"
+      },
+      {
+        "page": 117,
+        "physical_page": 113,
+        "bookmark": "idx_china_12"
+      },
+      {
+        "page": 142,
+        "physical_page": 137,
+        "bookmark": "idx_china_14"
+      },
+      {
+        "page": 147,
+        "physical_page": 142,
+        "bookmark": "idx_china_15"
+      },
+      {
+        "page": 165,
+        "physical_page": 159,
+        "bookmark": "idx_china_17"
+      },
+      {
+        "page": 179,
+        "physical_page": 173,
+        "bookmark": "idx_china_19"
+      },
+      {
+        "page": 181,
+        "physical_page": 175,
+        "bookmark": "idx_china_20"
+      },
+      {
+        "page": 197,
+        "physical_page": 190,
+        "bookmark": "idx_china_21"
+      },
+      {
+        "page": 198,
+        "physical_page": 191,
+        "bookmark": "idx_china_22"
+      },
+      {
+        "page": 233,
+        "physical_page": 225,
+        "bookmark": "idx_china_23"
+      },
+      {
+        "page": 243,
+        "physical_page": 234,
+        "bookmark": "idx_china_24"
+      }
+    ]
+  },
+  {
+    "term_id": "ccp",
+    "label": "中国共产党",
+    "pages": [
+      {
+        "page": 16,
+        "physical_page": 18,
+        "bookmark": "idx_ccp_01"
+      },
+      {
+        "page": 48,
+        "physical_page": 48,
+        "bookmark": "idx_ccp_02"
+      },
+      {
+        "page": 51,
+        "physical_page": 51,
+        "bookmark": "idx_ccp_03"
+      },
+      {
+        "page": 91,
+        "physical_page": 89,
+        "bookmark": "idx_ccp_04"
+      },
+      {
+        "page": 125,
+        "physical_page": 121,
+        "bookmark": "idx_ccp_06"
+      },
+      {
+        "page": 244,
+        "physical_page": 235,
+        "bookmark": "idx_ccp_07"
+      },
+      {
+        "page": 247,
+        "physical_page": 238,
+        "bookmark": "idx_ccp_08"
+      },
+      {
+        "page": 308,
+        "physical_page": 298,
+        "bookmark": "idx_ccp_09"
+      }
+    ]
+  },
+  {
+    "term_id": "pla",
+    "label": "中国人民解放军",
+    "pages": [
+      {
+        "page": 60,
+        "physical_page": 60,
+        "bookmark": "idx_pla_01"
+      },
+      {
+        "page": 165,
+        "physical_page": 159,
+        "bookmark": "idx_pla_02"
+      },
+      {
+        "page": 170,
+        "physical_page": 164,
+        "bookmark": "idx_pla_03"
+      },
+      {
+        "page": 244,
+        "physical_page": 235,
+        "bookmark": "idx_pla_04"
+      },
+      {
+        "page": 251,
+        "physical_page": 242,
+        "bookmark": "idx_pla_05"
+      },
+      {
+        "page": 295,
+        "physical_page": 285,
+        "bookmark": "idx_pla_06"
+      },
+      {
+        "page": 311,
+        "physical_page": 301,
+        "bookmark": "idx_pla_07"
+      },
+      {
+        "page": 366,
+        "physical_page": 353,
+        "bookmark": "idx_pla_08"
+      }
+    ]
+  },
+  {
+    "term_id": "spy_balloon",
+    "label": "中国侦察气球事件",
+    "pages": [
+      {
+        "page": 124,
+        "physical_page": 120,
+        "bookmark": "idx_spy_balloon_01"
+      },
+      {
+        "page": 310,
+        "physical_page": 300,
+        "bookmark": "idx_spy_balloon_02"
+      },
+      {
+        "page": 313,
+        "physical_page": 303,
+        "bookmark": "idx_spy_balloon_03"
+      },
+      {
+        "page": 364,
+        "physical_page": 351,
+        "bookmark": "idx_spy_balloon_04"
+      },
+      {
+        "page": 365,
+        "physical_page": 352,
+        "bookmark": "idx_spy_balloon_05"
+      }
+    ]
+  },
+  {
+    "term_id": "decoupling",
+    "label": "中美脱钩与去风险",
+    "pages": [
+      {
+        "page": 97,
+        "physical_page": 95,
+        "bookmark": "idx_decoupling_01"
+      },
+      {
+        "page": 126,
+        "physical_page": 122,
+        "bookmark": "idx_decoupling_03"
+      },
+      {
+        "page": 127,
+        "physical_page": 123,
+        "bookmark": "idx_decoupling_04"
+      },
+      {
+        "page": 295,
+        "physical_page": 285,
+        "bookmark": "idx_decoupling_05"
+      },
+      {
+        "page": 363,
+        "physical_page": 350,
+        "bookmark": "idx_decoupling_06"
+      }
+    ]
+  }
+]

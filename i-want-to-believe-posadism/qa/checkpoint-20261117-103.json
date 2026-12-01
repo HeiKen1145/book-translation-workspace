@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-17",
+  "source_sha256": "5f54ba8f29a7557a95b959ad5092a7c7d7d917fb6f5b11d16ce8fb14c8163f0c",
+  "segment_snapshot": "work/segments-review-20261117-103.jsonl",
+  "segment_snapshot_sha256": "384b6cd1640edb9691599167077a59fb8bbaf06e4190b32031e00d3d0b6a4363",
+  "segments": 2158,
+  "status_counts": {
+    "draft": 424,
+    "retain_source": 511,
+    "excluded": 657,
+    "reviewed": 566
+  },
+  "chapter_review": {
+    "ch04": {
+      "note_registry": "work/note-registry-ch04-20261117-99.jsonl",
+      "note_registry_entries": 48,
+      "body_pages": [
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68
+      ],
+      "chapter_gate": false
+    },
+    "ch05": {
+      "body_pages": [
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83
+      ],
+      "note_registry": "work/note-registry-ch05-20261117-103.jsonl",
+      "note_registry_entries": 53,
+      "marker_sequence_verified": true,
+      "restored_segments": [
+        "p073-s005"
+      ],
+      "chapter_gate": false,
+      "open_issue": "尾注译文终审、正式DOCX/PDF/EPUB和全页视觉QA未完成"
+    }
+  },
+  "source_hash_verified": true,
+  "formal_outputs": [],
+  "next": "继续处理前置内容、导言、时间线、索引及其余正文草稿；刷新全部尾注注册表后再进入文档生成。"
+}

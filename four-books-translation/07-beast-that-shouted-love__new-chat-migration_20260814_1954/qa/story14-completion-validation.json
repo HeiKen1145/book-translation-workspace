@@ -1,0 +1,15 @@
+﻿{
+  "story": "story_14",
+  "title_source": "SHATTERED LIKE A GLASS GOBLIN",
+  "title_target": "碎如玻璃妖精",
+  "segments": 122,
+  "reviewed": 122,
+  "translation_parts": 5,
+  "translation_records": 121,
+  "complete_sha256": "b8d57f14d972a8ab17c49ef276f9bba5a222bb252a4a3d03a57d324c686be89a",
+  "next_chapter": "story_15",
+  "next_chapter_segments": 486,
+  "next_id": "story_15-s0002",
+  "qa_number_warnings": "none",
+  "passed": true
+}

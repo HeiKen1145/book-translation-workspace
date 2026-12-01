@@ -1,0 +1,26 @@
+[
+  {
+    "issue_id": "PR-BOOK01-124",
+    "id": "7-s0062",
+    "category": "economic terminology",
+    "old": "工资推动型成本通货膨胀",
+    "new": "工资引发的成本推动型通货膨胀",
+    "evidence": "Wage-induced cost-push inflation requires both the wage cause and the standard term 成本推动型通货膨胀."
+  },
+  {
+    "issue_id": "PR-BOOK01-125",
+    "id": "7-s0063",
+    "category": "economic terminology",
+    "old": "工资尺度普遍上升",
+    "new": "工资水平普遍上升",
+    "evidence": "Wage scale refers to the general wage level in this context; 工资尺度 is an English calque."
+  },
+  {
+    "issue_id": "PR-BOOK01-126",
+    "id": "7-s0080",
+    "category": "logical clarity",
+    "old": "成为经济体制改革研究所领导人警告反对价格改革的核心依据。",
+    "new": "成为经济体制改革研究所领导人反对激进价格改革的核心警告。",
+    "evidence": "Repair the modifier relation and preserve that the warning targeted the radical price-reform prescription."
+  }
+]

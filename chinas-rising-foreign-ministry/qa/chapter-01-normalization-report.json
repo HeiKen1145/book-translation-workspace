@@ -1,0 +1,2017 @@
+{
+  "segments_changed": 91,
+  "change_counts": {
+    "line_hyphen": 198,
+    "numeric_glyph": 62,
+    "literal": 38,
+    "note_marker_spacing": 10,
+    "quotation_spacing": 2
+  },
+  "segments": [
+    {
+      "id": "ch01-s0005",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "mil- lion",
+          "after": "million"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0006",
+      "changes": [
+        {
+          "kind": "numeric_glyph",
+          "before": "I97I1",
+          "after": "19711"
+        },
+        {
+          "kind": "literal",
+          "before": "19711",
+          "after": "1971 1"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0007",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "real- ists",
+          "after": "realists"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "optimis- tic",
+          "after": "optimistic"
+        },
+        {
+          "kind": "note_marker_spacing",
+          "before": "joined",
+          "after": "spaced"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0008",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "pre- vent",
+          "after": "prevent"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0010",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "proj- ects",
+          "after": "projects"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "prop- agate",
+          "after": "propagate"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0011",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "inconsis- tent",
+          "after": "inconsistent"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "Chi- nese",
+          "after": "Chinese"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0013",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "appar- ent",
+          "after": "apparent"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "self- perceived",
+          "after": "self-perceived"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "West- ern",
+          "after": "Western"
+        },
+        {
+          "kind": "quotation_spacing",
+          "before": "joined",
+          "after": "spaced"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0015",
+      "changes": [
+        {
+          "kind": "literal",
+          "before": "ofits leaders",
+          "after": "of its leaders"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0016",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "demon- strating",
+          "after": "demonstrating"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "re- sources",
+          "after": "resources"
+        },
+        {
+          "kind": "note_marker_spacing",
+          "before": "joined",
+          "after": "spaced"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0018",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "liter- ature",
+          "after": "literature"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "policymak- ers",
+          "after": "policymakers"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "analy- sis",
+          "after": "analysis"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "cul- turally",
+          "after": "culturally"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0020",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "or- ganizations",
+          "after": "organizations"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "Ze- dong",
+          "after": "Zedong"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "so- called",
+          "after": "so-called"
+        },
+        {
+          "kind": "literal",
+          "before": "State Coun- cil5",
+          "after": "State Council 5"
+        },
+        {
+          "kind": "literal",
+          "before": "State Council 5(",
+          "after": "State Council 5 ("
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0021",
+      "changes": [
+        {
+          "kind": "literal",
+          "before": " ofa ",
+          "after": " of a "
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0022",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "ex- istence",
+          "after": "existence"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "king- doms",
+          "after": "kingdoms"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "ori- entation",
+          "after": "orientation"
+        },
+        {
+          "kind": "literal",
+          "before": " ofa ",
+          "after": " of a "
+        },
+        {
+          "kind": "literal",
+          "before": "Bourdieu’sfield",
+          "after": "Bourdieu’s field"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0023",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "seri- ously",
+          "after": "seriously"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "conse- quence",
+          "after": "consequence"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "Ze- likow",
+          "after": "Zelikow"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0024",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "re- vealing",
+          "after": "revealing"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0025",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "dimen- sions",
+          "after": "dimensions"
+        },
+        {
+          "kind": "literal",
+          "before": "notion offields",
+          "after": "notion of fields"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0026",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "con- trolling",
+          "after": "controlling"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "cen- tral",
+          "after": "central"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "spe- cific",
+          "after": "specific"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "oper- ate",
+          "after": "operate"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0027",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "Infra- structure",
+          "after": "Infrastructure"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0029",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "contra- dictory",
+          "after": "contradictory"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "pre- ferred",
+          "after": "preferred"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "lower- level",
+          "after": "lower-level"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0031",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "im- plementation",
+          "after": "implementation"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0033",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "diplo- macy",
+          "after": "diplomacy"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0034",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "Like- wise",
+          "after": "Likewise"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0035",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "ad- vance",
+          "after": "advance"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "con- cept",
+          "after": "concept"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0036",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "ad- equate",
+          "after": "adequate"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "demon- strate",
+          "after": "demonstrate"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0038",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "his- tory",
+          "after": "history"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "na- tional",
+          "after": "national"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0039",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "Like- wise",
+          "after": "Likewise"
+        },
+        {
+          "kind": "literal",
+          "before": " ofa ",
+          "after": " of a "
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0040",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "ide- ology",
+          "after": "ideology"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "Char- acteristics",
+          "after": "Characteristics"
+        },
+        {
+          "kind": "quotation_spacing",
+          "before": "joined",
+          "after": "spaced"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0042",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "perva- sive",
+          "after": "pervasive"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "insta- bility",
+          "after": "instability"
+        },
+        {
+          "kind": "literal",
+          "before": "ofstrident nationalism",
+          "after": "of strident nationalism"
+        },
+        {
+          "kind": "note_marker_spacing",
+          "before": "joined",
+          "after": "spaced"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0043",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "bilat- eral",
+          "after": "bilateral"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "di- rectly",
+          "after": "directly"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "for- eign",
+          "after": "foreign"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0045",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "on- going",
+          "after": "ongoing"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "ex- hibits",
+          "after": "exhibits"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "com- peting",
+          "after": "competing"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "propensi- ties",
+          "after": "propensities"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "empha- sizes",
+          "after": "emphasizes"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "inter- national",
+          "after": "international"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0046",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "contradic- tory",
+          "after": "contradictory"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "dip- lomatic",
+          "after": "diplomatic"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "20I9",
+          "after": "2019"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "7I6",
+          "after": "716"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0047",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "cer- tainly",
+          "after": "certainly"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "essen- tially",
+          "after": "essentially"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "nar- ratives",
+          "after": "narratives"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "chang- ing",
+          "after": "changing"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "di- verse",
+          "after": "diverse"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "I49",
+          "after": "149"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "I6I",
+          "after": "161"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "20I6",
+          "after": "2016"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "20I6",
+          "after": "2016"
+        },
+        {
+          "kind": "literal",
+          "before": "state state/governmental authority",
+          "after": "state/governmental authority"
+        },
+        {
+          "kind": "note_marker_spacing",
+          "before": "joined",
+          "after": "spaced"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0049",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "po- litical",
+          "after": "political"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "as- sertiveness",
+          "after": "assertiveness"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "20I4",
+          "after": "2014"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0052",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "dis- putes",
+          "after": "disputes"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "ex- plain",
+          "after": "explain"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "increas- ingly",
+          "after": "increasingly"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "do- mains",
+          "after": "domains"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "20I8",
+          "after": "2018"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "20II",
+          "after": "2011"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "20I8",
+          "after": "2018"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "20I0",
+          "after": "2010"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "I0",
+          "after": "10"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "200I",
+          "after": "2001"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "20I4",
+          "after": "2014"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "20I9",
+          "after": "2019"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "20I3",
+          "after": "2013"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "20I9",
+          "after": "2019"
+        },
+        {
+          "kind": "literal",
+          "before": "I990s",
+          "after": "1990s"
+        },
+        {
+          "kind": "literal",
+          "before": "RMB $60 billion",
+          "after": "RMB 60 billion"
+        },
+        {
+          "kind": "literal",
+          "before": "RMB $30 billion",
+          "after": "RMB 30 billion"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0053",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "constructiv- ism",
+          "after": "constructivism"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "rule- and",
+          "after": "rule- and"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "be- havior",
+          "after": "behavior"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0054",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "tra- dition",
+          "after": "tradition"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "repre- sentations",
+          "after": "representations"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "inter- nalist",
+          "after": "internalist"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0055",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "con- structivism",
+          "after": "constructivism"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "con- trol",
+          "after": "control"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "interna- tional",
+          "after": "international"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0056",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "em- phasize",
+          "after": "emphasize"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "Chi- nese",
+          "after": "Chinese"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0057",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "psychol- ogy",
+          "after": "psychology"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0059",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "intan- gible",
+          "after": "intangible"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0060",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "micro- processes",
+          "after": "microprocesses"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "re- search",
+          "after": "research"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "innova- tive",
+          "after": "innovative"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "per- taining",
+          "after": "pertaining"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0062",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "bureau- cratic",
+          "after": "bureaucratic"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "organiza- tions",
+          "after": "organizations"
+        },
+        {
+          "kind": "literal",
+          "before": "notion offields",
+          "after": "notion of fields"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0063",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "illuminat- ing",
+          "after": "illuminating"
+        },
+        {
+          "kind": "literal",
+          "before": " offield",
+          "after": " of field"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0064",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "initia- tives",
+          "after": "initiatives"
+        },
+        {
+          "kind": "literal",
+          "before": " ofthe",
+          "after": " of the"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0066",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "ex- amples",
+          "after": "examples"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "prac- tices",
+          "after": "practices"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "reex- amine",
+          "after": "reexamine"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0067",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "diplo- macy",
+          "after": "diplomacy"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0069",
+      "changes": [
+        {
+          "kind": "literal",
+          "before": " ofa ",
+          "after": " of a "
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0070",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "individ- ual",
+          "after": "individual"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0072",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "im- possibility",
+          "after": "impossibility"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "depen- dent",
+          "after": "dependent"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0074",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "be- cause",
+          "after": "because"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "confer- ences",
+          "after": "conferences"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "liberal- ist",
+          "after": "liberalist"
+        },
+        {
+          "kind": "literal",
+          "before": " ofa ",
+          "after": " of a "
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0075",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "motiva- tional",
+          "after": "motivational"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0076",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "lan- guage",
+          "after": "language"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0079",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "im- portant",
+          "after": "important"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "La- tour",
+          "after": "Latour"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "au- thors",
+          "after": "authors"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "per- formative",
+          "after": "performative"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0080",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "pro- vides",
+          "after": "provides"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0082",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "in- stitutional",
+          "after": "institutional"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0083",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "disrup- tive",
+          "after": "disruptive"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "comput- ers",
+          "after": "computers"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "increas- ing",
+          "after": "increasing"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "diplo- mats",
+          "after": "diplomats"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "prac- tices",
+          "after": "practices"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "I7",
+          "after": "17"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "20I3",
+          "after": "2013"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "2I",
+          "after": "21"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "20I6",
+          "after": "2016"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "20I4",
+          "after": "2014"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "I–",
+          "after": "1–"
+        },
+        {
+          "kind": "note_marker_spacing",
+          "before": "joined",
+          "after": "spaced"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0084",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "hier- archies",
+          "after": "hierarchies"
+        },
+        {
+          "kind": "note_marker_spacing",
+          "before": "joined",
+          "after": "spaced"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0086",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "possi- ble",
+          "after": "possible"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0087",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "persua- sive",
+          "after": "persuasive"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "in- stance",
+          "after": "instance"
+        },
+        {
+          "kind": "literal",
+          "before": "andinstitutions",
+          "after": "and institutions"
+        },
+        {
+          "kind": "literal",
+          "before": "mean– ingful",
+          "after": "meaningful"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0088",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "excep- tional",
+          "after": "exceptional"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "high- light",
+          "after": "highlight"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "iden- tity",
+          "after": "identity"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "per- formance",
+          "after": "performance"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0089",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "prac- tices",
+          "after": "practices"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "other- wise",
+          "after": "otherwise"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0091",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "acciden- tally",
+          "after": "accidentally"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "compe- tency",
+          "after": "competency"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0092",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "split- ting",
+          "after": "splitting"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "slip- pages",
+          "after": "slippages"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0094",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "struc- tured",
+          "after": "structured"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "prin- ciples",
+          "after": "principles"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "particu- larly",
+          "after": "particularly"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "Bour- dieu",
+          "after": "Bourdieu"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "practice- sensitive",
+          "after": "practice-sensitive"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "back- ground",
+          "after": "background"
+        },
+        {
+          "kind": "literal",
+          "before": "product ofobedience",
+          "after": "product of obedience"
+        },
+        {
+          "kind": "literal",
+          "before": "in anyway being",
+          "after": "in any way being"
+        },
+        {
+          "kind": "literal",
+          "before": "objectively‘regulated’",
+          "after": "objectively ‘regulated’"
+        },
+        {
+          "kind": "literal",
+          "before": "‘regular’without",
+          "after": "‘regular’ without"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0096",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "dif- ferently",
+          "after": "differently"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "re- strict",
+          "after": "restrict"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "for- bidden",
+          "after": "forbidden"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0099",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "rela- tions",
+          "after": "relations"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "exis- tence",
+          "after": "existence"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "dom- ination",
+          "after": "domination"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0100",
+      "changes": [
+        {
+          "kind": "literal",
+          "before": " ofthe",
+          "after": " of the"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0102",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "ten- dencies",
+          "after": "tendencies"
+        },
+        {
+          "kind": "literal",
+          "before": " ofa ",
+          "after": " of a "
+        },
+        {
+          "kind": "literal",
+          "before": "non- Chinese",
+          "after": "non-Chinese"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0103",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "re- flecting",
+          "after": "reflecting"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "car- riers",
+          "after": "carriers"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0104",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "anal- ysis",
+          "after": "analysis"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "resis- tance",
+          "after": "resistance"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "re- think",
+          "after": "rethink"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0106",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "ex- amine",
+          "after": "examine"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "in- terviews",
+          "after": "interviews"
+        },
+        {
+          "kind": "note_marker_spacing",
+          "before": "joined",
+          "after": "spaced"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0107",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "dis- pleased",
+          "after": "displeased"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "criti- cal",
+          "after": "critical"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "ex- pense",
+          "after": "expense"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "expe- rience",
+          "after": "experience"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "obli- gation",
+          "after": "obligation"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "20I4",
+          "after": "2014"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "20I6",
+          "after": "2016"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "20I6",
+          "after": "2016"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "I444",
+          "after": "1444"
+        },
+        {
+          "kind": "note_marker_spacing",
+          "before": "joined",
+          "after": "spaced"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0108",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "prac- tices",
+          "after": "practices"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "reper- toire",
+          "after": "repertoire"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "inter- view",
+          "after": "interview"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "accept- able",
+          "after": "acceptable"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "con- structing",
+          "after": "constructing"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "20I3",
+          "after": "2013"
+        },
+        {
+          "kind": "literal",
+          "before": "I990b",
+          "after": "1990b"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0110",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "contribu- tion",
+          "after": "contribution"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "environ- mental",
+          "after": "environmental"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "re- search",
+          "after": "research"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "re- construct",
+          "after": "reconstruct"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "acquir- ing",
+          "after": "acquiring"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "in- depth",
+          "after": "in-depth"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "assump- tions",
+          "after": "assumptions"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "I70",
+          "after": "170"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "20I4",
+          "after": "2014"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "I7",
+          "after": "17"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "I50",
+          "after": "150"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "20I3",
+          "after": "2013"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "20I6",
+          "after": "2016"
+        },
+        {
+          "kind": "literal",
+          "before": "p. II",
+          "after": "p. 11"
+        },
+        {
+          "kind": "literal",
+          "before": "agents’lived",
+          "after": "agents’ lived"
+        },
+        {
+          "kind": "literal",
+          "before": "agents’practices",
+          "after": "agents’ practices"
+        },
+        {
+          "kind": "note_marker_spacing",
+          "before": "joined",
+          "after": "spaced"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0111",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "semistruc- tured",
+          "after": "semistructured"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "inter- views",
+          "after": "interviews"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "eighty- four",
+          "after": "eighty-four"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "sec- ondary",
+          "after": "secondary"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "I02",
+          "after": "102"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0112",
+      "changes": [
+        {
+          "kind": "numeric_glyph",
+          "before": "20I6",
+          "after": "2016"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "20I6",
+          "after": "2016"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "20I8",
+          "after": "2018"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "20I7",
+          "after": "2017"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "20I7",
+          "after": "2017"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "20I6",
+          "after": "2016"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "20I8",
+          "after": "2018"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "20I9",
+          "after": "2019"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "20I8",
+          "after": "2018"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "20I6",
+          "after": "2016"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "20I8",
+          "after": "2018"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "I9",
+          "after": "19"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0113",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "pre- liminary",
+          "after": "preliminary"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "per- ceived",
+          "after": "perceived"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "prox- imity",
+          "after": "proximity"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "I98I",
+          "after": "1981"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "20I6",
+          "after": "2016"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "20I7",
+          "after": "2017"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "20I8",
+          "after": "2018"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "20I7",
+          "after": "2017"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0114",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "prac- tices",
+          "after": "practices"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "sig- nificant",
+          "after": "significant"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "20I8",
+          "after": "2018"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "20I0",
+          "after": "2010"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0115",
+      "changes": [
+        {
+          "kind": "numeric_glyph",
+          "before": "20I6",
+          "after": "2016"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "20I7",
+          "after": "2017"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "20I8",
+          "after": "2018"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0117",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "differ- ent",
+          "after": "different"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0118",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "par- ticularly",
+          "after": "particularly"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "condi- tions",
+          "after": "conditions"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "in- terested",
+          "after": "interested"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "illu- minating",
+          "after": "illuminating"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0119",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "percep- tions",
+          "after": "perceptions"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "diplo- mat",
+          "after": "diplomat"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "diplo- matic",
+          "after": "diplomatic"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "20I3",
+          "after": "2013"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "20I5",
+          "after": "2015"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "20I6",
+          "after": "2016"
+        },
+        {
+          "kind": "numeric_glyph",
+          "before": "20I8",
+          "after": "2018"
+        },
+        {
+          "kind": "literal",
+          "before": "track-I.5",
+          "after": "track-1.5"
+        },
+        {
+          "kind": "note_marker_spacing",
+          "before": "joined",
+          "after": "spaced"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0120",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "pre- vious",
+          "after": "previous"
+        }
+      ]
+    },
+    {
+      "id": "ch01-s0121",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "polit- ical",
+          "after": "political"
+        }
+      ]
+    },
+    {
+      "id": "ch01-n0002",
+      "changes": [
+        {
+          "kind": "literal",
+          "before": "termsforeign policy",
+          "after": "terms foreign policy"
+        },
+        {
+          "kind": "literal",
+          "before": "takeforeign policy",
+          "after": "take foreign policy"
+        }
+      ]
+    },
+    {
+      "id": "ch01-n0003",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "min- istry",
+          "after": "ministry"
+        }
+      ]
+    },
+    {
+      "id": "ch01-n0009",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "con- taining",
+          "after": "containing"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "ex- change",
+          "after": "exchange"
+        }
+      ]
+    },
+    {
+      "id": "ch01-n0010",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "in- terest",
+          "after": "interest"
+        }
+      ]
+    },
+    {
+      "id": "ch01-n0011",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "incorpo- ration",
+          "after": "incorporation"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "Never- theless",
+          "after": "Nevertheless"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "in- terference",
+          "after": "interference"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "elec- torate",
+          "after": "electorate"
+        }
+      ]
+    },
+    {
+      "id": "ch01-n0013",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "preoc- cupation",
+          "after": "preoccupation"
+        },
+        {
+          "kind": "literal",
+          "before": "Adler- Nissen",
+          "after": "Adler-Nissen"
+        },
+        {
+          "kind": "literal",
+          "before": "scholars’preoccupation",
+          "after": "scholars’ preoccupation"
+        }
+      ]
+    },
+    {
+      "id": "ch01-n0019",
+      "changes": [
+        {
+          "kind": "line_hyphen",
+          "before": "Septem- ber",
+          "after": "September"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "Bei- jing",
+          "after": "Beijing"
+        },
+        {
+          "kind": "line_hyphen",
+          "before": "ca- reers",
+          "after": "careers"
+        },
+        {
+          "kind": "literal",
+          "before": "virtual/ phone",
+          "after": "virtual/phone"
+        }
+      ]
+    }
+  ]
+}

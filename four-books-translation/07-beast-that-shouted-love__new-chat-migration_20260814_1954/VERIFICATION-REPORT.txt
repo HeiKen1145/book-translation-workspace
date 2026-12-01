@@ -1,0 +1,39 @@
+﻿迁移包即时校验报告
+====================
+
+迁移时间：2026-08-14 19:54（Asia/Shanghai）
+项目：07-beast-that-shouted-love
+
+一、原项目复制完整性
+- 原项目文件数：36
+- 迁移副本对应文件数：36
+- 大小与 SHA-256 完全一致：36/36
+- 不一致：0
+
+二、权威源
+- EPUB SHA-256：b621224b8014a51b891dc01aa64211890c55778caf6408684e3f460a2342b3f1
+- 与 qa/source-manifest.json、work/book.yaml 记录一致：通过
+
+三、结构化段落与翻译分片
+- 当前检查点段数：2,808
+- 段落 ID 唯一：通过
+- 全部 translations-*.jsonl 条目总数：498
+- 翻译分片重复 ID：0
+- 最新分片条目：25（story_05-s0002 至 story_05-s0026）
+- 最新分片 JSON、非空译文、reviewed 状态：通过
+- 当前下一段：story_05-s0027
+- 下一批源段：25（story_05-s0027 至 story_05-s0051），连续性通过
+
+四、已完成章节验证
+- story_01：通过
+- story_02：通过
+- story_03：通过
+- story_04：通过
+- 检查项目：重复 ID、必需字段、未决状态、空目标文本、脚注标记序列。
+
+五、全包哈希
+- MANIFEST-SHA256.csv 已生成。
+- VERIFY-MIGRATION.ps1 已实际运行并通过。
+- 复验命令：powershell.exe -NoProfile -ExecutionPolicy Bypass -File '.\VERIFY-MIGRATION.ps1'
+
+结论：迁移包可作为新对话的唯一工作副本；原项目可保留为只读回滚源。

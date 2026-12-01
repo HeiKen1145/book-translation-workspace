@@ -1,0 +1,58 @@
+[
+  {
+    "issue_id": "PR-BOOK01-034",
+    "id": "preface-s0082",
+    "category": "event and institution localization",
+    "old": "莫干山中青年经济科学工作者讨论会",
+    "new": "莫干山中青年经济科学工作者学术讨论会",
+    "evidence": "Use the established Chinese event name consistently."
+  },
+  {
+    "issue_id": "PR-BOOK01-035",
+    "id": "preface-s0082",
+    "category": "institution and personal name localization",
+    "old": "University of Oxford，在诺贝尔经济学奖得主James Mirrlees指导下",
+    "new": "牛津大学，在诺贝尔经济学奖得主詹姆斯·莫里斯指导下",
+    "evidence": "Use established Chinese forms for Oxford University and James Mirrlees in running prose."
+  },
+  {
+    "issue_id": "PR-BOOK01-036",
+    "id": "preface-s0084",
+    "category": "event name",
+    "old": "莫干山中青年经济科学工作者讨论会",
+    "new": "莫干山中青年经济科学工作者学术讨论会",
+    "evidence": "Use the established Chinese event name consistently."
+  },
+  {
+    "issue_id": "PR-BOOK01-037",
+    "id": "preface-s0084",
+    "category": "institution localization",
+    "old": "哈佛大学 Fairbank Center",
+    "new": "哈佛大学费正清中国研究中心",
+    "evidence": "Use the established mainland Chinese name for the Fairbank Center."
+  },
+  {
+    "issue_id": "PR-BOOK01-038",
+    "id": "preface-s0084",
+    "category": "institution localization",
+    "old": "Massachusetts Institute of Technology Sloan School of Management",
+    "new": "麻省理工学院斯隆管理学院",
+    "evidence": "Use the established mainland Chinese name in running prose."
+  },
+  {
+    "issue_id": "PR-BOOK01-039",
+    "id": "preface-s0084",
+    "category": "place and institution localization",
+    "old": "Austria，在University of Vienna讲授经济学",
+    "new": "奥地利，在维也纳大学讲授经济学",
+    "evidence": "Use established mainland Chinese place and institution names."
+  },
+  {
+    "issue_id": "PR-BOOK01-040",
+    "id": "preface-s0098",
+    "category": "personal name and place localization",
+    "old": "Peter Kende（2017）。Paris，7月13日。",
+    "new": "彼得·肯代（2017）。巴黎，7月13日。",
+    "evidence": "Use the established Chinese form already used for Kende elsewhere in the book and localize Paris."
+  }
+]

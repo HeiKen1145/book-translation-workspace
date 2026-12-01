@@ -1,0 +1,33 @@
+{
+  "segments": 708,
+  "in_scope_segments": 381,
+  "status_counts": {
+    "excluded": 327,
+    "reviewed": 343,
+    "retain_source": 38
+  },
+  "kind_counts": {
+    "heading": 103,
+    "paragraph": 552,
+    "chapter_title": 7,
+    "bibliography": 45,
+    "endnote": 1
+  },
+  "chapter_counts": {
+    "front-matter": 5,
+    "1": 16,
+    "2": 63,
+    "3": 72,
+    "4": 52,
+    "5": 74,
+    "6": 78,
+    "7": 21
+  },
+  "issues": 46,
+  "issues_by_severity": {
+    "low": 13,
+    "medium": 32,
+    "high": 1
+  },
+  "review_rule": "Automated queue only; every in-scope semantic segment still requires manual source-target review."
+}

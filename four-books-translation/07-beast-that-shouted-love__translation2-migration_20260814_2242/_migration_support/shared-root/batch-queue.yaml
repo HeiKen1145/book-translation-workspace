@@ -1,0 +1,25 @@
+batch_id: "all-remaining-books-2026-08-09"
+review_gate: "user-waived-first-chapter-manual-review"
+delivery: "editable-docx-and-print-pdf-per-title"
+local_translation_model: "prohibited-and-not-used"
+queue:
+  - order: 1
+    project: "02-chinas-two-identities"
+    source_title: "China's Two Identities: Territorial Empire and Postmodern Global Power"
+    working_title_zh: "中国的双重身份：领土帝国与后现代全球力量"
+    status: "queued"
+  - order: 2
+    project: "03-new-cold-wars-sanger"
+    source_title: "New Cold Wars: China's Rise, Russia's Invasion, and America's Struggle to Defend the West"
+    working_title_zh: "新冷战：中国崛起、俄罗斯入侵与美国捍卫西方的斗争"
+    status: "queued"
+  - order: 3
+    project: "04-haunted-by-chaos"
+    source_title: "Haunted by Chaos: China's Grand Strategy from Mao Zedong to Xi Jinping"
+    working_title_zh: "混沌之魇：中国从毛泽东到习近平的大战略"
+    status: "queued"
+  - order: 4
+    project: "07-beast-that-shouted-love"
+    source_title: "The Beast That Shouted Love at the Heart of the World"
+    working_title_zh: "在世界中心呼唤爱的野兽"
+    status: "queued"

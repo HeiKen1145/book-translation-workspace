@@ -1,0 +1,33 @@
+{
+  "updated": "2026-11-12",
+  "project": "i-want-to-believe-posadism",
+  "title": "我想相信：波萨达主义、不明飞行物与末日共产主义",
+  "segments": "work/segments-review-20261112-10.jsonl",
+  "total": 2157,
+  "status_counts": {
+    "draft": 1095,
+    "retain_source": 611,
+    "excluded": 451,
+    "untranslated": 0,
+    "reviewed": 0,
+    "approved": 0
+  },
+  "publication_qa_passed": false,
+  "final_artifacts": [],
+  "completed": [
+    "source_sha256_and_ocr_inventory",
+    "full_segment_disposition",
+    "verified_marx_quote_restoration",
+    "known_cross_page_repairs",
+    "chapter_01_source_image_collation_pages_32_36",
+    "figure_extraction_and_legibility_audit"
+  ],
+  "next": [
+    "full_source_collation_chapters_02_18",
+    "notes_and_citation_registry",
+    "terminology_and_name_consistency",
+    "figure_placement",
+    "final_chinese_index",
+    "docx_pdf_epub_build_render_and_epubcheck"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "assets": 26,
+  "included": 20,
+  "roles": {
+    "support": 4,
+    "figure": 14,
+    "photo": 6,
+    "cover": 2
+  },
+  "unresolved": [],
+  "missing_derivatives": [],
+  "docx_media_files": 20,
+  "docx_media_names": [
+    "word/media/image1.png",
+    "word/media/image2.png",
+    "word/media/image3.png",
+    "word/media/image4.png",
+    "word/media/image5.png",
+    "word/media/image6.png",
+    "word/media/image7.png",
+    "word/media/image8.png",
+    "word/media/image9.png",
+    "word/media/image10.png",
+    "word/media/image11.png",
+    "word/media/image12.jpg",
+    "word/media/image13.png",
+    "word/media/image14.png",
+    "word/media/image15.jpg",
+    "word/media/image16.jpg",
+    "word/media/image17.jpg",
+    "word/media/image18.png",
+    "word/media/image19.jpg",
+    "word/media/image20.jpg"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "pdf_pages": 178,
+  "outline_entries": 26,
+  "toc_entries": 26,
+  "title_mismatches": [],
+  "sections": [
+    {
+      "physical_start": 12,
+      "physical_end": 17,
+      "logical_start": 1
+    },
+    {
+      "physical_start": 18,
+      "physical_end": 46,
+      "logical_start": 7
+    },
+    {
+      "physical_start": 47,
+      "physical_end": 96,
+      "logical_start": 37
+    },
+    {
+      "physical_start": 97,
+      "physical_end": 124,
+      "logical_start": 87
+    },
+    {
+      "physical_start": 125,
+      "physical_end": 147,
+      "logical_start": 115
+    },
+    {
+      "physical_start": 148,
+      "physical_end": 165,
+      "logical_start": 139
+    },
+    {
+      "physical_start": 166,
+      "physical_end": 171,
+      "logical_start": 157
+    },
+    {
+      "physical_start": 172,
+      "physical_end": 173,
+      "logical_start": 163
+    },
+    {
+      "physical_start": 174,
+      "physical_end": 177,
+      "logical_start": 165
+    },
+    {
+      "physical_start": 178,
+      "physical_end": 178,
+      "logical_start": 169
+    }
+  ],
+  "index_entries": 35,
+  "index_page_links": 359,
+  "unmapped_occurrences": 0,
+  "unmapped_samples": []
+}

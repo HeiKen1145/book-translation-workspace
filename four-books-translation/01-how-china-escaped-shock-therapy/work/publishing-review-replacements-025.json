@@ -1,0 +1,10 @@
+[
+  {
+    "issue_id": "PR-BOOK01-080",
+    "id": "3-s0039",
+    "category": "institution terminology",
+    "old": "工商管理局",
+    "new": "工商局",
+    "evidence": "The authority’s pinyin ‘gong shang ju’ denotes 工商局; 管理 is an unsupported addition."
+  }
+]

@@ -1,0 +1,40 @@
+[
+    {
+        "id":  "map-1949-left",
+        "path":  "F:/学习资料/待翻译文件/four-books-translation/04-haunted-by-chaos/work/assets/map-1949-page-9.png",
+        "caption":  "1949年的中国（左页）",
+        "alt":  "1949年中国及周边地区历史地图左半幅",
+        "note":  "图内地名按原书保留；中文对照见相邻页图注。双线表示争议边界。",
+        "start_on_even":  true,
+        "width_mm":  112,
+        "height_mm":  168
+    },
+    {
+        "id":  "map-1949-right",
+        "path":  "F:/学习资料/待翻译文件/four-books-translation/04-haunted-by-chaos/work/assets/map-1949-page-10.png",
+        "caption":  "1949年的中国（右页）",
+        "alt":  "1949年中国及周边地区历史地图右半幅",
+        "note":  "主要标示中国各省区、周边国家以及本书涉及的城市、岛屿和海域。",
+        "width_mm":  112,
+        "height_mm":  168
+    },
+    {
+        "id":  "map-2017-left",
+        "path":  "F:/学习资料/待翻译文件/four-books-translation/04-haunted-by-chaos/work/assets/map-2017-page-11.png",
+        "caption":  "2017年的中国（左页）",
+        "alt":  "2017年中国及周边地区地图左半幅",
+        "note":  "图内地名按原书保留；中文对照见相邻页图注。双线表示争议边界。",
+        "start_on_even":  true,
+        "width_mm":  112,
+        "height_mm":  168
+    },
+    {
+        "id":  "map-2017-right",
+        "path":  "F:/学习资料/待翻译文件/four-books-translation/04-haunted-by-chaos/work/assets/map-2017-page-12.png",
+        "caption":  "2017年的中国（右页）",
+        "alt":  "2017年中国及周边地区地图右半幅",
+        "note":  "主要标示中国各省区、周边国家以及本书涉及的城市、岛屿和海域。",
+        "width_mm":  112,
+        "height_mm":  168
+    }
+]

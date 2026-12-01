@@ -1,0 +1,25 @@
+{
+  "path": "F:\\学习资料\\待翻译文件\\four-books-translation\\08-magical-code-regulations\\source\\The+Magical+Code+of+Regulat_+(z-library.sk,+1lib.sk,+z-lib.sk).pdf",
+  "name": "The+Magical+Code+of+Regulat_+(z-library.sk,+1lib.sk,+z-lib.sk).pdf",
+  "size_bytes": 2382125,
+  "sha256": "dffeb92a937f6df84c4a9b68cd9316b0e33509ad7e6523c1755b39ecd3407ccd",
+  "format": "pdf",
+  "warnings": [],
+  "encrypted": false,
+  "pages": 392,
+  "text_samples": [
+    {
+      "page": 1,
+      "characters": 52
+    },
+    {
+      "page": 197,
+      "characters": 2589
+    },
+    {
+      "page": 392,
+      "characters": 609
+    }
+  ],
+  "has_probable_text_layer": true
+}

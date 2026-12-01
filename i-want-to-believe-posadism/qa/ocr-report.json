@@ -1,0 +1,97 @@
+{
+  "project_id": "i-want-to-believe-posadism",
+  "source": "F:\\学习资料\\待翻译文件\\i-want-to-believe-posadism\\source\\I Want to Believe - Posadism, UFOs and Apocalypse Communism.pdf",
+  "sha256": "5f54ba8f29a7557a95b959ad5092a7c7d7d917fb6f5b11d16ce8fb14c8163f0c",
+  "pages": 264,
+  "ocr_pages": 264,
+  "ocr_characters": 554371,
+  "average_confidence": 91.409,
+  "segments": 2157,
+  "low_confidence_or_short_pages": [
+    {
+      "page": 1,
+      "confidence": 57,
+      "characters": 67,
+      "reason": "low_confidence_or_short"
+    },
+    {
+      "page": 2,
+      "confidence": 96,
+      "characters": 17,
+      "reason": "low_confidence_or_short"
+    },
+    {
+      "page": 30,
+      "confidence": 95,
+      "characters": 25,
+      "reason": "low_confidence_or_short"
+    },
+    {
+      "page": 31,
+      "confidence": 0,
+      "characters": 0,
+      "reason": "low_confidence_or_short"
+    },
+    {
+      "page": 84,
+      "confidence": 94,
+      "characters": 41,
+      "reason": "low_confidence_or_short"
+    },
+    {
+      "page": 85,
+      "confidence": 0,
+      "characters": 0,
+      "reason": "low_confidence_or_short"
+    },
+    {
+      "page": 132,
+      "confidence": 70,
+      "characters": 1650,
+      "reason": "low_confidence_or_short"
+    },
+    {
+      "page": 139,
+      "confidence": 79,
+      "characters": 1655,
+      "reason": "low_confidence_or_short"
+    },
+    {
+      "page": 170,
+      "confidence": 0,
+      "characters": 0,
+      "reason": "low_confidence_or_short"
+    },
+    {
+      "page": 172,
+      "confidence": 92,
+      "characters": 21,
+      "reason": "low_confidence_or_short"
+    },
+    {
+      "page": 173,
+      "confidence": 0,
+      "characters": 0,
+      "reason": "low_confidence_or_short"
+    },
+    {
+      "page": 198,
+      "confidence": 42,
+      "characters": 879,
+      "reason": "low_confidence_or_short"
+    },
+    {
+      "page": 263,
+      "confidence": 0,
+      "characters": 0,
+      "reason": "low_confidence_or_short"
+    }
+  ],
+  "blank_pages": [
+    31,
+    85,
+    170,
+    173,
+    263
+  ]
+}

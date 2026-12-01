@@ -1,0 +1,238 @@
+{
+  "source": "F:\\学习资料\\待翻译文件\\four-books-translation\\04-haunted-by-chaos\\source\\Haunted+by+Chaos+China’s+Gr_+(Z-Library).pdf",
+  "source_sha256": "7a6b03c987b20f4b86fd2dfe09aae01c4a562315670f2e32b668c8ca4365e16b",
+  "source_pages": 335,
+  "raw_segments_preserved": "待翻译文件\\four-books-translation\\04-haunted-by-chaos\\work\\segments.jsonl",
+  "repaired_segments": 978,
+  "body_rows": 322,
+  "note_markers": {
+    "introduction": {
+      "expected_count": 8,
+      "found_count": 8,
+      "sequence_matches": true,
+      "first": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "last": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    "1": {
+      "expected_count": 138,
+      "found_count": 138,
+      "sequence_matches": true,
+      "first": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "last": [
+        134,
+        135,
+        136,
+        137,
+        138
+      ]
+    },
+    "2": {
+      "expected_count": 240,
+      "found_count": 240,
+      "sequence_matches": true,
+      "first": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "last": [
+        236,
+        237,
+        238,
+        239,
+        240
+      ]
+    },
+    "3": {
+      "expected_count": 140,
+      "found_count": 140,
+      "sequence_matches": true,
+      "first": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "last": [
+        136,
+        137,
+        138,
+        139,
+        140
+      ]
+    },
+    "4": {
+      "expected_count": 76,
+      "found_count": 76,
+      "sequence_matches": true,
+      "first": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "last": [
+        72,
+        73,
+        74,
+        75,
+        76
+      ]
+    },
+    "5": {
+      "expected_count": 46,
+      "found_count": 46,
+      "sequence_matches": true,
+      "first": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "last": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ]
+    },
+    "conclusion": {
+      "expected_count": 1,
+      "found_count": 1,
+      "sequence_matches": true,
+      "first": [
+        1
+      ],
+      "last": [
+        1
+      ]
+    }
+  },
+  "note_sections": {
+    "introduction": {
+      "heading": "Introduction",
+      "expected_count": 8,
+      "found_count": 8,
+      "sequence_matches": true
+    },
+    "1": {
+      "heading": "1. Forging Great China",
+      "expected_count": 138,
+      "found_count": 138,
+      "sequence_matches": true
+    },
+    "2": {
+      "heading": "2. Mao Zedong and the Balance of Power",
+      "expected_count": 240,
+      "found_count": 240,
+      "sequence_matches": true
+    },
+    "3": {
+      "heading": "3. Deng Xiaoping and Seeking Truth from Facts",
+      "expected_count": 140,
+      "found_count": 140,
+      "sequence_matches": true
+    },
+    "4": {
+      "heading": "4. Jiang Zemin, Hu Jintao, and the Virtue of Dullness",
+      "expected_count": 76,
+      "found_count": 76,
+      "sequence_matches": true
+    },
+    "5": {
+      "heading": "5. Xi Jinping and the Insecurity of Power",
+      "expected_count": 46,
+      "found_count": 46,
+      "sequence_matches": true
+    },
+    "conclusion": {
+      "heading": "Conclusion",
+      "expected_count": 1,
+      "found_count": 1,
+      "sequence_matches": true
+    }
+  },
+  "global_notes": {
+    "global_count": 649,
+    "reference_count": 649,
+    "reference_sequence_matches": true,
+    "note_ids_continuous": true,
+    "offsets": {
+      "introduction": 0,
+      "1": 8,
+      "2": 146,
+      "3": 386,
+      "4": 526,
+      "5": 602,
+      "conclusion": 648
+    }
+  },
+  "media": [
+    {
+      "asset_id": "map-1949",
+      "source_pages": [
+        9,
+        10
+      ],
+      "source_caption": "China in 1949",
+      "files": [
+        "map-1949-page-9.png",
+        "map-1949-page-10.png"
+      ],
+      "disposition": "include:front-matter-cross-page-map",
+      "qa_status": "source-rendered-pending-localization"
+    },
+    {
+      "asset_id": "map-2017",
+      "source_pages": [
+        11,
+        12
+      ],
+      "source_caption": "China in 2017",
+      "files": [
+        "map-2017-page-11.png",
+        "map-2017-page-12.png"
+      ],
+      "disposition": "include:front-matter-cross-page-map",
+      "qa_status": "source-rendered-pending-localization"
+    }
+  ],
+  "excluded_source_pages": {
+    "blank": [
+      13,
+      15
+    ],
+    "half_title": [
+      14
+    ],
+    "source_index_rebuilt": [
+      318,
+      335
+    ]
+  },
+  "normalization_policy": "layout-derived hyphenation and enumerated publisher word splits only; source_text retained"
+}

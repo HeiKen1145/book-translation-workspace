@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-13",
+  "source_sha256": "5f54ba8f29a7557a95b959ad5092a7c7d7d917fb6f5b11d16ce8fb14c8163f0c",
+  "segment_snapshot": "work/segments-review-20261113-89.jsonl",
+  "segment_snapshot_sha256": "43a39fb6b0279904ba136bf33ac5f7d901e49761b323b9604555a476b736f147",
+  "segments": 2157,
+  "status_counts": {
+    "draft": 967,
+    "retain_source": 515,
+    "excluded": 655,
+    "reviewed": 20
+  },
+  "chapter_review": {
+    "ch01": {
+      "body_pdf_pages_visual_checked": [
+        32,
+        33,
+        34,
+        35,
+        36
+      ],
+      "note_pdf_pages_visual_checked": [
+        222,
+        223
+      ],
+      "notes": 16,
+      "markers": [
+        1,
+        16
+      ],
+      "marker_sequence_verified": true,
+      "note_placement_page_images_compared": true,
+      "note_registry": "work/note-registry-ch01-20261113-89.jsonl",
+      "note_registry_sha256": "ffc01db946db853b8894d8d268fc3bab62c0510a223677ca8c5c63fa68a1bd02",
+      "note_transcription_image_collation_complete": true,
+      "note_translation_review_complete": false,
+      "language_review_complete": false,
+      "open_high_issues": [
+        "IWBCH01-BAKUNIN-ORIGINAL-89"
+      ],
+      "open_medium_issues": [
+        "IWBCH01-COUNTY-TYPO-89"
+      ],
+      "native_ooxml_validated": false,
+      "publication_gate": false
+    }
+  },
+  "source_hash_verified": true,
+  "publication_gate": false,
+  "formal_outputs": [],
+  "next": "完成第一章16条注释文字终校及正文全文语言复核；核定巴枯宁中文原文；随后继续第二章并逐章对账，最后生成DOCX/PDF/EPUB和成品QA。"
+}

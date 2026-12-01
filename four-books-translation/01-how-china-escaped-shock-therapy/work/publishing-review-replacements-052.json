@@ -1,0 +1,34 @@
+[
+  {
+    "issue_id": "PR-BOOK01-146",
+    "id": "fn-0233",
+    "category": "personal name localization",
+    "old": "该调查由Reynolds（1987a）译成英文",
+    "new": "该调查由布鲁斯·雷诺兹（1987a）译成英文",
+    "evidence": "Use the full Chinese name established in the following sentence."
+  },
+  {
+    "issue_id": "PR-BOOK01-147",
+    "id": "fn-0233",
+    "category": "personal name localization",
+    "old": "Reynolds在会上结识",
+    "new": "雷诺兹在会上结识",
+    "evidence": "Keep the personal name consistent within the same note."
+  },
+  {
+    "issue_id": "PR-BOOK01-148",
+    "id": "fn-0236",
+    "category": "personal name localization",
+    "old": "体改所与Soros从1986年访问发展起来的合作",
+    "new": "体改所与乔治·索罗斯从1986年访问发展起来的合作",
+    "evidence": "Use the established full Chinese name at this first substantive occurrence."
+  },
+  {
+    "issue_id": "PR-BOOK01-149",
+    "id": "fn-0236",
+    "category": "personal name localization",
+    "old": "Soros认为中方合作者",
+    "new": "乔治·索罗斯认为中方合作者",
+    "evidence": "Use the same Chinese name form consistently."
+  }
+]

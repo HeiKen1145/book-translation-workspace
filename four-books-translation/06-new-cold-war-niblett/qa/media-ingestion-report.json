@@ -1,0 +1,15 @@
+{
+  "source": "F:\\学习资料\\待翻译文件\\four-books-translation\\06-new-cold-war-niblett\\source\\The New Cold War How the Co_ (Z-Library).epub",
+  "assets": 4,
+  "references": 4,
+  "roles": {
+    "cover": 2,
+    "inline_glyph": 2
+  },
+  "dispositions": {
+    "exclude:source-cover-or-back-cover": 2,
+    "restore_as-unicode-or-target-text": 2
+  },
+  "included": 0,
+  "unresolved": []
+}

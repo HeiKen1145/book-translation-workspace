@@ -1,0 +1,126 @@
+{
+  "migration_generation": 2,
+  "migration_created": "2026-08-14T22:42:00+08:00",
+  "source_working_folder": "F:\\学习资料\\待翻译文件\\four-books-translation\\07-beast-that-shouted-love__new-chat-migration_20260814_1954",
+  "migration_working_folder": "F:\\学习资料\\待翻译文件\\four-books-translation\\07-beast-that-shouted-love__translation2-migration_20260814_2242",
+  "project_id": "07-beast-that-shouted-love",
+  "source_title": "The Beast That Shouted Love at the Heart of the World",
+  "working_title_zh": "在世界中心呼唤爱的野兽",
+  "authority_sha256": "b621224b8014a51b891dc01aa64211890c55778caf6408684e3f460a2342b3f1",
+  "total_segments": 2808,
+  "in_scope_segments": 2798,
+  "excluded_segments": 10,
+  "reviewed_segments_at_checkpoint": 764,
+  "nonempty_target_segments_at_checkpoint": 764,
+  "overall_in_scope_target_coverage_percent": 27.3052,
+  "completed_and_validated_stories": [
+    "story_01",
+    "story_02",
+    "story_03",
+    "story_04"
+  ],
+  "active_story": "story_05",
+  "active_story_total_segments": 303,
+  "active_story_covered_segments": 276,
+  "active_story_coverage_percent": 91.0891,
+  "story05_translation_parts": [
+    {
+      "file": "work/translations-story05-part01.jsonl",
+      "entries": 25,
+      "first_id": "story_05-s0002",
+      "last_id": "story_05-s0026",
+      "sha256": "b64aade15d799477c97a4e204353fd6d7ef72df8843f7c5dbbcad2fcec877fd6"
+    },
+    {
+      "file": "work/translations-story05-part02.jsonl",
+      "entries": 25,
+      "first_id": "story_05-s0027",
+      "last_id": "story_05-s0051",
+      "sha256": "2c8e3b2f0058de2fa20f5524ef56abb8d81efbaf071d1cc3fdd924b62d52a53b"
+    },
+    {
+      "file": "work/translations-story05-part03.jsonl",
+      "entries": 25,
+      "first_id": "story_05-s0052",
+      "last_id": "story_05-s0076",
+      "sha256": "9121aa214a4e15d18dcc68c5e87727677ceaad99cf71a5e75bbf1afbbfccdf71"
+    },
+    {
+      "file": "work/translations-story05-part04.jsonl",
+      "entries": 25,
+      "first_id": "story_05-s0077",
+      "last_id": "story_05-s0101",
+      "sha256": "cd4f0241d8d13aefb0e2e567cb6b466c57a70287143e9f2fdff7a5ce44825ff7"
+    },
+    {
+      "file": "work/translations-story05-part05.jsonl",
+      "entries": 25,
+      "first_id": "story_05-s0102",
+      "last_id": "story_05-s0126",
+      "sha256": "14249b40775e14f26bb76866398b754c5a3333f4b31ba7c784105059a6d21645"
+    },
+    {
+      "file": "work/translations-story05-part06.jsonl",
+      "entries": 25,
+      "first_id": "story_05-s0127",
+      "last_id": "story_05-s0151",
+      "sha256": "08e98116911e5836c67c2ab56a07eccf9bed8e8feb231679904c47dbcc1f57eb"
+    },
+    {
+      "file": "work/translations-story05-part07.jsonl",
+      "entries": 25,
+      "first_id": "story_05-s0152",
+      "last_id": "story_05-s0176",
+      "sha256": "44fdb4904771144c15617d11e7da50b85ee29c9137c69bb5a23a09d084593ac4"
+    },
+    {
+      "file": "work/translations-story05-part08.jsonl",
+      "entries": 25,
+      "first_id": "story_05-s0177",
+      "last_id": "story_05-s0201",
+      "sha256": "31c84acaf6e2bded1dfc229c5724d9a7f49bdf26efa7555a315db33d5c3ba4b2"
+    },
+    {
+      "file": "work/translations-story05-part09.jsonl",
+      "entries": 25,
+      "first_id": "story_05-s0202",
+      "last_id": "story_05-s0226",
+      "sha256": "439154b40950233c37a514fe12fffdb0ba09ff4604ea80f9361ab5aa1f862601"
+    },
+    {
+      "file": "work/translations-story05-part10.jsonl",
+      "entries": 25,
+      "first_id": "story_05-s0227",
+      "last_id": "story_05-s0251",
+      "sha256": "c0f67ede0aee57c3cb5bfd8ea4e2105afa82cf61ab5794edf1fda38d83da4466"
+    },
+    {
+      "file": "work/translations-story05-part11.jsonl",
+      "entries": 25,
+      "first_id": "story_05-s0252",
+      "last_id": "story_05-s0276",
+      "sha256": "aef4e7cfa18da51f573d3de4ebd9b1bd79dd9fcf0a418207970da4af14ec3244"
+    }
+  ],
+  "latest_translation_part": "work/translations-story05-part11.jsonl",
+  "latest_translation_part_entries": 25,
+  "latest_translated_id": "story_05-s0276",
+  "next_untranslated_id": "story_05-s0277",
+  "remaining_in_story05": 27,
+  "planned_next_part": "work/translations-story05-part12.jsonl",
+  "planned_next_range": [
+    "story_05-s0277",
+    "story_05-s0303"
+  ],
+  "canonical_pre_story05_base": "work/segments.story04-complete.jsonl",
+  "canonical_current_checkpoint": "checkpoint-v2/segments.current-through-story05-s0276.jsonl",
+  "next_batch_source": "checkpoint-v2/story05-final-batch-source_s0277-s0303.jsonl",
+  "stale_historical_files": [
+    "CURRENT_STATE.json",
+    "START_HERE-新对话接续.md",
+    "NEW_CHAT_PROMPT.md",
+    "MANIFEST-SHA256.csv",
+    "VERIFICATION-REPORT.txt"
+  ],
+  "safety_rule": "Work only in the generation-2 migration folder; preserve the source working folder as rollback evidence."
+}

@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-13",
+  "source_sha256": "5f54ba8f29a7557a95b959ad5092a7c7d7d917fb6f5b11d16ce8fb14c8163f0c",
+  "segment_snapshot": "work/segments-review-20261113-62.jsonl",
+  "segment_snapshot_sha256": "1a8e49c670d82bf11d74fc0a124fd5b91a9092170890b095ba11c4e32a785b87",
+  "segments": 2157,
+  "status_counts": {
+    "draft": 950,
+    "retain_source": 553,
+    "excluded": 654
+  },
+  "collation": {
+    "ch14": {
+      "body_pdf_pages": [
+        159,
+        169
+      ],
+      "interlude_pdf_pages": [
+        170,
+        172
+      ],
+      "notes_pdf_pages": [
+        246,
+        249
+      ],
+      "notes": 53,
+      "figures_checked": [
+        "fig-04"
+      ]
+    }
+  },
+  "note_registry": "work/note-registry-ch14-20261113-62.jsonl",
+  "note_registry_entries": 53,
+  "supplementary_notes_pending": [
+    "interlude171-star"
+  ],
+  "source_hash_verified": true,
+  "publication_gate": false,
+  "formal_outputs": [],
+  "next": "第十五章PDF174–177；第十一章注释及其他终审门槛仍未关闭"
+}

@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-13",
+  "source_sha256": "5f54ba8f29a7557a95b959ad5092a7c7d7d917fb6f5b11d16ce8fb14c8163f0c",
+  "segment_snapshot": "work/segments-review-20261113-74.jsonl",
+  "segment_snapshot_sha256": "07fcc9ae32a7a68fab1ee9d0ca351a8f0c67efc76ef894bff3300a2712eeca12",
+  "segments": 2157,
+  "status_counts": {
+    "draft": 947,
+    "retain_source": 535,
+    "excluded": 655,
+    "reviewed": 20
+  },
+  "chapter_review": {
+    "ch18": {
+      "body_pdf_pages": [202, 213],
+      "notes": 30,
+      "markers": [1, 30],
+      "marker_sequence_verified": true,
+      "note_registry": "work/note-registry-ch18-20261113-74.jsonl",
+      "note_registry_sha256": "5b87786ae566c73240b48f0c0e47a426612cc9a395a41f9eb2d870b33f58598d",
+      "native_ooxml_validated": false,
+      "language_review_complete": false,
+      "publication_gate": false
+    }
+  },
+  "source_hash_verified": true,
+  "publication_gate": false,
+  "formal_outputs": [],
+  "next": "完成第十八章逐段忠实度和中文可读性终审、说明性尾注核校，再继续剩余全书审校及DOCX/PDF/EPUB制作。"
+}

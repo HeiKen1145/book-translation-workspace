@@ -1,0 +1,68 @@
+{"id":"part-1-s0001","target_text":"第一编　总则","status":"reviewed"}
+{"id":"part-1-s0002","target_text":"§ 101.1 关键术语定义","status":"reviewed"}
+{"id":"part-1-s0003","target_text":"（a）一般定义。","status":"reviewed"}
+{"id":"part-1-s0004","target_text":"就本法典而言，除另有规定或术语使用语境已明确表明其他含义外，下列术语、词语和称谓具有本款所赋予的含义：","status":"reviewed"}
+{"id":"part-1-s0005","target_text":"（1）魔法。“魔法”是指通过获认可的做法，对物理现实、形而上现实或概念现实进行改变、操纵、增强或削弱，无论该等做法是否经本法典授权，亦无论其是否源于未经记录的现象。就本定义而言：","status":"reviewed"}
+{"id":"part-1-s0006","target_text":"（A）“改变现实”包括但不限于：","status":"reviewed"}
+{"id":"part-1-s0007","target_text":"（i）元素召唤，包括召唤、释放或控制火、水、气、土及其他获认可的元素物质；","status":"reviewed"}
+{"id":"part-1-s0008","target_text":"（ii）§ 2001.1所规定的物质或能量嬗变，包括将一种物质状态或形态转化为另一种状态或形态，无论其性质属于物理、能量或魔法范畴；以及","status":"reviewed"}
+{"id":"part-1-s0009","target_text":"（iii）对时间或因果关系的操纵，包括§ 2201.2授权的做法，以及涉及未经授权之时间位移的禁止行为。","status":"reviewed"}
+{"id":"part-1-s0010","target_text":"（B）“获认可的做法”包括经理事会总会正式认可的咒语、仪式、象征性手势及其他方法。","status":"reviewed"}
+{"id":"part-1-s0011","target_text":"（C）排除事项。下列事项明确排除在“魔法”的定义之外：","status":"reviewed"}
+{"id":"part-1-s0012","target_text":"（i）完全依照非魔法科学原理产生的现象，但该现象由魔法行为引发的除外；","status":"reviewed"}
+{"id":"part-1-s0013","target_text":"（ii）[C.C.D. 9824]以前创制、先于监管制度的法术所遗留的效果；以及","status":"reviewed"}
+{"id":"part-1-s0014","target_text":"（iii）依§ 101.8（c）（3）归类为“非预期魔法现象”的自发现象。","status":"reviewed"}
+{"id":"part-1-s0015","target_text":"（2）施法者。“施法者”是指持有依§ 202.1签发的有效执照，并获准按照§ 401.1施放法术的任何个人。就本定义而言：","status":"reviewed"}
+{"id":"part-1-s0016","target_text":"（A）分类。施法者应当依执照等级进行分类，并与§ 401.2（c）所确定的风险分类相一致，具体如下：","status":"reviewed"}
+{"id":"part-1-s0017","target_text":"（i）见习施法者。仅获准施放最低风险类别法术，并须依本法典规定接受监督的个人。","status":"reviewed"}
+{"id":"part-1-s0018","target_text":"（ii）熟练施法者。获准在执照范围及其限制内，独立施放中等风险类别法术的个人。","status":"reviewed"}
+{"id":"part-1-s0019","target_text":"（iii）大师级施法者。获准施放最高风险类别法术的个人，包括依本法典其他规定获准进行高级施法和原创法术创制者。","status":"reviewed"}
+{"id":"part-1-s0020","target_text":"（B）要求。持照施法者必须：","status":"reviewed"}
+{"id":"part-1-s0021","target_text":"（i）遵守§ 401.5规定的全部记录要求；","status":"reviewed"}
+{"id":"part-1-s0022","target_text":"（ii）每两年提交一次续照申请（6589号表）；以及","status":"reviewed"}
+{"id":"part-1-s0023","target_text":"（iii）通过§ 201.4进一步规定的能力审计。","status":"reviewed"}
+{"id":"part-1-s0024","target_text":"（C）不合规处罚。未经授权施法，包括违反§ 401.1的施法，构成应依§ 102.2处罚的违法行为。","status":"reviewed"}
+{"id":"part-1-s0025","target_text":"（3）从业者。“从业者”是指未持有§ 201.1所规定的施法执照，却从事魔法学习、研究或非正式运用的任何个人。就本定义而言：","status":"reviewed"}
+{"id":"part-1-s0026","target_text":"（A）从业者的类别包括但不限于：","status":"reviewed"}
+{"id":"part-1-s0027","target_text":"（i）炼金术士，即从事药剂制作、物质嬗变及化学法术成分研究者；","status":"reviewed"}
+{"id":"part-1-s0028","target_text":"（ii）仪式师，即施行文化性或礼仪性魔法者；以及","status":"reviewed"}
+{"id":"part-1-s0029","target_text":"（iii）理论工作者和研究人员；其在机构场所开展的工作受§ 301.3规制。","status":"reviewed"}
+{"id":"part-1-s0030","target_text":"（B）从业者可依§ 201.9，为特定研究或实验目的申请有限使用执照（4938号表）。","status":"reviewed"}
+{"id":"part-1-s0031","target_text":"（4）合格生物。“合格生物”是指以受监管身份与魔法发生互动或受魔法影响的任何非人实体，无论其属于魔法、半魔法或非魔法实体。","status":"reviewed"}
+{"id":"part-1-s0032","target_text":"（A）权利与保护。合格生物享有§ 101.6规定的权利和保护，包括防止其在实验、仪式或其他魔法活动中遭受滥用的伦理保障。","status":"reviewed"}
+{"id":"part-1-s0033","target_text":"（5）理事会总会。“理事会总会”是指依§ 102.1（a）（2）设立的最高监管机关；该机关依§ 102.1（e）享有最终行政复审权，并负责依§ 3101.2发布补充裁决、修正案和解释。","status":"reviewed"}
+{"id":"part-1-s0034","target_text":"理事会总会应当对依本法典设立的下属理事会和专门机构实施一般监督，包括但不限于：","status":"reviewed"}
+{"id":"part-1-s0035","target_text":"（A）元素理事会（涉及§ 101.1所定义的元素魔法）；","status":"reviewed"}
+{"id":"part-1-s0036","target_text":"（B）死灵术咨询委员会（§ 1301.1）；以及","status":"reviewed"}
+{"id":"part-1-s0037","target_text":"（C）时间监督局（§ 2201.3）。管辖权、程序权限和审查标准仅由§ 102.1规定。","status":"reviewed"}
+{"id":"part-1-s0038","target_text":"（6）法律顾问理事会。“法律顾问理事会”是指依§ 102.1（a）（4）设立的裁判和解释机关，依§ 102.1（e）及（f）行使中级上诉管辖权和解释权。法律顾问理事会有权：","status":"reviewed"}
+{"id":"part-1-s0039","target_text":"（A）审理不服魔法事务部决定所提起的行政上诉；","status":"reviewed"}
+{"id":"part-1-s0040","target_text":"（B）裁决因本法典产生的争议，包括涉及魔法的合同争议（§ 1101.1）；","status":"reviewed"}
+{"id":"part-1-s0041","target_text":"（C）审查依§ 701.5报告的伦理违规认定；以及","status":"reviewed"}
+{"id":"part-1-s0042","target_text":"（D）提出须经最终行政复审的执法行动和处罚建议。","status":"reviewed"}
+{"id":"part-1-s0043","target_text":"法律顾问理事会作出的决定具有约束力，但依§ 102.1（e）（3）予以变更或推翻的除外。","status":"reviewed"}
+{"id":"part-1-s0044","target_text":"（7）魔法学派。“魔法学派”是指依产生魔法效果的主要机制对魔法实践作出的获认可分类，包括但不限于元素操纵、物质或形态变形、时间改变、认知影响、仪式召请，或对生命力、精神本质或祖传力量的操纵。","status":"reviewed"}
+{"id":"part-1-s0045","target_text":"（A）获认可的魔法学派。就本法典而言，下列魔法学派获得认可：","status":"reviewed"}
+{"id":"part-1-s0046","target_text":"（i）元素魔法。涉及操纵、生成、释放、控制或改变元素力量或物质方向的魔法，包括火、水、气、土、雷电、冰及相关自然或准自然现象。","status":"reviewed"}
+{"id":"part-1-s0047","target_text":"（ii）死灵术。涉及操纵死亡、生命力、灵魂、亡灵、尸体、死后能量或其他死亡性、丧葬性力量的魔法。","status":"reviewed"}
+{"id":"part-1-s0048","target_text":"（iii）变形术。涉及改变物品、生物或人的物理形态、组成、结构、物质状态或生物构造的魔法。","status":"reviewed"}
+{"id":"part-1-s0049","target_text":"（iv）占卜术。涉及获取、揭示、解读或推演有关未来事件、隐秘真相、不可见状况、遗漏事实或其他通常无法取得之信息的魔法。","status":"reviewed"}
+{"id":"part-1-s0050","target_text":"（v）炼金术。通过奥术试剂、催化剂、配方、药剂或其他结构化物质过程，对物质进行转化或操纵的魔法。","status":"reviewed"}
+{"id":"part-1-s0051","target_text":"（vi）血魔法。源于、依赖于血液、血统、遗传生物本质、献祭或其他表征肉体生命之物质，或者因该等因素而得到实质性增强的魔法。","status":"reviewed"}
+{"id":"part-1-s0052","target_text":"（vii）魔法植物学（魔法农业）。涉及培育、收获、育种、繁殖、操纵或依法使用魔法植物、真菌、植物性生物或对魔法有反应的农业系统的魔法。","status":"reviewed"}
+{"id":"part-1-s0053","target_text":"（viii）奥术或祖传魔法。源于遗传力量、祖先血脉、古老魔法传统、传承纽带、继受契约，或其他未归入获认可魔法学派的长期奥术传承之魔法。","status":"reviewed"}
+{"id":"part-1-s0054","target_text":"（ix）仪式魔法。通过礼仪性、宗教仪轨性、程序性或协同行为施行的魔法；该等行为须采用规定顺序、象征性手势、祈请、集体参与或正式仪式。","status":"reviewed"}
+{"id":"part-1-s0055","target_text":"（x）时间操纵魔法。涉及改变时间、年代顺序、时间次序、因果关系、持续时间、加速、暂停、位移或相关时间效果的魔法。","status":"reviewed"}
+{"id":"part-1-s0056","target_text":"（xi）精神控制魔法。涉及改变、压制、操纵、强制、支配、影响、侵入或重构认知、记忆、意志、感知、判断或自由意志的魔法。","status":"reviewed"}
+{"id":"part-1-s0057","target_text":"（xii）幻术。涉及创造、修改、扭曲、隐匿或投射感官现象、表象现实或虚假感知，而不必产生相应物理改变的魔法。","status":"reviewed"}
+{"id":"part-1-s0058","target_text":"（B）跨学派分类。法术、魔法行为、仪式、魔法器物、程序或受监管做法的作用机制、实际效果或可预见后果实质涉及多个获认可学派的，可以同时归入一个以上的魔法学派。在此情形下，本法典所有适用条款均应适用；两个以上条款发生冲突的，除另有明文规定外，以限制更严格的条款为准。","status":"reviewed"}
+{"id":"part-1-s0060","target_text":"（C）魔法门类的兜底分类。未在第（7）项中明文列举的任何法术、做法、技法、现象或魔法效果，如根据其内在机制、可观察效果或预期结果，可合理比照某一获认可的魔法学派，或与该学派具有实质性共同特征，仍应视为归属该魔法学派。","status":"reviewed"}
+{"id":"part-1-s0061","target_text":"无法合理确定其分类的，该做法应作为新兴或未分类魔法处理；在魔法事务部作出正式分类前，适用本法典中限制最为严格的有关规定。","status":"reviewed"}
+{"id":"part-1-s0062","target_text":"（b）例外。","status":"reviewed"}
+{"id":"part-1-s0063","target_text":"有下列情形之一的，可以准予不适用本条所作定义：","status":"reviewed"}
+{"id":"part-1-s0064","target_text":"（1）依§ 602.4签发的魔法紧急令状，可以为临时目的重新界定特定做法或术语；","status":"reviewed"}
+{"id":"part-1-s0065","target_text":"（2）用于法律和安保用途的死灵术（§ 1301.5），不适用本条规定的一般定义。","status":"reviewed"}
+{"id":"part-1-s0066","target_text":"（c）交叉引用。","status":"reviewed"}
+{"id":"part-1-s0067","target_text":"关于所定义术语的范围和适用性，见§ 101.2；关于获授权施法者，见§ 101.5；关于一般执照要求，见§ 401.1。","status":"reviewed"}
+{"id":"part-1-s0068","target_text":"（d）沿革注。","status":"reviewed"}
+{"id":"part-1-s0069","target_text":"本条最初依据C.C.D. 9824, 82 MR 2234, Mon. 12, 1923制定；后依据C.C.D. 9942, 84 MR 3012, Sun. 8, 2019修订，增列施法者、从业者和合格生物的扩展分类。","status":"reviewed"}

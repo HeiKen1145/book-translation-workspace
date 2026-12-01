@@ -1,0 +1,18 @@
+[
+  {
+    "issue_id": "PR-BOOK01-099",
+    "id": "5-s0077",
+    "category": "Chinese syntax",
+    "old": "我认为资本主义经济学必须研究，不能只为获得知识，",
+    "new": "我认为我们必须研究资本主义经济学，不能只为获得知识，",
+    "evidence": "Authority says ‘we have to study capitalist economics’; restore the subject and natural Chinese word order."
+  },
+  {
+    "issue_id": "PR-BOOK01-100",
+    "id": "5-s0080",
+    "category": "fidelity",
+    "old": "不只是“中学毕业生”会成为弗里德曼主义者。",
+    "new": "不只是“中学毕业生”会成为弗里德曼主义的门徒。",
+    "evidence": "Authority says Friedmanite disciples; retain Sun’s ironic ‘disciples’ formulation."
+  }
+]

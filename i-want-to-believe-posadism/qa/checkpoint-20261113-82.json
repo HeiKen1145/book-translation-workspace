@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-13",
+  "source_sha256": "5f54ba8f29a7557a95b959ad5092a7c7d7d917fb6f5b11d16ce8fb14c8163f0c",
+  "segment_snapshot": "work/segments-review-20261113-82.jsonl",
+  "segment_snapshot_sha256": "452c727583dd415d0cdca035414aacacee657888c579ce5bddf751e09b82e2fd",
+  "segments": 2157,
+  "status_counts": {
+    "draft": 947,
+    "retain_source": 535,
+    "excluded": 655,
+    "reviewed": 20
+  },
+  "chapter_review": {
+    "ch18": {
+      "body_pdf_pages_visual_checked": [202, 213],
+      "notes": 30,
+      "markers": [1, 30],
+      "marker_sequence_verified": true,
+      "note_placement_page_images_compared": true,
+      "note_registry": "work/note-registry-ch18-20261113-82.jsonl",
+      "note_registry_sha256": "9125e0b7183c9b50b7c1cb913f2dc9e99f765a811676106df78e3beb7ce7e679",
+      "structural_repairs": true,
+      "target_text_fixes": 10,
+      "language_review_complete": false,
+      "open_high_issues": ["IWB18-HEGEL-ORIGINAL-82"],
+      "open_medium_issues": ["IWB18-SECURITY-STATES-82"],
+      "native_ooxml_validated": false,
+      "publication_gate": false
+    }
+  },
+  "source_hash_verified": true,
+  "publication_gate": false,
+  "formal_outputs": [],
+  "next": "核验第209页黑格尔引文的既有中文版本，确定security states术语；继续完成第十八章全段语言审校和30条注释终校，再继续其他章节及全书成品。"
+}

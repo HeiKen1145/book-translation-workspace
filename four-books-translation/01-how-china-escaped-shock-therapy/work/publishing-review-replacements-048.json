@@ -1,0 +1,42 @@
+[
+  {
+    "issue_id": "PR-BOOK01-130",
+    "id": "7-s0103",
+    "category": "personal name localization",
+    "old": "Lim再次重申布鲁斯",
+    "new": "林重庚再次重申布鲁斯",
+    "evidence": "Use the established Chinese name form in running prose."
+  },
+  {
+    "issue_id": "PR-BOOK01-131",
+    "id": "7-s0115",
+    "category": "personal name localization",
+    "old": "批评了Galbraith的资产阶级立场",
+    "new": "批评了加尔布雷思的资产阶级立场",
+    "evidence": "Use the established Chinese name form for Galbraith."
+  },
+  {
+    "issue_id": "PR-BOOK01-132",
+    "id": "7-s0115",
+    "category": "personal name localization",
+    "old": "厉以宁深入研究Galbraith的生平和著作",
+    "new": "厉以宁深入研究加尔布雷思的生平和著作",
+    "evidence": "Use the established Chinese name form consistently."
+  },
+  {
+    "issue_id": "PR-BOOK01-133",
+    "id": "7-s0120",
+    "category": "economic theorist localization",
+    "old": "令人想到Galbraith（1980，第28页）的“非均衡体系”",
+    "new": "令人想到加尔布雷思（1980，第28页）的“非均衡体系”",
+    "evidence": "Use the established Chinese name form in running prose."
+  },
+  {
+    "issue_id": "PR-BOOK01-134",
+    "id": "7-s0120",
+    "category": "economic theorist localization",
+    "old": "厉以宁以Walras均衡概念为对照，界定自己的非均衡概念。他把Walras式非均衡看作对Walras均衡的偏离",
+    "new": "厉以宁以瓦尔拉斯均衡概念为对照，界定自己的非均衡概念。他把瓦尔拉斯式非均衡看作对瓦尔拉斯均衡的偏离",
+    "evidence": "Use the established Chinese form for Walras throughout the theoretical discussion."
+  }
+]

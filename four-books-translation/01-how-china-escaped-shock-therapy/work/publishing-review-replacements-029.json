@@ -1,0 +1,10 @@
+[
+  {
+    "issue_id": "PR-BOOK01-088",
+    "id": "4-s0041",
+    "category": "Chinese academic style",
+    "old": "此类非定量商品的高价又进一步压低了农村生活水平",
+    "new": "此类不凭票供应商品的高价又进一步压低了农村生活水平",
+    "evidence": "Unrationed refers to goods not supplied through ration coupons; 非定量商品 is not an idiomatic or precise rendering."
+  }
+]

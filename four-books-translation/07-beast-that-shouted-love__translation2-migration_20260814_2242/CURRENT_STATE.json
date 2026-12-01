@@ -1,0 +1,45 @@
+{
+  "migration_created": "2026-08-14T19:54:00+08:00",
+  "original_project_path": "F:\\学习资料\\待翻译文件\\four-books-translation\\07-beast-that-shouted-love",
+  "migration_project_path": "F:\\学习资料\\待翻译文件\\four-books-translation\\07-beast-that-shouted-love__new-chat-migration_20260814_1954",
+  "project_id": "07-beast-that-shouted-love",
+  "source_title": "The Beast That Shouted Love at the Heart of the World",
+  "working_title_zh": "在世界中心呼唤爱的野兽",
+  "authority_source": "source/The+Beast+That+Shouted+Love_+(z-library.sk,+1lib.sk,+z-lib.sk).epub",
+  "authority_sha256": "b621224b8014a51b891dc01aa64211890c55778caf6408684e3f460a2342b3f1",
+  "total_segments": 2808,
+  "in_scope_segments": 2798,
+  "excluded_segments": 10,
+  "reviewed_segments_at_checkpoint": 514,
+  "nonempty_target_segments_at_checkpoint": 514,
+  "overall_in_scope_target_coverage_percent": 18.3703,
+  "completed_and_validated_stories": [
+    "story_01",
+    "story_02",
+    "story_03",
+    "story_04"
+  ],
+  "active_story": "story_05",
+  "active_story_total_segments": 303,
+  "active_story_target_segments_at_checkpoint": 26,
+  "active_story_coverage_percent": 8.5809,
+  "latest_translation_part": "work/translations-story05-part01.jsonl",
+  "latest_translation_part_entries": 25,
+  "latest_translated_id": "story_05-s0026",
+  "next_untranslated_id": "story_05-s0027",
+  "recommended_next_part": "work/translations-story05-part02.jsonl",
+  "recommended_next_batch_range": [
+    "story_05-s0027",
+    "story_05-s0051"
+  ],
+  "canonical_pre_story05_base": "work/segments.story04-complete.jsonl",
+  "canonical_current_checkpoint": "checkpoint/segments.current-checkpoint.jsonl",
+  "known_preexisting_inconsistencies": [
+    "work/book.yaml declares work/style-profile.md, but that file was absent in the original project at migration time.",
+    "work/decisions.md contains stale pilot/register/layout wording that conflicts with newer book.yaml values.",
+    "work/book.yaml and batch-queue.yaml still say queued even though translation is actively in progress.",
+    "Root README scope text excludes project 07 while the newer batch-queue.yaml includes it as queue order 4.",
+    "The working Chinese book title uses ?? while the prefilled story_01 heading uses ??; migration preserved both without silently normalizing them."
+  ],
+  "safety_rule": "Continue only inside the migration folder; keep the original project unchanged as rollback source."
+}

@@ -1,0 +1,17 @@
+{
+  "status": "programmatic-pass-with-index-parser-exceptions",
+  "pages": 326,
+  "page_size_pt": [481.89, 680.287],
+  "out_of_bounds_words": 0,
+  "footnote_continuation_anomalies": 0,
+  "raw_overlap_candidates": 35,
+  "raw_overlap_disposition": "accepted-parser-exception",
+  "raw_overlap_pages": [325, 326],
+  "raw_overlap_reason": "The candidates occur only in the Chinese index's two-column leader/tab layout; pdfplumber returns the leader glyph and the following page number as overlapping word boxes. No body or footnote page produced an overlap candidate.",
+  "raw_footnote_bottom_unmatched_pages": [325],
+  "raw_footnote_bottom_unmatched_disposition": "accepted-parser-exception",
+  "raw_footnote_bottom_unmatched_reason": "Page 325 is an index page with small index text, not a footnote continuation page.",
+  "source_report": "qa/strict-layout-audit.json",
+  "manual_visual_gate": "not_closed",
+  "manual_visual_gate_reason": "The available image-viewing and Windows-window capture channels did not return inspectable page images in this run."
+}

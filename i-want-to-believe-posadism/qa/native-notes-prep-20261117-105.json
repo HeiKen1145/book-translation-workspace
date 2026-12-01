@@ -1,0 +1,11 @@
+{
+  "source_segments": "F:\\学习资料\\待翻译文件\\i-want-to-believe-posadism\\work\\segments-review-20261117-105.jsonl",
+  "source_sha256": "a49a9a24f0c55aac99c2a7271699c255c2e6ec0b805ad6b46b2673a97ac7eb3b",
+  "output_segments": "F:\\学习资料\\待翻译文件\\i-want-to-believe-posadism\\work\\segments-native-notes-20261117-105.jsonl",
+  "output_notes": "F:\\学习资料\\待翻译文件\\i-want-to-believe-posadism\\work\\native-notes-20261117-105.jsonl",
+  "registry_entries": 601,
+  "body_marker_replacements": 601,
+  "missing": 0,
+  "duplicate_marker_warnings": 3,
+  "notes": 601
+}

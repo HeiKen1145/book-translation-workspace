@@ -1,0 +1,26 @@
+[
+  {
+    "issue_id": "PR-BOOK01-062",
+    "id": "1-s0074",
+    "category": "Chinese academic style",
+    "old": "类似《管子》所述的经济政策，在汉以前已经实施，并在汉武帝（公元前141—前87年）时期重新推行。武帝去世不久，国家究竟应当以何种态度对待经济，引发了一场重大争论（Wagner，2001，第4—21页）。桓宽（公元前1世纪）的经典著作《盐铁论》，把官僚机构处理经济事务的两种相互竞争的立场定型化了。",
+    "new": "类似《管子》所述的经济政策在汉代以前已经实施，并在汉武帝（公元前141—前87年）时期重新推行。武帝去世不久，国家究竟应当以何种态度对待经济，引发了一场重大争论（Wagner，2001，第4—21页）。桓宽（公元前1世纪）在经典著作《盐铁论》中，记述了官僚机构处理经济事务的两种相互竞争的立场。",
+    "evidence": "Repair unidiomatic ‘汉以前’ and ‘定型化了’ while preserving the source’s historical claim."
+  },
+  {
+    "issue_id": "PR-BOOK01-063",
+    "id": "1-s0075",
+    "category": "historical terminology",
+    "old": "《盐铁论》中文士的挑战",
+    "new": "《盐铁论》中贤良文学的挑战",
+    "evidence": "In the Salt and Iron Debate, the relevant Chinese historical category is 贤良、文学; generic 文士 loses the established designation."
+  },
+  {
+    "issue_id": "PR-BOOK01-064",
+    "id": "1-s0077",
+    "category": "fidelity",
+    "old": "财政和政治统一都受到威胁",
+    "new": "国家的财政与政治完整性都受到威胁",
+    "evidence": "Authority says ‘financial and political integrity of the state’; 政治统一 narrows the original claim."
+  }
+]

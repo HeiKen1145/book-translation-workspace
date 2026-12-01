@@ -1,0 +1,254 @@
+﻿{
+  "segments": 4125,
+  "scope_segments": 119,
+  "chapter_filter": "10",
+  "status_counts": {
+    "reviewed": 92,
+    "structure": 1,
+    "retain_source": 26
+  },
+  "kind_counts": {
+    "heading": 2,
+    "paragraph": 91,
+    "endnote": 26
+  },
+  "chapter_status_counts": {
+    "10": {
+      "reviewed": 92,
+      "structure": 1,
+      "retain_source": 26
+    }
+  },
+  "mojibake_ids": [],
+  "whitespace_ids": [
+    "fn-0248",
+    "fn-0249",
+    "fn-0250",
+    "fn-0251",
+    "fn-0252",
+    "fn-0253",
+    "fn-0254",
+    "fn-0255",
+    "fn-0256",
+    "fn-0257",
+    "fn-0258",
+    "fn-0259",
+    "fn-0260",
+    "fn-0261",
+    "fn-0262",
+    "fn-0263",
+    "fn-0264",
+    "fn-0265",
+    "fn-0266",
+    "fn-0267",
+    "fn-0268",
+    "fn-0269",
+    "fn-0270",
+    "fn-0271",
+    "fn-0272",
+    "fn-0273"
+  ],
+  "marker_mismatches": [],
+  "latin_heavy": [],
+  "number_mismatches": [
+    {
+      "id": "10-s0001",
+      "source_only": {
+        "10": 1
+      },
+      "target_only": {}
+    },
+    {
+      "id": "10-s0004",
+      "source_only": {},
+      "target_only": {
+        "12": 1
+      }
+    },
+    {
+      "id": "10-s0006",
+      "source_only": {
+        "199": 1
+      },
+      "target_only": {
+        "20": 1,
+        "90": 1
+      }
+    },
+    {
+      "id": "10-s0007",
+      "source_only": {},
+      "target_only": {
+        "2": 1
+      }
+    },
+    {
+      "id": "10-s0008",
+      "source_only": {},
+      "target_only": {
+        "10": 1,
+        "6": 1
+      }
+    },
+    {
+      "id": "10-s0011",
+      "source_only": {},
+      "target_only": {
+        "10": 1
+      }
+    },
+    {
+      "id": "10-s0016",
+      "source_only": {},
+      "target_only": {
+        "7": 1,
+        "9": 1,
+        "1200": 1
+      }
+    },
+    {
+      "id": "10-s0020",
+      "source_only": {},
+      "target_only": {
+        "4": 1
+      }
+    },
+    {
+      "id": "10-s0021",
+      "source_only": {},
+      "target_only": {
+        "9": 1
+      }
+    },
+    {
+      "id": "10-s0023",
+      "source_only": {
+        "60": 1,
+        "2": 1
+      },
+      "target_only": {
+        "6000": 1,
+        "21": 1
+      }
+    },
+    {
+      "id": "10-s0029",
+      "source_only": {},
+      "target_only": {
+        "1": 1
+      }
+    },
+    {
+      "id": "10-s0030",
+      "source_only": {},
+      "target_only": {
+        "64": 1
+      }
+    },
+    {
+      "id": "10-s0031",
+      "source_only": {},
+      "target_only": {
+        "9": 1
+      }
+    },
+    {
+      "id": "10-s0034",
+      "source_only": {},
+      "target_only": {
+        "20": 1
+      }
+    },
+    {
+      "id": "10-s0037",
+      "source_only": {},
+      "target_only": {
+        "9": 1,
+        "10": 1
+      }
+    },
+    {
+      "id": "10-s0039",
+      "source_only": {},
+      "target_only": {
+        "10": 2
+      }
+    },
+    {
+      "id": "10-s0041",
+      "source_only": {},
+      "target_only": {
+        "9": 1
+      }
+    },
+    {
+      "id": "10-s0045",
+      "source_only": {},
+      "target_only": {
+        "10": 1
+      }
+    },
+    {
+      "id": "10-s0047",
+      "source_only": {},
+      "target_only": {
+        "11": 1
+      }
+    },
+    {
+      "id": "10-s0053",
+      "source_only": {},
+      "target_only": {
+        "11": 1
+      }
+    },
+    {
+      "id": "10-s0055",
+      "source_only": {
+        "6": 1
+      },
+      "target_only": {
+        "26": 1
+      }
+    },
+    {
+      "id": "10-s0075",
+      "source_only": {
+        "175000": 1
+      },
+      "target_only": {
+        "12": 1,
+        "17.5": 1
+      }
+    },
+    {
+      "id": "10-s0076",
+      "source_only": {},
+      "target_only": {
+        "1": 1,
+        "2": 1
+      }
+    },
+    {
+      "id": "10-s0081",
+      "source_only": {},
+      "target_only": {
+        "12": 1
+      }
+    },
+    {
+      "id": "10-s0084",
+      "source_only": {},
+      "target_only": {
+        "1": 1
+      }
+    },
+    {
+      "id": "10-s0091",
+      "source_only": {},
+      "target_only": {
+        "1": 1
+      }
+    }
+  ]
+}

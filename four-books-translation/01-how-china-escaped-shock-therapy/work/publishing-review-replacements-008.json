@@ -1,0 +1,18 @@
+[
+  {
+    "issue_id": "PR-BOOK01-048",
+    "id": "introduction-s0021",
+    "category": "personal name localization",
+    "old": "Adam Smith著名比喻的歪曲。Smith亲眼观察",
+    "new": "亚当·斯密著名比喻的歪曲。斯密亲眼观察",
+    "evidence": "Use the established mainland Chinese form for Adam Smith in running prose; retain Smith only in parenthetical citations."
+  },
+  {
+    "issue_id": "PR-BOOK01-049",
+    "id": "introduction-s0022",
+    "category": "personal name localization",
+    "old": "Gorbachev曾试图采用中国式渐进主义",
+    "new": "戈尔巴乔夫曾试图采用中国式渐进主义",
+    "evidence": "Use the established mainland Chinese form in running prose after the full name has appeared."
+  }
+]

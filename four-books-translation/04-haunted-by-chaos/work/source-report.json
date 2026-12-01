@@ -1,0 +1,25 @@
+{
+  "path": "F:\\学习资料\\待翻译文件\\four-books-translation\\04-haunted-by-chaos\\source\\Haunted+by+Chaos+China’s+Gr_+(Z-Library).pdf",
+  "name": "Haunted+by+Chaos+China’s+Gr_+(Z-Library).pdf",
+  "size_bytes": 9184963,
+  "sha256": "7a6b03c987b20f4b86fd2dfe09aae01c4a562315670f2e32b668c8ca4365e16b",
+  "format": "pdf",
+  "warnings": [],
+  "encrypted": false,
+  "pages": 335,
+  "text_samples": [
+    {
+      "page": 1,
+      "characters": 0
+    },
+    {
+      "page": 168,
+      "characters": 2089
+    },
+    {
+      "page": 335,
+      "characters": 2192
+    }
+  ],
+  "has_probable_text_layer": true
+}

@@ -1,0 +1,202 @@
+{
+  "generated": "2026-10-29",
+  "batch": "nine-book-publishing-review",
+  "books": [
+    {
+      "order": 1,
+      "project": "four-books-translation/01-how-china-escaped-shock-therapy",
+      "title": "《中国如何摆脱休克疗法：市场改革论争》",
+      "pages": 326,
+      "footnotes": 255,
+      "index_terms": 81,
+      "body_media": 20,
+      "docx_sha256": "15d9928f7c67adced23b1aeaccd1415216b82fa9c36c4351baa5d0082cb6e446",
+      "pdf_sha256": "a28cc42616929350a704194f079f191cfa5d192cfc62518093445fae1d5d6e54",
+      "qa_sha256": "36bfd4dd0a85aa84c853dd5371c5076237092ef819f9bf1d4d1e6464a2dfb124",
+      "docx_bytes": 5888567,
+      "pdf_bytes": 14947295,
+      "qa_bytes": 1243,
+      "output_files": [
+        "QA-REPORT.md",
+        "《中国如何摆脱休克疗法：市场改革论争》_印刷版.pdf",
+        "《中国如何摆脱休克疗法：市场改革论争》_可编辑.docx"
+      ],
+      "output_contract_ok": true
+    },
+    {
+      "order": 2,
+      "project": "four-books-translation/04-haunted-by-chaos",
+      "title": "《混沌萦怀：中国从毛泽东到习近平的大战略》",
+      "pages": 173,
+      "footnotes": 649,
+      "index_terms": 35,
+      "body_media": 4,
+      "docx_sha256": "122cba4efa2342aae91606a53786794fd9169cceddefaa625920ffd4f70fb077",
+      "pdf_sha256": "1da468389926bde78429dd8dc65dbf5ded5bc4fb20fdf30db16924241e09b50b",
+      "qa_sha256": "85ebcc0ab864536268dc2762176c54ccfc9f81337ffbf050488629a34af911a7",
+      "docx_bytes": 2935839,
+      "pdf_bytes": 12153638,
+      "qa_bytes": 1054,
+      "output_files": [
+        "QA-REPORT.md",
+        "《混沌萦怀：中国从毛泽东到习近平的大战略》_印刷版.pdf",
+        "《混沌萦怀：中国从毛泽东到习近平的大战略》_可编辑.docx"
+      ],
+      "output_contract_ok": true
+    },
+    {
+      "order": 3,
+      "project": "chinas-rising-foreign-ministry",
+      "title": "《崛起中的中国外交部》",
+      "pages": 220,
+      "footnotes": 171,
+      "index_terms": 64,
+      "body_media": 1,
+      "docx_sha256": "15cdd1bf2e8e67dcdccf51d3a754db6c8383fd59e36d35a5785b9c6bfa694c2a",
+      "pdf_sha256": "48d17a51b8acd8baa9c71eb8a44c487af571f7113836c383c1dbd81d82b29aed",
+      "qa_sha256": "044589c6d72c7e825e36ed2e9ee70d33f002e3f69e4b323ca6cccd9be65b0188",
+      "docx_bytes": 365828,
+      "pdf_bytes": 11329794,
+      "qa_bytes": 644,
+      "output_files": [
+        "QA-REPORT.md",
+        "《崛起中的中国外交部》_中文全书.pdf",
+        "《崛起中的中国外交部》_中文全书_可编辑.docx"
+      ],
+      "output_contract_ok": true
+    },
+    {
+      "order": 4,
+      "project": "four-books-translation/02-chinas-two-identities",
+      "title": "《中国的双重身份：领土帝国与后现代全球力量》",
+      "pages": 272,
+      "footnotes": 1,
+      "index_terms": 0,
+      "body_media": 0,
+      "docx_sha256": "6fdaff197ca4e1c7140009ab978db29bf1336ddb65fdb3ef0b30fe741d784336",
+      "pdf_sha256": "54b4d760c78a8a4ab5bdac7ad391f2fe53101f09ab6ef093162e0f794283d547",
+      "qa_sha256": "81485943d36586ea7846daabb3b965905b138fc9579ae07c223bd6f4445abd97",
+      "docx_bytes": 382183,
+      "pdf_bytes": 10941729,
+      "qa_bytes": 611,
+      "output_files": [
+        "QA-REPORT.md",
+        "《中国的双重身份：领土帝国与后现代全球力量》_印刷版.pdf",
+        "《中国的双重身份：领土帝国与后现代全球力量》_可编辑.docx"
+      ],
+      "output_contract_ok": true
+    },
+    {
+      "order": 5,
+      "project": "four-books-translation/03-new-cold-wars-sanger",
+      "title": "《新冷战：中国崛起、俄罗斯入侵与美国捍卫西方的斗争》",
+      "pages": 381,
+      "footnotes": 544,
+      "index_terms": 64,
+      "body_media": 0,
+      "docx_sha256": "d5f9ae6e5ae6d179924ab19580439808604590e548175ae17ca022f937d2755d",
+      "pdf_sha256": "a0fda9e8f363c4c20cbcdb6de6be7544165f892efe0cc1c32c2935388ad619c3",
+      "qa_sha256": "16fc763bd2b1d56d2f6dcdee086e2cb3523df2d3cdc0d4b92fbfe641a9da310f",
+      "docx_bytes": 619332,
+      "pdf_bytes": 15351267,
+      "qa_bytes": 538,
+      "output_files": [
+        "QA-REPORT.md",
+        "《新冷战：中国崛起、俄罗斯入侵与美国捍卫西方的斗争》_印刷版.pdf",
+        "《新冷战：中国崛起、俄罗斯入侵与美国捍卫西方的斗争》_可编辑.docx"
+      ],
+      "output_contract_ok": true
+    },
+    {
+      "order": 6,
+      "project": "four-books-translation/06-new-cold-war-niblett",
+      "title": "《新冷战：中美竞逐将如何塑造本世纪》",
+      "pages": 114,
+      "footnotes": 196,
+      "index_terms": 138,
+      "body_media": 0,
+      "docx_sha256": "3ba4f0bedb4a2657713d4c2694948aeb65d3dc22220e15d8df2d8289b7c0df02",
+      "pdf_sha256": "bcbc8f7794c2f962677597696641e598c9e31d6f5c9e34de6851d34338c51f9b",
+      "qa_sha256": "0629e49236a9641bf6a2aa80def2ffea4aefdb061950b102fa08ef12549ee549",
+      "docx_bytes": 239461,
+      "pdf_bytes": 9819127,
+      "qa_bytes": 495,
+      "output_files": [
+        "QA-REPORT.md",
+        "《新冷战：中美竞逐将如何塑造本世纪》_印刷版.pdf",
+        "《新冷战：中美竞逐将如何塑造本世纪》_可编辑.docx"
+      ],
+      "output_contract_ok": true
+    },
+    {
+      "order": 7,
+      "project": "four-books-translation/07-beast-that-shouted-love",
+      "title": "《在世界中心呐喊爱的野兽》",
+      "pages": 213,
+      "footnotes": 0,
+      "index_terms": 0,
+      "body_media": 0,
+      "docx_sha256": "62486a4b87d4cf6200ec0c176d812814143bc63ad2a8f7daac34740362777652",
+      "pdf_sha256": "b6e74470ca1fc79ac1b481b4d1277dceaeb2fa91281f8d9e22e74e195ec8442f",
+      "qa_sha256": "f83349aeed52a8af808e1d47e27f46e9c84a7781d3b758b08bc298f12bedbd4c",
+      "docx_bytes": 306458,
+      "pdf_bytes": 14112251,
+      "qa_bytes": 735,
+      "output_files": [
+        "QA-REPORT.md",
+        "《在世界中心呐喊爱的野兽》_印刷版.pdf",
+        "《在世界中心呐喊爱的野兽》_可编辑.docx"
+      ],
+      "output_contract_ok": true,
+      "repair_note": "All question-mark placeholders in front matter, introduction, and story 15 repaired from source text."
+    },
+    {
+      "order": 8,
+      "project": "four-books-translation/08-magical-code-regulations",
+      "title": "《魔法监管法典》",
+      "pages": 525,
+      "footnotes": 0,
+      "index_terms": 0,
+      "body_media": 0,
+      "front_images": 1,
+      "docx_sha256": "f20cdcb8ed7951b536f51dad731b1ebfe658aa1d1143b4053b910fcffad19311",
+      "pdf_sha256": "932495fde560eccac75f3be07efb6588c7d5a5b8cd35d71821c380d5add3dbe5",
+      "qa_sha256": "b76c91b9b6a1cd5ceecfd7016c202f75a68563d28ecb3b4c8c83aa54e40fa7fb",
+      "docx_bytes": 629062,
+      "pdf_bytes": 15844959,
+      "qa_bytes": 2951,
+      "output_files": [
+        "QA-REPORT.md",
+        "《魔法监管法典》_印刷版.pdf",
+        "《魔法监管法典》_可编辑.docx"
+      ],
+      "output_contract_ok": true,
+      "repair_note": "Localized title-page badge embedded; page break inserted before § 101.0 to match source pages 3–4."
+    },
+    {
+      "order": 9,
+      "project": "four-books-translation/09-revolution-in-the-air",
+      "title": "《空中的革命：六十年代激进分子转向列宁、毛泽东与切·格瓦拉》",
+      "pages": 394,
+      "footnotes": 426,
+      "index_terms": 555,
+      "body_media": 20,
+      "docx_sha256": "CCEDDE94CC473D6D366847570D442E3F0DF435186949063C6FA25A3E311D1B92",
+      "pdf_sha256": "0CB1E6530F84CA652AE6149BAA71328B8AD15B9BE15331298365E0CC6CA2313D",
+      "epub_sha256": "8B5D5C46066DBFD0983DF2896F75A215D9BA11A23E58E344B55E1596F22232F3",
+      "qa_sha256": "DBA34F5AB2B5EC6717A3ED1F828CBFFD28214788BB07DAAEEA3D4FE0114A1DFE",
+      "docx_bytes": 1778273,
+      "pdf_bytes": 13952238,
+      "epub_bytes": 1724080,
+      "qa_bytes": 3479,
+      "output_files": [
+        "QA-REPORT.md",
+        "《空中的革命：六十年代激进分子转向列宁、毛泽东与切·格瓦拉》_印刷版.pdf",
+        "《空中的革命：六十年代激进分子转向列宁、毛泽东与切·格瓦拉》_可编辑.docx",
+        "《空中的革命：六十年代激进分子转向列宁、毛泽东与切·格瓦拉》_阅读版.epub"
+      ],
+      "output_contract_ok": true,
+      "repair_note": "EPUB unique-bookmark repair; 20 photographs included; EPUBCheck 5.4.0 passed; semantic editorial review remains open"
+    }
+  ]
+}

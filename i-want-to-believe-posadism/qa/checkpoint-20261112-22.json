@@ -1,0 +1,29 @@
+{
+  "updated": "2026-11-12",
+  "project": "i-want-to-believe-posadism",
+  "title": "我想相信：波萨达主义、不明飞行物与末日共产主义",
+  "segments": "work/segments-review-20261112-22.jsonl",
+  "total": 2157,
+  "status_counts": {"draft": 1073, "retain_source": 610, "excluded": 474, "untranslated": 0, "reviewed": 0, "approved": 0},
+  "snapshot_13_audit": {"changed_segment_count": 48, "original_segments_jsonl_modified": false, "changed_segment_ids_recorded_in_diff_log": true},
+  "publication_qa_passed": false,
+  "final_artifacts": [],
+  "chapter_status": {
+    "chapter_2": "PDF pages 37-46 image-collated; citation registry and style review open",
+    "chapter_3": "PDF pages 47-54 image-collated; notes mapping and target-language-original review open",
+    "chapter_4": "PDF pages 55-59 image-collated; extraction/segment boundary issues remain, not approved"
+  },
+  "structural_findings": [
+    "PDF page 134 is chapter 10 body; chapter 11 title starts on PDF page 135.",
+    "Chapter 4 PDF page 57 includes prior-page continuation and a running head in one segment; page 58 also contains a running head embedded in the first paragraph. Extraction mapping needs a distinct structural correction pass.",
+    "PDF page 57 says 'German Sixth Division'; translation preserves the source wording, with factual verification logged as open rather than silently corrected."
+  ],
+  "next": [
+    "audit chapter_3 source-to-translation coverage_and_note_registry",
+    "repair chapter_4 source_segment_boundaries_and_review_pages_55_59_against_snapshot_22",
+    "continue chapter_4 collation from PDF page 60",
+    "collate remaining chapters, front matter, notes, bibliography, figures, timeline, and index",
+    "only after content gates produce and visually verify DOCX PDF EPUB",
+    "sync verified deliverables to finished-books folder"
+  ]
+}

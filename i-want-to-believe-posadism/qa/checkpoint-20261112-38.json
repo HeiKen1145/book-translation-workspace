@@ -1,0 +1,48 @@
+{
+  "updated": "2026-11-12",
+  "project": "i-want-to-believe-posadism",
+  "title": "我想相信：波萨达主义、不明飞行物与末日共产主义",
+  "segments": "work/segments-review-20261112-38.jsonl",
+  "total": 2157,
+  "status_counts": {
+    "draft": 1064,
+    "retain_source": 610,
+    "excluded": 483,
+    "untranslated": 0,
+    "reviewed": 0,
+    "approved": 0
+  },
+  "source_sha256": "5f54ba8f29a7557a95b959ad5092a7c7d7d917fb6f5b11d16ce8fb14c8163f0c",
+  "publication_qa_passed": false,
+  "final_artifacts": [],
+  "chapter_status": {
+    "chapter_2": "PDF pages 37-46 image-collated; citation registry and style review open",
+    "chapter_3": "PDF pages 47-54 image-collated; notes mapping and target-language-original review open",
+    "chapter_4": "PDF pages 55-68 image-collated; segment-boundary and endnote reconciliation still open",
+    "chapter_5": "PDF pages 69-83 image-collated with source-led corrections; body-note registry and full-segment reconciliation open",
+    "chapter_6": "PDF pages 86-91 image-collated; cross-page duplication, running-head contamination, and note markers 15-22 corrected; endnote registry and style review open",
+    "chapter_7": "PDF pages 92-101 image-collated; cross-page structure and note markers 2-37 corrected; endnote registry, terminology, and full-book render review open"
+  },
+  "snapshot_audit": {
+    "base": "work/segments-review-20261112-37.jsonl",
+    "latest": "work/segments-review-20261112-38.jsonl",
+    "decisions_applied": [
+      "work/review-decisions-ch07-pages99-101-20261112-38.jsonl"
+    ],
+    "original_segments_jsonl_modified": false,
+    "stable_segment_count": 2157
+  },
+  "known_issues": [
+    "Internal footnote placeholders remain outside the reviewed chapter ranges and must be mapped to semantic endnotes before publication output.",
+    "Endnote prose pages 221-257 have not been fully reconciled with body markers.",
+    "Chapters 2-7 have not passed final terminology and Chinese style review.",
+    "No final DOCX, searchable PDF, or EPUB has been generated."
+  ],
+  "next": [
+    "continue chapter 8 page-image collation for PDF pages 102-116",
+    "reconcile chapter 7 note markers 1-37 against endnote pages 221-257",
+    "continue chapters 9-18, timeline, notes, bibliography, figures, and index",
+    "only after content gates produce and visually verify DOCX PDF EPUB",
+    "sync only verified deliverables to finished-books folder"
+  ]
+}

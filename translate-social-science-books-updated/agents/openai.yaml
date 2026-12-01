@@ -1,0 +1,4 @@
+interface:
+  display_name: "社科专著翻译"
+  short_description: "将英文学术专著译为规范中文，回查中文原文并生成出版级成品"
+  default_prompt: "使用 $translate-social-science-books 翻译这本英文学术专著，优先还原已有中文原文，并生成双语审校、术语表和出版级中文成品。"

@@ -1,0 +1,145 @@
+[
+  {
+    "id": "fig-01",
+    "source_pdf_page": 131,
+    "source_printed_page": 118,
+    "source_page_image": "work\\pages-160dpi\\page-131.png",
+    "crop_px": [
+      300,
+      361,
+      1052,
+      818
+    ],
+    "image": "work\\assets\\figures\\figure-01.png",
+    "width": 752,
+    "height": 457,
+    "sha256": "10e41c131cb2c3a24d61a9fede07358641ab5b242d014df9fcb110583dae9b8a",
+    "caption_zh": "1968年12月10日《红旗》选页：伯特兰·罗素为26名托洛茨基主义者辩护的声明。",
+    "status": "extracted;page_region_checked;caption_checked;image_text_collated;output_placement_pending",
+    "image_text_translation": {
+      "status": "translated_from_source_image_internal_review_pending",
+      "segment_id": "p131-s001",
+      "text_zh": "10月28日，乌拉圭政府以参加一次会议的“罪名”逮捕了26名社会主义积极分子，这是政府令人愤慨的行径。法官很快裁定，被捕者无一犯下任何罪行，全都应予释放。然而，他们仍被拘禁。11月2日，被拘禁者达成一项协议，可以流亡到自己选择的地方，从而使其中有阿根廷血统的人免遭遣返阿根廷——在那里，他们的生命将受到威胁。这项协议未被及时执行，被拘禁者继续遭受乌拉圭政府和警方的报复。这些人有权在自己的国家生活和工作。不过，如果这些国家专制到不允许这些自由，那么至少也必须释放他们，并允许他们立即获得庇护。",
+      "notes": "图内声明署1968年12月1日，图题说明刊载于1968年12月10日《红旗》；声明日期与刊载日期不同，不构成日期矛盾。保留原图与完整中文转录，不重绘史料。"
+    },
+    "caption_segment_id": "p131-s001",
+    "anchor_after_segment_id": "p130-s007"
+  },
+  {
+    "id": "fig-02",
+    "source_pdf_page": 132,
+    "source_printed_page": 119,
+    "source_page_image": "work\\pages-160dpi\\page-132.png",
+    "crop_px": [
+      311,
+      528,
+      1060,
+      1113
+    ],
+    "image": "work\\assets\\figures\\figure-02.png",
+    "width": 749,
+    "height": 585,
+    "sha256": "fb11ce1b238154fe85d5dc3901f5e3960c5e7b5f2ce638c3af74596639a6812c",
+    "caption_zh": "安赫尔·范胡尔参加法国人权游行，1978年。由Factor el Blog提供。",
+    "status": "extracted;page_region_checked;caption_checked;image_text_collated;output_placement_pending",
+    "image_text_translation": {
+      "status": "partially_transcribed_from_source_image",
+      "text_zh": "照片内可辨文字：ARGENTINE（阿根廷）；AVEC LES DISPARUS ET TORTURÉS（与失踪者和遭受酷刑者在一起）；ENFANTS DISPARUS（失踪的儿童）。横幅底行可见“自1978年10月5日以来”，其余模糊部分不补写。",
+      "notes": "纠正旧清单把torturés误作“家属”的解释。原照片保留；翻译放入辅助图像文字记录，不覆盖原图，也不把无法辨认的横幅全文写成确证。"
+    },
+    "caption_segment_id": "p132-s017",
+    "anchor_after_segment_id": "p132-s002"
+  },
+  {
+    "id": "fig-03",
+    "source_pdf_page": 139,
+    "source_printed_page": 126,
+    "source_page_image": "work\\pages-160dpi\\page-139.png",
+    "crop_px": [
+      278,
+      667,
+      1075,
+      1172
+    ],
+    "image": "work\\assets\\figures\\figure-03.png",
+    "width": 797,
+    "height": 505,
+    "sha256": "130a835e3c9aa6f14092fa24e8629470d3b6d3803fba5b8935eb90d6762ca60c",
+    "caption_zh": "波萨达斯派第四国际意大利支部革命共产党（托洛茨基主义），1973年。",
+    "status": "extracted;page_region_checked;caption_checked;image_text_audited;output_placement_pending",
+    "image_text_translation": {
+      "status": "caption_only",
+      "text_zh": "照片中的标语和小字不可可靠辨识，不臆译。",
+      "notes": "人物与集会照片保留原图。"
+    }
+  },
+  {
+    "id": "fig-04",
+    "source_pdf_page": 160,
+    "source_printed_page": 147,
+    "source_page_image": "work\\pages-160dpi\\page-160.png",
+    "crop_px": [
+      520,
+      283,
+      851,
+      776
+    ],
+    "image": "work\\assets\\figures\\figure-04.png",
+    "width": 331,
+    "height": 493,
+    "sha256": "63af451002f2b2c9aea96d94aca667603adba9058a4365a31abcd8ae2f6f6cc0",
+    "caption_zh": "J.波萨达斯。刊于2003年8月《福尔特现象时报》（Fortean Times）。",
+    "status": "extracted;page_region_checked;caption_checked;image_text_audited;output_placement_pending",
+    "image_text_translation": {
+      "status": "not_applicable",
+      "text_zh": "肖像及杂志来源信息无需图内本地化。",
+      "notes": "保留原图。"
+    }
+  },
+  {
+    "id": "fig-05",
+    "source_pdf_page": 180,
+    "source_printed_page": 167,
+    "source_page_image": "work\\pages-160dpi\\page-180.png",
+    "crop_px": [
+      457,
+      808,
+      912,
+      1502
+    ],
+    "image": "work\\assets\\figures\\figure-05.png",
+    "width": 455,
+    "height": 694,
+    "sha256": "07020d6d217fb0e9aaef679acb0bdfe71f52570b206ba620067836c7de60009f",
+    "caption_zh": "但丁·米纳佐利，1994年。",
+    "status": "extracted;page_region_checked;caption_checked;image_text_audited;output_placement_pending",
+    "image_text_translation": {
+      "status": "not_applicable",
+      "text_zh": "照片无实质性可辨文字。",
+      "notes": "保留原图。"
+    }
+  },
+  {
+    "id": "fig-06",
+    "source_pdf_page": 198,
+    "source_printed_page": 185,
+    "source_page_image": "work\\pages-160dpi\\page-198.png",
+    "crop_px": [
+      264,
+      166,
+      1118,
+      1464
+    ],
+    "image": "work\\assets\\figures\\figure-06.png",
+    "width": 854,
+    "height": 1298,
+    "sha256": "1b1dccf4b90eeb6eb6e40dddb1f00302d5092f0448c62b267c8b9e45f398a2ed",
+    "caption_zh": "网络迷因。图片均由“星际工人联盟—波萨达主义者”的“同志传播者”提供。",
+    "status": "extracted;page_region_checked;caption_checked;image_text_audited;output_placement_pending",
+    "image_text_translation": {
+      "status": "partially_translated",
+      "text_zh": "图中文字（可辨部分）：左上图为“该死的，姑娘，你就这么过日子？”；右上图为“你吞下蓝色药丸，故事就结束了；你吞下绿色药丸，就留在仙境里，我会让你看看兔子洞有多深”。中间图可辨“波萨达主义”“超人类主义”“反帝国主义”“地面左翼”“与太空同志团结”“毫无意义的游行”等短语。其余文字因原图分辨率不足，无法可靠辨认，未推测翻译。",
+      "notes": "保留源图像。仅转录可靠可辨短语；低清小字不作推测。图文并排呈现待正式排版落实。"
+    }
+  }
+]

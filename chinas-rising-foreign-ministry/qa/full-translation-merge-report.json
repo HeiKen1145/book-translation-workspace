@@ -1,0 +1,79 @@
+{
+  "source": "F:\\学习资料\\待翻译文件\\chinas-rising-foreign-ministry\\work\\segments-full.normalized.jsonl",
+  "output": "F:\\学习资料\\待翻译文件\\chinas-rising-foreign-ministry\\work\\segments-full.translated.jsonl",
+  "translation_files": [
+    "F:\\学习资料\\待翻译文件\\chinas-rising-foreign-ministry\\work\\translations\\appendix-a.jsonl",
+    "F:\\学习资料\\待翻译文件\\chinas-rising-foreign-ministry\\work\\translations\\appendix-b.jsonl",
+    "F:\\学习资料\\待翻译文件\\chinas-rising-foreign-ministry\\work\\translations\\back-matter.jsonl",
+    "F:\\学习资料\\待翻译文件\\chinas-rising-foreign-ministry\\work\\translations\\chapter-2.jsonl",
+    "F:\\学习资料\\待翻译文件\\chinas-rising-foreign-ministry\\work\\translations\\chapter-3.jsonl",
+    "F:\\学习资料\\待翻译文件\\chinas-rising-foreign-ministry\\work\\translations\\chapter-4.jsonl",
+    "F:\\学习资料\\待翻译文件\\chinas-rising-foreign-ministry\\work\\translations\\chapter-5.jsonl",
+    "F:\\学习资料\\待翻译文件\\chinas-rising-foreign-ministry\\work\\translations\\conclusion.jsonl",
+    "F:\\学习资料\\待翻译文件\\chinas-rising-foreign-ministry\\work\\translations\\front.jsonl",
+    "F:\\学习资料\\待翻译文件\\chinas-rising-foreign-ministry\\work\\translations\\introduction.jsonl"
+  ],
+  "translation_groups": 1129,
+  "translated_segment_ids": 1237,
+  "status_counts": {
+    "reviewed": 1235,
+    "excluded": 226,
+    "approved": 130,
+    "retain_source": 920
+  },
+  "chapter_status_counts": {
+    "front": {
+      "reviewed": 129,
+      "excluded": 3
+    },
+    "introduction": {
+      "reviewed": 55,
+      "excluded": 1
+    },
+    "1": {
+      "approved": 130,
+      "excluded": 12
+    },
+    "2": {
+      "reviewed": 149,
+      "excluded": 12,
+      "retain_source": 1
+    },
+    "3": {
+      "reviewed": 185,
+      "excluded": 16,
+      "retain_source": 1
+    },
+    "4": {
+      "reviewed": 124,
+      "excluded": 11
+    },
+    "5": {
+      "reviewed": 94,
+      "excluded": 9
+    },
+    "conclusion": {
+      "reviewed": 98,
+      "excluded": 8,
+      "retain_source": 6
+    },
+    "appendix-a": {
+      "reviewed": 313,
+      "excluded": 119
+    },
+    "appendix-b": {
+      "reviewed": 86,
+      "excluded": 2
+    },
+    "references": {
+      "reviewed": 1,
+      "retain_source": 685,
+      "excluded": 26
+    },
+    "index": {
+      "reviewed": 1,
+      "retain_source": 227,
+      "excluded": 7
+    }
+  }
+}

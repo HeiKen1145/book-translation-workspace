@@ -1,0 +1,18 @@
+[
+  {
+    "issue_id": "PR-BOOK01-097",
+    "id": "5-s0028",
+    "category": "coverage",
+    "old": "我们要改革，但是步子要稳。改革固然要靠一定的理论研究、经济统计和经济预测，",
+    "new": "我们要改革，但是步子要稳。因为改革问题很复杂，不能要求过急。改革固然要靠一定的理论研究、经济统计和经济预测，",
+    "evidence": "Authority includes the sentence that reform problems are complicated and cannot be rushed; the previous target omitted it."
+  },
+  {
+    "issue_id": "PR-BOOK01-098",
+    "id": "5-s0038",
+    "category": "term precision",
+    "old": "超额生产则不是必需部分，属于“轻”",
+    "new": "超额产出则属非必需部分，属于“轻”",
+    "evidence": "Authority contrasts surplus production with the minimum ration; 超额产出 and 非必需部分 are the precise Chinese economic forms."
+  }
+]

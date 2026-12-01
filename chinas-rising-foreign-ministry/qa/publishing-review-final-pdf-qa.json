@@ -1,0 +1,155 @@
+{
+  "pdf": {
+    "path": "F:\\学习资料\\待翻译文件\\chinas-rising-foreign-ministry\\qa\\publishing-review-render-final\\full-book-final.pdf",
+    "file_size_bytes": 11329794,
+    "pages": 220,
+    "page_sizes_points": [
+      [
+        481.89,
+        680.287
+      ]
+    ],
+    "searchable_pages": 220,
+    "total_text_characters": 263548,
+    "annotations": 342,
+    "encrypted": false,
+    "has_acroform": false,
+    "has_javascript_names": false,
+    "fonts": [
+      {
+        "base_font": "/BAAAAA+MS-Gothic",
+        "subtype": "/TrueType",
+        "embedded": true,
+        "embedding_streams": [
+          "/FontFile2"
+        ],
+        "page_uses": 220
+      },
+      {
+        "base_font": "/CAAAAA+TimesNewRomanPS-ItalicMT",
+        "subtype": "/TrueType",
+        "embedded": true,
+        "embedding_streams": [
+          "/FontFile2"
+        ],
+        "page_uses": 220
+      },
+      {
+        "base_font": "/DAAAAA+TimesNewRomanPSMT",
+        "subtype": "/TrueType",
+        "embedded": true,
+        "embedding_streams": [
+          "/FontFile2"
+        ],
+        "page_uses": 220
+      },
+      {
+        "base_font": "/F10",
+        "subtype": "/Type3",
+        "embedded": true,
+        "embedding_streams": [
+          "/CharProcs"
+        ],
+        "page_uses": 220
+      },
+      {
+        "base_font": "/F11",
+        "subtype": "/Type3",
+        "embedded": true,
+        "embedding_streams": [
+          "/CharProcs"
+        ],
+        "page_uses": 220
+      },
+      {
+        "base_font": "/F12",
+        "subtype": "/Type3",
+        "embedded": true,
+        "embedding_streams": [
+          "/CharProcs"
+        ],
+        "page_uses": 220
+      },
+      {
+        "base_font": "/F13",
+        "subtype": "/Type3",
+        "embedded": true,
+        "embedding_streams": [
+          "/CharProcs"
+        ],
+        "page_uses": 220
+      },
+      {
+        "base_font": "/F14",
+        "subtype": "/Type3",
+        "embedded": true,
+        "embedding_streams": [
+          "/CharProcs"
+        ],
+        "page_uses": 220
+      },
+      {
+        "base_font": "/F4",
+        "subtype": "/Type3",
+        "embedded": true,
+        "embedding_streams": [
+          "/CharProcs"
+        ],
+        "page_uses": 220
+      },
+      {
+        "base_font": "/F5",
+        "subtype": "/Type3",
+        "embedded": true,
+        "embedding_streams": [
+          "/CharProcs"
+        ],
+        "page_uses": 220
+      },
+      {
+        "base_font": "/F6",
+        "subtype": "/Type3",
+        "embedded": true,
+        "embedding_streams": [
+          "/CharProcs"
+        ],
+        "page_uses": 220
+      },
+      {
+        "base_font": "/F8",
+        "subtype": "/Type3",
+        "embedded": true,
+        "embedding_streams": [
+          "/CharProcs"
+        ],
+        "page_uses": 220
+      },
+      {
+        "base_font": "/F9",
+        "subtype": "/Type3",
+        "embedded": true,
+        "embedding_streams": [
+          "/CharProcs"
+        ],
+        "page_uses": 220
+      },
+      {
+        "base_font": "/HAAAAA+TimesNewRomanPS-BoldMT",
+        "subtype": "/TrueType",
+        "embedded": true,
+        "embedding_streams": [
+          "/FontFile2"
+        ],
+        "page_uses": 220
+      }
+    ],
+    "all_fonts_embedded": true
+  },
+  "footnotes": {
+    "docx_path": "F:\\学习资料\\待翻译文件\\chinas-rising-foreign-ministry\\qa\\publishing-review-build\\full-book-final.docx",
+    "footnotes": 171,
+    "all_single_paragraph": true,
+    "all_keep_lines": true,
+    "max_paragraphs_per_note": 1
+  }
+}

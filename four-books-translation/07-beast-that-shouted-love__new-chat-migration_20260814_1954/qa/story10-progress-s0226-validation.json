@@ -1,0 +1,38 @@
+{
+    "generated_at":  "2026-08-14T23:40:33.2824870+08:00",
+    "story":  "story_10",
+    "title":  "向星辰奔逃",
+    "total_segments":  518,
+    "reviewed":  226,
+    "untranslated":  292,
+    "translated_range":  [
+                             "story_10-s0001",
+                             "story_10-s0226"
+                         ],
+    "next_id":  "story_10-s0227",
+    "translation_parts":  9,
+    "translation_records":  225,
+    "empty_reviewed":  0,
+    "all_translation_files":  50,
+    "all_translation_records":  1253,
+    "duplicate_ids":  [
+
+                      ],
+    "pre_story10_rows_unchanged":  true,
+    "mojibake":  0,
+    "marker_mismatches":  0,
+    "number_mismatches":  0,
+    "sha256":  {
+                   "translations-story10-part01.jsonl":  "6ea9af472d60ff082f45a417d69a2ef663046c5d9e24de50d5e4f0d955b9e753",
+                   "translations-story10-part08.jsonl":  "65b5dc0427c138f26dbeaab256f1810cea2063ada7643f6546be9b092724d08a",
+                   "translations-story10-part09.jsonl":  "e3fe5b0015f5798f481b8c5231c20e3c3d21fef4e5ad4037b41c455d35473b41",
+                   "translations-story10-part05.jsonl":  "1c509f02673553f0cc1460f1ea54b319d8988e4204ff51d3952b6737b1174459",
+                   "translations-story10-part03.jsonl":  "f62e79886b54a1ffae1805656997618315d8443434bfc7648f5be067678c8058",
+                   "segments.story10-current-s0226.jsonl":  "8e32cbd6298e2f47dde8162e69824ce5dd6a5c978b87fb0165d6ddaa84a7979d",
+                   "translations-story10-part06.jsonl":  "02a8d99f94b8d248407e1510acc381a704e58fb6cd5fafcf3da50eef04651f12",
+                   "translations-story10-part02.jsonl":  "3ab6d3e81934a7711ae10e1d7493939c2a975f7b291c9377e15b05778ac1d56b",
+                   "translations-story10-part04.jsonl":  "a4813566130d6c0f1e1be9e19ee18158244481eea81b4551319e5786f4aacdaf",
+                   "translations-story10-part07.jsonl":  "d895369c25f5338267cae69effc88a816c4743acd81d6918e1ad68003346432d"
+               },
+    "passed":  true
+}

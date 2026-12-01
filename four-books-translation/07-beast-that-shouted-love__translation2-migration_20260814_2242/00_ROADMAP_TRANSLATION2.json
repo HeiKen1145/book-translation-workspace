@@ -1,0 +1,227 @@
+{
+  "basis": "reconstructed from generation-1 handoff plus observed 25-segment story05 production cadence",
+  "immediate_plan": [
+    {
+      "order": 1,
+      "action": "translate",
+      "range": [
+        "story_05-s0277",
+        "story_05-s0303"
+      ],
+      "output": "work/translations-story05-part12.jsonl",
+      "entries": 27
+    },
+    {
+      "order": 2,
+      "action": "merge",
+      "base": "work/segments.story04-complete.jsonl",
+      "inputs": "work/translations-story05-part01.jsonl through part12.jsonl",
+      "output": "work/segments.story05-complete.jsonl"
+    },
+    {
+      "order": 3,
+      "action": "validate",
+      "target": "work/segments.story05-complete.jsonl",
+      "chapter": "story_05"
+    },
+    {
+      "order": 4,
+      "action": "continue",
+      "next_chapter": "story_06",
+      "first_untranslated_id": "story_06-s0002",
+      "last_id": "story_06-s0073"
+    }
+  ],
+  "chapter_status": [
+    {
+      "chapter": "praise",
+      "total_segments": 10,
+      "covered_or_disposed": 10,
+      "remaining": 0,
+      "first_remaining_id": null,
+      "last_remaining_id": null,
+      "suggested_25_segment_parts": 0,
+      "state": "complete"
+    },
+    {
+      "chapter": "front-matter",
+      "total_segments": 2,
+      "covered_or_disposed": 0,
+      "remaining": 2,
+      "first_remaining_id": "front-matter-s0001",
+      "last_remaining_id": "front-matter-s0002",
+      "suggested_25_segment_parts": 1,
+      "state": "not_started_or_deferred"
+    },
+    {
+      "chapter": "introduction",
+      "total_segments": 41,
+      "covered_or_disposed": 1,
+      "remaining": 40,
+      "first_remaining_id": "introduction-s0002",
+      "last_remaining_id": "introduction-s0041",
+      "suggested_25_segment_parts": 2,
+      "state": "not_started_or_deferred"
+    },
+    {
+      "chapter": "story_01",
+      "total_segments": 92,
+      "covered_or_disposed": 92,
+      "remaining": 0,
+      "first_remaining_id": null,
+      "last_remaining_id": null,
+      "suggested_25_segment_parts": 0,
+      "state": "complete"
+    },
+    {
+      "chapter": "story_02",
+      "total_segments": 125,
+      "covered_or_disposed": 125,
+      "remaining": 0,
+      "first_remaining_id": null,
+      "last_remaining_id": null,
+      "suggested_25_segment_parts": 0,
+      "state": "complete"
+    },
+    {
+      "chapter": "story_03",
+      "total_segments": 62,
+      "covered_or_disposed": 62,
+      "remaining": 0,
+      "first_remaining_id": null,
+      "last_remaining_id": null,
+      "suggested_25_segment_parts": 0,
+      "state": "complete"
+    },
+    {
+      "chapter": "story_04",
+      "total_segments": 198,
+      "covered_or_disposed": 198,
+      "remaining": 0,
+      "first_remaining_id": null,
+      "last_remaining_id": null,
+      "suggested_25_segment_parts": 0,
+      "state": "complete"
+    },
+    {
+      "chapter": "story_05",
+      "total_segments": 303,
+      "covered_or_disposed": 276,
+      "remaining": 27,
+      "first_remaining_id": "story_05-s0277",
+      "last_remaining_id": "story_05-s0303",
+      "suggested_25_segment_parts": 1,
+      "state": "active",
+      "part_plan_note": "One final 27-entry part12, matching the explicit immediate plan."
+    },
+    {
+      "chapter": "story_06",
+      "total_segments": 73,
+      "covered_or_disposed": 1,
+      "remaining": 72,
+      "first_remaining_id": "story_06-s0002",
+      "last_remaining_id": "story_06-s0073",
+      "suggested_25_segment_parts": 3,
+      "state": "not_started_or_deferred"
+    },
+    {
+      "chapter": "story_07",
+      "total_segments": 35,
+      "covered_or_disposed": 1,
+      "remaining": 34,
+      "first_remaining_id": "story_07-s0002",
+      "last_remaining_id": "story_07-s0035",
+      "suggested_25_segment_parts": 2,
+      "state": "not_started_or_deferred"
+    },
+    {
+      "chapter": "story_08",
+      "total_segments": 113,
+      "covered_or_disposed": 1,
+      "remaining": 112,
+      "first_remaining_id": "story_08-s0002",
+      "last_remaining_id": "story_08-s0113",
+      "suggested_25_segment_parts": 5,
+      "state": "not_started_or_deferred"
+    },
+    {
+      "chapter": "story_09",
+      "total_segments": 36,
+      "covered_or_disposed": 1,
+      "remaining": 35,
+      "first_remaining_id": "story_09-s0002",
+      "last_remaining_id": "story_09-s0036",
+      "suggested_25_segment_parts": 2,
+      "state": "not_started_or_deferred"
+    },
+    {
+      "chapter": "story_10",
+      "total_segments": 518,
+      "covered_or_disposed": 1,
+      "remaining": 517,
+      "first_remaining_id": "story_10-s0002",
+      "last_remaining_id": "story_10-s0518",
+      "suggested_25_segment_parts": 21,
+      "state": "not_started_or_deferred"
+    },
+    {
+      "chapter": "story_11",
+      "total_segments": 162,
+      "covered_or_disposed": 1,
+      "remaining": 161,
+      "first_remaining_id": "story_11-s0002",
+      "last_remaining_id": "story_11-s0162",
+      "suggested_25_segment_parts": 7,
+      "state": "not_started_or_deferred"
+    },
+    {
+      "chapter": "story_12",
+      "total_segments": 117,
+      "covered_or_disposed": 1,
+      "remaining": 116,
+      "first_remaining_id": "story_12-s0002",
+      "last_remaining_id": "story_12-s0117",
+      "suggested_25_segment_parts": 5,
+      "state": "not_started_or_deferred"
+    },
+    {
+      "chapter": "story_13",
+      "total_segments": 313,
+      "covered_or_disposed": 1,
+      "remaining": 312,
+      "first_remaining_id": "story_13-s0002",
+      "last_remaining_id": "story_13-s0313",
+      "suggested_25_segment_parts": 13,
+      "state": "not_started_or_deferred"
+    },
+    {
+      "chapter": "story_14",
+      "total_segments": 122,
+      "covered_or_disposed": 1,
+      "remaining": 121,
+      "first_remaining_id": "story_14-s0002",
+      "last_remaining_id": "story_14-s0122",
+      "suggested_25_segment_parts": 5,
+      "state": "not_started_or_deferred"
+    },
+    {
+      "chapter": "story_15",
+      "total_segments": 486,
+      "covered_or_disposed": 1,
+      "remaining": 485,
+      "first_remaining_id": "story_15-s0002",
+      "last_remaining_id": "story_15-s0486",
+      "suggested_25_segment_parts": 20,
+      "state": "not_started_or_deferred"
+    }
+  ],
+  "remaining_segments_after_current_checkpoint": 2034,
+  "remaining_segments_after_story05_completion": 2007,
+  "long_range_plan": [
+    "Complete and validate stories 05 through 15 sequentially, preserving immutable IDs and 25-segment part cadence where practical.",
+    "Reconcile the deferred introduction and front matter before full-book coverage is declared complete.",
+    "Run full coverage, fidelity, terminology, quotation/original-language, and Chinese literary-style passes.",
+    "Generate review and final publishing artifacts only from the fully approved segment store."
+  ],
+  "planning_uncertainty": "The old chat history is not directly serializable. This roadmap preserves every plan explicitly present in files and marks the introduction/front-matter ordering as deferred rather than inventing a decision."
+}

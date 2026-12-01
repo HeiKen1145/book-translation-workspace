@@ -1,0 +1,55 @@
+{
+  "segments": 4125,
+  "in_scope_segments": 2634,
+  "status_counts": {
+    "reviewed": 2091,
+    "excluded": 1491,
+    "retain_source": 543
+  },
+  "kind_counts": {
+    "paragraph": 2033,
+    "heading": 56,
+    "front_matter": 18,
+    "index_entry": 1474,
+    "endnote": 544
+  },
+  "chapter_counts": {
+    "sang_9780593443606_epub3_epi_r1": 4,
+    "prologue": 76,
+    "introduction": 53,
+    "sang_9780593443606_epub3_p001_r1": 2,
+    "1": 146,
+    "2": 139,
+    "3": 111,
+    "4": 120,
+    "sang_9780593443606_epub3_p002_r1": 2,
+    "5": 86,
+    "6": 89,
+    "7": 110,
+    "8": 146,
+    "9": 106,
+    "10": 118,
+    "11": 79,
+    "sang_9780593443606_epub3_p003_r1": 2,
+    "12": 121,
+    "13": 130,
+    "14": 127,
+    "15": 158,
+    "16": 124,
+    "17": 112,
+    "sang_9780593443606_epub3_p004_r1": 2,
+    "18": 134,
+    "19": 109,
+    "20": 136,
+    "epilogue": 65,
+    "front-matter": 2,
+    "acknowledgements": 16,
+    "sang_9780593443606_epub3_bm_r1": 6,
+    "sang_9780593443606_epub3_ata_r1": 3
+  },
+  "issues": 11,
+  "issues_by_severity": {
+    "medium": 11
+  },
+  "review_rule": "Automated queue only; every in-scope semantic segment still requires manual source-target review."
+}

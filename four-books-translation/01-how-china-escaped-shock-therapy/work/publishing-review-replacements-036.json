@@ -1,0 +1,18 @@
+[
+  {
+    "issue_id": "PR-BOOK01-101",
+    "id": "5-s0085",
+    "category": "term precision",
+    "old": "哪怕烟草等貌似无关紧要的商品",
+    "new": "哪怕香烟等貌似无关紧要的商品",
+    "evidence": "Authority refers specifically to cigarettes, not the broader commodity tobacco."
+  },
+  {
+    "issue_id": "PR-BOOK01-102",
+    "id": "5-s0085",
+    "category": "Chinese register",
+    "old": "连微小商品价格都难以调整",
+    "new": "连次要商品价格都难以调整",
+    "evidence": "Minor goods is rendered 次要商品; 微小商品 changes the category into physical size."
+  }
+]

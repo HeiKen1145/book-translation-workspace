@@ -1,0 +1,10 @@
+[
+  {
+    "issue_id": "PR-BOOK01-045",
+    "id": "preface-s0016",
+    "category": "institution name",
+    "old": "北京中国国际文化交流中心",
+    "new": "中国国际文化交流基金会",
+    "evidence": "Authority names a China International Cultural Exchange Foundation; use the existing Chinese foundation name and do not turn the location ‘in Beijing’ into part of the institution name."
+  }
+]

@@ -1,0 +1,4170 @@
+[
+  {
+    "term_id": "bri",
+    "label": "“一带一路”倡议",
+    "pages": [
+      {
+        "page": 12,
+        "physical_page": 14,
+        "bookmark": "idx_bri_01"
+      },
+      {
+        "page": 56,
+        "physical_page": 56,
+        "bookmark": "idx_bri_02"
+      },
+      {
+        "page": 89,
+        "physical_page": 88,
+        "bookmark": "idx_bri_03"
+      },
+      {
+        "page": 105,
+        "physical_page": 104,
+        "bookmark": "idx_bri_04"
+      }
+    ]
+  },
+  {
+    "term_id": "afghanistan",
+    "label": "阿富汗",
+    "pages": [
+      {
+        "page": 26,
+        "physical_page": 27,
+        "bookmark": "idx_afghanistan_01"
+      },
+      {
+        "page": 36,
+        "physical_page": 37,
+        "bookmark": "idx_afghanistan_02"
+      },
+      {
+        "page": 43,
+        "physical_page": 43,
+        "bookmark": "idx_afghanistan_03"
+      },
+      {
+        "page": 66,
+        "physical_page": 66,
+        "bookmark": "idx_afghanistan_04"
+      },
+      {
+        "page": 77,
+        "physical_page": 76,
+        "bookmark": "idx_afghanistan_05"
+      },
+      {
+        "page": 89,
+        "physical_page": 88,
+        "bookmark": "idx_afghanistan_06"
+      }
+    ]
+  },
+  {
+    "term_id": "argentina",
+    "label": "阿根廷",
+    "pages": [
+      {
+        "page": 48,
+        "physical_page": 48,
+        "bookmark": "idx_argentina_01"
+      },
+      {
+        "page": 69,
+        "physical_page": 68,
+        "bookmark": "idx_argentina_02"
+      },
+      {
+        "page": 90,
+        "physical_page": 89,
+        "bookmark": "idx_argentina_03"
+      },
+      {
+        "page": 102,
+        "physical_page": 101,
+        "bookmark": "idx_argentina_04"
+      }
+    ]
+  },
+  {
+    "term_id": "abe",
+    "label": "安倍晋三",
+    "pages": [
+      {
+        "page": 61,
+        "physical_page": 61,
+        "bookmark": "idx_abe_01"
+      }
+    ]
+  },
+  {
+    "term_id": "security_dilemma",
+    "label": "安全困境",
+    "pages": [
+      {
+        "page": 2,
+        "physical_page": 5,
+        "bookmark": "idx_security_dilemma_01"
+      },
+      {
+        "page": 109,
+        "physical_page": 107,
+        "bookmark": "idx_security_dilemma_02"
+      }
+    ]
+  },
+  {
+    "term_id": "kishida",
+    "label": "岸田文雄",
+    "pages": [
+      {
+        "page": 61,
+        "physical_page": 61,
+        "bookmark": "idx_kishida_01"
+      }
+    ]
+  },
+  {
+    "term_id": "obama",
+    "label": "奥巴马",
+    "pages": [
+      {
+        "page": 20,
+        "physical_page": 22,
+        "bookmark": "idx_obama_01"
+      },
+      {
+        "page": 37,
+        "physical_page": 38,
+        "bookmark": "idx_obama_02"
+      },
+      {
+        "page": 72,
+        "physical_page": 71,
+        "bookmark": "idx_obama_03"
+      },
+      {
+        "page": 86,
+        "physical_page": 85,
+        "bookmark": "idx_obama_04"
+      },
+      {
+        "page": 95,
+        "physical_page": 94,
+        "bookmark": "idx_obama_05"
+      }
+    ]
+  },
+  {
+    "term_id": "australia",
+    "label": "澳大利亚",
+    "pages": [
+      {
+        "page": 4,
+        "physical_page": 7,
+        "bookmark": "idx_australia_01"
+      },
+      {
+        "page": 59,
+        "physical_page": 59,
+        "bookmark": "idx_australia_02"
+      },
+      {
+        "page": 71,
+        "physical_page": 70,
+        "bookmark": "idx_australia_03"
+      },
+      {
+        "page": 88,
+        "physical_page": 87,
+        "bookmark": "idx_australia_04"
+      },
+      {
+        "page": 95,
+        "physical_page": 94,
+        "bookmark": "idx_australia_05"
+      },
+      {
+        "page": 110,
+        "physical_page": 108,
+        "bookmark": "idx_australia_06"
+      }
+    ]
+  },
+  {
+    "term_id": "balkans",
+    "label": "巴尔干地区",
+    "pages": [
+      {
+        "page": 33,
+        "physical_page": 34,
+        "bookmark": "idx_balkans_01"
+      },
+      {
+        "page": 109,
+        "physical_page": 107,
+        "bookmark": "idx_balkans_02"
+      }
+    ]
+  },
+  {
+    "term_id": "pakistan",
+    "label": "巴基斯坦",
+    "pages": [
+      {
+        "page": 12,
+        "physical_page": 14,
+        "bookmark": "idx_pakistan_01"
+      },
+      {
+        "page": 69,
+        "physical_page": 68,
+        "bookmark": "idx_pakistan_02"
+      },
+      {
+        "page": 89,
+        "physical_page": 88,
+        "bookmark": "idx_pakistan_03"
+      }
+    ]
+  },
+  {
+    "term_id": "brazil",
+    "label": "巴西",
+    "pages": [
+      {
+        "page": 18,
+        "physical_page": 20,
+        "bookmark": "idx_brazil_01"
+      },
+      {
+        "page": 69,
+        "physical_page": 68,
+        "bookmark": "idx_brazil_02"
+      },
+      {
+        "page": 75,
+        "physical_page": 74,
+        "bookmark": "idx_brazil_03"
+      },
+      {
+        "page": 90,
+        "physical_page": 89,
+        "bookmark": "idx_brazil_04"
+      },
+      {
+        "page": 102,
+        "physical_page": 101,
+        "bookmark": "idx_brazil_05"
+      }
+    ]
+  },
+  {
+    "term_id": "belarus",
+    "label": "白俄罗斯",
+    "pages": [
+      {
+        "page": 35,
+        "physical_page": 36,
+        "bookmark": "idx_belarus_01"
+      },
+      {
+        "page": 46,
+        "physical_page": 46,
+        "bookmark": "idx_belarus_02"
+      },
+      {
+        "page": 89,
+        "physical_page": 88,
+        "bookmark": "idx_belarus_03"
+      }
+    ]
+  },
+  {
+    "term_id": "biden",
+    "label": "拜登",
+    "pages": [
+      {
+        "page": 1,
+        "physical_page": 4,
+        "bookmark": "idx_biden_01"
+      },
+      {
+        "page": 18,
+        "physical_page": 20,
+        "bookmark": "idx_biden_02"
+      },
+      {
+        "page": 25,
+        "physical_page": 26,
+        "bookmark": "idx_biden_03"
+      },
+      {
+        "page": 38,
+        "physical_page": 39,
+        "bookmark": "idx_biden_04"
+      },
+      {
+        "page": 43,
+        "physical_page": 43,
+        "bookmark": "idx_biden_05"
+      },
+      {
+        "page": 52,
+        "physical_page": 52,
+        "bookmark": "idx_biden_06"
+      },
+      {
+        "page": 61,
+        "physical_page": 61,
+        "bookmark": "idx_biden_07"
+      },
+      {
+        "page": 71,
+        "physical_page": 70,
+        "bookmark": "idx_biden_08"
+      },
+      {
+        "page": 100,
+        "physical_page": 99,
+        "bookmark": "idx_biden_09"
+      }
+    ]
+  },
+  {
+    "term_id": "semiconductor",
+    "label": "半导体",
+    "pages": [
+      {
+        "page": 1,
+        "physical_page": 4,
+        "bookmark": "idx_semiconductor_01"
+      },
+      {
+        "page": 19,
+        "physical_page": 21,
+        "bookmark": "idx_semiconductor_02"
+      },
+      {
+        "page": 25,
+        "physical_page": 26,
+        "bookmark": "idx_semiconductor_03"
+      },
+      {
+        "page": 40,
+        "physical_page": 41,
+        "bookmark": "idx_semiconductor_04"
+      },
+      {
+        "page": 51,
+        "physical_page": 51,
+        "bookmark": "idx_semiconductor_05"
+      },
+      {
+        "page": 66,
+        "physical_page": 66,
+        "bookmark": "idx_semiconductor_06"
+      },
+      {
+        "page": 97,
+        "physical_page": 96,
+        "bookmark": "idx_semiconductor_07"
+      }
+    ]
+  },
+  {
+    "term_id": "r2p",
+    "label": "保护的责任（R2P）",
+    "pages": [
+      {
+        "page": 86,
+        "physical_page": 85,
+        "bookmark": "idx_r2p_01"
+      }
+    ]
+  },
+  {
+    "term_id": "nato",
+    "label": "北大西洋公约组织（北约）",
+    "pages": [
+      {
+        "page": 7,
+        "physical_page": 9,
+        "bookmark": "idx_nato_01"
+      },
+      {
+        "page": 15,
+        "physical_page": 17,
+        "bookmark": "idx_nato_02"
+      },
+      {
+        "page": 31,
+        "physical_page": 32,
+        "bookmark": "idx_nato_03"
+      },
+      {
+        "page": 33,
+        "physical_page": 34,
+        "bookmark": "idx_nato_04"
+      },
+      {
+        "page": 43,
+        "physical_page": 43,
+        "bookmark": "idx_nato_05"
+      },
+      {
+        "page": 57,
+        "physical_page": 57,
+        "bookmark": "idx_nato_06"
+      },
+      {
+        "page": 59,
+        "physical_page": 59,
+        "bookmark": "idx_nato_07"
+      },
+      {
+        "page": 72,
+        "physical_page": 71,
+        "bookmark": "idx_nato_08"
+      },
+      {
+        "page": 75,
+        "physical_page": 74,
+        "bookmark": "idx_nato_09"
+      },
+      {
+        "page": 88,
+        "physical_page": 87,
+        "bookmark": "idx_nato_10"
+      },
+      {
+        "page": 95,
+        "physical_page": 94,
+        "bookmark": "idx_nato_11"
+      }
+    ]
+  },
+  {
+    "term_id": "north_korea",
+    "label": "朝鲜",
+    "pages": [
+      {
+        "page": 9,
+        "physical_page": 11,
+        "bookmark": "idx_north_korea_01"
+      },
+      {
+        "page": 47,
+        "physical_page": 47,
+        "bookmark": "idx_north_korea_02"
+      },
+      {
+        "page": 60,
+        "physical_page": 60,
+        "bookmark": "idx_north_korea_03"
+      },
+      {
+        "page": 74,
+        "physical_page": 73,
+        "bookmark": "idx_north_korea_04"
+      },
+      {
+        "page": 84,
+        "physical_page": 83,
+        "bookmark": "idx_north_korea_05"
+      },
+      {
+        "page": 96,
+        "physical_page": 95,
+        "bookmark": "idx_north_korea_06"
+      }
+    ]
+  },
+  {
+    "term_id": "germany",
+    "label": "德国",
+    "pages": [
+      {
+        "page": 9,
+        "physical_page": 11,
+        "bookmark": "idx_germany_01"
+      },
+      {
+        "page": 15,
+        "physical_page": 17,
+        "bookmark": "idx_germany_02"
+      },
+      {
+        "page": 26,
+        "physical_page": 27,
+        "bookmark": "idx_germany_03"
+      },
+      {
+        "page": 36,
+        "physical_page": 37,
+        "bookmark": "idx_germany_04"
+      },
+      {
+        "page": 46,
+        "physical_page": 46,
+        "bookmark": "idx_germany_05"
+      },
+      {
+        "page": 52,
+        "physical_page": 52,
+        "bookmark": "idx_germany_06"
+      },
+      {
+        "page": 62,
+        "physical_page": 62,
+        "bookmark": "idx_germany_07"
+      },
+      {
+        "page": 80,
+        "physical_page": 79,
+        "bookmark": "idx_germany_08"
+      },
+      {
+        "page": 84,
+        "physical_page": 83,
+        "bookmark": "idx_germany_09"
+      },
+      {
+        "page": 104,
+        "physical_page": 103,
+        "bookmark": "idx_germany_10"
+      }
+    ]
+  },
+  {
+    "term_id": "geo_economics",
+    "label": "地缘经济",
+    "pages": [
+      {
+        "page": 18,
+        "physical_page": 20,
+        "bookmark": "idx_geo_economics_01"
+      },
+      {
+        "page": 81,
+        "physical_page": 80,
+        "bookmark": "idx_geo_economics_02"
+      },
+      {
+        "page": 90,
+        "physical_page": 89,
+        "bookmark": "idx_geo_economics_03"
+      },
+      {
+        "page": 93,
+        "physical_page": 92,
+        "bookmark": "idx_geo_economics_04"
+      },
+      {
+        "page": 109,
+        "physical_page": 107,
+        "bookmark": "idx_geo_economics_05"
+      }
+    ]
+  },
+  {
+    "term_id": "deng",
+    "label": "邓小平",
+    "pages": [
+      {
+        "page": 9,
+        "physical_page": 11,
+        "bookmark": "idx_deng_01"
+      },
+      {
+        "page": 44,
+        "physical_page": 44,
+        "bookmark": "idx_deng_02"
+      },
+      {
+        "page": 97,
+        "physical_page": 96,
+        "bookmark": "idx_deng_03"
+      }
+    ]
+  },
+  {
+    "term_id": "east_china_sea",
+    "label": "东海",
+    "pages": [
+      {
+        "page": 21,
+        "physical_page": 23,
+        "bookmark": "idx_east_china_sea_01"
+      },
+      {
+        "page": 60,
+        "physical_page": 60,
+        "bookmark": "idx_east_china_sea_02"
+      }
+    ]
+  },
+  {
+    "term_id": "asean",
+    "label": "东南亚国家联盟（东盟）",
+    "pages": [
+      {
+        "page": 74,
+        "physical_page": 73,
+        "bookmark": "idx_asean_01"
+      },
+      {
+        "page": 89,
+        "physical_page": 88,
+        "bookmark": "idx_asean_02"
+      },
+      {
+        "page": 103,
+        "physical_page": 102,
+        "bookmark": "idx_asean_03"
+      }
+    ]
+  },
+  {
+    "term_id": "multilateral",
+    "label": "多边主义",
+    "pages": [
+      {
+        "page": 83,
+        "physical_page": 82,
+        "bookmark": "idx_multilateral_01"
+      },
+      {
+        "page": 103,
+        "physical_page": 102,
+        "bookmark": "idx_multilateral_02"
+      }
+    ]
+  },
+  {
+    "term_id": "russia",
+    "label": "俄罗斯",
+    "pages": [
+      {
+        "page": 4,
+        "physical_page": 7,
+        "bookmark": "idx_russia_01"
+      },
+      {
+        "page": 8,
+        "physical_page": 10,
+        "bookmark": "idx_russia_02"
+      },
+      {
+        "page": 23,
+        "physical_page": 25,
+        "bookmark": "idx_russia_03"
+      },
+      {
+        "page": 32,
+        "physical_page": 33,
+        "bookmark": "idx_russia_04"
+      },
+      {
+        "page": 33,
+        "physical_page": 34,
+        "bookmark": "idx_russia_05"
+      },
+      {
+        "page": 43,
+        "physical_page": 43,
+        "bookmark": "idx_russia_06"
+      },
+      {
+        "page": 51,
+        "physical_page": 51,
+        "bookmark": "idx_russia_07"
+      },
+      {
+        "page": 59,
+        "physical_page": 59,
+        "bookmark": "idx_russia_08"
+      },
+      {
+        "page": 70,
+        "physical_page": 69,
+        "bookmark": "idx_russia_09"
+      },
+      {
+        "page": 77,
+        "physical_page": 76,
+        "bookmark": "idx_russia_10"
+      },
+      {
+        "page": 84,
+        "physical_page": 83,
+        "bookmark": "idx_russia_11"
+      },
+      {
+        "page": 93,
+        "physical_page": 92,
+        "bookmark": "idx_russia_12"
+      },
+      {
+        "page": 110,
+        "physical_page": 108,
+        "bookmark": "idx_russia_13"
+      }
+    ]
+  },
+  {
+    "term_id": "containment",
+    "label": "遏制政策",
+    "pages": [
+      {
+        "page": 96,
+        "physical_page": 95,
+        "bookmark": "idx_containment_01"
+      },
+      {
+        "page": 109,
+        "physical_page": 107,
+        "bookmark": "idx_containment_02"
+      }
+    ]
+  },
+  {
+    "term_id": "g20",
+    "label": "二十国集团（G20）",
+    "pages": [
+      {
+        "page": 66,
+        "physical_page": 66,
+        "bookmark": "idx_g20_01"
+      },
+      {
+        "page": 91,
+        "physical_page": 90,
+        "bookmark": "idx_g20_02"
+      },
+      {
+        "page": 93,
+        "physical_page": 92,
+        "bookmark": "idx_g20_03"
+      }
+    ]
+  },
+  {
+    "term_id": "france",
+    "label": "法国",
+    "pages": [
+      {
+        "page": 15,
+        "physical_page": 17,
+        "bookmark": "idx_france_01"
+      },
+      {
+        "page": 26,
+        "physical_page": 27,
+        "bookmark": "idx_france_02"
+      },
+      {
+        "page": 38,
+        "physical_page": 39,
+        "bookmark": "idx_france_03"
+      },
+      {
+        "page": 52,
+        "physical_page": 52,
+        "bookmark": "idx_france_04"
+      },
+      {
+        "page": 65,
+        "physical_page": 65,
+        "bookmark": "idx_france_05"
+      },
+      {
+        "page": 71,
+        "physical_page": 70,
+        "bookmark": "idx_france_06"
+      },
+      {
+        "page": 78,
+        "physical_page": 77,
+        "bookmark": "idx_france_07"
+      },
+      {
+        "page": 84,
+        "physical_page": 83,
+        "bookmark": "idx_france_08"
+      }
+    ]
+  },
+  {
+    "term_id": "rule_law",
+    "label": "法治",
+    "pages": [
+      {
+        "page": 38,
+        "physical_page": 39,
+        "bookmark": "idx_rule_law_01"
+      },
+      {
+        "page": 45,
+        "physical_page": 45,
+        "bookmark": "idx_rule_law_02"
+      },
+      {
+        "page": 94,
+        "physical_page": 93,
+        "bookmark": "idx_rule_law_03"
+      }
+    ]
+  },
+  {
+    "term_id": "africa",
+    "label": "非洲",
+    "pages": [
+      {
+        "page": 12,
+        "physical_page": 14,
+        "bookmark": "idx_africa_01"
+      },
+      {
+        "page": 18,
+        "physical_page": 20,
+        "bookmark": "idx_africa_02"
+      },
+      {
+        "page": 31,
+        "physical_page": 32,
+        "bookmark": "idx_africa_03"
+      },
+      {
+        "page": 33,
+        "physical_page": 34,
+        "bookmark": "idx_africa_04"
+      },
+      {
+        "page": 47,
+        "physical_page": 47,
+        "bookmark": "idx_africa_05"
+      },
+      {
+        "page": 57,
+        "physical_page": 57,
+        "bookmark": "idx_africa_06"
+      },
+      {
+        "page": 69,
+        "physical_page": 68,
+        "bookmark": "idx_africa_07"
+      },
+      {
+        "page": 77,
+        "physical_page": 76,
+        "bookmark": "idx_africa_08"
+      },
+      {
+        "page": 85,
+        "physical_page": 84,
+        "bookmark": "idx_africa_09"
+      },
+      {
+        "page": 103,
+        "physical_page": 102,
+        "bookmark": "idx_africa_10"
+      },
+      {
+        "page": 110,
+        "physical_page": 108,
+        "bookmark": "idx_africa_11"
+      }
+    ]
+  },
+  {
+    "term_id": "au",
+    "label": "非洲联盟",
+    "pages": [
+      {
+        "page": 91,
+        "physical_page": 90,
+        "bookmark": "idx_au_01"
+      }
+    ]
+  },
+  {
+    "term_id": "philippines",
+    "label": "菲律宾",
+    "pages": [
+      {
+        "page": 11,
+        "physical_page": 13,
+        "bookmark": "idx_philippines_01"
+      },
+      {
+        "page": 40,
+        "physical_page": 41,
+        "bookmark": "idx_philippines_02"
+      },
+      {
+        "page": 62,
+        "physical_page": 62,
+        "bookmark": "idx_philippines_03"
+      },
+      {
+        "page": 95,
+        "physical_page": 94,
+        "bookmark": "idx_philippines_04"
+      }
+    ]
+  },
+  {
+    "term_id": "gorbachev",
+    "label": "戈尔巴乔夫",
+    "pages": [
+      {
+        "page": 8,
+        "physical_page": 10,
+        "bookmark": "idx_gorbachev_01"
+      },
+      {
+        "page": 34,
+        "physical_page": 35,
+        "bookmark": "idx_gorbachev_02"
+      }
+    ]
+  },
+  {
+    "term_id": "supply_chain",
+    "label": "供应链",
+    "pages": [
+      {
+        "page": 17,
+        "physical_page": 19,
+        "bookmark": "idx_supply_chain_01"
+      },
+      {
+        "page": 56,
+        "physical_page": 56,
+        "bookmark": "idx_supply_chain_02"
+      },
+      {
+        "page": 61,
+        "physical_page": 61,
+        "bookmark": "idx_supply_chain_03"
+      },
+      {
+        "page": 73,
+        "physical_page": 72,
+        "bookmark": "idx_supply_chain_04"
+      },
+      {
+        "page": 97,
+        "physical_page": 96,
+        "bookmark": "idx_supply_chain_05"
+      }
+    ]
+  },
+  {
+    "term_id": "imf",
+    "label": "国际货币基金组织（IMF）",
+    "pages": [
+      {
+        "page": 83,
+        "physical_page": 82,
+        "bookmark": "idx_imf_01"
+      }
+    ]
+  },
+  {
+    "term_id": "trade",
+    "label": "国际贸易",
+    "pages": [
+      {
+        "page": 27,
+        "physical_page": 28,
+        "bookmark": "idx_trade_01"
+      },
+      {
+        "page": 72,
+        "physical_page": 71,
+        "bookmark": "idx_trade_02"
+      },
+      {
+        "page": 84,
+        "physical_page": 83,
+        "bookmark": "idx_trade_03"
+      },
+      {
+        "page": 96,
+        "physical_page": 95,
+        "bookmark": "idx_trade_04"
+      }
+    ]
+  },
+  {
+    "term_id": "sovereignty",
+    "label": "国家主权",
+    "pages": [
+      {
+        "page": 14,
+        "physical_page": 16,
+        "bookmark": "idx_sovereignty_01"
+      },
+      {
+        "page": 46,
+        "physical_page": 46,
+        "bookmark": "idx_sovereignty_02"
+      },
+      {
+        "page": 87,
+        "physical_page": 86,
+        "bookmark": "idx_sovereignty_03"
+      },
+      {
+        "page": 93,
+        "physical_page": 92,
+        "bookmark": "idx_sovereignty_04"
+      }
+    ]
+  },
+  {
+    "term_id": "south_korea",
+    "label": "韩国",
+    "pages": [
+      {
+        "page": 11,
+        "physical_page": 13,
+        "bookmark": "idx_south_korea_01"
+      },
+      {
+        "page": 15,
+        "physical_page": 17,
+        "bookmark": "idx_south_korea_02"
+      },
+      {
+        "page": 31,
+        "physical_page": 32,
+        "bookmark": "idx_south_korea_03"
+      },
+      {
+        "page": 59,
+        "physical_page": 59,
+        "bookmark": "idx_south_korea_04"
+      },
+      {
+        "page": 89,
+        "physical_page": 88,
+        "bookmark": "idx_south_korea_05"
+      },
+      {
+        "page": 95,
+        "physical_page": 94,
+        "bookmark": "idx_south_korea_06"
+      }
+    ]
+  },
+  {
+    "term_id": "netherlands",
+    "label": "荷兰",
+    "pages": [
+      {
+        "page": 56,
+        "physical_page": 56,
+        "bookmark": "idx_netherlands_01"
+      },
+      {
+        "page": 65,
+        "physical_page": 65,
+        "bookmark": "idx_netherlands_02"
+      }
+    ]
+  },
+  {
+    "term_id": "proliferation",
+    "label": "核扩散",
+    "pages": [
+      {
+        "page": 101,
+        "physical_page": 100,
+        "bookmark": "idx_proliferation_01"
+      }
+    ]
+  },
+  {
+    "term_id": "nuclear",
+    "label": "核武器与核威慑",
+    "pages": [
+      {
+        "page": 3,
+        "physical_page": 6,
+        "bookmark": "idx_nuclear_01"
+      },
+      {
+        "page": 7,
+        "physical_page": 9,
+        "bookmark": "idx_nuclear_02"
+      },
+      {
+        "page": 11,
+        "physical_page": 13,
+        "bookmark": "idx_nuclear_03"
+      },
+      {
+        "page": 35,
+        "physical_page": 36,
+        "bookmark": "idx_nuclear_04"
+      },
+      {
+        "page": 60,
+        "physical_page": 60,
+        "bookmark": "idx_nuclear_05"
+      },
+      {
+        "page": 74,
+        "physical_page": 73,
+        "bookmark": "idx_nuclear_07"
+      },
+      {
+        "page": 84,
+        "physical_page": 83,
+        "bookmark": "idx_nuclear_08"
+      },
+      {
+        "page": 101,
+        "physical_page": 100,
+        "bookmark": "idx_nuclear_09"
+      },
+      {
+        "page": 102,
+        "physical_page": 101,
+        "bookmark": "idx_nuclear_10"
+      }
+    ]
+  },
+  {
+    "term_id": "infrastructure",
+    "label": "基础设施投资",
+    "pages": [
+      {
+        "page": 23,
+        "physical_page": 25,
+        "bookmark": "idx_infrastructure_01"
+      },
+      {
+        "page": 70,
+        "physical_page": 69,
+        "bookmark": "idx_infrastructure_02"
+      },
+      {
+        "page": 89,
+        "physical_page": 88,
+        "bookmark": "idx_infrastructure_03"
+      },
+      {
+        "page": 104,
+        "physical_page": 103,
+        "bookmark": "idx_infrastructure_04"
+      }
+    ]
+  },
+  {
+    "term_id": "canada",
+    "label": "加拿大",
+    "pages": [
+      {
+        "page": 15,
+        "physical_page": 17,
+        "bookmark": "idx_canada_01"
+      },
+      {
+        "page": 27,
+        "physical_page": 28,
+        "bookmark": "idx_canada_02"
+      },
+      {
+        "page": 34,
+        "physical_page": 35,
+        "bookmark": "idx_canada_03"
+      },
+      {
+        "page": 57,
+        "physical_page": 57,
+        "bookmark": "idx_canada_04"
+      },
+      {
+        "page": 66,
+        "physical_page": 66,
+        "bookmark": "idx_canada_05"
+      },
+      {
+        "page": 97,
+        "physical_page": 96,
+        "bookmark": "idx_canada_06"
+      }
+    ]
+  },
+  {
+    "term_id": "cambodia",
+    "label": "柬埔寨",
+    "pages": [
+      {
+        "page": 89,
+        "physical_page": 88,
+        "bookmark": "idx_cambodia_01"
+      }
+    ]
+  },
+  {
+    "term_id": "sullivan",
+    "label": "杰克·沙利文",
+    "pages": [
+      {
+        "page": 29,
+        "physical_page": 30,
+        "bookmark": "idx_sullivan_01"
+      },
+      {
+        "page": 100,
+        "physical_page": 99,
+        "bookmark": "idx_sullivan_02"
+      }
+    ]
+  },
+  {
+    "term_id": "brics",
+    "label": "金砖国家机制",
+    "pages": [
+      {
+        "page": 90,
+        "physical_page": 89,
+        "bookmark": "idx_brics_01"
+      },
+      {
+        "page": 94,
+        "physical_page": 93,
+        "bookmark": "idx_brics_02"
+      },
+      {
+        "page": 110,
+        "physical_page": 108,
+        "bookmark": "idx_brics_03"
+      }
+    ]
+  },
+  {
+    "term_id": "ndb",
+    "label": "金砖国家新开发银行",
+    "pages": [
+      {
+        "page": 90,
+        "physical_page": 89,
+        "bookmark": "idx_ndb_01"
+      }
+    ]
+  },
+  {
+    "term_id": "oecd",
+    "label": "经济合作与发展组织（OECD）",
+    "pages": [
+      {
+        "page": 88,
+        "physical_page": 87,
+        "bookmark": "idx_oecd_01"
+      }
+    ]
+  },
+  {
+    "term_id": "decoupling",
+    "label": "经济脱钩",
+    "pages": [
+      {
+        "page": 22,
+        "physical_page": 24,
+        "bookmark": "idx_decoupling_01"
+      },
+      {
+        "page": 55,
+        "physical_page": 55,
+        "bookmark": "idx_decoupling_02"
+      },
+      {
+        "page": 74,
+        "physical_page": 73,
+        "bookmark": "idx_decoupling_03"
+      },
+      {
+        "page": 100,
+        "physical_page": 99,
+        "bookmark": "idx_decoupling_04"
+      }
+    ]
+  },
+  {
+    "term_id": "econ_coercion",
+    "label": "经济胁迫",
+    "pages": [
+      {
+        "page": 100,
+        "physical_page": 99,
+        "bookmark": "idx_econ_coercion_01"
+      }
+    ]
+  },
+  {
+    "term_id": "sanctions",
+    "label": "经济制裁",
+    "pages": [
+      {
+        "page": 20,
+        "physical_page": 22,
+        "bookmark": "idx_sanctions_01"
+      },
+      {
+        "page": 36,
+        "physical_page": 37,
+        "bookmark": "idx_sanctions_02"
+      },
+      {
+        "page": 43,
+        "physical_page": 43,
+        "bookmark": "idx_sanctions_03"
+      },
+      {
+        "page": 54,
+        "physical_page": 54,
+        "bookmark": "idx_sanctions_04"
+      },
+      {
+        "page": 59,
+        "physical_page": 59,
+        "bookmark": "idx_sanctions_05"
+      },
+      {
+        "page": 71,
+        "physical_page": 70,
+        "bookmark": "idx_sanctions_06"
+      },
+      {
+        "page": 98,
+        "physical_page": 97,
+        "bookmark": "idx_sanctions_07"
+      }
+    ]
+  },
+  {
+    "term_id": "g9",
+    "label": "九国集团（G9）",
+    "pages": [
+      {
+        "page": 97,
+        "physical_page": 96,
+        "bookmark": "idx_g9_01"
+      },
+      {
+        "page": 110,
+        "physical_page": 108,
+        "bookmark": "idx_g9_02"
+      }
+    ]
+  },
+  {
+    "term_id": "arms_control",
+    "label": "军备控制",
+    "pages": [
+      {
+        "page": 101,
+        "physical_page": 100,
+        "bookmark": "idx_arms_control_01"
+      },
+      {
+        "page": 109,
+        "physical_page": 107,
+        "bookmark": "idx_arms_control_02"
+      }
+    ]
+  },
+  {
+    "term_id": "qatar",
+    "label": "卡塔尔",
+    "pages": [
+      {
+        "page": 15,
+        "physical_page": 17,
+        "bookmark": "idx_qatar_01"
+      },
+      {
+        "page": 49,
+        "physical_page": 49,
+        "bookmark": "idx_qatar_02"
+      },
+      {
+        "page": 89,
+        "physical_page": 88,
+        "bookmark": "idx_qatar_03"
+      }
+    ]
+  },
+  {
+    "term_id": "sustainable",
+    "label": "可持续发展",
+    "pages": [
+      {
+        "page": 66,
+        "physical_page": 66,
+        "bookmark": "idx_sustainable_01"
+      },
+      {
+        "page": 78,
+        "physical_page": 77,
+        "bookmark": "idx_sustainable_02"
+      },
+      {
+        "page": 103,
+        "physical_page": 102,
+        "bookmark": "idx_sustainable_03"
+      }
+    ]
+  },
+  {
+    "term_id": "renewable",
+    "label": "可再生能源",
+    "pages": [
+      {
+        "page": 38,
+        "physical_page": 39,
+        "bookmark": "idx_renewable_01"
+      },
+      {
+        "page": 56,
+        "physical_page": 56,
+        "bookmark": "idx_renewable_02"
+      },
+      {
+        "page": 73,
+        "physical_page": 72,
+        "bookmark": "idx_renewable_03"
+      },
+      {
+        "page": 75,
+        "physical_page": 74,
+        "bookmark": "idx_renewable_04"
+      },
+      {
+        "page": 97,
+        "physical_page": 96,
+        "bookmark": "idx_renewable_05"
+      }
+    ]
+  },
+  {
+    "term_id": "kenya",
+    "label": "肯尼亚",
+    "pages": [
+      {
+        "page": 14,
+        "physical_page": 16,
+        "bookmark": "idx_kenya_01"
+      },
+      {
+        "page": 103,
+        "physical_page": 102,
+        "bookmark": "idx_kenya_02"
+      }
+    ]
+  },
+  {
+    "term_id": "cold_war",
+    "label": "冷战",
+    "pages": [
+      {
+        "page": 2,
+        "physical_page": 5,
+        "bookmark": "idx_cold_war_01"
+      },
+      {
+        "page": 7,
+        "physical_page": 9,
+        "bookmark": "idx_cold_war_03"
+      },
+      {
+        "page": 15,
+        "physical_page": 17,
+        "bookmark": "idx_cold_war_05"
+      },
+      {
+        "page": 25,
+        "physical_page": 26,
+        "bookmark": "idx_cold_war_07"
+      },
+      {
+        "page": 33,
+        "physical_page": 34,
+        "bookmark": "idx_cold_war_09"
+      },
+      {
+        "page": 43,
+        "physical_page": 43,
+        "bookmark": "idx_cold_war_11"
+      },
+      {
+        "page": 51,
+        "physical_page": 51,
+        "bookmark": "idx_cold_war_13"
+      },
+      {
+        "page": 59,
+        "physical_page": 59,
+        "bookmark": "idx_cold_war_15"
+      },
+      {
+        "page": 69,
+        "physical_page": 68,
+        "bookmark": "idx_cold_war_17"
+      },
+      {
+        "page": 75,
+        "physical_page": 74,
+        "bookmark": "idx_cold_war_19"
+      },
+      {
+        "page": 83,
+        "physical_page": 82,
+        "bookmark": "idx_cold_war_21"
+      },
+      {
+        "page": 93,
+        "physical_page": 92,
+        "bookmark": "idx_cold_war_23"
+      }
+    ]
+  },
+  {
+    "term_id": "un",
+    "label": "联合国",
+    "pages": [
+      {
+        "page": 7,
+        "physical_page": 9,
+        "bookmark": "idx_un_01"
+      },
+      {
+        "page": 8,
+        "physical_page": 10,
+        "bookmark": "idx_un_02"
+      },
+      {
+        "page": 43,
+        "physical_page": 43,
+        "bookmark": "idx_un_03"
+      },
+      {
+        "page": 45,
+        "physical_page": 45,
+        "bookmark": "idx_un_04"
+      },
+      {
+        "page": 55,
+        "physical_page": 55,
+        "bookmark": "idx_un_05"
+      },
+      {
+        "page": 56,
+        "physical_page": 56,
+        "bookmark": "idx_un_06"
+      },
+      {
+        "page": 62,
+        "physical_page": 62,
+        "bookmark": "idx_un_07"
+      },
+      {
+        "page": 70,
+        "physical_page": 69,
+        "bookmark": "idx_un_08"
+      },
+      {
+        "page": 78,
+        "physical_page": 77,
+        "bookmark": "idx_un_09"
+      },
+      {
+        "page": 83,
+        "physical_page": 82,
+        "bookmark": "idx_un_11"
+      },
+      {
+        "page": 93,
+        "physical_page": 92,
+        "bookmark": "idx_un_13"
+      },
+      {
+        "page": 100,
+        "physical_page": 99,
+        "bookmark": "idx_un_14"
+      }
+    ]
+  },
+  {
+    "term_id": "unsc",
+    "label": "联合国安全理事会",
+    "pages": [
+      {
+        "page": 7,
+        "physical_page": 9,
+        "bookmark": "idx_unsc_01"
+      },
+      {
+        "page": 84,
+        "physical_page": 83,
+        "bookmark": "idx_unsc_02"
+      }
+    ]
+  },
+  {
+    "term_id": "unga",
+    "label": "联合国大会",
+    "pages": [
+      {
+        "page": 78,
+        "physical_page": 77,
+        "bookmark": "idx_unga_01"
+      },
+      {
+        "page": 85,
+        "physical_page": 84,
+        "bookmark": "idx_unga_02"
+      }
+    ]
+  },
+  {
+    "term_id": "food_security",
+    "label": "粮食安全",
+    "pages": [
+      {
+        "page": 82,
+        "physical_page": 81,
+        "bookmark": "idx_food_security_01"
+      },
+      {
+        "page": 83,
+        "physical_page": 82,
+        "bookmark": "idx_food_security_02"
+      },
+      {
+        "page": 106,
+        "physical_page": 105,
+        "bookmark": "idx_food_security_03"
+      }
+    ]
+  },
+  {
+    "term_id": "quantum",
+    "label": "量子计算",
+    "pages": [
+      {
+        "page": 9,
+        "physical_page": 11,
+        "bookmark": "idx_quantum_01"
+      },
+      {
+        "page": 22,
+        "physical_page": 24,
+        "bookmark": "idx_quantum_02"
+      },
+      {
+        "page": 56,
+        "physical_page": 56,
+        "bookmark": "idx_quantum_03"
+      },
+      {
+        "page": 97,
+        "physical_page": 96,
+        "bookmark": "idx_quantum_04"
+      }
+    ]
+  },
+  {
+    "term_id": "rudd",
+    "label": "陆克文",
+    "pages": [
+      {
+        "page": 110,
+        "physical_page": 108,
+        "bookmark": "idx_rudd_01"
+      }
+    ]
+  },
+  {
+    "term_id": "macron",
+    "label": "马克龙",
+    "pages": [
+      {
+        "page": 36,
+        "physical_page": 37,
+        "bookmark": "idx_macron_01"
+      },
+      {
+        "page": 53,
+        "physical_page": 53,
+        "bookmark": "idx_macron_02"
+      }
+    ]
+  },
+  {
+    "term_id": "malaysia",
+    "label": "马来西亚",
+    "pages": [
+      {
+        "page": 21,
+        "physical_page": 23,
+        "bookmark": "idx_malaysia_01"
+      },
+      {
+        "page": 62,
+        "physical_page": 62,
+        "bookmark": "idx_malaysia_02"
+      },
+      {
+        "page": 73,
+        "physical_page": 72,
+        "bookmark": "idx_malaysia_03"
+      }
+    ]
+  },
+  {
+    "term_id": "mao",
+    "label": "毛泽东",
+    "pages": [
+      {
+        "page": 8,
+        "physical_page": 10,
+        "bookmark": "idx_mao_01"
+      },
+      {
+        "page": 45,
+        "physical_page": 45,
+        "bookmark": "idx_mao_02"
+      }
+    ]
+  },
+  {
+    "term_id": "usa",
+    "label": "美国",
+    "pages": [
+      {
+        "page": 1,
+        "physical_page": 4,
+        "bookmark": "idx_usa_01"
+      },
+      {
+        "page": 7,
+        "physical_page": 9,
+        "bookmark": "idx_usa_02"
+      },
+      {
+        "page": 15,
+        "physical_page": 17,
+        "bookmark": "idx_usa_03"
+      },
+      {
+        "page": 25,
+        "physical_page": 26,
+        "bookmark": "idx_usa_04"
+      },
+      {
+        "page": 33,
+        "physical_page": 34,
+        "bookmark": "idx_usa_05"
+      },
+      {
+        "page": 43,
+        "physical_page": 43,
+        "bookmark": "idx_usa_06"
+      },
+      {
+        "page": 51,
+        "physical_page": 51,
+        "bookmark": "idx_usa_07"
+      },
+      {
+        "page": 59,
+        "physical_page": 59,
+        "bookmark": "idx_usa_08"
+      },
+      {
+        "page": 69,
+        "physical_page": 68,
+        "bookmark": "idx_usa_09"
+      },
+      {
+        "page": 77,
+        "physical_page": 76,
+        "bookmark": "idx_usa_10"
+      },
+      {
+        "page": 83,
+        "physical_page": 82,
+        "bookmark": "idx_usa_11"
+      },
+      {
+        "page": 93,
+        "physical_page": 92,
+        "bookmark": "idx_usa_12"
+      },
+      {
+        "page": 109,
+        "physical_page": 107,
+        "bookmark": "idx_usa_13"
+      }
+    ]
+  },
+  {
+    "term_id": "aukus",
+    "label": "美英澳三边安全伙伴关系（AUKUS）",
+    "pages": [
+      {
+        "page": 65,
+        "physical_page": 65,
+        "bookmark": "idx_aukus_01"
+      },
+      {
+        "page": 95,
+        "physical_page": 94,
+        "bookmark": "idx_aukus_02"
+      }
+    ]
+  },
+  {
+    "term_id": "modi",
+    "label": "莫迪",
+    "pages": [
+      {
+        "page": 49,
+        "physical_page": 49,
+        "bookmark": "idx_modi_01"
+      },
+      {
+        "page": 71,
+        "physical_page": 70,
+        "bookmark": "idx_modi_02"
+      }
+    ]
+  },
+  {
+    "term_id": "mexico",
+    "label": "墨西哥",
+    "pages": [
+      {
+        "page": 8,
+        "physical_page": 10,
+        "bookmark": "idx_mexico_01"
+      },
+      {
+        "page": 16,
+        "physical_page": 18,
+        "bookmark": "idx_mexico_02"
+      },
+      {
+        "page": 27,
+        "physical_page": 28,
+        "bookmark": "idx_mexico_03"
+      },
+      {
+        "page": 91,
+        "physical_page": 90,
+        "bookmark": "idx_mexico_04"
+      },
+      {
+        "page": 106,
+        "physical_page": 105,
+        "bookmark": "idx_mexico_05"
+      }
+    ]
+  },
+  {
+    "term_id": "south_africa",
+    "label": "南非",
+    "pages": [
+      {
+        "page": 40,
+        "physical_page": 41,
+        "bookmark": "idx_south_africa_01"
+      },
+      {
+        "page": 48,
+        "physical_page": 48,
+        "bookmark": "idx_south_africa_02"
+      },
+      {
+        "page": 69,
+        "physical_page": 68,
+        "bookmark": "idx_south_africa_03"
+      },
+      {
+        "page": 82,
+        "physical_page": 81,
+        "bookmark": "idx_south_africa_04"
+      },
+      {
+        "page": 90,
+        "physical_page": 89,
+        "bookmark": "idx_south_africa_05"
+      }
+    ]
+  },
+  {
+    "term_id": "south_china_sea",
+    "label": "南海",
+    "pages": [
+      {
+        "page": 9,
+        "physical_page": 11,
+        "bookmark": "idx_south_china_sea_01"
+      },
+      {
+        "page": 11,
+        "physical_page": 13,
+        "bookmark": "idx_south_china_sea_02"
+      },
+      {
+        "page": 21,
+        "physical_page": 23,
+        "bookmark": "idx_south_china_sea_03"
+      },
+      {
+        "page": 47,
+        "physical_page": 47,
+        "bookmark": "idx_south_china_sea_04"
+      },
+      {
+        "page": 55,
+        "physical_page": 55,
+        "bookmark": "idx_south_china_sea_05"
+      },
+      {
+        "page": 60,
+        "physical_page": 60,
+        "bookmark": "idx_south_china_sea_06"
+      },
+      {
+        "page": 62,
+        "physical_page": 62,
+        "bookmark": "idx_south_china_sea_07"
+      },
+      {
+        "page": 88,
+        "physical_page": 87,
+        "bookmark": "idx_south_china_sea_08"
+      },
+      {
+        "page": 95,
+        "physical_page": 94,
+        "bookmark": "idx_south_china_sea_09"
+      }
+    ]
+  },
+  {
+    "term_id": "energy_security",
+    "label": "能源安全",
+    "pages": [
+      {
+        "page": 36,
+        "physical_page": 37,
+        "bookmark": "idx_energy_security_01"
+      },
+      {
+        "page": 80,
+        "physical_page": 79,
+        "bookmark": "idx_energy_security_02"
+      },
+      {
+        "page": 97,
+        "physical_page": 96,
+        "bookmark": "idx_energy_security_03"
+      }
+    ]
+  },
+  {
+    "term_id": "nixon",
+    "label": "尼克松",
+    "pages": [
+      {
+        "page": 25,
+        "physical_page": 26,
+        "bookmark": "idx_nixon_01"
+      },
+      {
+        "page": 33,
+        "physical_page": 34,
+        "bookmark": "idx_nixon_02"
+      }
+    ]
+  },
+  {
+    "term_id": "europe",
+    "label": "欧洲",
+    "pages": [
+      {
+        "page": 2,
+        "physical_page": 5,
+        "bookmark": "idx_europe_01"
+      },
+      {
+        "page": 7,
+        "physical_page": 9,
+        "bookmark": "idx_europe_02"
+      },
+      {
+        "page": 15,
+        "physical_page": 17,
+        "bookmark": "idx_europe_03"
+      },
+      {
+        "page": 25,
+        "physical_page": 26,
+        "bookmark": "idx_europe_04"
+      },
+      {
+        "page": 33,
+        "physical_page": 34,
+        "bookmark": "idx_europe_05"
+      },
+      {
+        "page": 43,
+        "physical_page": 43,
+        "bookmark": "idx_europe_06"
+      },
+      {
+        "page": 51,
+        "physical_page": 51,
+        "bookmark": "idx_europe_07"
+      },
+      {
+        "page": 59,
+        "physical_page": 59,
+        "bookmark": "idx_europe_08"
+      },
+      {
+        "page": 69,
+        "physical_page": 68,
+        "bookmark": "idx_europe_09"
+      },
+      {
+        "page": 75,
+        "physical_page": 74,
+        "bookmark": "idx_europe_10"
+      },
+      {
+        "page": 84,
+        "physical_page": 83,
+        "bookmark": "idx_europe_11"
+      },
+      {
+        "page": 94,
+        "physical_page": 93,
+        "bookmark": "idx_europe_12"
+      },
+      {
+        "page": 111,
+        "physical_page": 109,
+        "bookmark": "idx_europe_13"
+      }
+    ]
+  },
+  {
+    "term_id": "eu",
+    "label": "欧洲联盟（欧盟）",
+    "pages": [
+      {
+        "page": 16,
+        "physical_page": 18,
+        "bookmark": "idx_eu_01"
+      },
+      {
+        "page": 34,
+        "physical_page": 35,
+        "bookmark": "idx_eu_02"
+      },
+      {
+        "page": 44,
+        "physical_page": 44,
+        "bookmark": "idx_eu_03"
+      },
+      {
+        "page": 51,
+        "physical_page": 51,
+        "bookmark": "idx_eu_04"
+      },
+      {
+        "page": 59,
+        "physical_page": 59,
+        "bookmark": "idx_eu_05"
+      },
+      {
+        "page": 70,
+        "physical_page": 69,
+        "bookmark": "idx_eu_06"
+      },
+      {
+        "page": 78,
+        "physical_page": 77,
+        "bookmark": "idx_eu_07"
+      },
+      {
+        "page": 88,
+        "physical_page": 87,
+        "bookmark": "idx_eu_08"
+      },
+      {
+        "page": 97,
+        "physical_page": 96,
+        "bookmark": "idx_eu_09"
+      }
+    ]
+  },
+  {
+    "term_id": "putin",
+    "label": "普京",
+    "pages": [
+      {
+        "page": 4,
+        "physical_page": 7,
+        "bookmark": "idx_putin_01"
+      },
+      {
+        "page": 23,
+        "physical_page": 25,
+        "bookmark": "idx_putin_02"
+      },
+      {
+        "page": 32,
+        "physical_page": 33,
+        "bookmark": "idx_putin_03"
+      },
+      {
+        "page": 33,
+        "physical_page": 34,
+        "bookmark": "idx_putin_04"
+      },
+      {
+        "page": 43,
+        "physical_page": 43,
+        "bookmark": "idx_putin_05"
+      },
+      {
+        "page": 51,
+        "physical_page": 51,
+        "bookmark": "idx_putin_06"
+      },
+      {
+        "page": 64,
+        "physical_page": 64,
+        "bookmark": "idx_putin_07"
+      },
+      {
+        "page": 79,
+        "physical_page": 78,
+        "bookmark": "idx_putin_08"
+      },
+      {
+        "page": 93,
+        "physical_page": 92,
+        "bookmark": "idx_putin_09"
+      }
+    ]
+  },
+  {
+    "term_id": "g7",
+    "label": "七国集团（G7）",
+    "pages": [
+      {
+        "page": 15,
+        "physical_page": 17,
+        "bookmark": "idx_g7_01"
+      },
+      {
+        "page": 59,
+        "physical_page": 59,
+        "bookmark": "idx_g7_02"
+      },
+      {
+        "page": 69,
+        "physical_page": 68,
+        "bookmark": "idx_g7_03"
+      },
+      {
+        "page": 81,
+        "physical_page": 80,
+        "bookmark": "idx_g7_04"
+      },
+      {
+        "page": 88,
+        "physical_page": 87,
+        "bookmark": "idx_g7_05"
+      },
+      {
+        "page": 93,
+        "physical_page": 92,
+        "bookmark": "idx_g7_06"
+      }
+    ]
+  },
+  {
+    "term_id": "climate",
+    "label": "气候变化",
+    "pages": [
+      {
+        "page": 30,
+        "physical_page": 31,
+        "bookmark": "idx_climate_01"
+      },
+      {
+        "page": 53,
+        "physical_page": 53,
+        "bookmark": "idx_climate_02"
+      },
+      {
+        "page": 54,
+        "physical_page": 54,
+        "bookmark": "idx_climate_03"
+      },
+      {
+        "page": 66,
+        "physical_page": 66,
+        "bookmark": "idx_climate_04"
+      },
+      {
+        "page": 74,
+        "physical_page": 73,
+        "bookmark": "idx_climate_05"
+      },
+      {
+        "page": 76,
+        "physical_page": 75,
+        "bookmark": "idx_climate_06"
+      },
+      {
+        "page": 77,
+        "physical_page": 76,
+        "bookmark": "idx_climate_07"
+      },
+      {
+        "page": 83,
+        "physical_page": 82,
+        "bookmark": "idx_climate_08"
+      },
+      {
+        "page": 86,
+        "physical_page": 85,
+        "bookmark": "idx_climate_09"
+      },
+      {
+        "page": 94,
+        "physical_page": 93,
+        "bookmark": "idx_climate_10"
+      },
+      {
+        "page": 103,
+        "physical_page": 102,
+        "bookmark": "idx_climate_11"
+      },
+      {
+        "page": 110,
+        "physical_page": 108,
+        "bookmark": "idx_climate_12"
+      }
+    ]
+  },
+  {
+    "term_id": "bush",
+    "label": "乔治·W.布什",
+    "pages": [
+      {
+        "page": 25,
+        "physical_page": 26,
+        "bookmark": "idx_bush_01"
+      },
+      {
+        "page": 34,
+        "physical_page": 35,
+        "bookmark": "idx_bush_02"
+      },
+      {
+        "page": 94,
+        "physical_page": 93,
+        "bookmark": "idx_bush_03"
+      }
+    ]
+  },
+  {
+    "term_id": "rcep",
+    "label": "区域全面经济伙伴关系协定（RCEP）",
+    "pages": [
+      {
+        "page": 31,
+        "physical_page": 32,
+        "bookmark": "idx_rcep_01"
+      },
+      {
+        "page": 89,
+        "physical_page": 88,
+        "bookmark": "idx_rcep_02"
+      }
+    ]
+  },
+  {
+    "term_id": "derisking",
+    "label": "去风险",
+    "pages": [
+      {
+        "page": 56,
+        "physical_page": 56,
+        "bookmark": "idx_derisking_01"
+      },
+      {
+        "page": 74,
+        "physical_page": 73,
+        "bookmark": "idx_derisking_02"
+      },
+      {
+        "page": 101,
+        "physical_page": 100,
+        "bookmark": "idx_derisking_03"
+      }
+    ]
+  },
+  {
+    "term_id": "cptpp",
+    "label": "全面与进步跨太平洋伙伴关系协定（CPTPP）",
+    "pages": [
+      {
+        "page": 74,
+        "physical_page": 73,
+        "bookmark": "idx_cptpp_01"
+      },
+      {
+        "page": 104,
+        "physical_page": 103,
+        "bookmark": "idx_cptpp_02"
+      }
+    ]
+  },
+  {
+    "term_id": "globalization",
+    "label": "全球化",
+    "pages": [
+      {
+        "page": 14,
+        "physical_page": 16,
+        "bookmark": "idx_globalization_01"
+      },
+      {
+        "page": 27,
+        "physical_page": 28,
+        "bookmark": "idx_globalization_02"
+      },
+      {
+        "page": 53,
+        "physical_page": 53,
+        "bookmark": "idx_globalization_03"
+      },
+      {
+        "page": 70,
+        "physical_page": 69,
+        "bookmark": "idx_globalization_04"
+      },
+      {
+        "page": 75,
+        "physical_page": 74,
+        "bookmark": "idx_globalization_05"
+      },
+      {
+        "page": 93,
+        "physical_page": 92,
+        "bookmark": "idx_globalization_06"
+      }
+    ]
+  },
+  {
+    "term_id": "global_south",
+    "label": "全球南方",
+    "pages": [
+      {
+        "page": 3,
+        "physical_page": 6,
+        "bookmark": "idx_global_south_01"
+      },
+      {
+        "page": 4,
+        "physical_page": 7,
+        "bookmark": "idx_global_south_02"
+      },
+      {
+        "page": 12,
+        "physical_page": 14,
+        "bookmark": "idx_global_south_03"
+      },
+      {
+        "page": 39,
+        "physical_page": 40,
+        "bookmark": "idx_global_south_04"
+      },
+      {
+        "page": 67,
+        "physical_page": 67,
+        "bookmark": "idx_global_south_05"
+      },
+      {
+        "page": 70,
+        "physical_page": 69,
+        "bookmark": "idx_global_south_06"
+      },
+      {
+        "page": 74,
+        "physical_page": 73,
+        "bookmark": "idx_global_south_07"
+      },
+      {
+        "page": 75,
+        "physical_page": 74,
+        "bookmark": "idx_global_south_08"
+      },
+      {
+        "page": 81,
+        "physical_page": 80,
+        "bookmark": "idx_global_south_09"
+      },
+      {
+        "page": 83,
+        "physical_page": 82,
+        "bookmark": "idx_global_south_10"
+      },
+      {
+        "page": 88,
+        "physical_page": 87,
+        "bookmark": "idx_global_south_11"
+      },
+      {
+        "page": 93,
+        "physical_page": 92,
+        "bookmark": "idx_global_south_12"
+      },
+      {
+        "page": 97,
+        "physical_page": 96,
+        "bookmark": "idx_global_south_13"
+      },
+      {
+        "page": 110,
+        "physical_page": 108,
+        "bookmark": "idx_global_south_14"
+      },
+      {
+        "page": 113,
+        "physical_page": 110,
+        "bookmark": "idx_global_south_16"
+      }
+    ]
+  },
+  {
+    "term_id": "ai",
+    "label": "人工智能（AI）",
+    "pages": [
+      {
+        "page": 9,
+        "physical_page": 11,
+        "bookmark": "idx_ai_01"
+      },
+      {
+        "page": 16,
+        "physical_page": 18,
+        "bookmark": "idx_ai_02"
+      },
+      {
+        "page": 30,
+        "physical_page": 31,
+        "bookmark": "idx_ai_03"
+      },
+      {
+        "page": 37,
+        "physical_page": 38,
+        "bookmark": "idx_ai_04"
+      },
+      {
+        "page": 72,
+        "physical_page": 71,
+        "bookmark": "idx_ai_05"
+      },
+      {
+        "page": 89,
+        "physical_page": 88,
+        "bookmark": "idx_ai_06"
+      },
+      {
+        "page": 97,
+        "physical_page": 96,
+        "bookmark": "idx_ai_07"
+      }
+    ]
+  },
+  {
+    "term_id": "demographics",
+    "label": "人口老龄化",
+    "pages": [
+      {
+        "page": 70,
+        "physical_page": 69,
+        "bookmark": "idx_demographics_01"
+      },
+      {
+        "page": 94,
+        "physical_page": 93,
+        "bookmark": "idx_demographics_02"
+      }
+    ]
+  },
+  {
+    "term_id": "human_rights",
+    "label": "人权",
+    "pages": [
+      {
+        "page": 3,
+        "physical_page": 6,
+        "bookmark": "idx_human_rights_01"
+      },
+      {
+        "page": 43,
+        "physical_page": 43,
+        "bookmark": "idx_human_rights_02"
+      },
+      {
+        "page": 54,
+        "physical_page": 54,
+        "bookmark": "idx_human_rights_03"
+      },
+      {
+        "page": 61,
+        "physical_page": 61,
+        "bookmark": "idx_human_rights_04"
+      },
+      {
+        "page": 85,
+        "physical_page": 84,
+        "bookmark": "idx_human_rights_05"
+      }
+    ]
+  },
+  {
+    "term_id": "japan",
+    "label": "日本",
+    "pages": [
+      {
+        "page": 10,
+        "physical_page": 12,
+        "bookmark": "idx_japan_01"
+      },
+      {
+        "page": 15,
+        "physical_page": 17,
+        "bookmark": "idx_japan_02"
+      },
+      {
+        "page": 26,
+        "physical_page": 27,
+        "bookmark": "idx_japan_03"
+      },
+      {
+        "page": 34,
+        "physical_page": 35,
+        "bookmark": "idx_japan_04"
+      },
+      {
+        "page": 59,
+        "physical_page": 59,
+        "bookmark": "idx_japan_05"
+      },
+      {
+        "page": 71,
+        "physical_page": 70,
+        "bookmark": "idx_japan_06"
+      },
+      {
+        "page": 88,
+        "physical_page": 87,
+        "bookmark": "idx_japan_07"
+      },
+      {
+        "page": 95,
+        "physical_page": 94,
+        "bookmark": "idx_japan_08"
+      },
+      {
+        "page": 109,
+        "physical_page": 107,
+        "bookmark": "idx_japan_09"
+      }
+    ]
+  },
+  {
+    "term_id": "sahel",
+    "label": "萨赫勒地区",
+    "pages": [
+      {
+        "page": 38,
+        "physical_page": 39,
+        "bookmark": "idx_sahel_01"
+      },
+      {
+        "page": 48,
+        "physical_page": 48,
+        "bookmark": "idx_sahel_02"
+      },
+      {
+        "page": 82,
+        "physical_page": 81,
+        "bookmark": "idx_sahel_03"
+      }
+    ]
+  },
+  {
+    "term_id": "saudi",
+    "label": "沙特阿拉伯",
+    "pages": [
+      {
+        "page": 12,
+        "physical_page": 14,
+        "bookmark": "idx_saudi_01"
+      },
+      {
+        "page": 15,
+        "physical_page": 17,
+        "bookmark": "idx_saudi_02"
+      },
+      {
+        "page": 38,
+        "physical_page": 39,
+        "bookmark": "idx_saudi_03"
+      },
+      {
+        "page": 49,
+        "physical_page": 49,
+        "bookmark": "idx_saudi_04"
+      },
+      {
+        "page": 69,
+        "physical_page": 68,
+        "bookmark": "idx_saudi_05"
+      },
+      {
+        "page": 89,
+        "physical_page": 88,
+        "bookmark": "idx_saudi_06"
+      },
+      {
+        "page": 98,
+        "physical_page": 97,
+        "bookmark": "idx_saudi_07"
+      }
+    ]
+  },
+  {
+    "term_id": "sco",
+    "label": "上海合作组织",
+    "pages": [
+      {
+        "page": 89,
+        "physical_page": 88,
+        "bookmark": "idx_sco_01"
+      },
+      {
+        "page": 94,
+        "physical_page": 93,
+        "bookmark": "idx_sco_02"
+      }
+    ]
+  },
+  {
+    "term_id": "wto",
+    "label": "世界贸易组织（WTO）",
+    "pages": [
+      {
+        "page": 1,
+        "physical_page": 4,
+        "bookmark": "idx_wto_01"
+      },
+      {
+        "page": 17,
+        "physical_page": 19,
+        "bookmark": "idx_wto_02"
+      },
+      {
+        "page": 84,
+        "physical_page": 83,
+        "bookmark": "idx_wto_03"
+      }
+    ]
+  },
+  {
+    "term_id": "who",
+    "label": "世界卫生组织（WHO）",
+    "pages": [
+      {
+        "page": 83,
+        "physical_page": 82,
+        "bookmark": "idx_who_01"
+      }
+    ]
+  },
+  {
+    "term_id": "world_bank",
+    "label": "世界银行",
+    "pages": [
+      {
+        "page": 83,
+        "physical_page": 82,
+        "bookmark": "idx_world_bank_01"
+      },
+      {
+        "page": 105,
+        "physical_page": 104,
+        "bookmark": "idx_world_bank_02"
+      }
+    ]
+  },
+  {
+    "term_id": "surveillance",
+    "label": "数字监控",
+    "pages": [
+      {
+        "page": 39,
+        "physical_page": 40,
+        "bookmark": "idx_surveillance_01"
+      },
+      {
+        "page": 87,
+        "physical_page": 86,
+        "bookmark": "idx_surveillance_02"
+      },
+      {
+        "page": 105,
+        "physical_page": 104,
+        "bookmark": "idx_surveillance_03"
+      }
+    ]
+  },
+  {
+    "term_id": "digital_silk",
+    "label": "数字丝绸之路",
+    "pages": [
+      {
+        "page": 50,
+        "physical_page": 50,
+        "bookmark": "idx_digital_silk_01"
+      },
+      {
+        "page": 105,
+        "physical_page": 104,
+        "bookmark": "idx_digital_silk_02"
+      }
+    ]
+  },
+  {
+    "term_id": "stalin",
+    "label": "斯大林",
+    "pages": [
+      {
+        "page": 39,
+        "physical_page": 40,
+        "bookmark": "idx_stalin_01"
+      }
+    ]
+  },
+  {
+    "term_id": "sri_lanka",
+    "label": "斯里兰卡",
+    "pages": [
+      {
+        "page": 12,
+        "physical_page": 14,
+        "bookmark": "idx_sri_lanka_01"
+      },
+      {
+        "page": 21,
+        "physical_page": 23,
+        "bookmark": "idx_sri_lanka_02"
+      },
+      {
+        "page": 89,
+        "physical_page": 88,
+        "bookmark": "idx_sri_lanka_03"
+      }
+    ]
+  },
+  {
+    "term_id": "quad",
+    "label": "四方安全对话",
+    "pages": [
+      {
+        "page": 71,
+        "physical_page": 70,
+        "bookmark": "idx_quad_01"
+      },
+      {
+        "page": 88,
+        "physical_page": 87,
+        "bookmark": "idx_quad_02"
+      }
+    ]
+  },
+  {
+    "term_id": "taiwan",
+    "label": "台湾",
+    "pages": [
+      {
+        "page": 2,
+        "physical_page": 5,
+        "bookmark": "idx_taiwan_01"
+      },
+      {
+        "page": 8,
+        "physical_page": 10,
+        "bookmark": "idx_taiwan_03"
+      },
+      {
+        "page": 9,
+        "physical_page": 11,
+        "bookmark": "idx_taiwan_04"
+      },
+      {
+        "page": 21,
+        "physical_page": 23,
+        "bookmark": "idx_taiwan_05"
+      },
+      {
+        "page": 22,
+        "physical_page": 24,
+        "bookmark": "idx_taiwan_06"
+      },
+      {
+        "page": 40,
+        "physical_page": 41,
+        "bookmark": "idx_taiwan_07"
+      },
+      {
+        "page": 47,
+        "physical_page": 47,
+        "bookmark": "idx_taiwan_09"
+      },
+      {
+        "page": 51,
+        "physical_page": 51,
+        "bookmark": "idx_taiwan_10"
+      },
+      {
+        "page": 53,
+        "physical_page": 53,
+        "bookmark": "idx_taiwan_11"
+      },
+      {
+        "page": 61,
+        "physical_page": 61,
+        "bookmark": "idx_taiwan_12"
+      },
+      {
+        "page": 62,
+        "physical_page": 62,
+        "bookmark": "idx_taiwan_13"
+      },
+      {
+        "page": 84,
+        "physical_page": 83,
+        "bookmark": "idx_taiwan_14"
+      },
+      {
+        "page": 95,
+        "physical_page": 94,
+        "bookmark": "idx_taiwan_15"
+      },
+      {
+        "page": 109,
+        "physical_page": 107,
+        "bookmark": "idx_taiwan_17"
+      }
+    ]
+  },
+  {
+    "term_id": "taiwan_issue",
+    "label": "台湾问题",
+    "pages": [
+      {
+        "page": 2,
+        "physical_page": 5,
+        "bookmark": "idx_taiwan_issue_01"
+      },
+      {
+        "page": 53,
+        "physical_page": 53,
+        "bookmark": "idx_taiwan_issue_02"
+      },
+      {
+        "page": 103,
+        "physical_page": 102,
+        "bookmark": "idx_taiwan_issue_03"
+      }
+    ]
+  },
+  {
+    "term_id": "carbon",
+    "label": "碳边境调节与碳关税",
+    "pages": [
+      {
+        "page": 81,
+        "physical_page": 80,
+        "bookmark": "idx_carbon_01"
+      },
+      {
+        "page": 104,
+        "physical_page": 103,
+        "bookmark": "idx_carbon_02"
+      }
+    ]
+  },
+  {
+    "term_id": "trump",
+    "label": "特朗普",
+    "pages": [
+      {
+        "page": 20,
+        "physical_page": 22,
+        "bookmark": "idx_trump_01"
+      },
+      {
+        "page": 28,
+        "physical_page": 29,
+        "bookmark": "idx_trump_02"
+      },
+      {
+        "page": 37,
+        "physical_page": 38,
+        "bookmark": "idx_trump_03"
+      },
+      {
+        "page": 51,
+        "physical_page": 51,
+        "bookmark": "idx_trump_04"
+      },
+      {
+        "page": 62,
+        "physical_page": 62,
+        "bookmark": "idx_trump_05"
+      },
+      {
+        "page": 86,
+        "physical_page": 85,
+        "bookmark": "idx_trump_06"
+      },
+      {
+        "page": 99,
+        "physical_page": 98,
+        "bookmark": "idx_trump_07"
+      },
+      {
+        "page": 110,
+        "physical_page": 108,
+        "bookmark": "idx_trump_08"
+      }
+    ]
+  },
+  {
+    "term_id": "turkey",
+    "label": "土耳其",
+    "pages": [
+      {
+        "page": 49,
+        "physical_page": 49,
+        "bookmark": "idx_turkey_01"
+      },
+      {
+        "page": 72,
+        "physical_page": 71,
+        "bookmark": "idx_turkey_02"
+      },
+      {
+        "page": 89,
+        "physical_page": 88,
+        "bookmark": "idx_turkey_03"
+      },
+      {
+        "page": 102,
+        "physical_page": 101,
+        "bookmark": "idx_turkey_04"
+      }
+    ]
+  },
+  {
+    "term_id": "investment",
+    "label": "外国投资",
+    "pages": [
+      {
+        "page": 72,
+        "physical_page": 71,
+        "bookmark": "idx_investment_01"
+      },
+      {
+        "page": 96,
+        "physical_page": 95,
+        "bookmark": "idx_investment_02"
+      }
+    ]
+  },
+  {
+    "term_id": "cyber",
+    "label": "网络安全与网络战",
+    "pages": [
+      {
+        "page": 11,
+        "physical_page": 13,
+        "bookmark": "idx_cyber_01"
+      },
+      {
+        "page": 79,
+        "physical_page": 78,
+        "bookmark": "idx_cyber_02"
+      },
+      {
+        "page": 102,
+        "physical_page": 101,
+        "bookmark": "idx_cyber_03"
+      }
+    ]
+  },
+  {
+    "term_id": "autocracy",
+    "label": "威权主义与威权政体",
+    "pages": [
+      {
+        "page": 97,
+        "physical_page": 96,
+        "bookmark": "idx_autocracy_01"
+      },
+      {
+        "page": 109,
+        "physical_page": 107,
+        "bookmark": "idx_autocracy_02"
+      }
+    ]
+  },
+  {
+    "term_id": "deterrence",
+    "label": "威慑",
+    "pages": [
+      {
+        "page": 11,
+        "physical_page": 13,
+        "bookmark": "idx_deterrence_01"
+      },
+      {
+        "page": 21,
+        "physical_page": 23,
+        "bookmark": "idx_deterrence_02"
+      },
+      {
+        "page": 38,
+        "physical_page": 39,
+        "bookmark": "idx_deterrence_03"
+      },
+      {
+        "page": 52,
+        "physical_page": 52,
+        "bookmark": "idx_deterrence_04"
+      },
+      {
+        "page": 60,
+        "physical_page": 60,
+        "bookmark": "idx_deterrence_05"
+      },
+      {
+        "page": 63,
+        "physical_page": 63,
+        "bookmark": "idx_deterrence_06"
+      },
+      {
+        "page": 96,
+        "physical_page": 95,
+        "bookmark": "idx_deterrence_07"
+      },
+      {
+        "page": 98,
+        "physical_page": 97,
+        "bookmark": "idx_deterrence_08"
+      }
+    ]
+  },
+  {
+    "term_id": "ukraine",
+    "label": "乌克兰",
+    "pages": [
+      {
+        "page": 4,
+        "physical_page": 7,
+        "bookmark": "idx_ukraine_01"
+      },
+      {
+        "page": 12,
+        "physical_page": 14,
+        "bookmark": "idx_ukraine_02"
+      },
+      {
+        "page": 23,
+        "physical_page": 25,
+        "bookmark": "idx_ukraine_03"
+      },
+      {
+        "page": 33,
+        "physical_page": 34,
+        "bookmark": "idx_ukraine_04"
+      },
+      {
+        "page": 43,
+        "physical_page": 43,
+        "bookmark": "idx_ukraine_06"
+      },
+      {
+        "page": 51,
+        "physical_page": 51,
+        "bookmark": "idx_ukraine_08"
+      },
+      {
+        "page": 65,
+        "physical_page": 65,
+        "bookmark": "idx_ukraine_10"
+      },
+      {
+        "page": 71,
+        "physical_page": 70,
+        "bookmark": "idx_ukraine_11"
+      },
+      {
+        "page": 80,
+        "physical_page": 79,
+        "bookmark": "idx_ukraine_13"
+      },
+      {
+        "page": 81,
+        "physical_page": 80,
+        "bookmark": "idx_ukraine_14"
+      },
+      {
+        "page": 87,
+        "physical_page": 86,
+        "bookmark": "idx_ukraine_15"
+      },
+      {
+        "page": 88,
+        "physical_page": 87,
+        "bookmark": "idx_ukraine_16"
+      },
+      {
+        "page": 93,
+        "physical_page": 92,
+        "bookmark": "idx_ukraine_17"
+      },
+      {
+        "page": 94,
+        "physical_page": 93,
+        "bookmark": "idx_ukraine_18"
+      }
+    ]
+  },
+  {
+    "term_id": "ukraine_war",
+    "label": "乌克兰战争",
+    "pages": [
+      {
+        "page": 36,
+        "physical_page": 37,
+        "bookmark": "idx_ukraine_war_01"
+      },
+      {
+        "page": 51,
+        "physical_page": 51,
+        "bookmark": "idx_ukraine_war_02"
+      },
+      {
+        "page": 71,
+        "physical_page": 70,
+        "bookmark": "idx_ukraine_war_03"
+      },
+      {
+        "page": 102,
+        "physical_page": 101,
+        "bookmark": "idx_ukraine_war_04"
+      }
+    ]
+  },
+  {
+    "term_id": "rare_earth",
+    "label": "稀土与关键矿产",
+    "pages": [
+      {
+        "page": 1,
+        "physical_page": 4,
+        "bookmark": "idx_rare_earth_01"
+      },
+      {
+        "page": 12,
+        "physical_page": 14,
+        "bookmark": "idx_rare_earth_02"
+      },
+      {
+        "page": 17,
+        "physical_page": 19,
+        "bookmark": "idx_rare_earth_03"
+      },
+      {
+        "page": 56,
+        "physical_page": 56,
+        "bookmark": "idx_rare_earth_04"
+      },
+      {
+        "page": 66,
+        "physical_page": 66,
+        "bookmark": "idx_rare_earth_05"
+      },
+      {
+        "page": 80,
+        "physical_page": 79,
+        "bookmark": "idx_rare_earth_06"
+      },
+      {
+        "page": 97,
+        "physical_page": 96,
+        "bookmark": "idx_rare_earth_07"
+      }
+    ]
+  },
+  {
+    "term_id": "xi",
+    "label": "习近平",
+    "pages": [
+      {
+        "page": 2,
+        "physical_page": 5,
+        "bookmark": "idx_xi_01"
+      },
+      {
+        "page": 10,
+        "physical_page": 12,
+        "bookmark": "idx_xi_02"
+      },
+      {
+        "page": 20,
+        "physical_page": 22,
+        "bookmark": "idx_xi_03"
+      },
+      {
+        "page": 40,
+        "physical_page": 41,
+        "bookmark": "idx_xi_04"
+      },
+      {
+        "page": 44,
+        "physical_page": 44,
+        "bookmark": "idx_xi_05"
+      },
+      {
+        "page": 53,
+        "physical_page": 53,
+        "bookmark": "idx_xi_06"
+      },
+      {
+        "page": 59,
+        "physical_page": 59,
+        "bookmark": "idx_xi_07"
+      },
+      {
+        "page": 78,
+        "physical_page": 77,
+        "bookmark": "idx_xi_08"
+      },
+      {
+        "page": 90,
+        "physical_page": 89,
+        "bookmark": "idx_xi_09"
+      },
+      {
+        "page": 93,
+        "physical_page": 92,
+        "bookmark": "idx_xi_10"
+      },
+      {
+        "page": 110,
+        "physical_page": 108,
+        "bookmark": "idx_xi_11"
+      }
+    ]
+  },
+  {
+    "term_id": "pandemic",
+    "label": "新冠疫情与全球卫生",
+    "pages": [
+      {
+        "page": 10,
+        "physical_page": 12,
+        "bookmark": "idx_pandemic_01"
+      },
+      {
+        "page": 19,
+        "physical_page": 21,
+        "bookmark": "idx_pandemic_02"
+      },
+      {
+        "page": 30,
+        "physical_page": 31,
+        "bookmark": "idx_pandemic_03"
+      },
+      {
+        "page": 57,
+        "physical_page": 57,
+        "bookmark": "idx_pandemic_04"
+      },
+      {
+        "page": 62,
+        "physical_page": 62,
+        "bookmark": "idx_pandemic_05"
+      },
+      {
+        "page": 80,
+        "physical_page": 79,
+        "bookmark": "idx_pandemic_06"
+      },
+      {
+        "page": 103,
+        "physical_page": 102,
+        "bookmark": "idx_pandemic_07"
+      }
+    ]
+  },
+  {
+    "term_id": "singapore",
+    "label": "新加坡",
+    "pages": [
+      {
+        "page": 65,
+        "physical_page": 65,
+        "bookmark": "idx_singapore_01"
+      }
+    ]
+  },
+  {
+    "term_id": "new_cold_war",
+    "label": "新冷战",
+    "pages": [
+      {
+        "page": 3,
+        "physical_page": 6,
+        "bookmark": "idx_new_cold_war_01"
+      },
+      {
+        "page": 4,
+        "physical_page": 7,
+        "bookmark": "idx_new_cold_war_02"
+      },
+      {
+        "page": 8,
+        "physical_page": 10,
+        "bookmark": "idx_new_cold_war_03"
+      },
+      {
+        "page": 12,
+        "physical_page": 14,
+        "bookmark": "idx_new_cold_war_04"
+      },
+      {
+        "page": 15,
+        "physical_page": 17,
+        "bookmark": "idx_new_cold_war_05"
+      },
+      {
+        "page": 17,
+        "physical_page": 19,
+        "bookmark": "idx_new_cold_war_06"
+      },
+      {
+        "page": 25,
+        "physical_page": 26,
+        "bookmark": "idx_new_cold_war_07"
+      },
+      {
+        "page": 33,
+        "physical_page": 34,
+        "bookmark": "idx_new_cold_war_09"
+      },
+      {
+        "page": 43,
+        "physical_page": 43,
+        "bookmark": "idx_new_cold_war_11"
+      },
+      {
+        "page": 51,
+        "physical_page": 51,
+        "bookmark": "idx_new_cold_war_13"
+      },
+      {
+        "page": 58,
+        "physical_page": 58,
+        "bookmark": "idx_new_cold_war_14"
+      },
+      {
+        "page": 59,
+        "physical_page": 59,
+        "bookmark": "idx_new_cold_war_15"
+      },
+      {
+        "page": 65,
+        "physical_page": 65,
+        "bookmark": "idx_new_cold_war_16"
+      },
+      {
+        "page": 69,
+        "physical_page": 68,
+        "bookmark": "idx_new_cold_war_17"
+      },
+      {
+        "page": 72,
+        "physical_page": 71,
+        "bookmark": "idx_new_cold_war_18"
+      },
+      {
+        "page": 75,
+        "physical_page": 74,
+        "bookmark": "idx_new_cold_war_19"
+      },
+      {
+        "page": 79,
+        "physical_page": 78,
+        "bookmark": "idx_new_cold_war_20"
+      },
+      {
+        "page": 83,
+        "physical_page": 82,
+        "bookmark": "idx_new_cold_war_21"
+      },
+      {
+        "page": 86,
+        "physical_page": 85,
+        "bookmark": "idx_new_cold_war_22"
+      },
+      {
+        "page": 94,
+        "physical_page": 93,
+        "bookmark": "idx_new_cold_war_23"
+      }
+    ]
+  },
+  {
+    "term_id": "thucydides",
+    "label": "修昔底德陷阱",
+    "pages": [
+      {
+        "page": 3,
+        "physical_page": 6,
+        "bookmark": "idx_thucydides_01"
+      }
+    ]
+  },
+  {
+    "term_id": "disinformation",
+    "label": "虚假信息与信息战",
+    "pages": [
+      {
+        "page": 37,
+        "physical_page": 38,
+        "bookmark": "idx_disinformation_01"
+      },
+      {
+        "page": 57,
+        "physical_page": 57,
+        "bookmark": "idx_disinformation_02"
+      },
+      {
+        "page": 79,
+        "physical_page": 78,
+        "bookmark": "idx_disinformation_03"
+      },
+      {
+        "page": 98,
+        "physical_page": 97,
+        "bookmark": "idx_disinformation_04"
+      }
+    ]
+  },
+  {
+    "term_id": "asia_pacific",
+    "label": "亚太地区",
+    "pages": [
+      {
+        "page": 1,
+        "physical_page": 4,
+        "bookmark": "idx_asia_pacific_01"
+      },
+      {
+        "page": 11,
+        "physical_page": 13,
+        "bookmark": "idx_asia_pacific_02"
+      },
+      {
+        "page": 31,
+        "physical_page": 32,
+        "bookmark": "idx_asia_pacific_03"
+      },
+      {
+        "page": 53,
+        "physical_page": 53,
+        "bookmark": "idx_asia_pacific_04"
+      },
+      {
+        "page": 59,
+        "physical_page": 59,
+        "bookmark": "idx_asia_pacific_05"
+      },
+      {
+        "page": 94,
+        "physical_page": 93,
+        "bookmark": "idx_asia_pacific_06"
+      },
+      {
+        "page": 109,
+        "physical_page": 107,
+        "bookmark": "idx_asia_pacific_07"
+      }
+    ]
+  },
+  {
+    "term_id": "aiib",
+    "label": "亚洲基础设施投资银行（亚投行）",
+    "pages": [
+      {
+        "page": 89,
+        "physical_page": 88,
+        "bookmark": "idx_aiib_01"
+      },
+      {
+        "page": 105,
+        "physical_page": 104,
+        "bookmark": "idx_aiib_02"
+      }
+    ]
+  },
+  {
+    "term_id": "iran",
+    "label": "伊朗",
+    "pages": [
+      {
+        "page": 12,
+        "physical_page": 14,
+        "bookmark": "idx_iran_01"
+      },
+      {
+        "page": 47,
+        "physical_page": 47,
+        "bookmark": "idx_iran_02"
+      },
+      {
+        "page": 72,
+        "physical_page": 71,
+        "bookmark": "idx_iran_03"
+      },
+      {
+        "page": 89,
+        "physical_page": 88,
+        "bookmark": "idx_iran_04"
+      },
+      {
+        "page": 94,
+        "physical_page": 93,
+        "bookmark": "idx_iran_05"
+      }
+    ]
+  },
+  {
+    "term_id": "immigration",
+    "label": "移民",
+    "pages": [
+      {
+        "page": 16,
+        "physical_page": 18,
+        "bookmark": "idx_immigration_01"
+      },
+      {
+        "page": 38,
+        "physical_page": 39,
+        "bookmark": "idx_immigration_02"
+      },
+      {
+        "page": 76,
+        "physical_page": 75,
+        "bookmark": "idx_immigration_03"
+      },
+      {
+        "page": 94,
+        "physical_page": 93,
+        "bookmark": "idx_immigration_04"
+      }
+    ]
+  },
+  {
+    "term_id": "india",
+    "label": "印度",
+    "pages": [
+      {
+        "page": 9,
+        "physical_page": 11,
+        "bookmark": "idx_india_01"
+      },
+      {
+        "page": 15,
+        "physical_page": 17,
+        "bookmark": "idx_india_02"
+      },
+      {
+        "page": 40,
+        "physical_page": 41,
+        "bookmark": "idx_india_03"
+      },
+      {
+        "page": 49,
+        "physical_page": 49,
+        "bookmark": "idx_india_04"
+      },
+      {
+        "page": 66,
+        "physical_page": 66,
+        "bookmark": "idx_india_05"
+      },
+      {
+        "page": 69,
+        "physical_page": 68,
+        "bookmark": "idx_india_06"
+      },
+      {
+        "page": 78,
+        "physical_page": 77,
+        "bookmark": "idx_india_07"
+      },
+      {
+        "page": 88,
+        "physical_page": 87,
+        "bookmark": "idx_india_08"
+      },
+      {
+        "page": 98,
+        "physical_page": 97,
+        "bookmark": "idx_india_09"
+      }
+    ]
+  },
+  {
+    "term_id": "indonesia",
+    "label": "印度尼西亚",
+    "pages": [
+      {
+        "page": 62,
+        "physical_page": 62,
+        "bookmark": "idx_indonesia_01"
+      },
+      {
+        "page": 69,
+        "physical_page": 68,
+        "bookmark": "idx_indonesia_02"
+      },
+      {
+        "page": 91,
+        "physical_page": 90,
+        "bookmark": "idx_indonesia_03"
+      },
+      {
+        "page": 106,
+        "physical_page": 105,
+        "bookmark": "idx_indonesia_04"
+      }
+    ]
+  },
+  {
+    "term_id": "indo_pacific",
+    "label": "印太地区",
+    "pages": [
+      {
+        "page": 51,
+        "physical_page": 51,
+        "bookmark": "idx_indo_pacific_01"
+      },
+      {
+        "page": 99,
+        "physical_page": 98,
+        "bookmark": "idx_indo_pacific_02"
+      }
+    ]
+  },
+  {
+    "term_id": "uk",
+    "label": "英国",
+    "pages": [
+      {
+        "page": 3,
+        "physical_page": 6,
+        "bookmark": "idx_uk_01"
+      },
+      {
+        "page": 15,
+        "physical_page": 17,
+        "bookmark": "idx_uk_02"
+      },
+      {
+        "page": 26,
+        "physical_page": 27,
+        "bookmark": "idx_uk_03"
+      },
+      {
+        "page": 38,
+        "physical_page": 39,
+        "bookmark": "idx_uk_04"
+      },
+      {
+        "page": 44,
+        "physical_page": 44,
+        "bookmark": "idx_uk_05"
+      },
+      {
+        "page": 51,
+        "physical_page": 51,
+        "bookmark": "idx_uk_06"
+      },
+      {
+        "page": 65,
+        "physical_page": 65,
+        "bookmark": "idx_uk_07"
+      },
+      {
+        "page": 69,
+        "physical_page": 68,
+        "bookmark": "idx_uk_08"
+      },
+      {
+        "page": 80,
+        "physical_page": 79,
+        "bookmark": "idx_uk_09"
+      },
+      {
+        "page": 84,
+        "physical_page": 83,
+        "bookmark": "idx_uk_10"
+      },
+      {
+        "page": 95,
+        "physical_page": 94,
+        "bookmark": "idx_uk_11"
+      }
+    ]
+  },
+  {
+    "term_id": "chatham",
+    "label": "英国皇家国际事务研究所（查塔姆研究所）",
+    "pages": [
+      {
+        "page": 3,
+        "physical_page": 6,
+        "bookmark": "idx_chatham_01"
+      },
+      {
+        "page": 113,
+        "physical_page": 110,
+        "bookmark": "idx_chatham_02"
+      }
+    ]
+  },
+  {
+    "term_id": "friend_shoring",
+    "label": "友岸外包",
+    "pages": [
+      {
+        "page": 66,
+        "physical_page": 66,
+        "bookmark": "idx_friend_shoring_01"
+      }
+    ]
+  },
+  {
+    "term_id": "vietnam",
+    "label": "越南",
+    "pages": [
+      {
+        "page": 12,
+        "physical_page": 14,
+        "bookmark": "idx_vietnam_01"
+      },
+      {
+        "page": 16,
+        "physical_page": 18,
+        "bookmark": "idx_vietnam_02"
+      },
+      {
+        "page": 49,
+        "physical_page": 49,
+        "bookmark": "idx_vietnam_03"
+      },
+      {
+        "page": 62,
+        "physical_page": 62,
+        "bookmark": "idx_vietnam_04"
+      },
+      {
+        "page": 73,
+        "physical_page": 72,
+        "bookmark": "idx_vietnam_05"
+      },
+      {
+        "page": 84,
+        "physical_page": 83,
+        "bookmark": "idx_vietnam_06"
+      },
+      {
+        "page": 95,
+        "physical_page": 94,
+        "bookmark": "idx_vietnam_07"
+      }
+    ]
+  },
+  {
+    "term_id": "zelensky",
+    "label": "泽连斯基",
+    "pages": [
+      {
+        "page": 38,
+        "physical_page": 39,
+        "bookmark": "idx_zelensky_01"
+      }
+    ]
+  },
+  {
+    "term_id": "strategic_comp",
+    "label": "战略竞争",
+    "pages": [
+      {
+        "page": 23,
+        "physical_page": 25,
+        "bookmark": "idx_strategic_comp_01"
+      },
+      {
+        "page": 86,
+        "physical_page": 85,
+        "bookmark": "idx_strategic_comp_02"
+      },
+      {
+        "page": 100,
+        "physical_page": 99,
+        "bookmark": "idx_strategic_comp_03"
+      },
+      {
+        "page": 110,
+        "physical_page": 108,
+        "bookmark": "idx_strategic_comp_04"
+      }
+    ]
+  },
+  {
+    "term_id": "middle_east",
+    "label": "中东",
+    "pages": [
+      {
+        "page": 12,
+        "physical_page": 14,
+        "bookmark": "idx_middle_east_01"
+      },
+      {
+        "page": 18,
+        "physical_page": 20,
+        "bookmark": "idx_middle_east_02"
+      },
+      {
+        "page": 34,
+        "physical_page": 35,
+        "bookmark": "idx_middle_east_03"
+      },
+      {
+        "page": 47,
+        "physical_page": 47,
+        "bookmark": "idx_middle_east_04"
+      },
+      {
+        "page": 55,
+        "physical_page": 55,
+        "bookmark": "idx_middle_east_05"
+      },
+      {
+        "page": 69,
+        "physical_page": 68,
+        "bookmark": "idx_middle_east_06"
+      },
+      {
+        "page": 87,
+        "physical_page": 86,
+        "bookmark": "idx_middle_east_07"
+      },
+      {
+        "page": 94,
+        "physical_page": 93,
+        "bookmark": "idx_middle_east_08"
+      }
+    ]
+  },
+  {
+    "term_id": "china",
+    "label": "中国",
+    "pages": [
+      {
+        "page": 1,
+        "physical_page": 4,
+        "bookmark": "idx_china_01"
+      },
+      {
+        "page": 7,
+        "physical_page": 9,
+        "bookmark": "idx_china_03"
+      },
+      {
+        "page": 8,
+        "physical_page": 10,
+        "bookmark": "idx_china_04"
+      },
+      {
+        "page": 15,
+        "physical_page": 17,
+        "bookmark": "idx_china_05"
+      },
+      {
+        "page": 25,
+        "physical_page": 26,
+        "bookmark": "idx_china_07"
+      },
+      {
+        "page": 27,
+        "physical_page": 28,
+        "bookmark": "idx_china_08"
+      },
+      {
+        "page": 33,
+        "physical_page": 34,
+        "bookmark": "idx_china_09"
+      },
+      {
+        "page": 43,
+        "physical_page": 43,
+        "bookmark": "idx_china_11"
+      },
+      {
+        "page": 51,
+        "physical_page": 51,
+        "bookmark": "idx_china_13"
+      },
+      {
+        "page": 59,
+        "physical_page": 59,
+        "bookmark": "idx_china_15"
+      },
+      {
+        "page": 69,
+        "physical_page": 68,
+        "bookmark": "idx_china_17"
+      },
+      {
+        "page": 70,
+        "physical_page": 69,
+        "bookmark": "idx_china_18"
+      },
+      {
+        "page": 77,
+        "physical_page": 76,
+        "bookmark": "idx_china_19"
+      },
+      {
+        "page": 83,
+        "physical_page": 82,
+        "bookmark": "idx_china_21"
+      },
+      {
+        "page": 84,
+        "physical_page": 83,
+        "bookmark": "idx_china_22"
+      },
+      {
+        "page": 93,
+        "physical_page": 92,
+        "bookmark": "idx_china_23"
+      }
+    ]
+  },
+  {
+    "term_id": "ccp",
+    "label": "中国共产党",
+    "pages": [
+      {
+        "page": 1,
+        "physical_page": 4,
+        "bookmark": "idx_ccp_01"
+      },
+      {
+        "page": 9,
+        "physical_page": 11,
+        "bookmark": "idx_ccp_02"
+      },
+      {
+        "page": 23,
+        "physical_page": 25,
+        "bookmark": "idx_ccp_03"
+      },
+      {
+        "page": 44,
+        "physical_page": 44,
+        "bookmark": "idx_ccp_04"
+      },
+      {
+        "page": 54,
+        "physical_page": 54,
+        "bookmark": "idx_ccp_05"
+      },
+      {
+        "page": 60,
+        "physical_page": 60,
+        "bookmark": "idx_ccp_06"
+      },
+      {
+        "page": 79,
+        "physical_page": 78,
+        "bookmark": "idx_ccp_07"
+      },
+      {
+        "page": 93,
+        "physical_page": 92,
+        "bookmark": "idx_ccp_08"
+      },
+      {
+        "page": 109,
+        "physical_page": 107,
+        "bookmark": "idx_ccp_09"
+      }
+    ]
+  },
+  {
+    "term_id": "pla",
+    "label": "中国人民解放军",
+    "pages": [
+      {
+        "page": 1,
+        "physical_page": 4,
+        "bookmark": "idx_pla_01"
+      },
+      {
+        "page": 11,
+        "physical_page": 13,
+        "bookmark": "idx_pla_02"
+      },
+      {
+        "page": 54,
+        "physical_page": 54,
+        "bookmark": "idx_pla_03"
+      }
+    ]
+  },
+  {
+    "term_id": "central_asia",
+    "label": "中亚",
+    "pages": [
+      {
+        "page": 12,
+        "physical_page": 14,
+        "bookmark": "idx_central_asia_01"
+      },
+      {
+        "page": 34,
+        "physical_page": 35,
+        "bookmark": "idx_central_asia_02"
+      },
+      {
+        "page": 77,
+        "physical_page": 76,
+        "bookmark": "idx_central_asia_03"
+      }
+    ]
+  },
+  {
+    "term_id": "liberal_demo",
+    "label": "自由民主制度",
+    "pages": [
+      {
+        "page": 3,
+        "physical_page": 6,
+        "bookmark": "idx_liberal_demo_01"
+      },
+      {
+        "page": 7,
+        "physical_page": 9,
+        "bookmark": "idx_liberal_demo_02"
+      },
+      {
+        "page": 27,
+        "physical_page": 28,
+        "bookmark": "idx_liberal_demo_03"
+      },
+      {
+        "page": 45,
+        "physical_page": 45,
+        "bookmark": "idx_liberal_demo_04"
+      },
+      {
+        "page": 58,
+        "physical_page": 58,
+        "bookmark": "idx_liberal_demo_05"
+      },
+      {
+        "page": 66,
+        "physical_page": 66,
+        "bookmark": "idx_liberal_demo_06"
+      },
+      {
+        "page": 80,
+        "physical_page": 79,
+        "bookmark": "idx_liberal_demo_07"
+      },
+      {
+        "page": 88,
+        "physical_page": 87,
+        "bookmark": "idx_liberal_demo_08"
+      },
+      {
+        "page": 94,
+        "physical_page": 93,
+        "bookmark": "idx_liberal_demo_09"
+      },
+      {
+        "page": 109,
+        "physical_page": 107,
+        "bookmark": "idx_liberal_demo_10"
+      }
+    ]
+  },
+  {
+    "term_id": "liberal_order",
+    "label": "自由主义国际秩序",
+    "pages": [
+      {
+        "page": 81,
+        "physical_page": 80,
+        "bookmark": "idx_liberal_order_01"
+      },
+      {
+        "page": 86,
+        "physical_page": 85,
+        "bookmark": "idx_liberal_order_02"
+      }
+    ]
+  }
+]

@@ -1,0 +1,99 @@
+{
+  "segments_total": 142,
+  "translatable_segments": 130,
+  "translations_loaded": 130,
+  "duplicates": [],
+  "missing": [],
+  "extra": [],
+  "empty": [],
+  "numeric_warnings": [
+    {
+      "id": "ch01-s0005",
+      "missing_source_number_occurrences": {
+        "800": 1,
+        "200": 1
+      }
+    },
+    {
+      "id": "ch01-s0020",
+      "missing_source_number_occurrences": {
+        "1980": 1
+      }
+    },
+    {
+      "id": "ch01-s0052",
+      "missing_source_number_occurrences": {
+        "60": 1,
+        "30": 1,
+        "1990": 1
+      }
+    },
+    {
+      "id": "ch01-s0074",
+      "missing_source_number_occurrences": {
+        "2": 1
+      }
+    },
+    {
+      "id": "ch01-s0082",
+      "missing_source_number_occurrences": {
+        "2": 1,
+        "3": 1
+      }
+    },
+    {
+      "id": "ch01-s0083",
+      "missing_source_number_occurrences": {
+        "5": 1
+      }
+    },
+    {
+      "id": "ch01-s0087",
+      "missing_source_number_occurrences": {
+        "2": 1
+      }
+    },
+    {
+      "id": "ch01-s0088",
+      "missing_source_number_occurrences": {
+        "3": 1
+      }
+    },
+    {
+      "id": "ch01-s0091",
+      "missing_source_number_occurrences": {
+        "3": 1
+      }
+    },
+    {
+      "id": "ch01-s0092",
+      "missing_source_number_occurrences": {
+        "8": 1
+      }
+    },
+    {
+      "id": "ch01-s0095",
+      "missing_source_number_occurrences": {
+        "4": 1
+      }
+    },
+    {
+      "id": "ch01-s0112",
+      "missing_source_number_occurrences": {
+        "19": 1
+      }
+    },
+    {
+      "id": "ch01-s0119",
+      "missing_source_number_occurrences": {
+        "2": 1,
+        "1.5": 1
+      }
+    }
+  ],
+  "bracket_warnings": [],
+  "status_counts": {
+    "draft": 130,
+    "excluded": 12
+  }
+}

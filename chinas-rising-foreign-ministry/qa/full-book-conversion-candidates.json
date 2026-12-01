@@ -1,0 +1,7433 @@
+[
+  {
+    "id": "front-s0041",
+    "hyphen_candidates": [
+      {
+        "display": "elec- tronic",
+        "joined": "electronic"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "front-s0057",
+    "hyphen_candidates": [
+      {
+        "display": "impor- tantly",
+        "joined": "importantly"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "front-s0058",
+    "hyphen_candidates": [
+      {
+        "display": "Depart- ment",
+        "joined": "Department"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "front-s0059",
+    "hyphen_candidates": [
+      {
+        "display": "Teach- ing",
+        "joined": "Teaching"
+      },
+      {
+        "display": "Af- fairs",
+        "joined": "Affairs"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "front-s0061",
+    "hyphen_candidates": [
+      {
+        "display": "Pe- terson",
+        "joined": "Peterson"
+      },
+      {
+        "display": "through- out",
+        "joined": "throughout"
+      },
+      {
+        "display": "feed- back",
+        "joined": "feedback"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "front-s0063",
+    "hyphen_candidates": [
+      {
+        "display": "sociol- ogy",
+        "joined": "sociology"
+      },
+      {
+        "display": "sociolo- gist",
+        "joined": "sociologist"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "front-s0064",
+    "hyphen_candidates": [
+      {
+        "display": "fan- tastic",
+        "joined": "fantastic"
+      },
+      {
+        "display": "pos- sible",
+        "joined": "possible"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "intro-s0004",
+    "hyphen_candidates": [
+      {
+        "display": "Ac- tually",
+        "joined": "Actually"
+      },
+      {
+        "display": "con- trast",
+        "joined": "contrast"
+      },
+      {
+        "display": "bench- mark",
+        "joined": "benchmark"
+      },
+      {
+        "display": "un- problematized",
+        "joined": "unproblematized"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "intro-s0006",
+    "hyphen_candidates": [
+      {
+        "display": "phe- nomena",
+        "joined": "phenomena"
+      },
+      {
+        "display": "run- ning",
+        "joined": "running"
+      },
+      {
+        "display": "al- legedly",
+        "joined": "allegedly"
+      },
+      {
+        "display": "insist- ing",
+        "joined": "insisting"
+      },
+      {
+        "display": "as- sertive",
+        "joined": "assertive"
+      }
+    ],
+    "digit_letter_candidates": [
+      "20I6",
+      "20I4",
+      "20I2",
+      "20I4",
+      "20I2",
+      "20I5",
+      "20I6",
+      "20I8",
+      "29I",
+      "202I",
+      "202I"
+    ]
+  },
+  {
+    "id": "intro-s0007",
+    "hyphen_candidates": [
+      {
+        "display": "de- scribe",
+        "joined": "describe"
+      },
+      {
+        "display": "Chi- nese",
+        "joined": "Chinese"
+      }
+    ],
+    "digit_letter_candidates": [
+      "20I3",
+      "20I5",
+      "I55",
+      "I56",
+      "20I4"
+    ]
+  },
+  {
+    "id": "intro-s0009",
+    "hyphen_candidates": [
+      {
+        "display": "ex- tract",
+        "joined": "extract"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "intro-s0010",
+    "hyphen_candidates": [
+      {
+        "display": "di- plomacy",
+        "joined": "diplomacy"
+      },
+      {
+        "display": "diplo- mat",
+        "joined": "diplomat"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "intro-s0011",
+    "hyphen_candidates": [
+      {
+        "display": "assertive- ness",
+        "joined": "assertiveness"
+      },
+      {
+        "display": "espe- cially",
+        "joined": "especially"
+      },
+      {
+        "display": "ques- tions",
+        "joined": "questions"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "intro-s0013",
+    "hyphen_candidates": [
+      {
+        "display": "contradic- tory",
+        "joined": "contradictory"
+      },
+      {
+        "display": "as- sertiveness",
+        "joined": "assertiveness"
+      },
+      {
+        "display": "mischarac- terizations",
+        "joined": "mischaracterizations"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "intro-s0014",
+    "hyphen_candidates": [
+      {
+        "display": "pre- cedes",
+        "joined": "precedes"
+      },
+      {
+        "display": "dissatisfac- tion",
+        "joined": "dissatisfaction"
+      },
+      {
+        "display": "econ- omy",
+        "joined": "economy"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "intro-s0015",
+    "hyphen_candidates": [
+      {
+        "display": "liber- alist",
+        "joined": "liberalist"
+      },
+      {
+        "display": "di- plomacy",
+        "joined": "diplomacy"
+      },
+      {
+        "display": "indica- tions",
+        "joined": "indications"
+      },
+      {
+        "display": "geog- raphies",
+        "joined": "geographies"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "intro-s0016",
+    "hyphen_candidates": [
+      {
+        "display": "lit- erature",
+        "joined": "literature"
+      },
+      {
+        "display": "state- centric",
+        "joined": "statecentric"
+      },
+      {
+        "display": "organiza- tions",
+        "joined": "organizations"
+      },
+      {
+        "display": "reali- ties",
+        "joined": "realities"
+      },
+      {
+        "display": "ac- tivity",
+        "joined": "activity"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "intro-s0017",
+    "hyphen_candidates": [
+      {
+        "display": "ac- counts",
+        "joined": "accounts"
+      },
+      {
+        "display": "ac- tions",
+        "joined": "actions"
+      },
+      {
+        "display": "di- plomacy",
+        "joined": "diplomacy"
+      },
+      {
+        "display": "dif- ficult",
+        "joined": "difficult"
+      },
+      {
+        "display": "Nonethe- less",
+        "joined": "Nonetheless"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "intro-s0019",
+    "hyphen_candidates": [
+      {
+        "display": "ten- dency",
+        "joined": "tendency"
+      },
+      {
+        "display": "game- playing",
+        "joined": "gameplaying"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "intro-s0020",
+    "hyphen_candidates": [
+      {
+        "display": "the- oretical",
+        "joined": "theoretical"
+      },
+      {
+        "display": "inter- vening",
+        "joined": "intervening"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "intro-s0021",
+    "hyphen_candidates": [
+      {
+        "display": "Jin- ping",
+        "joined": "Jinping"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "intro-s0023",
+    "hyphen_candidates": [
+      {
+        "display": "chap- ters",
+        "joined": "chapters"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "intro-s0024",
+    "hyphen_candidates": [
+      {
+        "display": "Bres- lin",
+        "joined": "Breslin"
+      },
+      {
+        "display": "fac- tors",
+        "joined": "factors"
+      },
+      {
+        "display": "re- lying",
+        "joined": "relying"
+      },
+      {
+        "display": "ve- hicle",
+        "joined": "vehicle"
+      },
+      {
+        "display": "audi- ences",
+        "joined": "audiences"
+      },
+      {
+        "display": "at- tack",
+        "joined": "attack"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "intro-s0026",
+    "hyphen_candidates": [
+      {
+        "display": "For- eign",
+        "joined": "Foreign"
+      },
+      {
+        "display": "conse- quential",
+        "joined": "consequential"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "intro-s0028",
+    "hyphen_candidates": [
+      {
+        "display": "diplo- macy",
+        "joined": "diplomacy"
+      },
+      {
+        "display": "Austra- lia",
+        "joined": "Australia"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "intro-s0029",
+    "hyphen_candidates": [
+      {
+        "display": "in- transigence",
+        "joined": "intransigence"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "intro-s0030",
+    "hyphen_candidates": [
+      {
+        "display": "complicat- ing",
+        "joined": "complicating"
+      },
+      {
+        "display": "pur- poses",
+        "joined": "purposes"
+      },
+      {
+        "display": "high- light",
+        "joined": "highlight"
+      },
+      {
+        "display": "down- grading",
+        "joined": "downgrading"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "intro-s0033",
+    "hyphen_candidates": [
+      {
+        "display": "arti- fact",
+        "joined": "artifact"
+      },
+      {
+        "display": "Addition- ally",
+        "joined": "Additionally"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "intro-s0035",
+    "hyphen_candidates": [
+      {
+        "display": "spe- cific",
+        "joined": "specific"
+      },
+      {
+        "display": "con- scious",
+        "joined": "conscious"
+      },
+      {
+        "display": "communica- tive",
+        "joined": "communicative"
+      },
+      {
+        "display": "commonsensi- cal",
+        "joined": "commonsensical"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "intro-s0036",
+    "hyphen_candidates": [
+      {
+        "display": "struc- tures",
+        "joined": "structures"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "intro-s0037",
+    "hyphen_candidates": [
+      {
+        "display": "inher- ent",
+        "joined": "inherent"
+      },
+      {
+        "display": "commit- ment",
+        "joined": "commitment"
+      },
+      {
+        "display": "epiphe- nomenal",
+        "joined": "epiphenomenal"
+      },
+      {
+        "display": "contem- porary",
+        "joined": "contemporary"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "intro-s0038",
+    "hyphen_candidates": [
+      {
+        "display": "theoreti- cal",
+        "joined": "theoretical"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "intro-s0039",
+    "hyphen_candidates": [
+      {
+        "display": "be- cause",
+        "joined": "because"
+      },
+      {
+        "display": "in- creases",
+        "joined": "increases"
+      },
+      {
+        "display": "de- cline",
+        "joined": "decline"
+      },
+      {
+        "display": "under- stood",
+        "joined": "understood"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "intro-s0042",
+    "hyphen_candidates": [
+      {
+        "display": "empir- ical",
+        "joined": "empirical"
+      },
+      {
+        "display": "Further- more",
+        "joined": "Furthermore"
+      },
+      {
+        "display": "re- ports",
+        "joined": "reports"
+      },
+      {
+        "display": "insti- gated",
+        "joined": "instigated"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "intro-s0044",
+    "hyphen_candidates": [
+      {
+        "display": "em- pirics",
+        "joined": "empirics"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "intro-s0046",
+    "hyphen_candidates": [
+      {
+        "display": "represen- tational",
+        "joined": "representational"
+      },
+      {
+        "display": "con- structed",
+        "joined": "constructed"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "intro-s0047",
+    "hyphen_candidates": [
+      {
+        "display": "transna- tional",
+        "joined": "transnational"
+      },
+      {
+        "display": "Chi- nese",
+        "joined": "Chinese"
+      },
+      {
+        "display": "dip- lomats",
+        "joined": "diplomats"
+      },
+      {
+        "display": "Chi- nese",
+        "joined": "Chinese"
+      },
+      {
+        "display": "in- vestigation",
+        "joined": "investigation"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "intro-s0048",
+    "hyphen_candidates": [
+      {
+        "display": "increas- ingly",
+        "joined": "increasingly"
+      },
+      {
+        "display": "dip- lomats",
+        "joined": "diplomats"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "intro-n0005",
+    "hyphen_candidates": [
+      {
+        "display": "con- struction",
+        "joined": "construction"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch01-s0053",
+    "hyphen_candidates": [
+      {
+        "display": "rule- and",
+        "joined": "ruleand"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch01-s0057",
+    "hyphen_candidates": [
+      {
+        "display": "psychology- or",
+        "joined": "psychologyor"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0006",
+    "hyphen_candidates": [
+      {
+        "display": "ele- vation",
+        "joined": "elevation"
+      },
+      {
+        "display": "stem- ming",
+        "joined": "stemming"
+      },
+      {
+        "display": "coordi- nated",
+        "joined": "coordinated"
+      },
+      {
+        "display": "Administra- tive",
+        "joined": "Administrative"
+      }
+    ],
+    "digit_letter_candidates": [
+      "20I7",
+      "20I3",
+      "20I9",
+      "20I7",
+      "20I7"
+    ]
+  },
+  {
+    "id": "ch02-s0008",
+    "hyphen_candidates": [
+      {
+        "display": "diplo- macy",
+        "joined": "diplomacy"
+      },
+      {
+        "display": "as- sertive",
+        "joined": "assertive"
+      },
+      {
+        "display": "commu- nicative",
+        "joined": "communicative"
+      },
+      {
+        "display": "as- sertiveness",
+        "joined": "assertiveness"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0009",
+    "hyphen_candidates": [
+      {
+        "display": "Cana- dian",
+        "joined": "Canadian"
+      },
+      {
+        "display": "state- ments",
+        "joined": "statements"
+      },
+      {
+        "display": "concret- ized",
+        "joined": "concretized"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0010",
+    "hyphen_candidates": [
+      {
+        "display": "enlarge- ment",
+        "joined": "enlargement"
+      },
+      {
+        "display": "men- tioned",
+        "joined": "mentioned"
+      },
+      {
+        "display": "pur- ported",
+        "joined": "purported"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0014",
+    "hyphen_candidates": [
+      {
+        "display": "com- munication",
+        "joined": "communication"
+      },
+      {
+        "display": "asser- tiveness",
+        "joined": "assertiveness"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0015",
+    "hyphen_candidates": [
+      {
+        "display": "Bres- lin",
+        "joined": "Breslin"
+      },
+      {
+        "display": "in- vestments",
+        "joined": "investments"
+      },
+      {
+        "display": "be- tween",
+        "joined": "between"
+      },
+      {
+        "display": "Com- mission",
+        "joined": "Commission"
+      },
+      {
+        "display": "Min- istry",
+        "joined": "Ministry"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0016",
+    "hyphen_candidates": [
+      {
+        "display": "coordina- tor",
+        "joined": "coordinator"
+      },
+      {
+        "display": "leader- ship",
+        "joined": "leadership"
+      },
+      {
+        "display": "deci- sions",
+        "joined": "decisions"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0017",
+    "hyphen_candidates": [
+      {
+        "display": "be- tween",
+        "joined": "between"
+      },
+      {
+        "display": "yield- ing",
+        "joined": "yielding"
+      },
+      {
+        "display": "sec- ondary",
+        "joined": "secondary"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0019",
+    "hyphen_candidates": [
+      {
+        "display": "show- ing",
+        "joined": "showing"
+      },
+      {
+        "display": "au- thoritative",
+        "joined": "authoritative"
+      },
+      {
+        "display": "com- ments",
+        "joined": "comments"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0020",
+    "hyphen_candidates": [
+      {
+        "display": "communica- tion",
+        "joined": "communication"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0022",
+    "hyphen_candidates": [
+      {
+        "display": "formal- ized",
+        "joined": "formalized"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0023",
+    "hyphen_candidates": [
+      {
+        "display": "impli- cation",
+        "joined": "implication"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0025",
+    "hyphen_candidates": [
+      {
+        "display": "com- monly",
+        "joined": "commonly"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0026",
+    "hyphen_candidates": [
+      {
+        "display": "on- wards",
+        "joined": "onwards"
+      },
+      {
+        "display": "minis- try",
+        "joined": "ministry"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0028",
+    "hyphen_candidates": [
+      {
+        "display": "In- terviewee",
+        "joined": "Interviewee"
+      },
+      {
+        "display": "work- load",
+        "joined": "workload"
+      },
+      {
+        "display": "coun- seling",
+        "joined": "counseling"
+      }
+    ],
+    "digit_letter_candidates": [
+      "I6",
+      "20I8"
+    ]
+  },
+  {
+    "id": "ch02-s0029",
+    "hyphen_candidates": [
+      {
+        "display": "impor- tance",
+        "joined": "importance"
+      },
+      {
+        "display": "cor- porate",
+        "joined": "corporate"
+      },
+      {
+        "display": "counsel- ing",
+        "joined": "counseling"
+      },
+      {
+        "display": "internation- alisation",
+        "joined": "internationalisation"
+      },
+      {
+        "display": "representa- tion",
+        "joined": "representation"
+      }
+    ],
+    "digit_letter_candidates": [
+      "20I5",
+      "200I",
+      "I30"
+    ]
+  },
+  {
+    "id": "ch02-s0031",
+    "hyphen_candidates": [
+      {
+        "display": "inter- national",
+        "joined": "international"
+      },
+      {
+        "display": "person- ify",
+        "joined": "personify"
+      }
+    ],
+    "digit_letter_candidates": [
+      "20I6"
+    ]
+  },
+  {
+    "id": "ch02-s0033",
+    "hyphen_candidates": [
+      {
+        "display": "fur- ther",
+        "joined": "further"
+      }
+    ],
+    "digit_letter_candidates": [
+      "20I6",
+      "20I6",
+      "20I6"
+    ]
+  },
+  {
+    "id": "ch02-s0034",
+    "hyphen_candidates": [
+      {
+        "display": "un- pleasant",
+        "joined": "unpleasant"
+      },
+      {
+        "display": "en- amoured",
+        "joined": "enamoured"
+      },
+      {
+        "display": "activ- ity",
+        "joined": "activity"
+      },
+      {
+        "display": "diplo- macy",
+        "joined": "diplomacy"
+      },
+      {
+        "display": "diplo- mat",
+        "joined": "diplomat"
+      }
+    ],
+    "digit_letter_candidates": [
+      "20I6",
+      "20I6",
+      "20I7"
+    ]
+  },
+  {
+    "id": "ch02-s0035",
+    "hyphen_candidates": [
+      {
+        "display": "Some- times",
+        "joined": "Sometimes"
+      },
+      {
+        "display": "ex- pected",
+        "joined": "expected"
+      },
+      {
+        "display": "dif- ferent",
+        "joined": "different"
+      },
+      {
+        "display": "off- stage",
+        "joined": "offstage"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0038",
+    "hyphen_candidates": [
+      {
+        "display": "ges- ture",
+        "joined": "gesture"
+      },
+      {
+        "display": "diplo- matic",
+        "joined": "diplomatic"
+      },
+      {
+        "display": "dip- lomat",
+        "joined": "diplomat"
+      }
+    ],
+    "digit_letter_candidates": [
+      "15I"
+    ]
+  },
+  {
+    "id": "ch02-s0039",
+    "hyphen_candidates": [
+      {
+        "display": "profes- sional",
+        "joined": "professional"
+      },
+      {
+        "display": "communi- cation",
+        "joined": "communication"
+      }
+    ],
+    "digit_letter_candidates": [
+      "20I8"
+    ]
+  },
+  {
+    "id": "ch02-s0040",
+    "hyphen_candidates": [
+      {
+        "display": "dip- lomats",
+        "joined": "diplomats"
+      },
+      {
+        "display": "interna- tional",
+        "joined": "international"
+      },
+      {
+        "display": "unprofes- sional",
+        "joined": "unprofessional"
+      },
+      {
+        "display": "ofcommunica- tion",
+        "joined": "ofcommunication"
+      },
+      {
+        "display": "diplo- mats",
+        "joined": "diplomats"
+      }
+    ],
+    "digit_letter_candidates": [
+      "I7",
+      "20I7",
+      "I2",
+      "20I8"
+    ]
+  },
+  {
+    "id": "ch02-s0041",
+    "hyphen_candidates": [
+      {
+        "display": "In- terviewee",
+        "joined": "Interviewee"
+      }
+    ],
+    "digit_letter_candidates": [
+      "I3",
+      "20I7"
+    ]
+  },
+  {
+    "id": "ch02-s0042",
+    "hyphen_candidates": [],
+    "digit_letter_candidates": [
+      "20I8"
+    ]
+  },
+  {
+    "id": "ch02-s0045",
+    "hyphen_candidates": [],
+    "digit_letter_candidates": [
+      "20I7"
+    ]
+  },
+  {
+    "id": "ch02-s0047",
+    "hyphen_candidates": [
+      {
+        "display": "None- theless",
+        "joined": "Nonetheless"
+      },
+      {
+        "display": "ex- actly",
+        "joined": "exactly"
+      }
+    ],
+    "digit_letter_candidates": [
+      "20I6",
+      "I0",
+      "20I6",
+      "2I",
+      "20I7",
+      "I0",
+      "20I8"
+    ]
+  },
+  {
+    "id": "ch02-s0048",
+    "hyphen_candidates": [
+      {
+        "display": "for- eign",
+        "joined": "foreign"
+      },
+      {
+        "display": "hi- erarchy",
+        "joined": "hierarchy"
+      },
+      {
+        "display": "com- promise",
+        "joined": "compromise"
+      },
+      {
+        "display": "meet- ing",
+        "joined": "meeting"
+      },
+      {
+        "display": "dip- lomats",
+        "joined": "diplomats"
+      },
+      {
+        "display": "treat- ing",
+        "joined": "treating"
+      }
+    ],
+    "digit_letter_candidates": [
+      "I6",
+      "20I8",
+      "202I",
+      "202I",
+      "202I",
+      "202I"
+    ]
+  },
+  {
+    "id": "ch02-s0049",
+    "hyphen_candidates": [
+      {
+        "display": "pos- sible",
+        "joined": "possible"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0050",
+    "hyphen_candidates": [
+      {
+        "display": "ap- praisal",
+        "joined": "appraisal"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0052",
+    "hyphen_candidates": [
+      {
+        "display": "iter- ative",
+        "joined": "iterative"
+      },
+      {
+        "display": "communica- tion",
+        "joined": "communication"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0053",
+    "hyphen_candidates": [
+      {
+        "display": "sched- uled",
+        "joined": "scheduled"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0057",
+    "hyphen_candidates": [
+      {
+        "display": "Chi- nese",
+        "joined": "Chinese"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0058",
+    "hyphen_candidates": [
+      {
+        "display": "ofAr- bitration",
+        "joined": "ofArbitration"
+      },
+      {
+        "display": "ex- pressed",
+        "joined": "expressed"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0059",
+    "hyphen_candidates": [
+      {
+        "display": "Min- isters",
+        "joined": "Ministers"
+      },
+      {
+        "display": "For- eign",
+        "joined": "Foreign"
+      },
+      {
+        "display": "state- ment",
+        "joined": "statement"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0060",
+    "hyphen_candidates": [
+      {
+        "display": "representa- tives",
+        "joined": "representatives"
+      },
+      {
+        "display": "asser- tive",
+        "joined": "assertive"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0061",
+    "hyphen_candidates": [
+      {
+        "display": "Insti- tute",
+        "joined": "Institute"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0062",
+    "hyphen_candidates": [
+      {
+        "display": "embod- ied",
+        "joined": "embodied"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0063",
+    "hyphen_candidates": [
+      {
+        "display": "im- plementing",
+        "joined": "implementing"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0065",
+    "hyphen_candidates": [
+      {
+        "display": "com- munication",
+        "joined": "communication"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0066",
+    "hyphen_candidates": [
+      {
+        "display": "coun- tries",
+        "joined": "countries"
+      },
+      {
+        "display": "in- crease",
+        "joined": "increase"
+      },
+      {
+        "display": "par- ticularly",
+        "joined": "particularly"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0067",
+    "hyphen_candidates": [
+      {
+        "display": "internation- ally",
+        "joined": "internationally"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0069",
+    "hyphen_candidates": [
+      {
+        "display": "re- peated",
+        "joined": "repeated"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0070",
+    "hyphen_candidates": [
+      {
+        "display": "South- east",
+        "joined": "Southeast"
+      },
+      {
+        "display": "in- formation",
+        "joined": "information"
+      },
+      {
+        "display": "Al- though",
+        "joined": "Although"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0071",
+    "hyphen_candidates": [
+      {
+        "display": "ex- ercise",
+        "joined": "exercise"
+      },
+      {
+        "display": "IR- and",
+        "joined": "IRand"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0074",
+    "hyphen_candidates": [
+      {
+        "display": "per- sonal",
+        "joined": "personal"
+      },
+      {
+        "display": "sedi- mented",
+        "joined": "sedimented"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0076",
+    "hyphen_candidates": [
+      {
+        "display": "Sin- gapore",
+        "joined": "Singapore"
+      },
+      {
+        "display": "Sin- gapore",
+        "joined": "Singapore"
+      },
+      {
+        "display": "Singa- pore",
+        "joined": "Singapore"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0077",
+    "hyphen_candidates": [
+      {
+        "display": "Sin- gapore",
+        "joined": "Singapore"
+      },
+      {
+        "display": "im- munity",
+        "joined": "immunity"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0079",
+    "hyphen_candidates": [
+      {
+        "display": "sei- zure",
+        "joined": "seizure"
+      },
+      {
+        "display": "communi- cation",
+        "joined": "communication"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0080",
+    "hyphen_candidates": [
+      {
+        "display": "dis- cuss",
+        "joined": "discuss"
+      },
+      {
+        "display": "appear- ance",
+        "joined": "appearance"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0081",
+    "hyphen_candidates": [
+      {
+        "display": "mil- itary",
+        "joined": "military"
+      },
+      {
+        "display": "imple- mentation",
+        "joined": "implementation"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0082",
+    "hyphen_candidates": [
+      {
+        "display": "cer- tainly",
+        "joined": "certainly"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0084",
+    "hyphen_candidates": [
+      {
+        "display": "Minis- try",
+        "joined": "Ministry"
+      },
+      {
+        "display": "advanc- ing",
+        "joined": "advancing"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0085",
+    "hyphen_candidates": [
+      {
+        "display": "imple- menters",
+        "joined": "implementers"
+      },
+      {
+        "display": "represen- tative",
+        "joined": "representative"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0086",
+    "hyphen_candidates": [
+      {
+        "display": "im- plementing",
+        "joined": "implementing"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0087",
+    "hyphen_candidates": [],
+    "digit_letter_candidates": [
+      "20I8"
+    ]
+  },
+  {
+    "id": "ch02-s0088",
+    "hyphen_candidates": [
+      {
+        "display": "litera- ture",
+        "joined": "literature"
+      },
+      {
+        "display": "Common- wealth",
+        "joined": "Commonwealth"
+      },
+      {
+        "display": "govern- ment",
+        "joined": "government"
+      }
+    ],
+    "digit_letter_candidates": [
+      "I6",
+      "20I8"
+    ]
+  },
+  {
+    "id": "ch02-s0089",
+    "hyphen_candidates": [
+      {
+        "display": "com- pelling",
+        "joined": "compelling"
+      },
+      {
+        "display": "deci- sion",
+        "joined": "decision"
+      }
+    ],
+    "digit_letter_candidates": [
+      "20I7"
+    ]
+  },
+  {
+    "id": "ch02-s0090",
+    "hyphen_candidates": [
+      {
+        "display": "en- tangled",
+        "joined": "entangled"
+      },
+      {
+        "display": "var- ious",
+        "joined": "various"
+      },
+      {
+        "display": "pro- ductive",
+        "joined": "productive"
+      }
+    ],
+    "digit_letter_candidates": [
+      "20I7",
+      "20I7",
+      "I66",
+      "I67"
+    ]
+  },
+  {
+    "id": "ch02-s0093",
+    "hyphen_candidates": [
+      {
+        "display": "sepa- rate",
+        "joined": "separate"
+      },
+      {
+        "display": "co- ordinating",
+        "joined": "coordinating"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0094",
+    "hyphen_candidates": [
+      {
+        "display": "cooper- ation",
+        "joined": "cooperation"
+      },
+      {
+        "display": "evi- dence",
+        "joined": "evidence"
+      },
+      {
+        "display": "per- sonal",
+        "joined": "personal"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0096",
+    "hyphen_candidates": [
+      {
+        "display": "com- petently",
+        "joined": "competently"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0097",
+    "hyphen_candidates": [
+      {
+        "display": "exam- ple",
+        "joined": "example"
+      },
+      {
+        "display": "Al- brecht",
+        "joined": "Albrecht"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0098",
+    "hyphen_candidates": [
+      {
+        "display": "corpo- rate",
+        "joined": "corporate"
+      },
+      {
+        "display": "toprac- tice",
+        "joined": "topractice"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0099",
+    "hyphen_candidates": [
+      {
+        "display": "diplo- mats",
+        "joined": "diplomats"
+      },
+      {
+        "display": "communica- tion",
+        "joined": "communication"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0101",
+    "hyphen_candidates": [
+      {
+        "display": "per- sonal",
+        "joined": "personal"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0102",
+    "hyphen_candidates": [
+      {
+        "display": "con- sternation",
+        "joined": "consternation"
+      },
+      {
+        "display": "clar- ify",
+        "joined": "clarify"
+      },
+      {
+        "display": "internation- ally",
+        "joined": "internationally"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0103",
+    "hyphen_candidates": [
+      {
+        "display": "dis- cipline",
+        "joined": "discipline"
+      },
+      {
+        "display": "surveil- lance",
+        "joined": "surveillance"
+      },
+      {
+        "display": "wa- tertight",
+        "joined": "watertight"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0105",
+    "hyphen_candidates": [
+      {
+        "display": "con- duct",
+        "joined": "conduct"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0106",
+    "hyphen_candidates": [
+      {
+        "display": "assump- tions",
+        "joined": "assumptions"
+      },
+      {
+        "display": "dip- lomatic",
+        "joined": "diplomatic"
+      },
+      {
+        "display": "transgres- sions",
+        "joined": "transgressions"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0107",
+    "hyphen_candidates": [
+      {
+        "display": "inten- sity",
+        "joined": "intensity"
+      },
+      {
+        "display": "observa- tions",
+        "joined": "observations"
+      },
+      {
+        "display": "tra- ditionally",
+        "joined": "traditionally"
+      },
+      {
+        "display": "per- sonal",
+        "joined": "personal"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0108",
+    "hyphen_candidates": [
+      {
+        "display": "govern- ments",
+        "joined": "governments"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0113",
+    "hyphen_candidates": [
+      {
+        "display": "Chi- nese",
+        "joined": "Chinese"
+      },
+      {
+        "display": "total- izing",
+        "joined": "totalizing"
+      },
+      {
+        "display": "dip- lomatic",
+        "joined": "diplomatic"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0115",
+    "hyphen_candidates": [
+      {
+        "display": "exer- cise",
+        "joined": "exercise"
+      },
+      {
+        "display": "dip- lomat",
+        "joined": "diplomat"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0116",
+    "hyphen_candidates": [
+      {
+        "display": "representa- tional",
+        "joined": "representational"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0117",
+    "hyphen_candidates": [
+      {
+        "display": "abil- ity",
+        "joined": "ability"
+      },
+      {
+        "display": "ses- sions",
+        "joined": "sessions"
+      },
+      {
+        "display": "co- ordinate",
+        "joined": "coordinate"
+      },
+      {
+        "display": "coor- dinate",
+        "joined": "coordinate"
+      },
+      {
+        "display": "pro- fessional",
+        "joined": "professional"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0118",
+    "hyphen_candidates": [
+      {
+        "display": "ap- proach",
+        "joined": "approach"
+      },
+      {
+        "display": "in- sisted",
+        "joined": "insisted"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0119",
+    "hyphen_candidates": [
+      {
+        "display": "ri- gidity",
+        "joined": "rigidity"
+      },
+      {
+        "display": "de- livery",
+        "joined": "delivery"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-s0121",
+    "hyphen_candidates": [
+      {
+        "display": "indi- viduals",
+        "joined": "individuals"
+      },
+      {
+        "display": "re- treat",
+        "joined": "retreat"
+      },
+      {
+        "display": "diplo- macy",
+        "joined": "diplomacy"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-n0002",
+    "hyphen_candidates": [
+      {
+        "display": "war- riors",
+        "joined": "warriors"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-n0004",
+    "hyphen_candidates": [
+      {
+        "display": "over- performance",
+        "joined": "overperformance"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-n0005",
+    "hyphen_candidates": [
+      {
+        "display": "coordi- nating",
+        "joined": "coordinating"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-n0006",
+    "hyphen_candidates": [
+      {
+        "display": "well- known",
+        "joined": "wellknown"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-n0008",
+    "hyphen_candidates": [
+      {
+        "display": "af- fairs",
+        "joined": "affairs"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-n0023",
+    "hyphen_candidates": [
+      {
+        "display": "inci- dent",
+        "joined": "incident"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-n0026",
+    "hyphen_candidates": [
+      {
+        "display": "Phil- ippines",
+        "joined": "Philippines"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-n0031",
+    "hyphen_candidates": [
+      {
+        "display": "emer- gence",
+        "joined": "emergence"
+      },
+      {
+        "display": "preponder- ant",
+        "joined": "preponderant"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch02-n0041",
+    "hyphen_candidates": [
+      {
+        "display": "per- sonal",
+        "joined": "personal"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0005",
+    "hyphen_candidates": [
+      {
+        "display": "relation- ships",
+        "joined": "relationships"
+      },
+      {
+        "display": "ques- tion",
+        "joined": "question"
+      },
+      {
+        "display": "diplo- macy",
+        "joined": "diplomacy"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0006",
+    "hyphen_candidates": [
+      {
+        "display": "practi- tioners",
+        "joined": "practitioners"
+      }
+    ],
+    "digit_letter_candidates": [
+      "20I6",
+      "I43",
+      "I44",
+      "20I7"
+    ]
+  },
+  {
+    "id": "ch03-s0008",
+    "hyphen_candidates": [
+      {
+        "display": "cooper- ation",
+        "joined": "cooperation"
+      },
+      {
+        "display": "subse- quent",
+        "joined": "subsequent"
+      }
+    ],
+    "digit_letter_candidates": [
+      "2I"
+    ]
+  },
+  {
+    "id": "ch03-s0009",
+    "hyphen_candidates": [
+      {
+        "display": "How- ever",
+        "joined": "However"
+      },
+      {
+        "display": "as- sumed",
+        "joined": "assumed"
+      },
+      {
+        "display": "fig- uring",
+        "joined": "figuring"
+      },
+      {
+        "display": "global- ist",
+        "joined": "globalist"
+      },
+      {
+        "display": "representa- tional",
+        "joined": "representational"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0010",
+    "hyphen_candidates": [
+      {
+        "display": "social- ization",
+        "joined": "socialization"
+      },
+      {
+        "display": "as- sertiveness",
+        "joined": "assertiveness"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0011",
+    "hyphen_candidates": [
+      {
+        "display": "ac- counts",
+        "joined": "accounts"
+      },
+      {
+        "display": "par- ticipant",
+        "joined": "participant"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0013",
+    "hyphen_candidates": [
+      {
+        "display": "diplo- matic",
+        "joined": "diplomatic"
+      },
+      {
+        "display": "con- cepts",
+        "joined": "concepts"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0014",
+    "hyphen_candidates": [
+      {
+        "display": "at- tention",
+        "joined": "attention"
+      },
+      {
+        "display": "under- stand",
+        "joined": "understand"
+      },
+      {
+        "display": "representa- tional",
+        "joined": "representational"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0018",
+    "hyphen_candidates": [
+      {
+        "display": "rela- tions",
+        "joined": "relations"
+      },
+      {
+        "display": "exis- tence",
+        "joined": "existence"
+      },
+      {
+        "display": "dom- ination",
+        "joined": "domination"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0019",
+    "hyphen_candidates": [
+      {
+        "display": "au- tonomy",
+        "joined": "autonomy"
+      },
+      {
+        "display": "com- pete",
+        "joined": "compete"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0020",
+    "hyphen_candidates": [
+      {
+        "display": "dip- lomatic",
+        "joined": "diplomatic"
+      },
+      {
+        "display": "fre- quently",
+        "joined": "frequently"
+      },
+      {
+        "display": "un- written",
+        "joined": "unwritten"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0021",
+    "hyphen_candidates": [
+      {
+        "display": "accredita- tion",
+        "joined": "accreditation"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0022",
+    "hyphen_candidates": [
+      {
+        "display": "strug- gles",
+        "joined": "struggles"
+      },
+      {
+        "display": "interac- tive",
+        "joined": "interactive"
+      },
+      {
+        "display": "For- eign",
+        "joined": "Foreign"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0023",
+    "hyphen_candidates": [
+      {
+        "display": "dynam- ics",
+        "joined": "dynamics"
+      },
+      {
+        "display": "import- ant",
+        "joined": "important"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0024",
+    "hyphen_candidates": [
+      {
+        "display": "out- right",
+        "joined": "outright"
+      },
+      {
+        "display": "transver- sal",
+        "joined": "transversal"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0026",
+    "hyphen_candidates": [
+      {
+        "display": "trans- national",
+        "joined": "transnational"
+      },
+      {
+        "display": "automati- cally",
+        "joined": "automatically"
+      },
+      {
+        "display": "com- pete",
+        "joined": "compete"
+      },
+      {
+        "display": "multilat- eral",
+        "joined": "multilateral"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0033",
+    "hyphen_candidates": [
+      {
+        "display": "out- line",
+        "joined": "outline"
+      }
+    ],
+    "digit_letter_candidates": [
+      "I992"
+    ]
+  },
+  {
+    "id": "ch03-s0034",
+    "hyphen_candidates": [
+      {
+        "display": "insti- tution",
+        "joined": "institution"
+      },
+      {
+        "display": "exe- cution",
+        "joined": "execution"
+      },
+      {
+        "display": "Beijing- and",
+        "joined": "Beijingand"
+      },
+      {
+        "display": "Shanghai- based",
+        "joined": "Shanghaibased"
+      },
+      {
+        "display": "assess- ing",
+        "joined": "assessing"
+      },
+      {
+        "display": "influ- ence",
+        "joined": "influence"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0035",
+    "hyphen_candidates": [
+      {
+        "display": "es- tablish",
+        "joined": "establish"
+      }
+    ],
+    "digit_letter_candidates": [
+      "20I8",
+      "I67"
+    ]
+  },
+  {
+    "id": "ch03-s0037",
+    "hyphen_candidates": [
+      {
+        "display": "reify- ing",
+        "joined": "reifying"
+      }
+    ],
+    "digit_letter_candidates": [
+      "20I6"
+    ]
+  },
+  {
+    "id": "ch03-s0038",
+    "hyphen_candidates": [
+      {
+        "display": "second- ary",
+        "joined": "secondary"
+      },
+      {
+        "display": "supple- mented",
+        "joined": "supplemented"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0041",
+    "hyphen_candidates": [
+      {
+        "display": "il- lustrate",
+        "joined": "illustrate"
+      },
+      {
+        "display": "concen- tric",
+        "joined": "concentric"
+      },
+      {
+        "display": "temporal- spatial",
+        "joined": "temporalspatial"
+      },
+      {
+        "display": "dif- ferent",
+        "joined": "different"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0042",
+    "hyphen_candidates": [
+      {
+        "display": "life- style",
+        "joined": "lifestyle"
+      }
+    ],
+    "digit_letter_candidates": [
+      "20I6"
+    ]
+  },
+  {
+    "id": "ch03-s0044",
+    "hyphen_candidates": [
+      {
+        "display": "diplo- macy",
+        "joined": "diplomacy"
+      },
+      {
+        "display": "Jakob- son",
+        "joined": "Jakobson"
+      }
+    ],
+    "digit_letter_candidates": [
+      "20I7",
+      "20I0"
+    ]
+  },
+  {
+    "id": "ch03-s0047",
+    "hyphen_candidates": [
+      {
+        "display": "Interna- tional",
+        "joined": "International"
+      },
+      {
+        "display": "Foun- dation",
+        "joined": "Foundation"
+      }
+    ],
+    "digit_letter_candidates": [
+      "20I2",
+      "I28",
+      "I29",
+      "20I2",
+      "20I7"
+    ]
+  },
+  {
+    "id": "ch03-s0053",
+    "hyphen_candidates": [],
+    "digit_letter_candidates": [
+      "20I9"
+    ]
+  },
+  {
+    "id": "ch03-s0054",
+    "hyphen_candidates": [
+      {
+        "display": "diplo- matic",
+        "joined": "diplomatic"
+      },
+      {
+        "display": "qualita- tive",
+        "joined": "qualitative"
+      }
+    ],
+    "digit_letter_candidates": [
+      "20I4"
+    ]
+  },
+  {
+    "id": "ch03-s0055",
+    "hyphen_candidates": [
+      {
+        "display": "sug- gests",
+        "joined": "suggests"
+      },
+      {
+        "display": "ap- proach",
+        "joined": "approach"
+      }
+    ],
+    "digit_letter_candidates": [
+      "20I8",
+      "I992",
+      "I00"
+    ]
+  },
+  {
+    "id": "ch03-s0057",
+    "hyphen_candidates": [
+      {
+        "display": "unresolv- able",
+        "joined": "unresolvable"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0058",
+    "hyphen_candidates": [
+      {
+        "display": "inter- connected",
+        "joined": "interconnected"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0060",
+    "hyphen_candidates": [
+      {
+        "display": "lib- eral",
+        "joined": "liberal"
+      },
+      {
+        "display": "ex- erting",
+        "joined": "exerting"
+      },
+      {
+        "display": "per- sonality",
+        "joined": "personality"
+      },
+      {
+        "display": "as- sertive",
+        "joined": "assertive"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0063",
+    "hyphen_candidates": [
+      {
+        "display": "minis- try",
+        "joined": "ministry"
+      },
+      {
+        "display": "communi- cation",
+        "joined": "communication"
+      },
+      {
+        "display": "trans- fer",
+        "joined": "transfer"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0064",
+    "hyphen_candidates": [
+      {
+        "display": "re- ports",
+        "joined": "reports"
+      },
+      {
+        "display": "commu- nication",
+        "joined": "communication"
+      },
+      {
+        "display": "dis- agreeing",
+        "joined": "disagreeing"
+      },
+      {
+        "display": "orga- nization",
+        "joined": "organization"
+      },
+      {
+        "display": "schol- arly",
+        "joined": "scholarly"
+      },
+      {
+        "display": "pri- mary",
+        "joined": "primary"
+      },
+      {
+        "display": "coor- dination",
+        "joined": "coordination"
+      },
+      {
+        "display": "rela- tionships",
+        "joined": "relationships"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0065",
+    "hyphen_candidates": [],
+    "digit_letter_candidates": [
+      "20I2"
+    ]
+  },
+  {
+    "id": "ch03-s0066",
+    "hyphen_candidates": [
+      {
+        "display": "po- litical",
+        "joined": "political"
+      }
+    ],
+    "digit_letter_candidates": [
+      "20I6",
+      "20I7",
+      "I6",
+      "20I8"
+    ]
+  },
+  {
+    "id": "ch03-s0067",
+    "hyphen_candidates": [
+      {
+        "display": "in- creasing",
+        "joined": "increasing"
+      },
+      {
+        "display": "grow- ing",
+        "joined": "growing"
+      },
+      {
+        "display": "communi- cation",
+        "joined": "communication"
+      },
+      {
+        "display": "prac- tice",
+        "joined": "practice"
+      }
+    ],
+    "digit_letter_candidates": [
+      "I6",
+      "20I8",
+      "20I7",
+      "20I7",
+      "3I",
+      "20I7",
+      "20I7",
+      "I0",
+      "20I7"
+    ]
+  },
+  {
+    "id": "ch03-s0069",
+    "hyphen_candidates": [],
+    "digit_letter_candidates": [
+      "20I7"
+    ]
+  },
+  {
+    "id": "ch03-s0070",
+    "hyphen_candidates": [
+      {
+        "display": "so- cialization",
+        "joined": "socialization"
+      }
+    ],
+    "digit_letter_candidates": [
+      "I968",
+      "I984",
+      "3I",
+      "20I7"
+    ]
+  },
+  {
+    "id": "ch03-s0072",
+    "hyphen_candidates": [
+      {
+        "display": "com- munication",
+        "joined": "communication"
+      },
+      {
+        "display": "meet- ings",
+        "joined": "meetings"
+      },
+      {
+        "display": "in- vited",
+        "joined": "invited"
+      },
+      {
+        "display": "communica- tion",
+        "joined": "communication"
+      }
+    ],
+    "digit_letter_candidates": [
+      "I4",
+      "20I6",
+      "20I8",
+      "20I7",
+      "4I",
+      "20I6"
+    ]
+  },
+  {
+    "id": "ch03-s0073",
+    "hyphen_candidates": [],
+    "digit_letter_candidates": [
+      "I998"
+    ]
+  },
+  {
+    "id": "ch03-s0075",
+    "hyphen_candidates": [
+      {
+        "display": "in- stances",
+        "joined": "instances"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0076",
+    "hyphen_candidates": [
+      {
+        "display": "in- creased",
+        "joined": "increased"
+      },
+      {
+        "display": "defi- nitely",
+        "joined": "definitely"
+      },
+      {
+        "display": "per- sonal",
+        "joined": "personal"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0077",
+    "hyphen_candidates": [
+      {
+        "display": "rea- sons",
+        "joined": "reasons"
+      },
+      {
+        "display": "em- bassies",
+        "joined": "embassies"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0080",
+    "hyphen_candidates": [
+      {
+        "display": "per- sonal",
+        "joined": "personal"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0081",
+    "hyphen_candidates": [
+      {
+        "display": "lo- cally",
+        "joined": "locally"
+      },
+      {
+        "display": "trans- national",
+        "joined": "transnational"
+      },
+      {
+        "display": "informa- tion",
+        "joined": "information"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0082",
+    "hyphen_candidates": [
+      {
+        "display": "sought- after",
+        "joined": "soughtafter"
+      },
+      {
+        "display": "diplomat- turned",
+        "joined": "diplomatturned"
+      },
+      {
+        "display": "ap- pears",
+        "joined": "appears"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0083",
+    "hyphen_candidates": [
+      {
+        "display": "autobi- ographical",
+        "joined": "autobiographical"
+      },
+      {
+        "display": "in- clude",
+        "joined": "include"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0084",
+    "hyphen_candidates": [
+      {
+        "display": "ar- ticles",
+        "joined": "articles"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0086",
+    "hyphen_candidates": [
+      {
+        "display": "Min- istry",
+        "joined": "Ministry"
+      },
+      {
+        "display": "im- portant",
+        "joined": "important"
+      },
+      {
+        "display": "pio- neer",
+        "joined": "pioneer"
+      },
+      {
+        "display": "commu- nication",
+        "joined": "communication"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0087",
+    "hyphen_candidates": [
+      {
+        "display": "visi- ble",
+        "joined": "visible"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0091",
+    "hyphen_candidates": [
+      {
+        "display": "rep- resentational",
+        "joined": "representational"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0092",
+    "hyphen_candidates": [
+      {
+        "display": "possi- ble",
+        "joined": "possible"
+      },
+      {
+        "display": "Jin- ping",
+        "joined": "Jinping"
+      },
+      {
+        "display": "ex- ternal",
+        "joined": "external"
+      },
+      {
+        "display": "infor- mation",
+        "joined": "information"
+      },
+      {
+        "display": "second- ary",
+        "joined": "secondary"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0094",
+    "hyphen_candidates": [
+      {
+        "display": "min- istries",
+        "joined": "ministries"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0096",
+    "hyphen_candidates": [
+      {
+        "display": "in- stitutional",
+        "joined": "institutional"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0099",
+    "hyphen_candidates": [
+      {
+        "display": "import- ant",
+        "joined": "important"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0100",
+    "hyphen_candidates": [
+      {
+        "display": "inter- stitial",
+        "joined": "interstitial"
+      },
+      {
+        "display": "policymak- ers",
+        "joined": "policymakers"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0101",
+    "hyphen_candidates": [
+      {
+        "display": "negoti- ations",
+        "joined": "negotiations"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0102",
+    "hyphen_candidates": [
+      {
+        "display": "na- tional",
+        "joined": "national"
+      },
+      {
+        "display": "embod- ied",
+        "joined": "embodied"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0104",
+    "hyphen_candidates": [
+      {
+        "display": "pol- itic",
+        "joined": "politic"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0105",
+    "hyphen_candidates": [
+      {
+        "display": "compe- tition",
+        "joined": "competition"
+      },
+      {
+        "display": "some- times",
+        "joined": "sometimes"
+      },
+      {
+        "display": "question- ing",
+        "joined": "questioning"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0106",
+    "hyphen_candidates": [
+      {
+        "display": "exter- nal",
+        "joined": "external"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0108",
+    "hyphen_candidates": [
+      {
+        "display": "move- ment",
+        "joined": "movement"
+      },
+      {
+        "display": "trans- versal",
+        "joined": "transversal"
+      },
+      {
+        "display": "interna- tional",
+        "joined": "international"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0111",
+    "hyphen_candidates": [
+      {
+        "display": "contain- ing",
+        "joined": "containing"
+      }
+    ],
+    "digit_letter_candidates": [
+      "20I3"
+    ]
+  },
+  {
+    "id": "ch03-s0112",
+    "hyphen_candidates": [
+      {
+        "display": "fun- damentally",
+        "joined": "fundamentally"
+      },
+      {
+        "display": "No- vember",
+        "joined": "November"
+      },
+      {
+        "display": "Inter- viewee",
+        "joined": "Interviewee"
+      }
+    ],
+    "digit_letter_candidates": [
+      "20I6",
+      "20I6"
+    ]
+  },
+  {
+    "id": "ch03-s0113",
+    "hyphen_candidates": [],
+    "digit_letter_candidates": [
+      "20I5"
+    ]
+  },
+  {
+    "id": "ch03-s0115",
+    "hyphen_candidates": [
+      {
+        "display": "dy- namic",
+        "joined": "dynamic"
+      },
+      {
+        "display": "ex- ample",
+        "joined": "example"
+      },
+      {
+        "display": "Inter- viewee",
+        "joined": "Interviewee"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0116",
+    "hyphen_candidates": [
+      {
+        "display": "regu- larly",
+        "joined": "regularly"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0119",
+    "hyphen_candidates": [
+      {
+        "display": "promi- nently",
+        "joined": "prominently"
+      },
+      {
+        "display": "purport- edly",
+        "joined": "purportedly"
+      },
+      {
+        "display": "interfer- ence",
+        "joined": "interference"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0120",
+    "hyphen_candidates": [
+      {
+        "display": "offi- cials",
+        "joined": "officials"
+      },
+      {
+        "display": "Min- ister",
+        "joined": "Minister"
+      },
+      {
+        "display": "Ev- eryone",
+        "joined": "Everyone"
+      },
+      {
+        "display": "per- sonal",
+        "joined": "personal"
+      },
+      {
+        "display": "cen- trality",
+        "joined": "centrality"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0123",
+    "hyphen_candidates": [
+      {
+        "display": "Inter- viewee",
+        "joined": "Interviewee"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0124",
+    "hyphen_candidates": [
+      {
+        "display": "commu- nication",
+        "joined": "communication"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0126",
+    "hyphen_candidates": [
+      {
+        "display": "disagree- ments",
+        "joined": "disagreements"
+      },
+      {
+        "display": "meet- ings",
+        "joined": "meetings"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0127",
+    "hyphen_candidates": [
+      {
+        "display": "weak- ened",
+        "joined": "weakened"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0129",
+    "hyphen_candidates": [
+      {
+        "display": "fis- sures",
+        "joined": "fissures"
+      },
+      {
+        "display": "Chi- nese",
+        "joined": "Chinese"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0130",
+    "hyphen_candidates": [
+      {
+        "display": "emerg- ing",
+        "joined": "emerging"
+      },
+      {
+        "display": "diplo- mat",
+        "joined": "diplomat"
+      },
+      {
+        "display": "lead- ers",
+        "joined": "leaders"
+      },
+      {
+        "display": "ex- ceptional",
+        "joined": "exceptional"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0132",
+    "hyphen_candidates": [
+      {
+        "display": "rela- tion",
+        "joined": "relation"
+      },
+      {
+        "display": "pro- and",
+        "joined": "proand"
+      },
+      {
+        "display": "sen- sitive",
+        "joined": "sensitive"
+      },
+      {
+        "display": "Malay- sian",
+        "joined": "Malaysian"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0133",
+    "hyphen_candidates": [
+      {
+        "display": "Hara- pan",
+        "joined": "Harapan"
+      },
+      {
+        "display": "Reu- ters",
+        "joined": "Reuters"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0136",
+    "hyphen_candidates": [
+      {
+        "display": "Inter- viewee",
+        "joined": "Interviewee"
+      }
+    ],
+    "digit_letter_candidates": [
+      "5I",
+      "20I8"
+    ]
+  },
+  {
+    "id": "ch03-s0137",
+    "hyphen_candidates": [
+      {
+        "display": "represen- tational",
+        "joined": "representational"
+      },
+      {
+        "display": "Inter- viewee",
+        "joined": "Interviewee"
+      }
+    ],
+    "digit_letter_candidates": [
+      "20I7"
+    ]
+  },
+  {
+    "id": "ch03-s0138",
+    "hyphen_candidates": [
+      {
+        "display": "pro- vided",
+        "joined": "provided"
+      },
+      {
+        "display": "pro- cess",
+        "joined": "process"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0139",
+    "hyphen_candidates": [
+      {
+        "display": "multilat- eral",
+        "joined": "multilateral"
+      },
+      {
+        "display": "Chi- nese",
+        "joined": "Chinese"
+      }
+    ],
+    "digit_letter_candidates": [
+      "5I",
+      "20I8",
+      "20I3"
+    ]
+  },
+  {
+    "id": "ch03-s0142",
+    "hyphen_candidates": [
+      {
+        "display": "re- lations",
+        "joined": "relations"
+      },
+      {
+        "display": "en- tailed",
+        "joined": "entailed"
+      },
+      {
+        "display": "opera- tive",
+        "joined": "operative"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-s0143",
+    "hyphen_candidates": [
+      {
+        "display": "neces- sary",
+        "joined": "necessary"
+      },
+      {
+        "display": "asser- tive",
+        "joined": "assertive"
+      },
+      {
+        "display": "re- sistance",
+        "joined": "resistance"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-n0002",
+    "hyphen_candidates": [
+      {
+        "display": "ofconcep- tualising",
+        "joined": "ofconceptualising"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-n0003",
+    "hyphen_candidates": [
+      {
+        "display": "clari- fying",
+        "joined": "clarifying"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-n0011",
+    "hyphen_candidates": [
+      {
+        "display": "de- rived",
+        "joined": "derived"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-n0013",
+    "hyphen_candidates": [
+      {
+        "display": "in- fluential",
+        "joined": "influential"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-n0019",
+    "hyphen_candidates": [
+      {
+        "display": "Criti- cal",
+        "joined": "Critical"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-n0021",
+    "hyphen_candidates": [
+      {
+        "display": "re- lationship",
+        "joined": "relationship"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-n0023",
+    "hyphen_candidates": [
+      {
+        "display": "polit- ical",
+        "joined": "political"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-n0027",
+    "hyphen_candidates": [
+      {
+        "display": "under- written",
+        "joined": "underwritten"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-n0028",
+    "hyphen_candidates": [
+      {
+        "display": "anal- ysis",
+        "joined": "analysis"
+      },
+      {
+        "display": "em- phasis",
+        "joined": "emphasis"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-n0029",
+    "hyphen_candidates": [
+      {
+        "display": "Wac- quant",
+        "joined": "Wacquant"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-n0037",
+    "hyphen_candidates": [
+      {
+        "display": "Cul- ture",
+        "joined": "Culture"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-n0039",
+    "hyphen_candidates": [
+      {
+        "display": "state- ments",
+        "joined": "statements"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-n0040",
+    "hyphen_candidates": [
+      {
+        "display": "neutral- ity",
+        "joined": "neutrality"
+      },
+      {
+        "display": "Term- sak",
+        "joined": "Termsak"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-n0043",
+    "hyphen_candidates": [
+      {
+        "display": "Cooper- ation",
+        "joined": "Cooperation"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-n0044",
+    "hyphen_candidates": [
+      {
+        "display": "minis- ter",
+        "joined": "minister"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch03-n0045",
+    "hyphen_candidates": [
+      {
+        "display": "dif- ferent",
+        "joined": "different"
+      },
+      {
+        "display": "per- sonal",
+        "joined": "personal"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0005",
+    "hyphen_candidates": [
+      {
+        "display": "in- vestigation",
+        "joined": "investigation"
+      },
+      {
+        "display": "orienta- tions",
+        "joined": "orientations"
+      },
+      {
+        "display": "long- standing",
+        "joined": "longstanding"
+      },
+      {
+        "display": "actor- ness",
+        "joined": "actorness"
+      },
+      {
+        "display": "para- digmatic",
+        "joined": "paradigmatic"
+      }
+    ],
+    "digit_letter_candidates": [
+      "2I",
+      "3I",
+      "I989"
+    ]
+  },
+  {
+    "id": "ch04-s0007",
+    "hyphen_candidates": [
+      {
+        "display": "impor- tance",
+        "joined": "importance"
+      },
+      {
+        "display": "every- day",
+        "joined": "everyday"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0008",
+    "hyphen_candidates": [
+      {
+        "display": "diplo- macy",
+        "joined": "diplomacy"
+      },
+      {
+        "display": "im- portant",
+        "joined": "important"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0009",
+    "hyphen_candidates": [
+      {
+        "display": "interac- tion",
+        "joined": "interaction"
+      },
+      {
+        "display": "institu- tion",
+        "joined": "institution"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0010",
+    "hyphen_candidates": [
+      {
+        "display": "minis- try",
+        "joined": "ministry"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0012",
+    "hyphen_candidates": [
+      {
+        "display": "struc- tured",
+        "joined": "structured"
+      },
+      {
+        "display": "princi- ples",
+        "joined": "principles"
+      },
+      {
+        "display": "ofinsti- tutional",
+        "joined": "ofinstitutional"
+      },
+      {
+        "display": "individ- uals",
+        "joined": "individuals"
+      },
+      {
+        "display": "organiza- tional",
+        "joined": "organizational"
+      },
+      {
+        "display": "individ- ual",
+        "joined": "individual"
+      },
+      {
+        "display": "ges- tured",
+        "joined": "gestured"
+      },
+      {
+        "display": "man- ifested",
+        "joined": "manifested"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0013",
+    "hyphen_candidates": [
+      {
+        "display": "be- tween",
+        "joined": "between"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0015",
+    "hyphen_candidates": [
+      {
+        "display": "when- ever",
+        "joined": "whenever"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0018",
+    "hyphen_candidates": [
+      {
+        "display": "organiza- tion",
+        "joined": "organization"
+      },
+      {
+        "display": "be- tween",
+        "joined": "between"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0019",
+    "hyphen_candidates": [
+      {
+        "display": "habi- tus",
+        "joined": "habitus"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0020",
+    "hyphen_candidates": [
+      {
+        "display": "ex- perience",
+        "joined": "experience"
+      },
+      {
+        "display": "in- dividual",
+        "joined": "individual"
+      },
+      {
+        "display": "organiza- tion",
+        "joined": "organization"
+      },
+      {
+        "display": "Institu- tions",
+        "joined": "Institutions"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0021",
+    "hyphen_candidates": [
+      {
+        "display": "temporar- ily",
+        "joined": "temporarily"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0022",
+    "hyphen_candidates": [
+      {
+        "display": "reinscrib- ing",
+        "joined": "reinscribing"
+      },
+      {
+        "display": "con- versations",
+        "joined": "conversations"
+      },
+      {
+        "display": "insti- tution",
+        "joined": "institution"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0024",
+    "hyphen_candidates": [
+      {
+        "display": "minis- tries",
+        "joined": "ministries"
+      }
+    ],
+    "digit_letter_candidates": [
+      "20I8",
+      "20I7",
+      "20I7"
+    ]
+  },
+  {
+    "id": "ch04-s0025",
+    "hyphen_candidates": [
+      {
+        "display": "histori- cal",
+        "joined": "historical"
+      }
+    ],
+    "digit_letter_candidates": [
+      "I992",
+      "I6"
+    ]
+  },
+  {
+    "id": "ch04-s0026",
+    "hyphen_candidates": [
+      {
+        "display": "un- fettered",
+        "joined": "unfettered"
+      },
+      {
+        "display": "power- ful",
+        "joined": "powerful"
+      }
+    ],
+    "digit_letter_candidates": [
+      "20I6",
+      "6I0"
+    ]
+  },
+  {
+    "id": "ch04-s0027",
+    "hyphen_candidates": [
+      {
+        "display": "at- tention",
+        "joined": "attention"
+      }
+    ],
+    "digit_letter_candidates": [
+      "I6",
+      "20I8"
+    ]
+  },
+  {
+    "id": "ch04-s0028",
+    "hyphen_candidates": [
+      {
+        "display": "hab- itus",
+        "joined": "habitus"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0029",
+    "hyphen_candidates": [
+      {
+        "display": "withintraorganiza- tion",
+        "joined": "withintraorganization"
+      },
+      {
+        "display": "organiza- tional",
+        "joined": "organizational"
+      },
+      {
+        "display": "ofor- ganization",
+        "joined": "oforganization"
+      }
+    ],
+    "digit_letter_candidates": [
+      "I999"
+    ]
+  },
+  {
+    "id": "ch04-s0030",
+    "hyphen_candidates": [
+      {
+        "display": "habi- tus",
+        "joined": "habitus"
+      },
+      {
+        "display": "Insti- tutional",
+        "joined": "Institutional"
+      }
+    ],
+    "digit_letter_candidates": [
+      "I984"
+    ]
+  },
+  {
+    "id": "ch04-s0031",
+    "hyphen_candidates": [
+      {
+        "display": "cen- tral",
+        "joined": "central"
+      },
+      {
+        "display": "insti- tutional",
+        "joined": "institutional"
+      },
+      {
+        "display": "ofcom- munities",
+        "joined": "ofcommunities"
+      }
+    ],
+    "digit_letter_candidates": [
+      "I998"
+    ]
+  },
+  {
+    "id": "ch04-s0033",
+    "hyphen_candidates": [
+      {
+        "display": "super- vision",
+        "joined": "supervision"
+      }
+    ],
+    "digit_letter_candidates": [
+      "I40"
+    ]
+  },
+  {
+    "id": "ch04-s0035",
+    "hyphen_candidates": [
+      {
+        "display": "man- ifestations",
+        "joined": "manifestations"
+      },
+      {
+        "display": "impor- tance",
+        "joined": "importance"
+      }
+    ],
+    "digit_letter_candidates": [
+      "I954",
+      "20I3",
+      "I949",
+      "I954",
+      "20I7",
+      "20I7",
+      "20I3",
+      "20I7",
+      "20I9",
+      "20I8",
+      "I2",
+      "20I8",
+      "20I9"
+    ]
+  },
+  {
+    "id": "ch04-s0037",
+    "hyphen_candidates": [
+      {
+        "display": "inno- vation",
+        "joined": "innovation"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0040",
+    "hyphen_candidates": [
+      {
+        "display": "Sig- nificantly",
+        "joined": "Significantly"
+      },
+      {
+        "display": "estab- lished",
+        "joined": "established"
+      },
+      {
+        "display": "institu- tional",
+        "joined": "institutional"
+      }
+    ],
+    "digit_letter_candidates": [
+      "20I4",
+      "20I7",
+      "I23",
+      "I997"
+    ]
+  },
+  {
+    "id": "ch04-s0041",
+    "hyphen_candidates": [
+      {
+        "display": "brief- ing",
+        "joined": "briefing"
+      },
+      {
+        "display": "off- and",
+        "joined": "offand"
+      },
+      {
+        "display": "phys- ical",
+        "joined": "physical"
+      }
+    ],
+    "digit_letter_candidates": [
+      "20I5",
+      "20I9",
+      "I7",
+      "I8"
+    ]
+  },
+  {
+    "id": "ch04-s0043",
+    "hyphen_candidates": [
+      {
+        "display": "utter- ances",
+        "joined": "utterances"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0044",
+    "hyphen_candidates": [
+      {
+        "display": "in- scribe",
+        "joined": "inscribe"
+      },
+      {
+        "display": "tex- tual",
+        "joined": "textual"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0045",
+    "hyphen_candidates": [
+      {
+        "display": "so- cialization",
+        "joined": "socialization"
+      },
+      {
+        "display": "In- terviewee",
+        "joined": "Interviewee"
+      },
+      {
+        "display": "valoriza- tion",
+        "joined": "valorization"
+      },
+      {
+        "display": "diplo- matic",
+        "joined": "diplomatic"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0046",
+    "hyphen_candidates": [
+      {
+        "display": "obli- gation",
+        "joined": "obligation"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0047",
+    "hyphen_candidates": [
+      {
+        "display": "con- tribution",
+        "joined": "contribution"
+      },
+      {
+        "display": "heart- felt",
+        "joined": "heartfelt"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0048",
+    "hyphen_candidates": [
+      {
+        "display": "in- stitutional",
+        "joined": "institutional"
+      },
+      {
+        "display": "import- ant",
+        "joined": "important"
+      },
+      {
+        "display": "An- other",
+        "joined": "Another"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0050",
+    "hyphen_candidates": [
+      {
+        "display": "per- sonal",
+        "joined": "personal"
+      },
+      {
+        "display": "when- ever",
+        "joined": "whenever"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0052",
+    "hyphen_candidates": [],
+    "digit_letter_candidates": [
+      "20I5"
+    ]
+  },
+  {
+    "id": "ch04-s0054",
+    "hyphen_candidates": [
+      {
+        "display": "gov- erning",
+        "joined": "governing"
+      },
+      {
+        "display": "leg- islation",
+        "joined": "legislation"
+      },
+      {
+        "display": "be- tween",
+        "joined": "between"
+      },
+      {
+        "display": "some- one",
+        "joined": "someone"
+      },
+      {
+        "display": "crite- rion",
+        "joined": "criterion"
+      },
+      {
+        "display": "com- munication",
+        "joined": "communication"
+      }
+    ],
+    "digit_letter_candidates": [
+      "20I2",
+      "20I7"
+    ]
+  },
+  {
+    "id": "ch04-s0055",
+    "hyphen_candidates": [
+      {
+        "display": "interna- tional",
+        "joined": "international"
+      },
+      {
+        "display": "educa- tional",
+        "joined": "educational"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0056",
+    "hyphen_candidates": [
+      {
+        "display": "can- didly",
+        "joined": "candidly"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0058",
+    "hyphen_candidates": [
+      {
+        "display": "communica- tion",
+        "joined": "communication"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0059",
+    "hyphen_candidates": [
+      {
+        "display": "None- theless",
+        "joined": "Nonetheless"
+      },
+      {
+        "display": "resigna- tion",
+        "joined": "resignation"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0061",
+    "hyphen_candidates": [
+      {
+        "display": "re- sources",
+        "joined": "resources"
+      },
+      {
+        "display": "dis- course",
+        "joined": "discourse"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0063",
+    "hyphen_candidates": [
+      {
+        "display": "com- munication",
+        "joined": "communication"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0065",
+    "hyphen_candidates": [
+      {
+        "display": "com- pletely",
+        "joined": "completely"
+      },
+      {
+        "display": "rein- forces",
+        "joined": "reinforces"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0067",
+    "hyphen_candidates": [
+      {
+        "display": "con- tention",
+        "joined": "contention"
+      },
+      {
+        "display": "ac- torness",
+        "joined": "actorness"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0068",
+    "hyphen_candidates": [
+      {
+        "display": "con- ceptualizing",
+        "joined": "conceptualizing"
+      },
+      {
+        "display": "constructiv- ist",
+        "joined": "constructivist"
+      },
+      {
+        "display": "con- structivist",
+        "joined": "constructivist"
+      },
+      {
+        "display": "in- ternational",
+        "joined": "international"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0071",
+    "hyphen_candidates": [
+      {
+        "display": "minis- tries",
+        "joined": "ministries"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0072",
+    "hyphen_candidates": [
+      {
+        "display": "insti- tutional",
+        "joined": "institutional"
+      },
+      {
+        "display": "iden- tity",
+        "joined": "identity"
+      },
+      {
+        "display": "in- teractions",
+        "joined": "interactions"
+      },
+      {
+        "display": "be- comes",
+        "joined": "becomes"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0073",
+    "hyphen_candidates": [
+      {
+        "display": "inclina- tions",
+        "joined": "inclinations"
+      },
+      {
+        "display": "policy- makers",
+        "joined": "policymakers"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0074",
+    "hyphen_candidates": [
+      {
+        "display": "collec- tive",
+        "joined": "collective"
+      },
+      {
+        "display": "un- derstood",
+        "joined": "understood"
+      },
+      {
+        "display": "Ear- lier",
+        "joined": "Earlier"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0075",
+    "hyphen_candidates": [
+      {
+        "display": "per- ceptions",
+        "joined": "perceptions"
+      },
+      {
+        "display": "Bei- jing",
+        "joined": "Beijing"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0076",
+    "hyphen_candidates": [
+      {
+        "display": "dip- lomats",
+        "joined": "diplomats"
+      },
+      {
+        "display": "ideo- logical",
+        "joined": "ideological"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0077",
+    "hyphen_candidates": [
+      {
+        "display": "country- specific",
+        "joined": "countryspecific"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0079",
+    "hyphen_candidates": [
+      {
+        "display": "trans- parent",
+        "joined": "transparent"
+      },
+      {
+        "display": "Inter- viewee",
+        "joined": "Interviewee"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0080",
+    "hyphen_candidates": [
+      {
+        "display": "practic- ing",
+        "joined": "practicing"
+      },
+      {
+        "display": "dip- lomats",
+        "joined": "diplomats"
+      },
+      {
+        "display": "ex- periences",
+        "joined": "experiences"
+      },
+      {
+        "display": "for- eign",
+        "joined": "foreign"
+      },
+      {
+        "display": "Chi- nese",
+        "joined": "Chinese"
+      },
+      {
+        "display": "hap- pened",
+        "joined": "happened"
+      },
+      {
+        "display": "assertive- ness",
+        "joined": "assertiveness"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0081",
+    "hyphen_candidates": [
+      {
+        "display": "com- munity",
+        "joined": "community"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0082",
+    "hyphen_candidates": [
+      {
+        "display": "Chi- nese",
+        "joined": "Chinese"
+      },
+      {
+        "display": "ques- tion",
+        "joined": "question"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0084",
+    "hyphen_candidates": [
+      {
+        "display": "More- over",
+        "joined": "Moreover"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0085",
+    "hyphen_candidates": [
+      {
+        "display": "friend- ships",
+        "joined": "friendships"
+      },
+      {
+        "display": "infor- mation",
+        "joined": "information"
+      },
+      {
+        "display": "Amer- icans",
+        "joined": "Americans"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0087",
+    "hyphen_candidates": [
+      {
+        "display": "schol- ars",
+        "joined": "scholars"
+      },
+      {
+        "display": "cer- tain",
+        "joined": "certain"
+      },
+      {
+        "display": "aca- demics",
+        "joined": "academics"
+      },
+      {
+        "display": "com- munication",
+        "joined": "communication"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0088",
+    "hyphen_candidates": [
+      {
+        "display": "ex- plain",
+        "joined": "explain"
+      },
+      {
+        "display": "iden- tity",
+        "joined": "identity"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0089",
+    "hyphen_candidates": [
+      {
+        "display": "communica- tion",
+        "joined": "communication"
+      },
+      {
+        "display": "interpreta- tions",
+        "joined": "interpretations"
+      },
+      {
+        "display": "diplo- mats",
+        "joined": "diplomats"
+      },
+      {
+        "display": "im- portance",
+        "joined": "importance"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0091",
+    "hyphen_candidates": [
+      {
+        "display": "stu- dents",
+        "joined": "students"
+      },
+      {
+        "display": "empir- ically",
+        "joined": "empirically"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0092",
+    "hyphen_candidates": [
+      {
+        "display": "dip- lomats",
+        "joined": "diplomats"
+      },
+      {
+        "display": "behav- ior",
+        "joined": "behavior"
+      }
+    ],
+    "digit_letter_candidates": [
+      "20I6"
+    ]
+  },
+  {
+    "id": "ch04-s0094",
+    "hyphen_candidates": [
+      {
+        "display": "fore- ground",
+        "joined": "foreground"
+      },
+      {
+        "display": "deci- sively",
+        "joined": "decisively"
+      },
+      {
+        "display": "par- allel",
+        "joined": "parallel"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0097",
+    "hyphen_candidates": [
+      {
+        "display": "institu- tional",
+        "joined": "institutional"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-s0098",
+    "hyphen_candidates": [
+      {
+        "display": "hab- itus",
+        "joined": "habitus"
+      },
+      {
+        "display": "main- tained",
+        "joined": "maintained"
+      },
+      {
+        "display": "per- sonal",
+        "joined": "personal"
+      },
+      {
+        "display": "in- stitution",
+        "joined": "institution"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-n0004",
+    "hyphen_candidates": [
+      {
+        "display": "con- sciousness",
+        "joined": "consciousness"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-n0006",
+    "hyphen_candidates": [
+      {
+        "display": "organiza- tional",
+        "joined": "organizational"
+      },
+      {
+        "display": "prac- tices",
+        "joined": "practices"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-n0008",
+    "hyphen_candidates": [
+      {
+        "display": "ab- stracted",
+        "joined": "abstracted"
+      },
+      {
+        "display": "conceptu- alized",
+        "joined": "conceptualized"
+      },
+      {
+        "display": "with- out",
+        "joined": "without"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-n0009",
+    "hyphen_candidates": [
+      {
+        "display": "some- one",
+        "joined": "someone"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-n0015",
+    "hyphen_candidates": [
+      {
+        "display": "Oc- tober",
+        "joined": "October"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-n0016",
+    "hyphen_candidates": [
+      {
+        "display": "differ- ent",
+        "joined": "different"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-n0018",
+    "hyphen_candidates": [
+      {
+        "display": "pro- fessionalism",
+        "joined": "professionalism"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-n0027",
+    "hyphen_candidates": [
+      {
+        "display": "prac- tice",
+        "joined": "practice"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-n0029",
+    "hyphen_candidates": [
+      {
+        "display": "pub- licly",
+        "joined": "publicly"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch04-n0037",
+    "hyphen_candidates": [
+      {
+        "display": "oper- ating",
+        "joined": "operating"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0005",
+    "hyphen_candidates": [],
+    "digit_letter_candidates": [
+      "I2",
+      "20I9"
+    ]
+  },
+  {
+    "id": "ch05-s0008",
+    "hyphen_candidates": [],
+    "digit_letter_candidates": [
+      "I2",
+      "20I9"
+    ]
+  },
+  {
+    "id": "ch05-s0013",
+    "hyphen_candidates": [
+      {
+        "display": "ob- serve",
+        "joined": "observe"
+      },
+      {
+        "display": "diplo- macy",
+        "joined": "diplomacy"
+      },
+      {
+        "display": "plan- ning",
+        "joined": "planning"
+      },
+      {
+        "display": "minis- tries",
+        "joined": "ministries"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0014",
+    "hyphen_candidates": [
+      {
+        "display": "practice- theoretical",
+        "joined": "practicetheoretical"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0016",
+    "hyphen_candidates": [
+      {
+        "display": "na- tional",
+        "joined": "national"
+      },
+      {
+        "display": "dip- lomats",
+        "joined": "diplomats"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0017",
+    "hyphen_candidates": [
+      {
+        "display": "anal- ysis",
+        "joined": "analysis"
+      },
+      {
+        "display": "conversation- generating",
+        "joined": "conversationgenerating"
+      },
+      {
+        "display": "in- fluence",
+        "joined": "influence"
+      },
+      {
+        "display": "anal- ysis",
+        "joined": "analysis"
+      },
+      {
+        "display": "diplo- matic",
+        "joined": "diplomatic"
+      },
+      {
+        "display": "de- sires",
+        "joined": "desires"
+      },
+      {
+        "display": "narra- tives",
+        "joined": "narratives"
+      },
+      {
+        "display": "representa- tions",
+        "joined": "representations"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0018",
+    "hyphen_candidates": [
+      {
+        "display": "assertive- ness",
+        "joined": "assertiveness"
+      },
+      {
+        "display": "di- plomacy",
+        "joined": "diplomacy"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0021",
+    "hyphen_candidates": [
+      {
+        "display": "Feb- ruary",
+        "joined": "February"
+      },
+      {
+        "display": "of- fline",
+        "joined": "offline"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0022",
+    "hyphen_candidates": [
+      {
+        "display": "struc- ture",
+        "joined": "structure"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0023",
+    "hyphen_candidates": [
+      {
+        "display": "mo- tivator",
+        "joined": "motivator"
+      },
+      {
+        "display": "Chi- nese",
+        "joined": "Chinese"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0025",
+    "hyphen_candidates": [
+      {
+        "display": "diplo- matic",
+        "joined": "diplomatic"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0027",
+    "hyphen_candidates": [
+      {
+        "display": "dis- cursive",
+        "joined": "discursive"
+      },
+      {
+        "display": "Greg- ory",
+        "joined": "Gregory"
+      },
+      {
+        "display": "do- mestic",
+        "joined": "domestic"
+      },
+      {
+        "display": "cor- rectly",
+        "joined": "correctly"
+      },
+      {
+        "display": "better- positioned",
+        "joined": "betterpositioned"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0028",
+    "hyphen_candidates": [
+      {
+        "display": "struc- ture",
+        "joined": "structure"
+      },
+      {
+        "display": "im- prove",
+        "joined": "improve"
+      },
+      {
+        "display": "in- struction",
+        "joined": "instruction"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0030",
+    "hyphen_candidates": [
+      {
+        "display": "di- plomacy",
+        "joined": "diplomacy"
+      },
+      {
+        "display": "in- creases",
+        "joined": "increases"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0031",
+    "hyphen_candidates": [
+      {
+        "display": "dis- tinction",
+        "joined": "distinction"
+      },
+      {
+        "display": "show- ing",
+        "joined": "showing"
+      },
+      {
+        "display": "communica- tion",
+        "joined": "communication"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0032",
+    "hyphen_candidates": [
+      {
+        "display": "in- creasing",
+        "joined": "increasing"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0034",
+    "hyphen_candidates": [
+      {
+        "display": "com- munication",
+        "joined": "communication"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0035",
+    "hyphen_candidates": [
+      {
+        "display": "indepen- dent",
+        "joined": "independent"
+      },
+      {
+        "display": "im- portant",
+        "joined": "important"
+      },
+      {
+        "display": "Chi- na",
+        "joined": "China"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0037",
+    "hyphen_candidates": [
+      {
+        "display": "Twit- ter",
+        "joined": "Twitter"
+      },
+      {
+        "display": "ac- tivities",
+        "joined": "activities"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0038",
+    "hyphen_candidates": [
+      {
+        "display": "Min- istry",
+        "joined": "Ministry"
+      },
+      {
+        "display": "experi- ences",
+        "joined": "experiences"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0039",
+    "hyphen_candidates": [
+      {
+        "display": "spokesper- son",
+        "joined": "spokesperson"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0040",
+    "hyphen_candidates": [
+      {
+        "display": "immedi- ate",
+        "joined": "immediate"
+      },
+      {
+        "display": "intelli- gence",
+        "joined": "intelligence"
+      },
+      {
+        "display": "Mat- tiacci",
+        "joined": "Mattiacci"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0041",
+    "hyphen_candidates": [
+      {
+        "display": "dip- lomatic",
+        "joined": "diplomatic"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0044",
+    "hyphen_candidates": [
+      {
+        "display": "diplo- macy",
+        "joined": "diplomacy"
+      },
+      {
+        "display": "rein- forces",
+        "joined": "reinforces"
+      },
+      {
+        "display": "public- ity",
+        "joined": "publicity"
+      },
+      {
+        "display": "com- munication",
+        "joined": "communication"
+      },
+      {
+        "display": "con- cerning",
+        "joined": "concerning"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0046",
+    "hyphen_candidates": [
+      {
+        "display": "pre- viously",
+        "joined": "previously"
+      },
+      {
+        "display": "economic- cost",
+        "joined": "economiccost"
+      },
+      {
+        "display": "commu- nication",
+        "joined": "communication"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0050",
+    "hyphen_candidates": [
+      {
+        "display": "mes- sages",
+        "joined": "messages"
+      },
+      {
+        "display": "Defi- nitely",
+        "joined": "Definitely"
+      },
+      {
+        "display": "fur- ther",
+        "joined": "further"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0052",
+    "hyphen_candidates": [
+      {
+        "display": "pro- file",
+        "joined": "profile"
+      },
+      {
+        "display": "au- diences",
+        "joined": "audiences"
+      },
+      {
+        "display": "compro- mise",
+        "joined": "compromise"
+      },
+      {
+        "display": "Twit- ter",
+        "joined": "Twitter"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0053",
+    "hyphen_candidates": [
+      {
+        "display": "Do- mestically",
+        "joined": "Domestically"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0055",
+    "hyphen_candidates": [
+      {
+        "display": "speak- ing",
+        "joined": "speaking"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0056",
+    "hyphen_candidates": [
+      {
+        "display": "interac- tion",
+        "joined": "interaction"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0057",
+    "hyphen_candidates": [
+      {
+        "display": "re- spond",
+        "joined": "respond"
+      },
+      {
+        "display": "re- sponsewas",
+        "joined": "responsewas"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0059",
+    "hyphen_candidates": [
+      {
+        "display": "par- ticular",
+        "joined": "particular"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0060",
+    "hyphen_candidates": [
+      {
+        "display": "diplo- mats",
+        "joined": "diplomats"
+      },
+      {
+        "display": "virtual- geographic",
+        "joined": "virtualgeographic"
+      },
+      {
+        "display": "ap- proach",
+        "joined": "approach"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0061",
+    "hyphen_candidates": [],
+    "digit_letter_candidates": [
+      "8I"
+    ]
+  },
+  {
+    "id": "ch05-s0062",
+    "hyphen_candidates": [
+      {
+        "display": "diplo- mats",
+        "joined": "diplomats"
+      },
+      {
+        "display": "demon- strate",
+        "joined": "demonstrate"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0063",
+    "hyphen_candidates": [],
+    "digit_letter_candidates": [
+      "I9"
+    ]
+  },
+  {
+    "id": "ch05-s0064",
+    "hyphen_candidates": [
+      {
+        "display": "Chi- nese",
+        "joined": "Chinese"
+      },
+      {
+        "display": "mes- sages",
+        "joined": "messages"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0066",
+    "hyphen_candidates": [
+      {
+        "display": "domes- tic",
+        "joined": "domestic"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0068",
+    "hyphen_candidates": [
+      {
+        "display": "Inter- viewee",
+        "joined": "Interviewee"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0069",
+    "hyphen_candidates": [
+      {
+        "display": "poten- tially",
+        "joined": "potentially"
+      },
+      {
+        "display": "it- eration",
+        "joined": "iteration"
+      },
+      {
+        "display": "coun- tries",
+        "joined": "countries"
+      },
+      {
+        "display": "cit- izens",
+        "joined": "citizens"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0071",
+    "hyphen_candidates": [
+      {
+        "display": "ver- ifying",
+        "joined": "verifying"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0072",
+    "hyphen_candidates": [
+      {
+        "display": "multi- plicity",
+        "joined": "multiplicity"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0073",
+    "hyphen_candidates": [
+      {
+        "display": "explana- tion",
+        "joined": "explanation"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0074",
+    "hyphen_candidates": [
+      {
+        "display": "diplo- macy",
+        "joined": "diplomacy"
+      },
+      {
+        "display": "dip- lomats",
+        "joined": "diplomats"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0075",
+    "hyphen_candidates": [
+      {
+        "display": "diplo- matic",
+        "joined": "diplomatic"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0077",
+    "hyphen_candidates": [
+      {
+        "display": "cookie- cutter",
+        "joined": "cookiecutter"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0078",
+    "hyphen_candidates": [
+      {
+        "display": "spe- cial",
+        "joined": "special"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0079",
+    "hyphen_candidates": [
+      {
+        "display": "hos- tility",
+        "joined": "hostility"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0080",
+    "hyphen_candidates": [
+      {
+        "display": "cap- tured",
+        "joined": "captured"
+      },
+      {
+        "display": "au- thority",
+        "joined": "authority"
+      },
+      {
+        "display": "ac- counts",
+        "joined": "accounts"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0081",
+    "hyphen_candidates": [
+      {
+        "display": "in- stance",
+        "joined": "instance"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0082",
+    "hyphen_candidates": [
+      {
+        "display": "hos- tile",
+        "joined": "hostile"
+      },
+      {
+        "display": "bless- ings",
+        "joined": "blessings"
+      },
+      {
+        "display": "ob- served",
+        "joined": "observed"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0083",
+    "hyphen_candidates": [
+      {
+        "display": "in- cluding",
+        "joined": "including"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0085",
+    "hyphen_candidates": [
+      {
+        "display": "re- sults",
+        "joined": "results"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0088",
+    "hyphen_candidates": [
+      {
+        "display": "di- plomacy",
+        "joined": "diplomacy"
+      },
+      {
+        "display": "conse- quential",
+        "joined": "consequential"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0089",
+    "hyphen_candidates": [
+      {
+        "display": "ef- fects",
+        "joined": "effects"
+      },
+      {
+        "display": "authorita- tively",
+        "joined": "authoritatively"
+      },
+      {
+        "display": "tra- ditional",
+        "joined": "traditional"
+      },
+      {
+        "display": "nar- ratives",
+        "joined": "narratives"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0090",
+    "hyphen_candidates": [
+      {
+        "display": "dis- tinction",
+        "joined": "distinction"
+      },
+      {
+        "display": "diplo- matic",
+        "joined": "diplomatic"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0091",
+    "hyphen_candidates": [
+      {
+        "display": "tra- ditional",
+        "joined": "traditional"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-s0092",
+    "hyphen_candidates": [
+      {
+        "display": "dip- lomatic",
+        "joined": "diplomatic"
+      },
+      {
+        "display": "social- technological",
+        "joined": "socialtechnological"
+      },
+      {
+        "display": "rela- tions",
+        "joined": "relations"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-n0004",
+    "hyphen_candidates": [
+      {
+        "display": "back- lash",
+        "joined": "backlash"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-n0008",
+    "hyphen_candidates": [
+      {
+        "display": "Over- seas",
+        "joined": "Overseas"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-n0010",
+    "hyphen_candidates": [
+      {
+        "display": "dip- lomat",
+        "joined": "diplomat"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "ch05-n0011",
+    "hyphen_candidates": [
+      {
+        "display": "dimen- sions",
+        "joined": "dimensions"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "concl-s0003",
+    "hyphen_candidates": [
+      {
+        "display": "pro- ductive",
+        "joined": "productive"
+      },
+      {
+        "display": "assertive- ness",
+        "joined": "assertiveness"
+      },
+      {
+        "display": "behav- ior",
+        "joined": "behavior"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "concl-s0005",
+    "hyphen_candidates": [
+      {
+        "display": "rep- resentational",
+        "joined": "representational"
+      },
+      {
+        "display": "di- plomacy",
+        "joined": "diplomacy"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "concl-s0006",
+    "hyphen_candidates": [],
+    "digit_letter_candidates": [
+      "I38"
+    ]
+  },
+  {
+    "id": "concl-s0007",
+    "hyphen_candidates": [
+      {
+        "display": "under- standings",
+        "joined": "understandings"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "concl-s0008",
+    "hyphen_candidates": [
+      {
+        "display": "micro- level",
+        "joined": "microlevel"
+      },
+      {
+        "display": "ofre- alist",
+        "joined": "ofrealist"
+      },
+      {
+        "display": "dip- lomatic",
+        "joined": "diplomatic"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "concl-s0009",
+    "hyphen_candidates": [
+      {
+        "display": "diplo- macy",
+        "joined": "diplomacy"
+      },
+      {
+        "display": "stra- tegic",
+        "joined": "strategic"
+      },
+      {
+        "display": "repre- sentational",
+        "joined": "representational"
+      }
+    ],
+    "digit_letter_candidates": [
+      "20I2",
+      "I26",
+      "I27"
+    ]
+  },
+  {
+    "id": "concl-s0010",
+    "hyphen_candidates": [
+      {
+        "display": "tra- ditionally",
+        "joined": "traditionally"
+      },
+      {
+        "display": "ap- parent",
+        "joined": "apparent"
+      },
+      {
+        "display": "In- terviewee",
+        "joined": "Interviewee"
+      }
+    ],
+    "digit_letter_candidates": [
+      "20I8",
+      "I8",
+      "I0",
+      "20I7"
+    ]
+  },
+  {
+    "id": "concl-s0012",
+    "hyphen_candidates": [
+      {
+        "display": "de- bated",
+        "joined": "debated"
+      },
+      {
+        "display": "narra- tive",
+        "joined": "narrative"
+      },
+      {
+        "display": "inten- tions",
+        "joined": "intentions"
+      },
+      {
+        "display": "prac- tices",
+        "joined": "practices"
+      },
+      {
+        "display": "Chi- nese",
+        "joined": "Chinese"
+      },
+      {
+        "display": "con- sulates",
+        "joined": "consulates"
+      },
+      {
+        "display": "informa- tion",
+        "joined": "information"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "concl-s0013",
+    "hyphen_candidates": [
+      {
+        "display": "dep- uties",
+        "joined": "deputies"
+      },
+      {
+        "display": "com- munication",
+        "joined": "communication"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "concl-s0015",
+    "hyphen_candidates": [
+      {
+        "display": "strate- gically",
+        "joined": "strategically"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "concl-s0016",
+    "hyphen_candidates": [
+      {
+        "display": "dis- putes",
+        "joined": "disputes"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "concl-s0018",
+    "hyphen_candidates": [
+      {
+        "display": "im- plemented",
+        "joined": "implemented"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "concl-s0021",
+    "hyphen_candidates": [
+      {
+        "display": "legiti- macy",
+        "joined": "legitimacy"
+      },
+      {
+        "display": "interloc- utors",
+        "joined": "interlocutors"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "concl-s0022",
+    "hyphen_candidates": [
+      {
+        "display": "norma- tive",
+        "joined": "normative"
+      },
+      {
+        "display": "in- teractions",
+        "joined": "interactions"
+      },
+      {
+        "display": "pretend- ing",
+        "joined": "pretending"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "concl-s0024",
+    "hyphen_candidates": [
+      {
+        "display": "con- tradiction",
+        "joined": "contradiction"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "concl-s0027",
+    "hyphen_candidates": [
+      {
+        "display": "geo- graphical",
+        "joined": "geographical"
+      },
+      {
+        "display": "ma- terial",
+        "joined": "material"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "concl-s0028",
+    "hyphen_candidates": [
+      {
+        "display": "contribu- tions",
+        "joined": "contributions"
+      },
+      {
+        "display": "activi- ties",
+        "joined": "activities"
+      },
+      {
+        "display": "addi- tives",
+        "joined": "additives"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "concl-s0029",
+    "hyphen_candidates": [
+      {
+        "display": "jour- nalists",
+        "joined": "journalists"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "concl-s0030",
+    "hyphen_candidates": [
+      {
+        "display": "sus- tain",
+        "joined": "sustain"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "concl-s0035",
+    "hyphen_candidates": [
+      {
+        "display": "ques- tions",
+        "joined": "questions"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "concl-s0037",
+    "hyphen_candidates": [
+      {
+        "display": "arrange- ments",
+        "joined": "arrangements"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "concl-s0038",
+    "hyphen_candidates": [
+      {
+        "display": "articula- tion",
+        "joined": "articulation"
+      }
+    ],
+    "digit_letter_candidates": [
+      "82I"
+    ]
+  },
+  {
+    "id": "concl-s0039",
+    "hyphen_candidates": [
+      {
+        "display": "nonhu- mans",
+        "joined": "nonhumans"
+      },
+      {
+        "display": "dif- ferences",
+        "joined": "differences"
+      }
+    ],
+    "digit_letter_candidates": [
+      "20I6"
+    ]
+  },
+  {
+    "id": "concl-s0049",
+    "hyphen_candidates": [],
+    "digit_letter_candidates": [
+      "I47"
+    ]
+  },
+  {
+    "id": "concl-s0050",
+    "hyphen_candidates": [
+      {
+        "display": "diplo- matic",
+        "joined": "diplomatic"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "concl-s0051",
+    "hyphen_candidates": [],
+    "digit_letter_candidates": [
+      "20I8"
+    ]
+  },
+  {
+    "id": "concl-s0052",
+    "hyphen_candidates": [
+      {
+        "display": "trans- national",
+        "joined": "transnational"
+      },
+      {
+        "display": "noninterfer- ence",
+        "joined": "noninterference"
+      },
+      {
+        "display": "lan- guage",
+        "joined": "language"
+      },
+      {
+        "display": "Chi- nese",
+        "joined": "Chinese"
+      }
+    ],
+    "digit_letter_candidates": [
+      "20I2",
+      "20I6",
+      "20I7",
+      "20I3",
+      "20I5",
+      "20I8",
+      "20I8",
+      "20I4"
+    ]
+  },
+  {
+    "id": "concl-s0053",
+    "hyphen_candidates": [
+      {
+        "display": "di- plomacy",
+        "joined": "diplomacy"
+      },
+      {
+        "display": "coun- tries",
+        "joined": "countries"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "concl-s0054",
+    "hyphen_candidates": [
+      {
+        "display": "organi- zations",
+        "joined": "organizations"
+      },
+      {
+        "display": "reproduc- tion",
+        "joined": "reproduction"
+      },
+      {
+        "display": "communi- cation",
+        "joined": "communication"
+      }
+    ],
+    "digit_letter_candidates": [
+      "20I7",
+      "I7",
+      "20I7"
+    ]
+  },
+  {
+    "id": "concl-s0055",
+    "hyphen_candidates": [
+      {
+        "display": "main- tain",
+        "joined": "maintain"
+      },
+      {
+        "display": "con- tinue",
+        "joined": "continue"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "concl-s0056",
+    "hyphen_candidates": [],
+    "digit_letter_candidates": [
+      "I49"
+    ]
+  },
+  {
+    "id": "concl-s0058",
+    "hyphen_candidates": [
+      {
+        "display": "diplo- matic",
+        "joined": "diplomatic"
+      },
+      {
+        "display": "prac- tices",
+        "joined": "practices"
+      },
+      {
+        "display": "round- about",
+        "joined": "roundabout"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "concl-s0059",
+    "hyphen_candidates": [
+      {
+        "display": "ren- dered",
+        "joined": "rendered"
+      },
+      {
+        "display": "in- terlocutors",
+        "joined": "interlocutors"
+      },
+      {
+        "display": "sub- jects",
+        "joined": "subjects"
+      }
+    ],
+    "digit_letter_candidates": [
+      "20I4"
+    ]
+  },
+  {
+    "id": "concl-s0060",
+    "hyphen_candidates": [],
+    "digit_letter_candidates": [
+      "20I4",
+      "20I6",
+      "20I6"
+    ]
+  },
+  {
+    "id": "concl-s0061",
+    "hyphen_candidates": [],
+    "digit_letter_candidates": [
+      "20I4"
+    ]
+  },
+  {
+    "id": "concl-s0063",
+    "hyphen_candidates": [
+      {
+        "display": "inti- mate",
+        "joined": "intimate"
+      },
+      {
+        "display": "dip- lomatic",
+        "joined": "diplomatic"
+      },
+      {
+        "display": "lever- age",
+        "joined": "leverage"
+      }
+    ],
+    "digit_letter_candidates": [
+      "20I4",
+      "I34"
+    ]
+  },
+  {
+    "id": "concl-s0064",
+    "hyphen_candidates": [
+      {
+        "display": "dip- lomats",
+        "joined": "diplomats"
+      }
+    ],
+    "digit_letter_candidates": [
+      "20I6",
+      "20I8"
+    ]
+  },
+  {
+    "id": "concl-s0066",
+    "hyphen_candidates": [],
+    "digit_letter_candidates": [
+      "20I8",
+      "20I9"
+    ]
+  },
+  {
+    "id": "concl-s0067",
+    "hyphen_candidates": [
+      {
+        "display": "pre- sentation",
+        "joined": "presentation"
+      },
+      {
+        "display": "prac- tices",
+        "joined": "practices"
+      },
+      {
+        "display": "hard- cover",
+        "joined": "hardcover"
+      },
+      {
+        "display": "dif- ferent",
+        "joined": "different"
+      }
+    ],
+    "digit_letter_candidates": [
+      "20I4",
+      "20I2",
+      "20I4",
+      "20I4"
+    ]
+  },
+  {
+    "id": "concl-s0068",
+    "hyphen_candidates": [
+      {
+        "display": "headquar- ters",
+        "joined": "headquarters"
+      },
+      {
+        "display": "above- mentioned",
+        "joined": "abovementioned"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "concl-s0071",
+    "hyphen_candidates": [
+      {
+        "display": "re- quires",
+        "joined": "requires"
+      },
+      {
+        "display": "Chi- nese",
+        "joined": "Chinese"
+      },
+      {
+        "display": "in- ternational",
+        "joined": "international"
+      }
+    ],
+    "digit_letter_candidates": [
+      "20I9"
+    ]
+  },
+  {
+    "id": "concl-s0072",
+    "hyphen_candidates": [
+      {
+        "display": "ex- treme",
+        "joined": "extreme"
+      }
+    ],
+    "digit_letter_candidates": [
+      "20I8",
+      "20I8",
+      "20I6"
+    ]
+  },
+  {
+    "id": "concl-s0074",
+    "hyphen_candidates": [],
+    "digit_letter_candidates": [
+      "24I"
+    ]
+  },
+  {
+    "id": "concl-s0077",
+    "hyphen_candidates": [
+      {
+        "display": "inno- vation",
+        "joined": "innovation"
+      },
+      {
+        "display": "entre- preneurial",
+        "joined": "entrepreneurial"
+      },
+      {
+        "display": "diplomat- ically",
+        "joined": "diplomatically"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "concl-s0078",
+    "hyphen_candidates": [
+      {
+        "display": "synchro- nously",
+        "joined": "synchronously"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "concl-s0079",
+    "hyphen_candidates": [
+      {
+        "display": "Guzz- ini",
+        "joined": "Guzzini"
+      },
+      {
+        "display": "diplo- matic",
+        "joined": "diplomatic"
+      },
+      {
+        "display": "dis- cretionary",
+        "joined": "discretionary"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "concl-s0080",
+    "hyphen_candidates": [
+      {
+        "display": "citi- zens",
+        "joined": "citizens"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "concl-s0081",
+    "hyphen_candidates": [
+      {
+        "display": "mate- rial",
+        "joined": "material"
+      },
+      {
+        "display": "impor- tance",
+        "joined": "importance"
+      },
+      {
+        "display": "com- municative",
+        "joined": "communicative"
+      },
+      {
+        "display": "sensi- tive",
+        "joined": "sensitive"
+      }
+    ],
+    "digit_letter_candidates": [
+      "20I8"
+    ]
+  },
+  {
+    "id": "concl-s0082",
+    "hyphen_candidates": [
+      {
+        "display": "prac- titioners",
+        "joined": "practitioners"
+      },
+      {
+        "display": "impor- tance",
+        "joined": "importance"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "concl-s0085",
+    "hyphen_candidates": [
+      {
+        "display": "percep- tion",
+        "joined": "perception"
+      },
+      {
+        "display": "intellec- tualist",
+        "joined": "intellectualist"
+      },
+      {
+        "display": "contem- plative",
+        "joined": "contemplative"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "concl-s0086",
+    "hyphen_candidates": [
+      {
+        "display": "interna- tional",
+        "joined": "international"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "concl-n0002",
+    "hyphen_candidates": [
+      {
+        "display": "embas- sies",
+        "joined": "embassies"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "concl-n0007",
+    "hyphen_candidates": [
+      {
+        "display": "Minis- try",
+        "joined": "Ministry"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "concl-n0008",
+    "hyphen_candidates": [
+      {
+        "display": "subse- quently",
+        "joined": "subsequently"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "concl-n0009",
+    "hyphen_candidates": [
+      {
+        "display": "jour- nalists",
+        "joined": "journalists"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "concl-n0014",
+    "hyphen_candidates": [
+      {
+        "display": "nondiplo- matic",
+        "joined": "nondiplomatic"
+      },
+      {
+        "display": "coun- tries",
+        "joined": "countries"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "concl-n0018",
+    "hyphen_candidates": [
+      {
+        "display": "anon- ymous",
+        "joined": "anonymous"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "concl-n0023",
+    "hyphen_candidates": [
+      {
+        "display": "in- vention",
+        "joined": "invention"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "concl-n0024",
+    "hyphen_candidates": [
+      {
+        "display": "arrange- ments",
+        "joined": "arrangements"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "concl-n0025",
+    "hyphen_candidates": [
+      {
+        "display": "im- portant",
+        "joined": "important"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "appa-s0004",
+    "hyphen_candidates": [
+      {
+        "display": "assertive- ness",
+        "joined": "assertiveness"
+      },
+      {
+        "display": "anx- ieties",
+        "joined": "anxieties"
+      },
+      {
+        "display": "diplo- matic",
+        "joined": "diplomatic"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "appa-t06-r009-c03",
+    "hyphen_candidates": [
+      {
+        "display": "five- year",
+        "joined": "fiveyear"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "appa-t11-r001-c02",
+    "hyphen_candidates": [
+      {
+        "display": "twenty- nine",
+        "joined": "twentynine"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "appa-s0031",
+    "hyphen_candidates": [
+      {
+        "display": "dip- lomatic",
+        "joined": "diplomatic"
+      },
+      {
+        "display": "con- cern",
+        "joined": "concern"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "appb-s0003",
+    "hyphen_candidates": [
+      {
+        "display": "institu- tional",
+        "joined": "institutional"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "appb-s0010",
+    "hyphen_candidates": [
+      {
+        "display": "In- terviewed",
+        "joined": "Interviewed"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "appb-s0016",
+    "hyphen_candidates": [
+      {
+        "display": "Inter- viewed",
+        "joined": "Interviewed"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "appb-s0042",
+    "hyphen_candidates": [
+      {
+        "display": "Inter- viewed",
+        "joined": "Interviewed"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "appb-s0047",
+    "hyphen_candidates": [
+      {
+        "display": "Inter- viewed",
+        "joined": "Interviewed"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "appb-s0048",
+    "hyphen_candidates": [
+      {
+        "display": "Sep- tember",
+        "joined": "September"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "appb-s0069",
+    "hyphen_candidates": [
+      {
+        "display": "De- cember",
+        "joined": "December"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0004",
+    "hyphen_candidates": [
+      {
+        "display": "asser- tiveness",
+        "joined": "assertiveness"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0029",
+    "hyphen_candidates": [
+      {
+        "display": "reflec- tions",
+        "joined": "reflections"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0042",
+    "hyphen_candidates": [
+      {
+        "display": "Sci- ence",
+        "joined": "Science"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0044",
+    "hyphen_candidates": [
+      {
+        "display": "In- ternational",
+        "joined": "International"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0046",
+    "hyphen_candidates": [
+      {
+        "display": "Euro- pean",
+        "joined": "European"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0049",
+    "hyphen_candidates": [
+      {
+        "display": "re- ferral",
+        "joined": "referral"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0055",
+    "hyphen_candidates": [
+      {
+        "display": "Korn- probst",
+        "joined": "Kornprobst"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0089",
+    "hyphen_candidates": [
+      {
+        "display": "impli- cations",
+        "joined": "implications"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0090",
+    "hyphen_candidates": [
+      {
+        "display": "Uni- versity",
+        "joined": "University"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0095",
+    "hyphen_candidates": [
+      {
+        "display": "nar- rative",
+        "joined": "narrative"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0104",
+    "hyphen_candidates": [
+      {
+        "display": "trans- lation",
+        "joined": "translation"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0112",
+    "hyphen_candidates": [
+      {
+        "display": "Euro- pean",
+        "joined": "European"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0114",
+    "hyphen_candidates": [
+      {
+        "display": "En- gland",
+        "joined": "England"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0139",
+    "hyphen_candidates": [
+      {
+        "display": "Con- temporary",
+        "joined": "Contemporary"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0142",
+    "hyphen_candidates": [
+      {
+        "display": "Brook- ings",
+        "joined": "Brookings"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0174",
+    "hyphen_candidates": [
+      {
+        "display": "direc- tions",
+        "joined": "directions"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0193",
+    "hyphen_candidates": [
+      {
+        "display": "In- ternational",
+        "joined": "International"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0194",
+    "hyphen_candidates": [
+      {
+        "display": "rela- tions",
+        "joined": "relations"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0196",
+    "hyphen_candidates": [
+      {
+        "display": "Univer- sity",
+        "joined": "University"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0199",
+    "hyphen_candidates": [
+      {
+        "display": "Af- fairs",
+        "joined": "Affairs"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0200",
+    "hyphen_candidates": [
+      {
+        "display": "Soci- ety",
+        "joined": "Society"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0201",
+    "hyphen_candidates": [
+      {
+        "display": "interna- tional",
+        "joined": "international"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0214",
+    "hyphen_candidates": [
+      {
+        "display": "analy- sis",
+        "joined": "analysis"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0234",
+    "hyphen_candidates": [
+      {
+        "display": "Interna- tional",
+        "joined": "International"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0242",
+    "hyphen_candidates": [
+      {
+        "display": "Ma- standuno",
+        "joined": "Mastanduno"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0249",
+    "hyphen_candidates": [
+      {
+        "display": "inevita- ble",
+        "joined": "inevitable"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0264",
+    "hyphen_candidates": [
+      {
+        "display": "car- toon",
+        "joined": "cartoon"
+      },
+      {
+        "display": "Cam- bridge",
+        "joined": "Cambridge"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0278",
+    "hyphen_candidates": [
+      {
+        "display": "Twit- ter",
+        "joined": "Twitter"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0283",
+    "hyphen_candidates": [
+      {
+        "display": "in- vestigation",
+        "joined": "investigation"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0284",
+    "hyphen_candidates": [
+      {
+        "display": "Communica- tion",
+        "joined": "Communication"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0286",
+    "hyphen_candidates": [
+      {
+        "display": "Implica- tions",
+        "joined": "Implications"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0287",
+    "hyphen_candidates": [
+      {
+        "display": "contain- ment",
+        "joined": "containment"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0296",
+    "hyphen_candidates": [
+      {
+        "display": "do- mestic",
+        "joined": "domestic"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0297",
+    "hyphen_candidates": [
+      {
+        "display": "his- tory",
+        "joined": "history"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0310",
+    "hyphen_candidates": [
+      {
+        "display": "Univer- sity",
+        "joined": "University"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0316",
+    "hyphen_candidates": [
+      {
+        "display": "prac- tice",
+        "joined": "practice"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0317",
+    "hyphen_candidates": [
+      {
+        "display": "leader- ship",
+        "joined": "leadership"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0319",
+    "hyphen_candidates": [
+      {
+        "display": "Interna- tional",
+        "joined": "International"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0344",
+    "hyphen_candidates": [
+      {
+        "display": "Foun- dation",
+        "joined": "Foundation"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0352",
+    "hyphen_candidates": [
+      {
+        "display": "pan- demic",
+        "joined": "pandemic"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0357",
+    "hyphen_candidates": [
+      {
+        "display": "prac- tices",
+        "joined": "practices"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0359",
+    "hyphen_candidates": [
+      {
+        "display": "diplo- matic",
+        "joined": "diplomatic"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0365",
+    "hyphen_candidates": [
+      {
+        "display": "jus- tifies",
+        "joined": "justifies"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0376",
+    "hyphen_candidates": [
+      {
+        "display": "Rus- sell",
+        "joined": "Russell"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0378",
+    "hyphen_candidates": [
+      {
+        "display": "dip- lomat",
+        "joined": "diplomat"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0396",
+    "hyphen_candidates": [
+      {
+        "display": "prac- tice",
+        "joined": "practice"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0401",
+    "hyphen_candidates": [
+      {
+        "display": "inter- preting",
+        "joined": "interpreting"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0411",
+    "hyphen_candidates": [
+      {
+        "display": "Cul- ture",
+        "joined": "Culture"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0420",
+    "hyphen_candidates": [
+      {
+        "display": "So- ciology",
+        "joined": "Sociology"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0435",
+    "hyphen_candidates": [
+      {
+        "display": "dip- lomatic",
+        "joined": "diplomatic"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0439",
+    "hyphen_candidates": [
+      {
+        "display": "Informa- tion",
+        "joined": "Information"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0440",
+    "hyphen_candidates": [
+      {
+        "display": "Minis- try",
+        "joined": "Ministry"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0453",
+    "hyphen_candidates": [
+      {
+        "display": "Mil- lennium",
+        "joined": "Millennium"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0454",
+    "hyphen_candidates": [
+      {
+        "display": "Uni- versity",
+        "joined": "University"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0456",
+    "hyphen_candidates": [
+      {
+        "display": "rela- tions",
+        "joined": "relations"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0459",
+    "hyphen_candidates": [
+      {
+        "display": "Face- book",
+        "joined": "Facebook"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0465",
+    "hyphen_candidates": [
+      {
+        "display": "Pres- ident",
+        "joined": "President"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0466",
+    "hyphen_candidates": [
+      {
+        "display": "Organiza- tion",
+        "joined": "Organization"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0473",
+    "hyphen_candidates": [
+      {
+        "display": "poli- tics",
+        "joined": "politics"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0484",
+    "hyphen_candidates": [
+      {
+        "display": "In- ternational",
+        "joined": "International"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0497",
+    "hyphen_candidates": [
+      {
+        "display": "na- tionalism",
+        "joined": "nationalism"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0498",
+    "hyphen_candidates": [
+      {
+        "display": "Stan- ford",
+        "joined": "Stanford"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0501",
+    "hyphen_candidates": [
+      {
+        "display": "Rela- tions",
+        "joined": "Relations"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0510",
+    "hyphen_candidates": [
+      {
+        "display": "theoriz- ing",
+        "joined": "theorizing"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0525",
+    "hyphen_candidates": [
+      {
+        "display": "Rout- ledge",
+        "joined": "Routledge"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0541",
+    "hyphen_candidates": [
+      {
+        "display": "Rout- ledge",
+        "joined": "Routledge"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0545",
+    "hyphen_candidates": [
+      {
+        "display": "stand- off",
+        "joined": "standoff"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0594",
+    "hyphen_candidates": [
+      {
+        "display": "Jour- nal",
+        "joined": "Journal"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0606",
+    "hyphen_candidates": [
+      {
+        "display": "secu- rity",
+        "joined": "security"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0613",
+    "hyphen_candidates": [
+      {
+        "display": "Inter- preter",
+        "joined": "Interpreter"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0628",
+    "hyphen_candidates": [
+      {
+        "display": "Inter- national",
+        "joined": "International"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0629",
+    "hyphen_candidates": [
+      {
+        "display": "So- ciological",
+        "joined": "Sociological"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0632",
+    "hyphen_candidates": [
+      {
+        "display": "Bour- dieu",
+        "joined": "Bourdieu"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0637",
+    "hyphen_candidates": [
+      {
+        "display": "socializa- tion",
+        "joined": "socialization"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0638",
+    "hyphen_candidates": [
+      {
+        "display": "min- istries",
+        "joined": "ministries"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0643",
+    "hyphen_candidates": [
+      {
+        "display": "characteris- ticsfora",
+        "joined": "characteristicsfora"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0644",
+    "hyphen_candidates": [
+      {
+        "display": "Contem- porary",
+        "joined": "Contemporary"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0655",
+    "hyphen_candidates": [
+      {
+        "display": "Quar- terly",
+        "joined": "Quarterly"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0660",
+    "hyphen_candidates": [
+      {
+        "display": "zhuotan- hui",
+        "joined": "zhuotanhui"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0661",
+    "hyphen_candidates": [
+      {
+        "display": "zhong- guo",
+        "joined": "zhongguo"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0668",
+    "hyphen_candidates": [
+      {
+        "display": "In- ternational",
+        "joined": "International"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0670",
+    "hyphen_candidates": [
+      {
+        "display": "re- ception",
+        "joined": "reception"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0671",
+    "hyphen_candidates": [
+      {
+        "display": "nar- rative",
+        "joined": "narrative"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0674",
+    "hyphen_candidates": [
+      {
+        "display": "manage- ment",
+        "joined": "management"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0680",
+    "hyphen_candidates": [
+      {
+        "display": "tiao- jian",
+        "joined": "tiaojian"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0691",
+    "hyphen_candidates": [
+      {
+        "display": "Interna- tional",
+        "joined": "International"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0699",
+    "hyphen_candidates": [
+      {
+        "display": "Sci- ence",
+        "joined": "Science"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "refs-s0704",
+    "hyphen_candidates": [
+      {
+        "display": "au- thoritarianism",
+        "joined": "authoritarianism"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "index-s0013",
+    "hyphen_candidates": [
+      {
+        "display": "diplo- matic",
+        "joined": "diplomatic"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "index-s0015",
+    "hyphen_candidates": [
+      {
+        "display": "Minis- ters",
+        "joined": "Ministers"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "index-s0050",
+    "hyphen_candidates": [
+      {
+        "display": "co- ordinator",
+        "joined": "coordinator"
+      },
+      {
+        "display": "cooper- ation",
+        "joined": "cooperation"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "index-s0063",
+    "hyphen_candidates": [
+      {
+        "display": "diplo- matic",
+        "joined": "diplomatic"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "index-s0085",
+    "hyphen_candidates": [
+      {
+        "display": "strug- gle",
+        "joined": "struggle"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "index-s0102",
+    "hyphen_candidates": [
+      {
+        "display": "iden- tity",
+        "joined": "identity"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "index-s0106",
+    "hyphen_candidates": [
+      {
+        "display": "influ- ence",
+        "joined": "influence"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "index-s0145",
+    "hyphen_candidates": [
+      {
+        "display": "Com- mission",
+        "joined": "Commission"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "index-s0159",
+    "hyphen_candidates": [
+      {
+        "display": "book- shelves",
+        "joined": "bookshelves"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "index-s0166",
+    "hyphen_candidates": [
+      {
+        "display": "representa- tional",
+        "joined": "representational"
+      }
+    ],
+    "digit_letter_candidates": []
+  },
+  {
+    "id": "index-s0168",
+    "hyphen_candidates": [
+      {
+        "display": "commu- nicative",
+        "joined": "communicative"
+      }
+    ],
+    "digit_letter_candidates": []
+  }
+]

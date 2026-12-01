@@ -1,0 +1,19 @@
+{
+  "source": "F:\\学习资料\\待翻译文件\\four-books-translation\\03-new-cold-wars-sanger\\source\\New Cold Wars Chinas Rise,_ (Z-Library).epub",
+  "assets": 4,
+  "references": 4,
+  "roles": {
+    "cover": 1,
+    "decorative": 1,
+    "advertisement": 1,
+    "logo": 1
+  },
+  "dispositions": {
+    "exclude:source-cover-or-back-cover": 1,
+    "exclude:decorative-or-title-art": 1,
+    "exclude:publisher-advertising": 1,
+    "exclude:publisher-logo-or-trademark": 1
+  },
+  "included": 0,
+  "unresolved": []
+}

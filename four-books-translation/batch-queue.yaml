@@ -1,0 +1,40 @@
+batch_id: "all-seven-books-final-delivery-2026-08-15"
+review_gate: "user-waived-first-chapter-manual-review"
+delivery: "editable-docx-and-print-pdf-per-title-plus-qa-report"
+local_translation_model: "prohibited-and-not-used"
+queue:
+  - order: 1
+    project: "chinas-rising-foreign-ministry"
+    source_title: "China's Rising Foreign Ministry"
+    working_title_zh: "?????????"
+    status: "delivered"
+  - order: 2
+    project: "01-how-china-escaped-shock-therapy"
+    source_title: "How China Escaped Shock Therapy"
+    working_title_zh: "?????????????????"
+    status: "delivered"
+  - order: 3
+    project: "02-chinas-two-identities"
+    source_title: "China's Two Identities: Territorial Empire and Postmodern Global Power"
+    working_title_zh: "????????????????????"
+    status: "delivered"
+  - order: 4
+    project: "03-new-cold-wars-sanger"
+    source_title: "New Cold Wars: China's Rise, Russia's Invasion, and America's Struggle to Defend the West"
+    working_title_zh: "????????????????????????"
+    status: "delivered"
+  - order: 5
+    project: "06-new-cold-war-niblett"
+    source_title: "The New Cold War: How the Contest Between the US and China Will Shape the World"
+    working_title_zh: "????????????????"
+    status: "delivered"
+  - order: 6
+    project: "04-haunted-by-chaos"
+    source_title: "Haunted by Chaos: China's Grand Strategy from Mao Zedong to Xi Jinping"
+    working_title_zh: "???????????????????"
+    status: "delivered"
+  - order: 7
+    project: "07-beast-that-shouted-love"
+    source_title: "The Beast That Shouted Love at the Heart of the World"
+    working_title_zh: "???????????"
+    status: "delivered"

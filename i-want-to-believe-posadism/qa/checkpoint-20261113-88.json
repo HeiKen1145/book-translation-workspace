@@ -1,0 +1,48 @@
+{
+  "date": "2026-11-13",
+  "source_sha256": "5f54ba8f29a7557a95b959ad5092a7c7d7d917fb6f5b11d16ce8fb14c8163f0c",
+  "segment_snapshot": "work/segments-review-20261113-88.jsonl",
+  "segment_snapshot_sha256": "8dc63653598620b35f1a6feb39d912449b98aa304c1fb0b856867f69d1c69e39",
+  "segments": 2157,
+  "status_counts": {
+    "draft": 967,
+    "retain_source": 515,
+    "excluded": 655,
+    "reviewed": 20
+  },
+  "chapter_review": {
+    "ch18": {
+      "body_pdf_pages_visual_checked": [
+        202,
+        213
+      ],
+      "note_pdf_pages_visual_checked": [
+        255,
+        257
+      ],
+      "notes": 30,
+      "markers": [
+        1,
+        30
+      ],
+      "marker_sequence_verified": true,
+      "note_placement_page_images_compared": true,
+      "note_registry": "work/note-registry-ch18-20261113-88.jsonl",
+      "note_registry_sha256": "d3fd1e3856c6658a90800ddb218d3eb0a73287dc19ecf2de102949a2b5e0727e",
+      "note_transcription_image_collation_complete": true,
+      "note_translation_review_complete": false,
+      "structural_repairs": true,
+      "language_review_complete": false,
+      "open_high_issues": [
+        "IWB18-HEGEL-ORIGINAL-82"
+      ],
+      "open_medium_issues": [],
+      "native_ooxml_validated": false,
+      "publication_gate": false
+    }
+  },
+  "source_hash_verified": true,
+  "publication_gate": false,
+  "formal_outputs": [],
+  "next": "完成第十八章全段及30条注释语言终审；从王造时译《历史哲学》原页核定第二处屠场引文；随后按章节继续审校、补齐生产档案并生成DOCX/PDF/EPUB。"
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "issue_id": "PR-BOOK01-103",
+    "id": "5-s0119",
+    "category": "term precision",
+    "old": "数以千计的零星商品",
+    "new": "数以千计的次要商品",
+    "evidence": "Minor commodities are classified by relative importance, not by sporadic occurrence; 次要商品 is the accurate Chinese term."
+  }
+]

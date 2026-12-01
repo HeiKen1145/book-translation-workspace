@@ -1,0 +1,66 @@
+[
+  {
+    "issue_id": "PR-BOOK01-026",
+    "id": "preface-s0064",
+    "category": "event and institution localization",
+    "old": "莫干山中青年经济科学工作者讨论会",
+    "new": "莫干山中青年经济科学工作者学术讨论会",
+    "evidence": "Use the established Chinese event name consistently."
+  },
+  {
+    "issue_id": "PR-BOOK01-027",
+    "id": "preface-s0064",
+    "category": "institution localization",
+    "old": "University of Colorado和Chicago Futures Exchange",
+    "new": "科罗拉多大学和芝加哥期货交易所",
+    "evidence": "Use established Chinese institution names in running prose."
+  },
+  {
+    "issue_id": "PR-BOOK01-028",
+    "id": "preface-s0068",
+    "category": "event and institution localization",
+    "old": "莫干山中青年经济科学工作者讨论会筹备组",
+    "new": "莫干山中青年经济科学工作者学术讨论会筹备组",
+    "evidence": "Use the established Chinese event name consistently."
+  },
+  {
+    "issue_id": "PR-BOOK01-029",
+    "id": "preface-s0068",
+    "category": "institution localization",
+    "old": "Australian National University",
+    "new": "澳大利亚国立大学",
+    "evidence": "Use the established mainland Chinese name for the institution."
+  },
+  {
+    "issue_id": "PR-BOOK01-030",
+    "id": "preface-s0070",
+    "category": "institution localization",
+    "old": "Colorado州Boulder",
+    "new": "美国科罗拉多州博尔德",
+    "evidence": "Localize the geographic name in running prose."
+  },
+  {
+    "issue_id": "PR-BOOK01-031",
+    "id": "preface-s0072",
+    "category": "established event name",
+    "old": "莫干山中青年经济科学工作者讨论会",
+    "new": "莫干山中青年经济科学工作者学术讨论会",
+    "evidence": "Use the established Chinese event name consistently."
+  },
+  {
+    "issue_id": "PR-BOOK01-032",
+    "id": "preface-s0074",
+    "category": "fidelity and institution localization",
+    "old": "又被单独定为“反革命”。强制劳动期间，他结识毛泽东时代重要改革经济学家顾准。",
+    "new": "又被单独定为“反革命”。在劳动期间，他结识毛泽东时代重要改革经济学家顾准。",
+    "evidence": "Authority says he was separately labeled ‘counterrevolutionary’; it does not describe the labor as forced."
+  },
+  {
+    "issue_id": "PR-BOOK01-033",
+    "id": "preface-s0074",
+    "category": "institution and name localization",
+    "old": "Yale University期间，他旁听本科宏观、微观经济学课程，并随Michael Montias研究比较经济体制",
+    "new": "耶鲁大学期间，他旁听本科宏观、微观经济学课程，并随迈克尔·蒙蒂亚斯研究比较经济体制",
+    "evidence": "Use established Chinese institution naming and transliterate the personal name in running prose."
+  }
+]

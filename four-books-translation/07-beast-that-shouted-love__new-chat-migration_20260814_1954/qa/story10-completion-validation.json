@@ -1,0 +1,22 @@
+{
+    "generated_at":  "2026-08-14T23:55:15.6262195+08:00",
+    "story":  "story_10",
+    "title":  "向星辰奔逃",
+    "segments":  518,
+    "reviewed":  518,
+    "empty_targets":  0,
+    "translation_parts":  21,
+    "translation_records":  517,
+    "all_translation_files":  62,
+    "all_translation_records":  1545,
+    "duplicate_ids":  0,
+    "pre_story10_rows_unchanged":  true,
+    "complete_sha256":  "beb22c475b044d21d3e735c69e92317295ee3131eca5aa5c245afda7c7c3171c",
+    "next_chapter":  {
+                         "chapter":  "story_11",
+                         "segments":  162,
+                         "reviewed":  1,
+                         "next_id":  "story_11-s0002"
+                     },
+    "passed":  true
+}

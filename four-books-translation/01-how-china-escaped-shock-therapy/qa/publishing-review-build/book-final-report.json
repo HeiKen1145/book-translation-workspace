@@ -1,0 +1,6093 @@
+{
+  "page_mm": [
+    170,
+    240
+  ],
+  "body_rows": 1937,
+  "footnotes": 255,
+  "reference_count": 255,
+  "reference_sequence_matches": true,
+  "footnote_report": {
+    "footnote_source_references": [
+      255,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208,
+      209,
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225,
+      226,
+      227,
+      228,
+      229,
+      230,
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240,
+      241,
+      242,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249,
+      250,
+      251,
+      252,
+      253,
+      254
+    ],
+    "footnote_references": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208,
+      209,
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225,
+      226,
+      227,
+      228,
+      229,
+      230,
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240,
+      241,
+      242,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249,
+      250,
+      251,
+      252,
+      253,
+      254,
+      255
+    ],
+    "footnote_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208,
+      209,
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225,
+      226,
+      227,
+      228,
+      229,
+      230,
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240,
+      241,
+      242,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249,
+      250,
+      251,
+      252,
+      253,
+      254,
+      255
+    ]
+  },
+  "pagination": {
+    "footnote_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208,
+      209,
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225,
+      226,
+      227,
+      228,
+      229,
+      230,
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240,
+      241,
+      242,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249,
+      250,
+      251,
+      252,
+      253,
+      254,
+      255
+    ],
+    "changed_ids": [],
+    "rule": "keepLines for notes up to 700 characters; longer notes may flow across pages",
+    "page_break_before_text": null,
+    "page_break_added": false
+  },
+  "index_terms": 81,
+  "index_terms_with_occurrences": 81,
+  "index_occurrences": [
+    {
+      "term_id": "neoliberalism",
+      "label": "新自由主义",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0002",
+      "bookmark": "idx_neoliberalism_01",
+      "snippet": "当代中国已经深度融入全球资本主义。然而，中国令人瞩目的增长并未导致其制度全面趋同于新自由主义。这驳斥了冷战后那种预言“经济和政治自由主义在全世界取得毫不掩饰的胜利”的凯旋论（Fuk"
+    },
+    {
+      "term_id": "marketization",
+      "label": "市场化",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0002",
+      "bookmark": "idx_marketization_01",
+      "snippet": "当代中国已经深度融入全球资本主义。然而，中国令人瞩目的增长并未导致其制度全面趋同于新自由主义。这驳斥了冷战后那种预言“经济和政治自由主义在全世界取得毫不掩饰的胜利”的凯旋论（Fuk"
+    },
+    {
+      "term_id": "shock_therapy",
+      "label": "休克疗法",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0003",
+      "bookmark": "idx_shock_therapy_01",
+      "snippet": "研究中国改革的文献数量庞大、观点多样。中国从国家社会主义转型过程中采取的经济政策，早已广为人知并受到充分研究。然而，人们大大忽略了一点：中国渐进且由国家引导的市场化，绝不是注定发生"
+    },
+    {
+      "term_id": "big_bang",
+      "label": "“大爆炸”改革",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0003",
+      "bookmark": "idx_big_bang_01",
+      "snippet": "研究中国改革的文献数量庞大、观点多样。中国从国家社会主义转型过程中采取的经济政策，早已广为人知并受到充分研究。然而，人们大大忽略了一点：中国渐进且由国家引导的市场化，绝不是注定发生"
+    },
+    {
+      "term_id": "marketization",
+      "label": "市场化",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0003",
+      "bookmark": "idx_marketization_02",
+      "snippet": "研究中国改革的文献数量庞大、观点多样。中国从国家社会主义转型过程中采取的经济政策，早已广为人知并受到充分研究。然而，人们大大忽略了一点：中国渐进且由国家引导的市场化，绝不是注定发生"
+    },
+    {
+      "term_id": "price_reform",
+      "label": "价格改革",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0003",
+      "bookmark": "idx_price_reform_01",
+      "snippet": "研究中国改革的文献数量庞大、观点多样。中国从国家社会主义转型过程中采取的经济政策，早已广为人知并受到充分研究。然而，人们大大忽略了一点：中国渐进且由国家引导的市场化，绝不是注定发生"
+    },
+    {
+      "term_id": "deng",
+      "label": "邓小平",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0003",
+      "bookmark": "idx_deng_01",
+      "snippet": "研究中国改革的文献数量庞大、观点多样。中国从国家社会主义转型过程中采取的经济政策，早已广为人知并受到充分研究。然而，人们大大忽略了一点：中国渐进且由国家引导的市场化，绝不是注定发生"
+    },
+    {
+      "term_id": "reform_opening",
+      "label": "改革开放",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0003",
+      "bookmark": "idx_reform_opening_01",
+      "snippet": "研究中国改革的文献数量庞大、观点多样。中国从国家社会主义转型过程中采取的经济政策，早已广为人知并受到充分研究。然而，人们大大忽略了一点：中国渐进且由国家引导的市场化，绝不是注定发生"
+    },
+    {
+      "term_id": "shock_therapy",
+      "label": "休克疗法",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0004",
+      "bookmark": "idx_shock_therapy_02",
+      "snippet": "中国崛起与俄罗斯经济崩溃之间的鲜明对照，说明了中国市场改革争论关系何等重大（Nolan，1995）。休克疗法这套典型的新自由主义政策处方，被用于另一个昔日国家社会主义巨人俄罗斯（J"
+    },
+    {
+      "term_id": "neoliberalism",
+      "label": "新自由主义",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0004",
+      "bookmark": "idx_neoliberalism_02",
+      "snippet": "中国崛起与俄罗斯经济崩溃之间的鲜明对照，说明了中国市场改革争论关系何等重大（Nolan，1995）。休克疗法这套典型的新自由主义政策处方，被用于另一个昔日国家社会主义巨人俄罗斯（J"
+    },
+    {
+      "term_id": "russia",
+      "label": "俄罗斯",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0004",
+      "bookmark": "idx_russia_01",
+      "snippet": "中国崛起与俄罗斯经济崩溃之间的鲜明对照，说明了中国市场改革争论关系何等重大（Nolan，1995）。休克疗法这套典型的新自由主义政策处方，被用于另一个昔日国家社会主义巨人俄罗斯（J"
+    },
+    {
+      "term_id": "world_bank",
+      "label": "世界银行",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0005",
+      "bookmark": "idx_world_bank_01",
+      "snippet": "图0.1　中国和俄罗斯占世界国内生产总值的份额，1990—2017年。资料来源：世界银行，2019。"
+    },
+    {
+      "term_id": "russia",
+      "label": "俄罗斯",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0005",
+      "bookmark": "idx_russia_02",
+      "snippet": "图0.1　中国和俄罗斯占世界国内生产总值的份额，1990—2017年。资料来源：世界银行，2019。"
+    },
+    {
+      "term_id": "big_bang",
+      "label": "“大爆炸”改革",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0012",
+      "bookmark": "idx_big_bang_02",
+      "snippet": "休克疗法处在“华盛顿共识式转型学说”的核心（Stiglitz，1999，第132页）；布雷顿森林体系机构在发展中国家、中东欧和俄罗斯推广这一学说（Amsden et al.，199"
+    },
+    {
+      "term_id": "washington_consensus",
+      "label": "华盛顿共识",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0012",
+      "bookmark": "idx_washington_consensus_01",
+      "snippet": "休克疗法处在“华盛顿共识式转型学说”的核心（Stiglitz，1999，第132页）；布雷顿森林体系机构在发展中国家、中东欧和俄罗斯推广这一学说（Amsden et al.，199"
+    },
+    {
+      "term_id": "planned_economy",
+      "label": "计划经济",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0012",
+      "bookmark": "idx_planned_economy_01",
+      "snippet": "休克疗法处在“华盛顿共识式转型学说”的核心（Stiglitz，1999，第132页）；布雷顿森林体系机构在发展中国家、中东欧和俄罗斯推广这一学说（Amsden et al.，199"
+    },
+    {
+      "term_id": "market_economy",
+      "label": "市场经济",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0012",
+      "bookmark": "idx_market_economy_01",
+      "snippet": "休克疗法处在“华盛顿共识式转型学说”的核心（Stiglitz，1999，第132页）；布雷顿森林体系机构在发展中国家、中东欧和俄罗斯推广这一学说（Amsden et al.，199"
+    },
+    {
+      "term_id": "privatization",
+      "label": "私有化",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0012",
+      "bookmark": "idx_privatization_01",
+      "snippet": "休克疗法处在“华盛顿共识式转型学说”的核心（Stiglitz，1999，第132页）；布雷顿森林体系机构在发展中国家、中东欧和俄罗斯推广这一学说（Amsden et al.，199"
+    },
+    {
+      "term_id": "kornai",
+      "label": "亚诺什·科尔奈",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0012",
+      "bookmark": "idx_kornai_01",
+      "snippet": "休克疗法处在“华盛顿共识式转型学说”的核心（Stiglitz，1999，第132页）；布雷顿森林体系机构在发展中国家、中东欧和俄罗斯推广这一学说（Amsden et al.，199"
+    },
+    {
+      "term_id": "price_liberalization",
+      "label": "价格自由化",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0013",
+      "bookmark": "idx_price_liberalization_01",
+      "snippet": "理论上，休克疗法的四项措施同时实施，应构成一个综合方案。但仔细分析便会发现，其中能够一举实施的部分，归根结底只是第（1）项与第（4）项的结合：价格自由化辅以严厉紧缩。"
+    },
+    {
+      "term_id": "price_liberalization",
+      "label": "价格自由化",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0014",
+      "bookmark": "idx_price_liberalization_02",
+      "snippet": "利普顿和萨克斯（1990）承认，私有化速度在实践中会面临复杂问题；这一点代表了休克疗法倡导者更普遍的看法。他们承认，在公有制占主体的经济中，私有化任务规模巨大。他们把社会主义经济数"
+    },
+    {
+      "term_id": "state_owned_enterprise",
+      "label": "国有企业",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0014",
+      "bookmark": "idx_state_owned_enterprise_01",
+      "snippet": "利普顿和萨克斯（1990）承认，私有化速度在实践中会面临复杂问题；这一点代表了休克疗法倡导者更普遍的看法。他们承认，在公有制占主体的经济中，私有化任务规模巨大。他们把社会主义经济数"
+    },
+    {
+      "term_id": "privatization",
+      "label": "私有化",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0014",
+      "bookmark": "idx_privatization_02",
+      "snippet": "利普顿和萨克斯（1990）承认，私有化速度在实践中会面临复杂问题；这一点代表了休克疗法倡导者更普遍的看法。他们承认，在公有制占主体的经济中，私有化任务规模巨大。他们把社会主义经济数"
+    },
+    {
+      "term_id": "soviet_union",
+      "label": "苏联",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0014",
+      "bookmark": "idx_soviet_union_01",
+      "snippet": "利普顿和萨克斯（1990）承认，私有化速度在实践中会面临复杂问题；这一点代表了休克疗法倡导者更普遍的看法。他们承认，在公有制占主体的经济中，私有化任务规模巨大。他们把社会主义经济数"
+    },
+    {
+      "term_id": "market_economy",
+      "label": "市场经济",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0015",
+      "bookmark": "idx_market_economy_02",
+      "snippet": "所谓综合改革方案，最终成了一项极端偏向市场经济单一要素——由市场决定价格——的政策。但这种片面性并不只是可行性限制的结果。偏重价格自由化的更深层原因，在于新古典主义把市场理解为一种"
+    },
+    {
+      "term_id": "world_bank",
+      "label": "世界银行",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0016",
+      "bookmark": "idx_world_bank_02",
+      "snippet": "以戴维·利普顿和杰弗里·萨克斯等人为代表的休克疗法逻辑认为，“一举”放开全部价格，便可纠正扭曲的相对价格。作为斯大林体制的遗产，重工业和资本品价格过低，轻工业、服务和消费品价格则过"
+    },
+    {
+      "term_id": "imf",
+      "label": "国际货币基金组织",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0016",
+      "bookmark": "idx_imf_01",
+      "snippet": "以戴维·利普顿和杰弗里·萨克斯等人为代表的休克疗法逻辑认为，“一举”放开全部价格，便可纠正扭曲的相对价格。作为斯大林体制的遗产，重工业和资本品价格过低，轻工业、服务和消费品价格则过"
+    },
+    {
+      "term_id": "soviet_union",
+      "label": "苏联",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0016",
+      "bookmark": "idx_soviet_union_02",
+      "snippet": "以戴维·利普顿和杰弗里·萨克斯等人为代表的休克疗法逻辑认为，“一举”放开全部价格，便可纠正扭曲的相对价格。作为斯大林体制的遗产，重工业和资本品价格过低，轻工业、服务和消费品价格则过"
+    },
+    {
+      "term_id": "price_control",
+      "label": "价格管制",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0017",
+      "bookmark": "idx_price_control_01",
+      "snippet": "要成功转向市场经济，没有什么比放开价格、让价格引导资源配置更重要。尽早全面取消价格管制，是终结日益困扰经济的短缺和宏观经济失衡所必不可少的。"
+    },
+    {
+      "term_id": "planned_economy",
+      "label": "计划经济",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0020",
+      "bookmark": "idx_planned_economy_02",
+      "snippet": "休克疗法派很少关注将要构成新市场经济的现存制度具有何种性质和结构。利普顿、萨克斯以及许多其他人——包括当时社会主义世界的经济学家——所推荐的方案，并没有像他们那项影响深远的波兰研究"
+    },
+    {
+      "term_id": "poland",
+      "label": "波兰",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0020",
+      "bookmark": "idx_poland_01",
+      "snippet": "休克疗法派很少关注将要构成新市场经济的现存制度具有何种性质和结构。利普顿、萨克斯以及许多其他人——包括当时社会主义世界的经济学家——所推荐的方案，并没有像他们那项影响深远的波兰研究"
+    },
+    {
+      "term_id": "gradualism",
+      "label": "渐进主义",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0022",
+      "bookmark": "idx_gradualism_01",
+      "snippet": "休克疗法规定的破坏并不止于经济体制，还必须满足另一个条件：“制度的革命性变革”（科尔奈，1990，第20页）。或者用利普顿和萨克斯（1990，第87页）的话说，“共产党一党统治的瓦"
+    },
+    {
+      "term_id": "price_reform",
+      "label": "价格改革",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0022",
+      "bookmark": "idx_price_reform_02",
+      "snippet": "休克疗法规定的破坏并不止于经济体制，还必须满足另一个条件：“制度的革命性变革”（科尔奈，1990，第20页）。或者用利普顿和萨克斯（1990，第87页）的话说，“共产党一党统治的瓦"
+    },
+    {
+      "term_id": "price_control",
+      "label": "价格管制",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0022",
+      "bookmark": "idx_price_control_02",
+      "snippet": "休克疗法规定的破坏并不止于经济体制，还必须满足另一个条件：“制度的革命性变革”（科尔奈，1990，第20页）。或者用利普顿和萨克斯（1990，第87页）的话说，“共产党一党统治的瓦"
+    },
+    {
+      "term_id": "kornai",
+      "label": "亚诺什·科尔奈",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0022",
+      "bookmark": "idx_kornai_02",
+      "snippet": "休克疗法规定的破坏并不止于经济体制，还必须满足另一个条件：“制度的革命性变革”（科尔奈，1990，第20页）。或者用利普顿和萨克斯（1990，第87页）的话说，“共产党一党统治的瓦"
+    },
+    {
+      "term_id": "dual_track",
+      "label": "价格双轨制",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0027",
+      "bookmark": "idx_dual_track_01",
+      "snippet": "中国市场改革政策的宏观经济结果同俄罗斯正相反：通胀较低或温和，产出却高速增长（见图0.4）。中国没有摧毁现存价格与计划体系、寄望市场经济以某种方式“从废墟中”自行出现，而是采取试验"
+    },
+    {
+      "term_id": "dual_track",
+      "label": "价格双轨制",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0031",
+      "bookmark": "idx_dual_track_02",
+      "snippet": "双轨制不只是一项价格政策，而是国家通过参与市场来创造和调节市场的过程。改革以前，整个工业经济被设想为一座由下属生产单位组成的单一工厂。价格双轨制把社会主义生产单位改造成逐利企业，为"
+    },
+    {
+      "term_id": "mao",
+      "label": "毛泽东",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0032",
+      "bookmark": "idx_mao_01",
+      "snippet": "到20世纪70年代末，中国已经放弃毛泽东时代后期不断革命的雄心。80年代的决定性问题不是要不要改革——通常所谓保守派与改革派的二分法过分强调了这一点——而是怎样改革：摧毁旧体制，还"
+    },
+    {
+      "term_id": "gradualism",
+      "label": "渐进主义",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0037",
+      "bookmark": "idx_gradualism_02",
+      "snippet": "本书旨在分析两类改革经济学家之间的思想斗争：一类遵循休克疗法逻辑，另一类主张试验性渐进主义和价格双轨制。因此，本书可与Keyser（2003）的《毛泽东之后中国研究的专业化》和Ge"
+    },
+    {
+      "term_id": "mao",
+      "label": "毛泽东",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0037",
+      "bookmark": "idx_mao_02",
+      "snippet": "本书旨在分析两类改革经济学家之间的思想斗争：一类遵循休克疗法逻辑，另一类主张试验性渐进主义和价格双轨制。因此，本书可与Keyser（2003）的《毛泽东之后中国研究的专业化》和Ge"
+    },
+    {
+      "term_id": "price_reform",
+      "label": "价格改革",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0039",
+      "bookmark": "idx_price_reform_03",
+      "snippet": "与此不同，我希望依照中国改革各种声音自身的逻辑来分析它们，深入探究相互竞争的改革经济学家所提出经济论证的内容、渊源和内在逻辑，同时把这些论证置于相应语境中。我聚焦改革的一项核心议题"
+    },
+    {
+      "term_id": "wu_jinglian",
+      "label": "吴敬琏",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0040",
+      "bookmark": "idx_wu_jinglian_01",
+      "snippet": "本书不是参与者的亲历记，而是一位局外人回望历史上的中国市场改革争论。这使本研究有别于陈一谘（2013）、董辅礽（1986）、何维凌（2015）、华生等（1993）、彼得·诺兰和董辅"
+    },
+    {
+      "term_id": "hua_sheng",
+      "label": "华生",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0040",
+      "bookmark": "idx_hua_sheng_01",
+      "snippet": "本书不是参与者的亲历记，而是一位局外人回望历史上的中国市场改革争论。这使本研究有别于陈一谘（2013）、董辅礽（1986）、何维凌（2015）、华生等（1993）、彼得·诺兰和董辅"
+    },
+    {
+      "term_id": "dong_furen",
+      "label": "董辅礽",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0040",
+      "bookmark": "idx_dong_furen_01",
+      "snippet": "本书不是参与者的亲历记，而是一位局外人回望历史上的中国市场改革争论。这使本研究有别于陈一谘（2013）、董辅礽（1986）、何维凌（2015）、华生等（1993）、彼得·诺兰和董辅"
+    },
+    {
+      "term_id": "chen_yizi",
+      "label": "陈一谘",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0040",
+      "bookmark": "idx_chen_yizi_01",
+      "snippet": "本书不是参与者的亲历记，而是一位局外人回望历史上的中国市场改革争论。这使本研究有别于陈一谘（2013）、董辅礽（1986）、何维凌（2015）、华生等（1993）、彼得·诺兰和董辅"
+    },
+    {
+      "term_id": "market_regulation",
+      "label": "市场调节",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0043",
+      "bookmark": "idx_market_regulation_01",
+      "snippet": "为了概念化双轨制中形成的国家—市场关系，我提出一种长时段视角，承认中国拥有国家通过参与市场调节价格这一独特制度遗产（第1章）。我的目的不是主张从古代到20世纪80年代的历史关头存在"
+    },
+    {
+      "term_id": "galbraith",
+      "label": "约翰·肯尼思·加尔布雷思",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0044",
+      "bookmark": "idx_galbraith_01",
+      "snippet": "我无意把中国同西方对立起来，也不把中国经济学同西方经济学对立起来。我的论点是，在中国改革第一个十年的关键关头，一种比新古典主义更具归纳性、制度主义色彩和务实精神的经济学路径，虽受到"
+    },
+    {
+      "term_id": "united_states",
+      "label": "美国",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0044",
+      "bookmark": "idx_united_states_01",
+      "snippet": "我无意把中国同西方对立起来，也不把中国经济学同西方经济学对立起来。我的论点是，在中国改革第一个十年的关键关头，一种比新古典主义更具归纳性、制度主义色彩和务实精神的经济学路径，虽受到"
+    },
+    {
+      "term_id": "cultural_revolution",
+      "label": "“文化大革命”",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0046",
+      "bookmark": "idx_cultural_revolution_01",
+      "snippet": "在讨论不同市场创造模式的基础上，本书第二部分深入分析20世纪80年代中国市场改革争论。我首先概述毛泽东时代的发展模式和价格体系，以说明引入市场机制面临的挑战；继而考察中国为何在70"
+    },
+    {
+      "term_id": "package_reform",
+      "label": "配套改革",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0047",
+      "bookmark": "idx_package_reform_01",
+      "snippet": "第5章进入中国市场改革争论的早期阶段，追溯全面价格自由化的思想渊源，把它定位于中国既有的学院派经济学家同东欧流亡经济学家、世界银行及米尔顿·弗里德曼等其他外国来访者的交流之中。这条"
+    },
+    {
+      "term_id": "package_reform",
+      "label": "配套改革",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0048",
+      "bookmark": "idx_package_reform_02",
+      "snippet": "第6章把配套改革同另一种视野对照起来：青年知识分子和资深官员因共同关注农村改革而结成联盟。这一联盟在研究、理论化和捍卫从基层试验中产生的、由边缘向中心推进的渐进市场化方面发挥了关键"
+    },
+    {
+      "term_id": "deng",
+      "label": "邓小平",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0049",
+      "bookmark": "idx_deng_02",
+      "snippet": "第7、8章说明，中国摆脱休克疗法时，两种改革路径——全面自由化与从边缘开始市场化——如何正面冲突。1986年，驳斥“大爆炸”的渐进改革经济学家说服国务院总理赵紫阳，使其撤回全面自由"
+    },
+    {
+      "term_id": "zhao_ziyang",
+      "label": "赵紫阳",
+      "chapter": "introduction",
+      "segment_id": "introduction-s0049",
+      "bookmark": "idx_zhao_ziyang_01",
+      "snippet": "第7、8章说明，中国摆脱休克疗法时，两种改革路径——全面自由化与从边缘开始市场化——如何正面冲突。1986年，驳斥“大爆炸”的渐进改革经济学家说服国务院总理赵紫阳，使其撤回全面自由"
+    },
+    {
+      "term_id": "guanzi",
+      "label": "《管子》",
+      "chapter": "1",
+      "segment_id": "1-s0003",
+      "bookmark": "idx_guanzi_01",
+      "snippet": "《管子》与《盐铁论》"
+    },
+    {
+      "term_id": "salt_iron",
+      "label": "《盐铁论》",
+      "chapter": "1",
+      "segment_id": "1-s0003",
+      "bookmark": "idx_salt_iron_01",
+      "snippet": "《管子》与《盐铁论》"
+    },
+    {
+      "term_id": "guanzi",
+      "label": "《管子》",
+      "chapter": "1",
+      "segment_id": "1-s0005",
+      "bookmark": "idx_guanzi_02",
+      "snippet": "（《管子》，转引自Rickett，1998，第384页）"
+    },
+    {
+      "term_id": "price_stabilization",
+      "label": "价格稳定",
+      "chapter": "1",
+      "segment_id": "1-s0012",
+      "bookmark": "idx_price_stabilization_01",
+      "snippet": "《管子》是中国古代经济思想中讨论稳定价格的一部核心典籍。本章开篇结合当时的社会转型，考察国家通过商业活动调节价格。《管子》的价格调节方法集中体现于所谓“轻重”原则：“重”表示重要、"
+    },
+    {
+      "term_id": "state_commerce",
+      "label": "国家商业活动",
+      "chapter": "1",
+      "segment_id": "1-s0012",
+      "bookmark": "idx_state_commerce_01",
+      "snippet": "《管子》是中国古代经济思想中讨论稳定价格的一部核心典籍。本章开篇结合当时的社会转型，考察国家通过商业活动调节价格。《管子》的价格调节方法集中体现于所谓“轻重”原则：“重”表示重要、"
+    },
+    {
+      "term_id": "price_stabilization",
+      "label": "价格稳定",
+      "chapter": "1",
+      "segment_id": "1-s0014",
+      "bookmark": "idx_price_stabilization_02",
+      "snippet": "人们通常用当代经济学的概念分析20世纪80年代以来中国的改革道路和改革思想，而当代经济学本身源出西方政治经济学传统。这里的尝试，是把中国本土关于价格调节和国家创建市场的讨论作为一种"
+    },
+    {
+      "term_id": "bureaucratic_market",
+      "label": "官僚机构参与市场",
+      "chapter": "1",
+      "segment_id": "1-s0014",
+      "bookmark": "idx_bureaucratic_market_01",
+      "snippet": "人们通常用当代经济学的概念分析20世纪80年代以来中国的改革道路和改革思想，而当代经济学本身源出西方政治经济学传统。这里的尝试，是把中国本土关于价格调节和国家创建市场的讨论作为一种"
+    },
+    {
+      "term_id": "light_heavy",
+      "label": "轻重之术",
+      "chapter": "1",
+      "segment_id": "1-s0026",
+      "bookmark": "idx_light_heavy_01",
+      "snippet": "春秋时期诸侯国竞争激烈，“诸侯都孜孜以求‘富国强兵’之术”（Hu，2009，第120页）。轻重原则正是为增强国力和军力而发展出来的（Chin，2014，第31页）。富国是其出发点："
+    },
+    {
+      "term_id": "state_monopoly",
+      "label": "国家专卖",
+      "chapter": "1",
+      "segment_id": "1-s0069",
+      "bookmark": "idx_state_monopoly_01",
+      "snippet": "《管子》的总原则是积极施政；但Hu（2009）指出，政策“会依据不同行业的具体条件采取不同形式，不会不分情形地开出一剂包治百病的药方”（第157页）。除国家在市场上通过供求间接调节"
+    },
+    {
+      "term_id": "inflation",
+      "label": "通货膨胀",
+      "chapter": "1",
+      "segment_id": "1-s0078",
+      "bookmark": "idx_inflation_01",
+      "snippet": "武帝摒弃了文帝（公元前180—前157年）放松国家参与工商业的方针（Wagner，2001，第8页）。von Glahn（2016，第114页）甚至把文帝的做法称为“最小政府”。秦"
+    },
+    {
+      "term_id": "sang_hongyang",
+      "label": "桑弘羊",
+      "chapter": "1",
+      "segment_id": "1-s0080",
+      "bookmark": "idx_sang_hongyang_01",
+      "snippet": "桑弘羊（公元前152—前80年）出身富商家庭，在把盐铁纳入国家专卖、推行均输法方面都发挥了关键作用。桑弘羊以精于计算著称，后来成为汉武帝最重要的经济顾问之一（Hu，2009，第26"
+    },
+    {
+      "term_id": "galbraith",
+      "label": "约翰·肯尼思·加尔布雷思",
+      "chapter": "1",
+      "segment_id": "1-s0094",
+      "bookmark": "idx_galbraith_02",
+      "snippet": "把酒类——更重要的是盐铁生产——纳入国家专卖，是桑弘羊整体政策的一部分。桑弘羊很早就提出近似自然垄断理论的观点，也预示了加尔布雷思的某些论述（见第二章）。他认为：“自然资源通常位于"
+    },
+    {
+      "term_id": "privatization",
+      "label": "私有化",
+      "chapter": "1",
+      "segment_id": "1-s0097",
+      "bookmark": "idx_privatization_03",
+      "snippet": "论争结果有利于桑弘羊的政策。酒类专卖被废除，但更重要的盐铁专卖以及桑弘羊稳定价格的政策得到保留（Loewe，1974，第92页；Wagner and Needham，2008，第1"
+    },
+    {
+      "term_id": "privatization",
+      "label": "私有化",
+      "chapter": "1",
+      "segment_id": "1-s0098",
+      "bookmark": "idx_privatization_04",
+      "snippet": "《管子》的轻重原则和桑弘羊的制度建设留下了深远遗产，专卖制度此后数百年反复出现，也一次次引发激烈论争。公元11世纪60年代，政治家王安石应对财政赤字危机，是其中一个突出例子。紧缩措"
+    },
+    {
+      "term_id": "wang_anshi",
+      "label": "王安石",
+      "chapter": "1",
+      "segment_id": "1-s0098",
+      "bookmark": "idx_wang_anshi_01",
+      "snippet": "《管子》的轻重原则和桑弘羊的制度建设留下了深远遗产，专卖制度此后数百年反复出现，也一次次引发激烈论争。公元11世纪60年代，政治家王安石应对财政赤字危机，是其中一个突出例子。紧缩措"
+    },
+    {
+      "term_id": "ever_normal_granary",
+      "label": "常平仓",
+      "chapter": "1",
+      "segment_id": "1-s0101",
+      "bookmark": "idx_ever_normal_granary_01",
+      "snippet": "农业对王安石仍然至关重要，正如它对古代思想家一样。常平仓制度陷入危机后，王安石主张在国家以货币买卖粮食、调节供求之外，再提供季节性贷款。通常所说的“常平仓”，更准确的译法是“［维持"
+    },
+    {
+      "term_id": "united_states",
+      "label": "美国",
+      "chapter": "1",
+      "segment_id": "1-s0107",
+      "bookmark": "idx_united_states_02",
+      "snippet": "1911年革命推翻中国最后一个帝制王朝、建立中华民国后，新政府最早采取的措施之一，就是废除公仓制度以及与之相连的价格稳定机制（Mallory，1926，第67—68页）。Chen（"
+    },
+    {
+      "term_id": "price_liberalization",
+      "label": "价格自由化",
+      "chapter": "1",
+      "segment_id": "1-s0114",
+      "bookmark": "idx_price_liberalization_03",
+      "snippet": "这两种基本经济治理观之间的张力，在帝制中国数百年间以不同形态反复出现。它激发了许多类似盐铁之议的争论，也预示了20世纪经济学中的某些争论。一项研究帝制晚期常平仓制度的权威著作断言："
+    },
+    {
+      "term_id": "deng",
+      "label": "邓小平",
+      "chapter": "1",
+      "segment_id": "1-s0114",
+      "bookmark": "idx_deng_03",
+      "snippet": "这两种基本经济治理观之间的张力，在帝制中国数百年间以不同形态反复出现。它激发了许多类似盐铁之议的争论，也预示了20世纪经济学中的某些争论。一项研究帝制晚期常平仓制度的权威著作断言："
+    },
+    {
+      "term_id": "cpc",
+      "label": "中国共产党",
+      "chapter": "1",
+      "segment_id": "1-s0114",
+      "bookmark": "idx_cpc_01",
+      "snippet": "这两种基本经济治理观之间的张力，在帝制中国数百年间以不同形态反复出现。它激发了许多类似盐铁之议的争论，也预示了20世纪经济学中的某些争论。一项研究帝制晚期常平仓制度的权威著作断言："
+    },
+    {
+      "term_id": "market_economy",
+      "label": "市场经济",
+      "chapter": "1",
+      "segment_id": "1-s0115",
+      "bookmark": "idx_market_economy_03",
+      "snippet": "本书希望把中国经济思想传统纳入考察，但无意创造一种以中国为中心的改革叙事，把20世纪80年代简单说成某些古代传统的复归。真正的目标，是追踪多种不同的经济学研究方式；它们为20世纪8"
+    },
+    {
+      "term_id": "price_liberalization",
+      "label": "价格自由化",
+      "chapter": "1",
+      "segment_id": "1-s0116",
+      "bookmark": "idx_price_liberalization_04",
+      "snippet": "20世纪80年代，中国既希望学习外国经济学，也希望借鉴国际经验。对许多中外经济学家而言，战争背景下的价格管制与解除管制，是分析中国体制改革挑战的重要参照。80年代改革论争的参与者把"
+    },
+    {
+      "term_id": "price_control",
+      "label": "价格管制",
+      "chapter": "1",
+      "segment_id": "1-s0116",
+      "bookmark": "idx_price_control_03",
+      "snippet": "20世纪80年代，中国既希望学习外国经济学，也希望借鉴国际经验。对许多中外经济学家而言，战争背景下的价格管制与解除管制，是分析中国体制改革挑战的重要参照。80年代改革论争的参与者把"
+    },
+    {
+      "term_id": "price_control",
+      "label": "价格管制",
+      "chapter": "2",
+      "segment_id": "2-s0003",
+      "bookmark": "idx_price_control_04",
+      "snippet": "第二次世界大战期间及战后的美国价格管制"
+    },
+    {
+      "term_id": "united_states",
+      "label": "美国",
+      "chapter": "2",
+      "segment_id": "2-s0003",
+      "bookmark": "idx_united_states_03",
+      "snippet": "第二次世界大战期间及战后的美国价格管制"
+    },
+    {
+      "term_id": "truman",
+      "label": "哈里·杜鲁门",
+      "chapter": "2",
+      "segment_id": "2-s0005",
+      "bookmark": "idx_truman_01",
+      "snippet": "（杜鲁门总统1945年10月30日广播讲话，1945a）"
+    },
+    {
+      "term_id": "price_control",
+      "label": "价格管制",
+      "chapter": "2",
+      "segment_id": "2-s0007",
+      "bookmark": "idx_price_control_05",
+      "snippet": "上一章已经看到，中国由国家调节价格的传统，以及文士批评这种积极经济政策的传统，都可以追溯到战国时期。欧美关于价格管制的经济理论传统，同样与战争密切相连。价格管制的实践与论争在两次世"
+    },
+    {
+      "term_id": "big_bang",
+      "label": "“大爆炸”改革",
+      "chapter": "2",
+      "segment_id": "2-s0008",
+      "bookmark": "idx_big_bang_03",
+      "snippet": "与此同时，战后突然实施、范围广泛的价格自由化，也令人想到社会主义转型中提倡的“大爆炸”政策。本章将介绍两次世界大战期间美国围绕价格管制与解除管制展开的论争；它后来成为社会主义国家、"
+    },
+    {
+      "term_id": "price_liberalization",
+      "label": "价格自由化",
+      "chapter": "2",
+      "segment_id": "2-s0008",
+      "bookmark": "idx_price_liberalization_05",
+      "snippet": "与此同时，战后突然实施、范围广泛的价格自由化，也令人想到社会主义转型中提倡的“大爆炸”政策。本章将介绍两次世界大战期间美国围绕价格管制与解除管制展开的论争；它后来成为社会主义国家、"
+    },
+    {
+      "term_id": "united_states",
+      "label": "美国",
+      "chapter": "2",
+      "segment_id": "2-s0008",
+      "bookmark": "idx_united_states_04",
+      "snippet": "与此同时，战后突然实施、范围广泛的价格自由化，也令人想到社会主义转型中提倡的“大爆炸”政策。本章将介绍两次世界大战期间美国围绕价格管制与解除管制展开的论争；它后来成为社会主义国家、"
+    },
+    {
+      "term_id": "taussig",
+      "label": "弗兰克·塔西格",
+      "chapter": "2",
+      "segment_id": "2-s0009",
+      "bookmark": "idx_taussig_01",
+      "snippet": "弗兰克·威廉·陶西格（Frank William Taussig，1859—1940）曾被称为“半个世纪以来美国最杰出的经济学家之一”（Samuels，2008），熊彼特（1997"
+    },
+    {
+      "term_id": "planned_economy",
+      "label": "计划经济",
+      "chapter": "2",
+      "segment_id": "2-s0013",
+      "bookmark": "idx_planned_economy_03",
+      "snippet": "美国一位主要定价官员从实践中得出的教训，与两次大战之间所谓的社会主义经济计算论战形成鲜明对照。后者试图从原则上判定，中央计划者能否实行合理的价格管制（Cottrell and Co"
+    },
+    {
+      "term_id": "poland",
+      "label": "波兰",
+      "chapter": "2",
+      "segment_id": "2-s0013",
+      "bookmark": "idx_poland_02",
+      "snippet": "美国一位主要定价官员从实践中得出的教训，与两次大战之间所谓的社会主义经济计算论战形成鲜明对照。后者试图从原则上判定，中央计划者能否实行合理的价格管制（Cottrell and Co"
+    },
+    {
+      "term_id": "galbraith",
+      "label": "约翰·肯尼思·加尔布雷思",
+      "chapter": "2",
+      "segment_id": "2-s0015",
+      "bookmark": "idx_galbraith_03",
+      "snippet": "事实上，罗宾斯所设想、并为社会主义经济计算论战奠定基础的那种经济科学，在第二次世界大战的实际定价工作中并未占据显要位置。这场战争中，除中国外（见第三章），所有主要参战国实施的价格和"
+    },
+    {
+      "term_id": "shock_therapy",
+      "label": "休克疗法",
+      "chapter": "2",
+      "segment_id": "2-s0016",
+      "bookmark": "idx_shock_therapy_03",
+      "snippet": "本章讨论的正是这种在第二次世界大战中摸索前进的过程；它也为比较20世纪80年代中国的“摸着石头过河”提供了一个新视角。我将集中考察美国，探究其价格管制方法在战争期间及战后如何发展。"
+    },
+    {
+      "term_id": "big_bang",
+      "label": "“大爆炸”改革",
+      "chapter": "2",
+      "segment_id": "2-s0016",
+      "bookmark": "idx_big_bang_04",
+      "snippet": "本章讨论的正是这种在第二次世界大战中摸索前进的过程；它也为比较20世纪80年代中国的“摸着石头过河”提供了一个新视角。我将集中考察美国，探究其价格管制方法在战争期间及战后如何发展。"
+    },
+    {
+      "term_id": "price_liberalization",
+      "label": "价格自由化",
+      "chapter": "2",
+      "segment_id": "2-s0016",
+      "bookmark": "idx_price_liberalization_06",
+      "snippet": "本章讨论的正是这种在第二次世界大战中摸索前进的过程；它也为比较20世纪80年代中国的“摸着石头过河”提供了一个新视角。我将集中考察美国，探究其价格管制方法在战争期间及战后如何发展。"
+    },
+    {
+      "term_id": "inflation",
+      "label": "通货膨胀",
+      "chapter": "2",
+      "segment_id": "2-s0023",
+      "bookmark": "idx_inflation_02",
+      "snippet": "原则上，凯恩斯列出了两种可以替代其方案的办法。第一种办法假定，和平时期的经济政策和税制基本上也适用于战时经济，只需辅以宣传，鼓励人们自愿储蓄（同上，第58页）。凯恩斯认为这是一种非"
+    },
+    {
+      "term_id": "inflation",
+      "label": "通货膨胀",
+      "chapter": "2",
+      "segment_id": "2-s0024",
+      "bookmark": "idx_inflation_03",
+      "snippet": "凯恩斯警告，价格—工资螺旋会助长通货膨胀。随着经济接近充分就业、工资总额上升，价格也会上涨；若为补偿物价上涨而提高工人工资，价格水平便会再次承受上行压力（同上，第74页）。通货膨胀"
+    },
+    {
+      "term_id": "galbraith",
+      "label": "约翰·肯尼思·加尔布雷思",
+      "chapter": "2",
+      "segment_id": "2-s0031",
+      "bookmark": "idx_galbraith_04",
+      "snippet": "无论在英国还是美国，凯恩斯的延期支付方案都是战争财政问题上最重要的理论贡献（Galbraith，1980，第5—6页）。另一项重要贡献更有针对性地适应了美国的具体条件，出自制度主义"
+    },
+    {
+      "term_id": "price_stabilization",
+      "label": "价格稳定",
+      "chapter": "2",
+      "segment_id": "2-s0036",
+      "bookmark": "idx_price_stabilization_03",
+      "snippet": "当时，莱昂·亨德森（Leon Henderson）正领导新成立的物价管理局（Office of Price Administration，OPA）（同上，第124页）。他是罗斯福政"
+    },
+    {
+      "term_id": "roosevelt",
+      "label": "富兰克林·罗斯福",
+      "chapter": "2",
+      "segment_id": "2-s0036",
+      "bookmark": "idx_roosevelt_01",
+      "snippet": "当时，莱昂·亨德森（Leon Henderson）正领导新成立的物价管理局（Office of Price Administration，OPA）（同上，第124页）。他是罗斯福政"
+    },
+    {
+      "term_id": "opa",
+      "label": "美国物价管理局",
+      "chapter": "2",
+      "segment_id": "2-s0036",
+      "bookmark": "idx_opa_01",
+      "snippet": "当时，莱昂·亨德森（Leon Henderson）正领导新成立的物价管理局（Office of Price Administration，OPA）（同上，第124页）。他是罗斯福政"
+    },
+    {
+      "term_id": "opa",
+      "label": "美国物价管理局",
+      "chapter": "2",
+      "segment_id": "2-s0040",
+      "bookmark": "idx_opa_02",
+      "snippet": "1941年4月，加尔布雷思进入物价管理局担任价格事务副局长，开始实际主管价格工作；他由此在“美国历史上持续时间最长、覆盖面最广的［价格管制］试验”中发挥了主导作用（Rockoff，"
+    },
+    {
+      "term_id": "price_stabilization",
+      "label": "价格稳定",
+      "chapter": "2",
+      "segment_id": "2-s0042",
+      "bookmark": "idx_price_stabilization_04",
+      "snippet": "投入—产出关系的复杂性给定价官员带来挑战；他们“第一次开始意识到，美国经济中的产品和价格数量多得近乎不合理”（同上，第164页）。此外，他们忽略了“工资推动型通货膨胀——工资把价格"
+    },
+    {
+      "term_id": "ever_normal_granary",
+      "label": "常平仓",
+      "chapter": "2",
+      "segment_id": "2-s0043",
+      "bookmark": "idx_ever_normal_granary_02",
+      "snippet": "不过，由于生产者众多且分散，又面临政治压力，常规价格管制难以实施时，一项令人想起中国常平仓制度（见第一章）的政策，在一定程度上帮助稳定了农产品价格。自新政时期起，在亨利·A.华莱士"
+    },
+    {
+      "term_id": "sang_hongyang",
+      "label": "桑弘羊",
+      "chapter": "2",
+      "segment_id": "2-s0054",
+      "bookmark": "idx_sang_hongyang_02",
+      "snippet": "与其他已经投身理论论战的著名经济学家相比，加尔布雷思的错误或许小一些；但他的最初方案仍然未能奏效。回顾一生时，他写道：“经济学并非恒久真理；它需要不断修订和调适。它的错误几乎全都来"
+    },
+    {
+      "term_id": "hyperinflation",
+      "label": "恶性通货膨胀",
+      "chapter": "2",
+      "segment_id": "2-s0056",
+      "bookmark": "idx_hyperinflation_01",
+      "snippet": "物价管理局工作的衡量标准，是能否取得比第一次世界大战时期更稳定的价格和更高的产出增长。把两次世界大战期间的宏观经济表现逐年比较，既是常用的评价工具，也是向公众展示价格管制成效的方式"
+    },
+    {
+      "term_id": "russia",
+      "label": "俄罗斯",
+      "chapter": "2",
+      "segment_id": "2-s0056",
+      "bookmark": "idx_russia_03",
+      "snippet": "物价管理局工作的衡量标准，是能否取得比第一次世界大战时期更稳定的价格和更高的产出增长。把两次世界大战期间的宏观经济表现逐年比较，既是常用的评价工具，也是向公众展示价格管制成效的方式"
+    },
+    {
+      "term_id": "price_reform",
+      "label": "价格改革",
+      "chapter": "2",
+      "segment_id": "2-s0074",
+      "bookmark": "idx_price_reform_04",
+      "snippet": "1946年4月9日，包括11位美国经济学会前会长在内的54位经济学家，在《纽约时报》联名发表公开信。签名者中不乏美国最著名的经济学家，如阿瑟·伯恩斯、爱德华·张伯伦、欧文·费雪、阿"
+    },
+    {
+      "term_id": "price_reform",
+      "label": "价格改革",
+      "chapter": "2",
+      "segment_id": "2-s0084",
+      "bookmark": "idx_price_reform_05",
+      "snippet": "同英国作简要比较可以看到，美国经历的通货膨胀、繁荣—萧条循环和社会动荡并非没有替代道路。英国与美国不同，采取了远为渐进的转型路径。亚历克·凯恩克罗斯（Alec 凯恩克罗斯）曾参与战"
+    },
+    {
+      "term_id": "neoliberalism",
+      "label": "新自由主义",
+      "chapter": "2",
+      "segment_id": "2-s0089",
+      "bookmark": "idx_neoliberalism_03",
+      "snippet": "英国案例表明，更渐进的转型政策在价格稳定和社会稳定方面取得了更好结果。与此相反，正如我在其他研究中所指出的（Weber，2020b、2021），西德案例——更具体地说，路德维希·艾"
+    },
+    {
+      "term_id": "price_reform",
+      "label": "价格改革",
+      "chapter": "2",
+      "segment_id": "2-s0089",
+      "bookmark": "idx_price_reform_06",
+      "snippet": "英国案例表明，更渐进的转型政策在价格稳定和社会稳定方面取得了更好结果。与此相反，正如我在其他研究中所指出的（Weber，2020b、2021），西德案例——更具体地说，路德维希·艾"
+    },
+    {
+      "term_id": "russia",
+      "label": "俄罗斯",
+      "chapter": "2",
+      "segment_id": "2-s0089",
+      "bookmark": "idx_russia_04",
+      "snippet": "英国案例表明，更渐进的转型政策在价格稳定和社会稳定方面取得了更好结果。与此相反，正如我在其他研究中所指出的（Weber，2020b、2021），西德案例——更具体地说，路德维希·艾"
+    },
+    {
+      "term_id": "market_economy",
+      "label": "市场经济",
+      "chapter": "2",
+      "segment_id": "2-s0090",
+      "bookmark": "idx_market_economy_04",
+      "snippet": "然而，近来的研究——主要以德文写成，尤其是Fuhrmann（2017）对价格自由化后果的细致考察——挑战了市场奇迹立即带来成功的叙事。它指出，价格自由化对价格水平和社会稳定的影响其"
+    },
+    {
+      "term_id": "dual_track",
+      "label": "价格双轨制",
+      "chapter": "2",
+      "segment_id": "2-s0091",
+      "bookmark": "idx_dual_track_03",
+      "snippet": "为使经济重新受到控制，到1948年底，政府把已经解除管制的鞋类、纺织品等基本消费品以及农业机械的生产，纳入所谓“人人计划”（Jedermann-Programm）。这项计划在经济中"
+    },
+    {
+      "term_id": "neoliberalism",
+      "label": "新自由主义",
+      "chapter": "2",
+      "segment_id": "2-s0094",
+      "bookmark": "idx_neoliberalism_04",
+      "snippet": "战争尚未结束，哈耶克（1944）便出版了《通往奴役之路》；此书在后来几十年间成为全球新自由主义者的重要参照。哈耶克曾支持凯恩斯的战争筹资方案；该方案要求对生产实行相当程度的中央计划"
+    },
+    {
+      "term_id": "soviet_union",
+      "label": "苏联",
+      "chapter": "2",
+      "segment_id": "2-s0119",
+      "bookmark": "idx_soviet_union_03",
+      "snippet": "加尔布雷思诉诸常识；弗里德曼却否认普通人能够作出有理据的判断：“令所有经济学家绝望的是，除受过训练的经济学家外，大多数人似乎几乎不可能理解价格体系如何运作”（弗里德曼夫妇，1980"
+    },
+    {
+      "term_id": "shock_therapy",
+      "label": "休克疗法",
+      "chapter": "2",
+      "segment_id": "2-s0122",
+      "bookmark": "idx_shock_therapy_04",
+      "snippet": "本书第二部分将会看到，这正是休克疗法的逻辑。"
+    },
+    {
+      "term_id": "soviet_union",
+      "label": "苏联",
+      "chapter": "2",
+      "segment_id": "2-s0128",
+      "bookmark": "idx_soviet_union_04",
+      "snippet": "20世纪80年代，社会主义命令经济陷入危机，改革问题由此提出。主张有形之手与无形之手彼此排斥的人认为，只能在自由市场的良好理想型和中央计划的恶劣理想型之间选择；他们说，历史已经证明"
+    },
+    {
+      "term_id": "inflation",
+      "label": "通货膨胀",
+      "chapter": "3",
+      "segment_id": "3-s0004",
+      "bookmark": "idx_inflation_04",
+      "snippet": "中国共产党领导的新中国，不到一年便制止了旧社会遗留下来、持续十二年之久的恶性通货膨胀……当时的形势迫使资产阶级不得不低头。"
+    },
+    {
+      "term_id": "hyperinflation",
+      "label": "恶性通货膨胀",
+      "chapter": "3",
+      "segment_id": "3-s0004",
+      "bookmark": "idx_hyperinflation_02",
+      "snippet": "中国共产党领导的新中国，不到一年便制止了旧社会遗留下来、持续十二年之久的恶性通货膨胀……当时的形势迫使资产阶级不得不低头。"
+    },
+    {
+      "term_id": "cpc",
+      "label": "中国共产党",
+      "chapter": "3",
+      "segment_id": "3-s0004",
+      "bookmark": "idx_cpc_02",
+      "snippet": "中国共产党领导的新中国，不到一年便制止了旧社会遗留下来、持续十二年之久的恶性通货膨胀……当时的形势迫使资产阶级不得不低头。"
+    },
+    {
+      "term_id": "cpc",
+      "label": "中国共产党",
+      "chapter": "3",
+      "segment_id": "3-s0006",
+      "bookmark": "idx_cpc_03",
+      "snippet": "中国共产党政府正在实现物价控制……政府在价格下跌时买进、上涨时卖出，以维持对生活必需品、原材料和燃料供应价格的控制；市场由此保持平衡。"
+    },
+    {
+      "term_id": "united_states",
+      "label": "美国",
+      "chapter": "3",
+      "segment_id": "3-s0007",
+      "bookmark": "idx_united_states_05",
+      "snippet": "（美国中央情报局关于中国的报告，1952）"
+    },
+    {
+      "term_id": "price_control",
+      "label": "价格管制",
+      "chapter": "3",
+      "segment_id": "3-s0009",
+      "bookmark": "idx_price_control_06",
+      "snippet": "哈耶克的“滑坡”论认为，实施价格管制必然导致极权主义（见第一章）。然而，20世纪两次最根本的政治变局——德国法西斯主义的兴起和中国共产党的胜利——恰恰都是在价格和货币体系失控、最终"
+    },
+    {
+      "term_id": "inflation",
+      "label": "通货膨胀",
+      "chapter": "3",
+      "segment_id": "3-s0009",
+      "bookmark": "idx_inflation_05",
+      "snippet": "哈耶克的“滑坡”论认为，实施价格管制必然导致极权主义（见第一章）。然而，20世纪两次最根本的政治变局——德国法西斯主义的兴起和中国共产党的胜利——恰恰都是在价格和货币体系失控、最终"
+    },
+    {
+      "term_id": "chen_yun",
+      "label": "陈云",
+      "chapter": "3",
+      "segment_id": "3-s0013",
+      "bookmark": "idx_chen_yun_01",
+      "snippet": "在中国漫长的历史中，王朝兴衰往往同货币稳定的周期相互呼应（Chang，1958，第3页；Eckstein，1977，第160—161页；Fairbank，1983，第80—105页"
+    },
+    {
+      "term_id": "guanzi",
+      "label": "《管子》",
+      "chapter": "3",
+      "segment_id": "3-s0015",
+      "bookmark": "idx_guanzi_03",
+      "snippet": "我并不声称，共产党在20世纪40年代的实践必然直接受到古代典籍影响。但毫无疑问，他们熟悉传统经济调节技术、仓储制度和食盐财政。就观念而言，20世纪40年代“经济战”背后的逻辑，同《"
+    },
+    {
+      "term_id": "salt_iron",
+      "label": "《盐铁论》",
+      "chapter": "3",
+      "segment_id": "3-s0015",
+      "bookmark": "idx_salt_iron_02",
+      "snippet": "我并不声称，共产党在20世纪40年代的实践必然直接受到古代典籍影响。但毫无疑问，他们熟悉传统经济调节技术、仓储制度和食盐财政。就观念而言，20世纪40年代“经济战”背后的逻辑，同《"
+    },
+    {
+      "term_id": "marketization",
+      "label": "市场化",
+      "chapter": "3",
+      "segment_id": "3-s0016",
+      "bookmark": "idx_marketization_03",
+      "snippet": "20世纪70年代末至整个80年代，如何（重新）创造经济和市场成为决定性的改革问题。为回答这一问题，中国内战期间的“经济战”经验以及革命后全国市场的重新整合，成为政策制定者的重要知识"
+    },
+    {
+      "term_id": "dual_track",
+      "label": "价格双轨制",
+      "chapter": "3",
+      "segment_id": "3-s0016",
+      "bookmark": "idx_dual_track_04",
+      "snippet": "20世纪70年代末至整个80年代，如何（重新）创造经济和市场成为决定性的改革问题。为回答这一问题，中国内战期间的“经济战”经验以及革命后全国市场的重新整合，成为政策制定者的重要知识"
+    },
+    {
+      "term_id": "xue_muqiao",
+      "label": "薛暮桥",
+      "chapter": "3",
+      "segment_id": "3-s0016",
+      "bookmark": "idx_xue_muqiao_01",
+      "snippet": "20世纪70年代末至整个80年代，如何（重新）创造经济和市场成为决定性的改革问题。为回答这一问题，中国内战期间的“经济战”经验以及革命后全国市场的重新整合，成为政策制定者的重要知识"
+    },
+    {
+      "term_id": "united_states",
+      "label": "美国",
+      "chapter": "3",
+      "segment_id": "3-s0019",
+      "bookmark": "idx_united_states_06",
+      "snippet": "上一章讨论凯恩斯（1940）时曾指出战争财政的基本难题；在中国，由于政府未能恢复财政收入来源，这一难题尤为严重。财政收入不足而战争成本高企，使国民党陷入无解困境；美国又把平衡政府预"
+    },
+    {
+      "term_id": "price_control",
+      "label": "价格管制",
+      "chapter": "3",
+      "segment_id": "3-s0025",
+      "bookmark": "idx_price_control_07",
+      "snippet": "国民党政府曾数次试图稳定币值，均未成功。其中包括发行新货币，以及在1942年和1943年两次仿照美国实施全面价格冻结；美国物价管理局前局长莱昂·亨德森（见第二章）应邀担任顾问（Yo"
+    },
+    {
+      "term_id": "opa",
+      "label": "美国物价管理局",
+      "chapter": "3",
+      "segment_id": "3-s0025",
+      "bookmark": "idx_opa_03",
+      "snippet": "国民党政府曾数次试图稳定币值，均未成功。其中包括发行新货币，以及在1942年和1943年两次仿照美国实施全面价格冻结；美国物价管理局前局长莱昂·亨德森（见第二章）应邀担任顾问（Yo"
+    },
+    {
+      "term_id": "price_stabilization",
+      "label": "价格稳定",
+      "chapter": "3",
+      "segment_id": "3-s0026",
+      "bookmark": "idx_price_stabilization_05",
+      "snippet": "中国价格管制政策失败的根本原因，恰与加尔布雷思解释同一政策何以在美国成功时所指出的条件相呼应（见第二章）。中国仍以农业为主，市场集中程度低，工业不断衰退，汇率持续崩溃；供应商不可能"
+    },
+    {
+      "term_id": "galbraith",
+      "label": "约翰·肯尼思·加尔布雷思",
+      "chapter": "3",
+      "segment_id": "3-s0026",
+      "bookmark": "idx_galbraith_05",
+      "snippet": "中国价格管制政策失败的根本原因，恰与加尔布雷思解释同一政策何以在美国成功时所指出的条件相呼应（见第二章）。中国仍以农业为主，市场集中程度低，工业不断衰退，汇率持续崩溃；供应商不可能"
+    },
+    {
+      "term_id": "sang_hongyang",
+      "label": "桑弘羊",
+      "chapter": "3",
+      "segment_id": "3-s0029",
+      "bookmark": "idx_sang_hongyang_03",
+      "snippet": "面对财政和货币危机，除了全面冻结物价，另一个办法是恢复中国自古实行的食盐全面专卖（见第一章）。国民党考虑重建盐业专卖，希望在促进物价稳定的同时开辟财政收入来源。国民党政府原拟于19"
+    },
+    {
+      "term_id": "ever_normal_granary",
+      "label": "常平仓",
+      "chapter": "3",
+      "segment_id": "3-s0032",
+      "bookmark": "idx_ever_normal_granary_03",
+      "snippet": "国民党最成功却最终仍告失效的物价控制措施（Chang，1958，第347页），同常平仓稳定粮价的办法以及《盐铁论》提出的“平准”政策颇为相似。1938年末，国民党政府成立平价购销日"
+    },
+    {
+      "term_id": "mao",
+      "label": "毛泽东",
+      "chapter": "3",
+      "segment_id": "3-s0036",
+      "bookmark": "idx_mao_03",
+      "snippet": "毛泽东当时指出，1938年以来的五年间，公营经济取得了很大进展；这一成就无论对根据地还是对全民族都弥足珍贵，意味着一种新型公营经济已经建立起来。"
+    },
+    {
+      "term_id": "mao",
+      "label": "毛泽东",
+      "chapter": "3",
+      "segment_id": "3-s0037",
+      "bookmark": "idx_mao_04",
+      "snippet": "（毛泽东，1942，转引自Xue，1960，第24页）"
+    },
+    {
+      "term_id": "chen_yun",
+      "label": "陈云",
+      "chapter": "3",
+      "segment_id": "3-s0040",
+      "bookmark": "idx_chen_yun_02",
+      "snippet": "陈云是共产党“经济战”的重要主角。今天，人们最熟悉的是他作为20世纪70年代末至80年代初中国经济改革主要设计者的角色；但要理解他的改革经济思想，还必须研究他作为游击战经济战略设计"
+    },
+    {
+      "term_id": "xue_muqiao",
+      "label": "薛暮桥",
+      "chapter": "3",
+      "segment_id": "3-s0043",
+      "bookmark": "idx_xue_muqiao_02",
+      "snippet": "陈云1944年倡导的战略，刚刚在山东解放区取得巨大成功，并使这个大部仍被日军占领的东部省份成为中共革命的财政重镇。20世纪80年代成为主要改革经济学家的薛暮桥，在山东共产党经济战的"
+    },
+    {
+      "term_id": "guanzi",
+      "label": "《管子》",
+      "chapter": "3",
+      "segment_id": "3-s0049",
+      "bookmark": "idx_guanzi_04",
+      "snippet": "薛暮桥的根本认识同黎玉和中共山东领导层一致，也令人想起第一章所述《管子》的一些基本原则：政治领导者应当利用并驾驭市场力量来实现经济目标，而不是逆势而行、冒受重大损失。薛暮桥由此得出"
+    },
+    {
+      "term_id": "dual_track",
+      "label": "价格双轨制",
+      "chapter": "3",
+      "segment_id": "3-s0060",
+      "bookmark": "idx_dual_track_05",
+      "snippet": "美国中央情报局1952年的一份机密报告，以同中国传统经世原则惊人相似的措辞，概括了中共稳定物价的操作技术，本章开篇的引文即为一例。美国情报部门强调，共产党先控制关系民生的商品市场，"
+    },
+    {
+      "term_id": "price_stabilization",
+      "label": "价格稳定",
+      "chapter": "3",
+      "segment_id": "3-s0068",
+      "bookmark": "idx_price_stabilization_06",
+      "snippet": "国民党未能重新整合国民经济、战胜恶性通货膨胀，共产党却完成了这一任务。全面冻结物价在第二次世界大战期间美国的工业化资本主义经济中行之有效，却不适用于饱受战争摧残、四分五裂而仍以农业"
+    },
+    {
+      "term_id": "state_monopoly",
+      "label": "国家专卖",
+      "chapter": "3",
+      "segment_id": "3-s0068",
+      "bookmark": "idx_state_monopoly_02",
+      "snippet": "国民党未能重新整合国民经济、战胜恶性通货膨胀，共产党却完成了这一任务。全面冻结物价在第二次世界大战期间美国的工业化资本主义经济中行之有效，却不适用于饱受战争摧残、四分五裂而仍以农业"
+    },
+    {
+      "term_id": "deng",
+      "label": "邓小平",
+      "chapter": "3",
+      "segment_id": "3-s0073",
+      "bookmark": "idx_deng_04",
+      "snippet": "机动游击战能够在高度不确定且充满威胁的环境中取得意外战果；这种已经得到证明的能力，在参加过革命的中国政策制定者身上留下了不可磨灭的印记——其中包括毛泽东、邓小平和胡耀邦一代，他们至"
+    },
+    {
+      "term_id": "shock_therapy",
+      "label": "休克疗法",
+      "chapter": "3",
+      "segment_id": "3-s0074",
+      "bookmark": "idx_shock_therapy_05",
+      "snippet": "本书进一步认为，就游击战争的经济方面而言，共产党革命者所用战略既植根于传统经济治理技术，也成为邓小平时期经济改革的起点。陈云、薛暮桥等20世纪80年代中国改革的设计者，在战时亲历中"
+    },
+    {
+      "term_id": "deng",
+      "label": "邓小平",
+      "chapter": "3",
+      "segment_id": "3-s0074",
+      "bookmark": "idx_deng_05",
+      "snippet": "本书进一步认为，就游击战争的经济方面而言，共产党革命者所用战略既植根于传统经济治理技术，也成为邓小平时期经济改革的起点。陈云、薛暮桥等20世纪80年代中国改革的设计者，在战时亲历中"
+    },
+    {
+      "term_id": "price_control",
+      "label": "价格管制",
+      "chapter": "4",
+      "segment_id": "4-s0003",
+      "bookmark": "idx_price_control_08",
+      "snippet": "毛泽东时代经济中的价格管制与改革动力"
+    },
+    {
+      "term_id": "mao",
+      "label": "毛泽东",
+      "chapter": "4",
+      "segment_id": "4-s0003",
+      "bookmark": "idx_mao_05",
+      "snippet": "毛泽东时代经济中的价格管制与改革动力"
+    },
+    {
+      "term_id": "chen_yun",
+      "label": "陈云",
+      "chapter": "4",
+      "segment_id": "4-s0005",
+      "bookmark": "idx_chen_yun_03",
+      "snippet": "（陈云在1978年中央工作会议上的发言，陈云，1999，第238页）"
+    },
+    {
+      "term_id": "mao",
+      "label": "毛泽东",
+      "chapter": "4",
+      "segment_id": "4-s0010",
+      "bookmark": "idx_mao_06",
+      "snippet": "这与革命者改善群众物质生活的抱负相去甚远。共产党执政十年后，“人类历史上最骇人的饥荒”发生了（Wemheuer，2014，第11页）。到1976年9月9日毛泽东逝世时，中国早已走出"
+    },
+    {
+      "term_id": "world_bank",
+      "label": "世界银行",
+      "chapter": "4",
+      "segment_id": "4-s0010",
+      "bookmark": "idx_world_bank_03",
+      "snippet": "这与革命者改善群众物质生活的抱负相去甚远。共产党执政十年后，“人类历史上最骇人的饥荒”发生了（Wemheuer，2014，第11页）。到1976年9月9日毛泽东逝世时，中国早已走出"
+    },
+    {
+      "term_id": "world_bank",
+      "label": "世界银行",
+      "chapter": "4",
+      "segment_id": "4-s0011",
+      "bookmark": "idx_world_bank_04",
+      "snippet": "关于20世纪50年代至1978年中国人均增长率的估计并不一致。Maddison（2007，第100页）估计，人均GDP年均增长2.33%。世界银行首份中国报告（1983，第78页）"
+    },
+    {
+      "term_id": "price_stabilization",
+      "label": "价格稳定",
+      "chapter": "4",
+      "segment_id": "4-s0013",
+      "bookmark": "idx_price_stabilization_07",
+      "snippet": "毛泽东时代的中国在一个意想不到的经济维度上有着引人注目的记录：价格稳定——人们通常把它归功于十分保守的经济政策。除经济恢复与巩固的最初几年（1950—1952年），以及“大跃进”和"
+    },
+    {
+      "term_id": "inflation",
+      "label": "通货膨胀",
+      "chapter": "4",
+      "segment_id": "4-s0013",
+      "bookmark": "idx_inflation_06",
+      "snippet": "毛泽东时代的中国在一个意想不到的经济维度上有着引人注目的记录：价格稳定——人们通常把它归功于十分保守的经济政策。除经济恢复与巩固的最初几年（1950—1952年），以及“大跃进”和"
+    },
+    {
+      "term_id": "great_leap",
+      "label": "“大跃进”",
+      "chapter": "4",
+      "segment_id": "4-s0013",
+      "bookmark": "idx_great_leap_01",
+      "snippet": "毛泽东时代的中国在一个意想不到的经济维度上有着引人注目的记录：价格稳定——人们通常把它归功于十分保守的经济政策。除经济恢复与巩固的最初几年（1950—1952年），以及“大跃进”和"
+    },
+    {
+      "term_id": "soviet_union",
+      "label": "苏联",
+      "chapter": "4",
+      "segment_id": "4-s0013",
+      "bookmark": "idx_soviet_union_05",
+      "snippet": "毛泽东时代的中国在一个意想不到的经济维度上有着引人注目的记录：价格稳定——人们通常把它归功于十分保守的经济政策。除经济恢复与巩固的最初几年（1950—1952年），以及“大跃进”和"
+    },
+    {
+      "term_id": "price_stabilization",
+      "label": "价格稳定",
+      "chapter": "4",
+      "segment_id": "4-s0014",
+      "bookmark": "idx_price_stabilization_08",
+      "snippet": "令人惊讶的是，尽管毛泽东时代政治路线剧烈变动，可行发展模式的探索又屡遭波折，价格仍能保持稳定。有人或许会把这一纪录视为宏观经济管理上的重大成就，尤其是与革命前夕国民政府的失败相比（"
+    },
+    {
+      "term_id": "inflation",
+      "label": "通货膨胀",
+      "chapter": "4",
+      "segment_id": "4-s0014",
+      "bookmark": "idx_inflation_07",
+      "snippet": "令人惊讶的是，尽管毛泽东时代政治路线剧烈变动，可行发展模式的探索又屡遭波折，价格仍能保持稳定。有人或许会把这一纪录视为宏观经济管理上的重大成就，尤其是与革命前夕国民政府的失败相比（"
+    },
+    {
+      "term_id": "price_control",
+      "label": "价格管制",
+      "chapter": "4",
+      "segment_id": "4-s0015",
+      "bookmark": "idx_price_control_09",
+      "snippet": "改革发端之际，著名经济学家薛暮桥认为：“中国当时的物价是世界上最稳定的。”（2011［1984］，第109页）但他也警告说：“共产党执政期间，人们往往把稳定物价等同于冻结物价，没有"
+    },
+    {
+      "term_id": "xue_muqiao",
+      "label": "薛暮桥",
+      "chapter": "4",
+      "segment_id": "4-s0015",
+      "bookmark": "idx_xue_muqiao_03",
+      "snippet": "改革发端之际，著名经济学家薛暮桥认为：“中国当时的物价是世界上最稳定的。”（2011［1984］，第109页）但他也警告说：“共产党执政期间，人们往往把稳定物价等同于冻结物价，没有"
+    },
+    {
+      "term_id": "price_reform",
+      "label": "价格改革",
+      "chapter": "4",
+      "segment_id": "4-s0016",
+      "bookmark": "idx_price_reform_07",
+      "snippet": "本章介绍毛泽东时代中国价格体系的一些基本原则，以及它同中国发展模式的关系。全面叙述毛泽东时代价格体系的复杂演变，更不用说这一时期更广泛的政治经济学，均非本章所能涵盖。本章既不企图、"
+    },
+    {
+      "term_id": "xue_muqiao",
+      "label": "薛暮桥",
+      "chapter": "4",
+      "segment_id": "4-s0018",
+      "bookmark": "idx_xue_muqiao_04",
+      "snippet": "对新成立的中华人民共和国而言，工业化是一项巨大挑战：中国经济以农业为主，实际收入水平很低，却又追求“自力更生”。革命后的最初几年，共产党可以依靠恢复原有私营工业并将其纳入控制（薛暮"
+    },
+    {
+      "term_id": "soviet_union",
+      "label": "苏联",
+      "chapter": "4",
+      "segment_id": "4-s0018",
+      "bookmark": "idx_soviet_union_06",
+      "snippet": "对新成立的中华人民共和国而言，工业化是一项巨大挑战：中国经济以农业为主，实际收入水平很低，却又追求“自力更生”。革命后的最初几年，共产党可以依靠恢复原有私营工业并将其纳入控制（薛暮"
+    },
+    {
+      "term_id": "state_monopoly",
+      "label": "国家专卖",
+      "chapter": "4",
+      "segment_id": "4-s0019",
+      "bookmark": "idx_state_monopoly_03",
+      "snippet": "革命数年后，共产党政府不再让国营商业在开放市场上参与交易。1953年，中国效法斯大林，把集体化同政府对重要农产品收购和分配的垄断结合起来，建立“统购统销”制度。这一制度用于从农村提"
+    },
+    {
+      "term_id": "cpc",
+      "label": "中国共产党",
+      "chapter": "4",
+      "segment_id": "4-s0021",
+      "bookmark": "idx_cpc_04",
+      "snippet": "Perkins（1966，第56—60页）认为，中国领导层最初实行统购统销，并非要取代全部市场，而是要垄断最重要农产品的贸易。然而事实表明，集中管制一经加强，地方交换关系便迅速消失"
+    },
+    {
+      "term_id": "planned_economy",
+      "label": "计划经济",
+      "chapter": "4",
+      "segment_id": "4-s0024",
+      "bookmark": "idx_planned_economy_04",
+      "snippet": "1958年发动的“大跃进”，似乎为摆脱城乡紧张提供了另一条出路。其议程是大力推进农村工业化，依托人民公社组织公共食堂、公共工程和制造业项目等社会福利与生产活动。公社并不靠把资源重新"
+    },
+    {
+      "term_id": "chen_yun",
+      "label": "陈云",
+      "chapter": "4",
+      "segment_id": "4-s0024",
+      "bookmark": "idx_chen_yun_04",
+      "snippet": "1958年发动的“大跃进”，似乎为摆脱城乡紧张提供了另一条出路。其议程是大力推进农村工业化，依托人民公社组织公共食堂、公共工程和制造业项目等社会福利与生产活动。公社并不靠把资源重新"
+    },
+    {
+      "term_id": "marketization",
+      "label": "市场化",
+      "chapter": "4",
+      "segment_id": "4-s0025",
+      "bookmark": "idx_marketization_04",
+      "snippet": "在“大跃进”的乌托邦氛围中，粮食产量预期变得脱离现实，国家的粮食净提取率升至致命水平。1953至1957年，国家从当年农业产出中净收购的粮食平均占18.3%；1959年，在城市人口"
+    },
+    {
+      "term_id": "liu_guoguang",
+      "label": "刘国光",
+      "chapter": "4",
+      "segment_id": "4-s0027",
+      "bookmark": "idx_liu_guoguang_01",
+      "snippet": "经济模式的暂时转向在20世纪60年代引发了关于中国发展道路的争论。这场争论上承1956至1957年前后、即毛泽东发表《论十大关系》时期的讨论，其中一些参与者后来又成为20世纪80年"
+    },
+    {
+      "term_id": "deng",
+      "label": "邓小平",
+      "chapter": "4",
+      "segment_id": "4-s0031",
+      "bookmark": "idx_deng_06",
+      "snippet": "1952至1975年间，农产品价格的平均涨幅高于工业品价格。但Lardy（1984，第8页）提醒，这主要是1953年以前由市场推动的价格上涨，以及20世纪60年代初为从饥荒中恢复而"
+    },
+    {
+      "term_id": "value_law",
+      "label": "价值规律",
+      "chapter": "4",
+      "segment_id": "4-s0032",
+      "bookmark": "idx_value_law_01",
+      "snippet": "以“价格剪刀差”从农业提取资源的方法，也一再遭到中国经济学家的质疑。大饥荒之后围绕中国经济模式展开的争论中，马克思主义价值规律是最激烈的议题之一。价值规律是否适用于中国经济、是否应"
+    },
+    {
+      "term_id": "ever_normal_granary",
+      "label": "常平仓",
+      "chapter": "4",
+      "segment_id": "4-s0033",
+      "bookmark": "idx_ever_normal_granary_04",
+      "snippet": "20世纪60年代为再分配式定价辩护的人，明确援引了中国长期以价格调节充当财政政策工具的历史。他们尤其认为，农民会更不愿接受直接征税。毕竟，再分配式定价在中国早已有之（见第一章）。怀"
+    },
+    {
+      "term_id": "sun_yefang",
+      "label": "孙冶方",
+      "chapter": "4",
+      "segment_id": "4-s0034",
+      "bookmark": "idx_sun_yefang_01",
+      "snippet": "鉴于20世纪60年代初农民与国家之间高度紧张，更直接地从农村提取资源最终被认为不可行。60年代争论过去很久，中国仍继续依靠价格差额。改革伊始，孙冶方重新提出以税收取代价格差额的60"
+    },
+    {
+      "term_id": "guanzi",
+      "label": "《管子》",
+      "chapter": "4",
+      "segment_id": "4-s0045",
+      "bookmark": "idx_guanzi_05",
+      "snippet": "除了把资源从农村转移到城市经济，价格稳定的另一个关键因素，是强调对城市必需原料和消费品实行低价、稳价（Wang，1980，第127页），这涉及补贴和配给。相反，非必需品价格可灵活调"
+    },
+    {
+      "term_id": "guanzi",
+      "label": "《管子》",
+      "chapter": "4",
+      "segment_id": "4-s0046",
+      "bookmark": "idx_guanzi_06",
+      "snippet": "诚然，毛泽东时代的经济严重依赖行政命令而非国家参与市场，这与《管子》以及后世帝制定价实践（见第一章）形成鲜明对照。价格极为稳定，也反映出中国经济转向指令经济后，价格作为经济调节工具"
+    },
+    {
+      "term_id": "planned_economy",
+      "label": "计划经济",
+      "chapter": "4",
+      "segment_id": "4-s0061",
+      "bookmark": "idx_planned_economy_05",
+      "snippet": "由于计划体制难以实现部门间平衡，成本加成定价并不容易落实。姑且不论20世纪50、60年代争论中始终未决的正确核算方法，成本加成定价的目标是使价格等于价值。但只有在均衡状态下，我们才"
+    },
+    {
+      "term_id": "value_law",
+      "label": "价值规律",
+      "chapter": "4",
+      "segment_id": "4-s0063",
+      "bookmark": "idx_value_law_02",
+      "snippet": "价格稳定始终是中国领导层的头等关切；调整个别价格还可通过吸收过剩现金来发挥“回笼”作用。前述20世纪60年代初关于价值规律和价格决定的争论，虽以理顺整个价格体系为目标，最终却没有产"
+    },
+    {
+      "term_id": "state_owned_enterprise",
+      "label": "国有企业",
+      "chapter": "4",
+      "segment_id": "4-s0065",
+      "bookmark": "idx_state_owned_enterprise_02",
+      "snippet": "城市工业体系大体以苏联为蓝本：国营企业对扩建或建设项目只有极为有限的控制权。它们是生产单位，在中央计划机关规定的规模上运行。国营企业从中央计划机关领取实物产出指标，并获调拨完成生产"
+    },
+    {
+      "term_id": "state_owned_enterprise",
+      "label": "国有企业",
+      "chapter": "4",
+      "segment_id": "4-s0066",
+      "bookmark": "idx_state_owned_enterprise_03",
+      "snippet": "在这套中央指令体制下，国营企业不能支配其全部资金。全国投资规模基本由中央计划机关掌握。国营企业的大部分销售收入以销售税和利润上缴的形式进入中央财政，再由中央计划者决定是否拨还企业。"
+    },
+    {
+      "term_id": "cultural_revolution",
+      "label": "“文化大革命”",
+      "chapter": "4",
+      "segment_id": "4-s0071",
+      "bookmark": "idx_cultural_revolution_02",
+      "snippet": "对国营企业施加财务纪律的实际困难，妨碍了政府控制计划执行；与此同时，财务纪律的缺失又削弱了以价格激励实施间接控制的尝试。直接和间接控制都效力有限，意味着中央政府虽从农村大量汲取资源"
+    },
+    {
+      "term_id": "deng",
+      "label": "邓小平",
+      "chapter": "4",
+      "segment_id": "4-s0077",
+      "bookmark": "idx_deng_07",
+      "snippet": "中国改革者的评价要严厉得多。著名例子是胡乔木1978年7月向国务院提交的报告《按照经济规律办事，加快实现四个现代化》（胡乔木，1978）。胡乔木是邓小平政治研究室成员，后来成为中国"
+    },
+    {
+      "term_id": "cultural_revolution",
+      "label": "“文化大革命”",
+      "chapter": "4",
+      "segment_id": "4-s0079",
+      "bookmark": "idx_cultural_revolution_03",
+      "snippet": "在经济层面，中国革命者的抱负并不只是消除——借用伍德的话说——“贫困最恶劣的表现”，而是要彻底摆脱贫困，建设富裕的社会主义社会。邓小平在1978年的一次讲话中回顾了他对中国原初目标"
+    },
+    {
+      "term_id": "united_states",
+      "label": "美国",
+      "chapter": "4",
+      "segment_id": "4-s0079",
+      "bookmark": "idx_united_states_07",
+      "snippet": "在经济层面，中国革命者的抱负并不只是消除——借用伍德的话说——“贫困最恶劣的表现”，而是要彻底摆脱贫困，建设富裕的社会主义社会。邓小平在1978年的一次讲话中回顾了他对中国原初目标"
+    },
+    {
+      "term_id": "third_plenum",
+      "label": "中共十一届三中全会",
+      "chapter": "4",
+      "segment_id": "4-s0085",
+      "bookmark": "idx_third_plenum_01",
+      "snippet": "十年规划陷入危机之际，1978年末，一场民主运动在天安门广场周围兴起（Meisner，1999，第434页）。同年12月，中共十一届三中全会带来决定性的道路转变；无论中国还是西方学"
+    },
+    {
+      "term_id": "hyperinflation",
+      "label": "恶性通货膨胀",
+      "chapter": "4",
+      "segment_id": "4-s0104",
+      "bookmark": "idx_hyperinflation_03",
+      "snippet": "在长期恶性通货膨胀之后实现物价稳定，是革命政府合法性的重要来源；除少数例外，这种稳定贯穿毛泽东时期。然而其代价高昂：挤压农民。毛泽东时代以重工业为中心的工业化战略，面对着类似战时经"
+    },
+    {
+      "term_id": "price_reform",
+      "label": "价格改革",
+      "chapter": "4",
+      "segment_id": "4-s0107",
+      "bookmark": "idx_price_reform_08",
+      "snippet": "要组织这样一场从集体主义和平均主义转向个人经济激励的激进变革，中国领导层在改革初期便承认，重构价格体系是关键所在。问题是，这项令人生畏的任务应当怎样完成。中国经济学家同外国同行对话"
+    },
+    {
+      "term_id": "world_bank",
+      "label": "世界银行",
+      "chapter": "5",
+      "segment_id": "5-s0003",
+      "bookmark": "idx_world_bank_05",
+      "snippet": "中国经济学家、世界银行与东欧流亡者"
+    },
+    {
+      "term_id": "zhao_ziyang",
+      "label": "赵紫阳",
+      "chapter": "5",
+      "segment_id": "5-s0004",
+      "bookmark": "idx_zhao_ziyang_02",
+      "snippet": "20世纪80年代的改革之所以能够推进，正因为它不依赖某种理论。改革若非得遵循一套理论，就不会有进展。赵紫阳不是学院派……老一代共产党干部并不热衷于解决理论问题。"
+    },
+    {
+      "term_id": "zhao_ziyang",
+      "label": "赵紫阳",
+      "chapter": "5",
+      "segment_id": "5-s0005",
+      "bookmark": "idx_zhao_ziyang_03",
+      "snippet": "（赵紫阳秘书李湘鲁，2016）"
+    },
+    {
+      "term_id": "deng",
+      "label": "邓小平",
+      "chapter": "5",
+      "segment_id": "5-s0007",
+      "bookmark": "idx_deng_08",
+      "snippet": "“文化大革命”的大部分时间里，政治原则压倒了科学的经济研究（Lin，1981，第3页）。脱离社会生产关系、单独研究效率和技术变迁等生产力问题，被视为“唯生产力论”（Riskin，1"
+    },
+    {
+      "term_id": "cultural_revolution",
+      "label": "“文化大革命”",
+      "chapter": "5",
+      "segment_id": "5-s0007",
+      "bookmark": "idx_cultural_revolution_04",
+      "snippet": "“文化大革命”的大部分时间里，政治原则压倒了科学的经济研究（Lin，1981，第3页）。脱离社会生产关系、单独研究效率和技术变迁等生产力问题，被视为“唯生产力论”（Riskin，1"
+    },
+    {
+      "term_id": "mao",
+      "label": "毛泽东",
+      "chapter": "5",
+      "segment_id": "5-s0008",
+      "bookmark": "idx_mao_07",
+      "snippet": "改革议程下经济学的恢复，必须放在20世纪70年代末极端困难的经济形势中理解（见第四章）。但把经济学确立为治理的指导逻辑，并非只是对经济发展挑战的实用回应；它伴随着根本性的意识形态转"
+    },
+    {
+      "term_id": "soviet_union",
+      "label": "苏联",
+      "chapter": "5",
+      "segment_id": "5-s0008",
+      "bookmark": "idx_soviet_union_07",
+      "snippet": "改革议程下经济学的恢复，必须放在20世纪70年代末极端困难的经济形势中理解（见第四章）。但把经济学确立为治理的指导逻辑，并非只是对经济发展挑战的实用回应；它伴随着根本性的意识形态转"
+    },
+    {
+      "term_id": "deng",
+      "label": "邓小平",
+      "chapter": "5",
+      "segment_id": "5-s0009",
+      "bookmark": "idx_deng_09",
+      "snippet": "相比之下，在改革领导层那里，进步在改革范式下成为经济发展的函数。邓小平1975年曾表示，在他看来，真正的敌人并非“走资本主义道路的当权派”——邓本人就曾被扣上这顶帽子——而是仍在搞"
+    },
+    {
+      "term_id": "value_law",
+      "label": "价值规律",
+      "chapter": "5",
+      "segment_id": "5-s0010",
+      "bookmark": "idx_value_law_03",
+      "snippet": "“文化大革命”期间占主导地位的看法是，价值规律必然通向资本主义（Ling，1988，第542页）。改革伊始，情形截然相反：著名经济学家重新展开20世纪50、60年代的争论，讨论怎样"
+    },
+    {
+      "term_id": "xue_muqiao",
+      "label": "薛暮桥",
+      "chapter": "5",
+      "segment_id": "5-s0010",
+      "bookmark": "idx_xue_muqiao_05",
+      "snippet": "“文化大革命”期间占主导地位的看法是，价值规律必然通向资本主义（Ling，1988，第542页）。改革伊始，情形截然相反：著名经济学家重新展开20世纪50、60年代的争论，讨论怎样"
+    },
+    {
+      "term_id": "sun_yefang",
+      "label": "孙冶方",
+      "chapter": "5",
+      "segment_id": "5-s0010",
+      "bookmark": "idx_sun_yefang_02",
+      "snippet": "“文化大革命”期间占主导地位的看法是，价值规律必然通向资本主义（Ling，1988，第542页）。改革伊始，情形截然相反：著名经济学家重新展开20世纪50、60年代的争论，讨论怎样"
+    },
+    {
+      "term_id": "cultural_revolution",
+      "label": "“文化大革命”",
+      "chapter": "5",
+      "segment_id": "5-s0010",
+      "bookmark": "idx_cultural_revolution_05",
+      "snippet": "“文化大革命”期间占主导地位的看法是，价值规律必然通向资本主义（Ling，1988，第542页）。改革伊始，情形截然相反：著名经济学家重新展开20世纪50、60年代的争论，讨论怎样"
+    },
+    {
+      "term_id": "soviet_union",
+      "label": "苏联",
+      "chapter": "5",
+      "segment_id": "5-s0010",
+      "bookmark": "idx_soviet_union_08",
+      "snippet": "“文化大革命”期间占主导地位的看法是，价值规律必然通向资本主义（Ling，1988，第542页）。改革伊始，情形截然相反：著名经济学家重新展开20世纪50、60年代的争论，讨论怎样"
+    },
+    {
+      "term_id": "planned_economy",
+      "label": "计划经济",
+      "chapter": "5",
+      "segment_id": "5-s0011",
+      "bookmark": "idx_planned_economy_06",
+      "snippet": "唐宗焜回忆，三百多人参加的无锡会议，是“文化大革命”开始以来规模最大的经济学论坛（唐宗焜，2016）。会议经过官僚系统内部协商的周密准备，参会者是官员和体制内知识分子。国务院所属部"
+    },
+    {
+      "term_id": "market_regulation",
+      "label": "市场调节",
+      "chapter": "5",
+      "segment_id": "5-s0011",
+      "bookmark": "idx_market_regulation_02",
+      "snippet": "唐宗焜回忆，三百多人参加的无锡会议，是“文化大革命”开始以来规模最大的经济学论坛（唐宗焜，2016）。会议经过官僚系统内部协商的周密准备，参会者是官员和体制内知识分子。国务院所属部"
+    },
+    {
+      "term_id": "chen_yun",
+      "label": "陈云",
+      "chapter": "5",
+      "segment_id": "5-s0011",
+      "bookmark": "idx_chen_yun_05",
+      "snippet": "唐宗焜回忆，三百多人参加的无锡会议，是“文化大革命”开始以来规模最大的经济学论坛（唐宗焜，2016）。会议经过官僚系统内部协商的周密准备，参会者是官员和体制内知识分子。国务院所属部"
+    },
+    {
+      "term_id": "planned_economy",
+      "label": "计划经济",
+      "chapter": "5",
+      "segment_id": "5-s0012",
+      "bookmark": "idx_planned_economy_07",
+      "snippet": "无锡会议以开放的气氛著称，各种不同观点均有表达。尤其重要的是，与会者质疑社会主义必须实行中央计划经济这一观念（唐宗焜，2016）。中国社会科学院经济研究所两位中年经济学家刘国光、赵"
+    },
+    {
+      "term_id": "liu_guoguang",
+      "label": "刘国光",
+      "chapter": "5",
+      "segment_id": "5-s0012",
+      "bookmark": "idx_liu_guoguang_02",
+      "snippet": "无锡会议以开放的气氛著称，各种不同观点均有表达。尤其重要的是，与会者质疑社会主义必须实行中央计划经济这一观念（唐宗焜，2016）。中国社会科学院经济研究所两位中年经济学家刘国光、赵"
+    },
+    {
+      "term_id": "market_economy",
+      "label": "市场经济",
+      "chapter": "5",
+      "segment_id": "5-s0014",
+      "bookmark": "idx_market_economy_05",
+      "snippet": "说市场经济只存在于资本主义社会，只有资本主义的市场经济，这肯定是不正确的。社会主义为什么不可以搞市场经济，这个不能说是资本主义。我们是计划经济为主，也结合市场经济，但这是社会主义的"
+    },
+    {
+      "term_id": "mao",
+      "label": "毛泽东",
+      "chapter": "5",
+      "segment_id": "5-s0016",
+      "bookmark": "idx_mao_08",
+      "snippet": "无锡会议等著名理论争论，对巩固脱离毛泽东主义后期的激进意识形态转向、打开经济讨论空间十分重要（唐宗焜，2016；Zhang Z.，2016；赵人伟，2016）。但改善经济管理的迫切"
+    },
+    {
+      "term_id": "chen_yun",
+      "label": "陈云",
+      "chapter": "5",
+      "segment_id": "5-s0024",
+      "bookmark": "idx_chen_yun_06",
+      "snippet": "恢复并重建学院经济学需要时间。与此同时，各级官员利用新的政治空间试行经济政策，包括引入市场机制和更灵活的定价方式。在这种形势下，以“摸着石头过河”求稳，成为改革者“没有选择的选择”"
+    },
+    {
+      "term_id": "shock_therapy",
+      "label": "休克疗法",
+      "chapter": "5",
+      "segment_id": "5-s0031",
+      "bookmark": "idx_shock_therapy_06",
+      "snippet": "如第四章所述，邓小平从平均主义、集体主义转向依靠个人经济激励，价格体系改革是其中一项关键前提。本章第一部分考察改革初期（1978—1980年）如何通过实际试验给毛泽东时代的价格体系"
+    },
+    {
+      "term_id": "price_reform",
+      "label": "价格改革",
+      "chapter": "5",
+      "segment_id": "5-s0031",
+      "bookmark": "idx_price_reform_09",
+      "snippet": "如第四章所述，邓小平从平均主义、集体主义转向依靠个人经济激励，价格体系改革是其中一项关键前提。本章第一部分考察改革初期（1978—1980年）如何通过实际试验给毛泽东时代的价格体系"
+    },
+    {
+      "term_id": "world_bank",
+      "label": "世界银行",
+      "chapter": "5",
+      "segment_id": "5-s0031",
+      "bookmark": "idx_world_bank_06",
+      "snippet": "如第四章所述，邓小平从平均主义、集体主义转向依靠个人经济激励，价格体系改革是其中一项关键前提。本章第一部分考察改革初期（1978—1980年）如何通过实际试验给毛泽东时代的价格体系"
+    },
+    {
+      "term_id": "third_plenum",
+      "label": "中共十一届三中全会",
+      "chapter": "5",
+      "segment_id": "5-s0033",
+      "bookmark": "idx_third_plenum_02",
+      "snippet": "1978年12月中共十一届三中全会决定调整粮食收购价格和农用投入品销售价格，标志着改革中国价格结构的第一个重大步骤（见第四章）。1979年4月，李先念代表政府宣布，将“在保持市场物"
+    },
+    {
+      "term_id": "value_law",
+      "label": "价值规律",
+      "chapter": "5",
+      "segment_id": "5-s0035",
+      "bookmark": "idx_value_law_04",
+      "snippet": "在改革初期，薛暮桥的《中国社会主义经济问题研究》（1981［1979］）可谓“为正在兴起的邓小平改革系统阐述社会主义经济理论的最系统、最权威尝试”（Fewsmith，1994，第6"
+    },
+    {
+      "term_id": "xue_muqiao",
+      "label": "薛暮桥",
+      "chapter": "5",
+      "segment_id": "5-s0035",
+      "bookmark": "idx_xue_muqiao_06",
+      "snippet": "在改革初期，薛暮桥的《中国社会主义经济问题研究》（1981［1979］）可谓“为正在兴起的邓小平改革系统阐述社会主义经济理论的最系统、最权威尝试”（Fewsmith，1994，第6"
+    },
+    {
+      "term_id": "guanzi",
+      "label": "《管子》",
+      "chapter": "5",
+      "segment_id": "5-s0036",
+      "bookmark": "idx_guanzi_07",
+      "snippet": "薛暮桥把这条马克思主义原理解释为通过波动发挥作用，由此描述国家适当的价格调节方式，其逻辑与《管子》颇为相似：国家自觉驾驭自发的市场力量（见第一章）。薛暮桥认为，社会主义国家“经常有"
+    },
+    {
+      "term_id": "guanzi",
+      "label": "《管子》",
+      "chapter": "5",
+      "segment_id": "5-s0037",
+      "bookmark": "idx_guanzi_08",
+      "snippet": "薛暮桥没有使用《管子》的传统语言，但在决定国家对不同商品应采取何种价格政策时，始终遵循“轻重”原则（见第一章）。基本逻辑可以概括如下：对“重”物，即供应短缺或关系国计民生的商品，国"
+    },
+    {
+      "term_id": "dual_track",
+      "label": "价格双轨制",
+      "chapter": "5",
+      "segment_id": "5-s0038",
+      "bookmark": "idx_dual_track_06",
+      "snippet": "生产者若能在国家定量供应指标之外增加这类商品供给，应允许其按高于国家计划价格的价格出售（同上，第157页）。最低配给直接关系人民基本生存需要，属于“重”；超额产出则属非必需部分，属"
+    },
+    {
+      "term_id": "sang_hongyang",
+      "label": "桑弘羊",
+      "chapter": "5",
+      "segment_id": "5-s0038",
+      "bookmark": "idx_sang_hongyang_04",
+      "snippet": "生产者若能在国家定量供应指标之外增加这类商品供给，应允许其按高于国家计划价格的价格出售（同上，第157页）。最低配给直接关系人民基本生存需要，属于“重”；超额产出则属非必需部分，属"
+    },
+    {
+      "term_id": "wang_anshi",
+      "label": "王安石",
+      "chapter": "5",
+      "segment_id": "5-s0038",
+      "bookmark": "idx_wang_anshi_02",
+      "snippet": "生产者若能在国家定量供应指标之外增加这类商品供给，应允许其按高于国家计划价格的价格出售（同上，第157页）。最低配给直接关系人民基本生存需要，属于“重”；超额产出则属非必需部分，属"
+    },
+    {
+      "term_id": "price_stabilization",
+      "label": "价格稳定",
+      "chapter": "5",
+      "segment_id": "5-s0039",
+      "bookmark": "idx_price_stabilization_09",
+      "snippet": "农产品价格过高时，国家可以从国内其他地区调入更多商品，稳定价格，保护消费者利益；价格过低时，国家则可提高收购价格，并把过剩产品调往外地，以保护农民利益。"
+    },
+    {
+      "term_id": "cpc",
+      "label": "中国共产党",
+      "chapter": "5",
+      "segment_id": "5-s0045",
+      "bookmark": "idx_cpc_05",
+      "snippet": "中国人十分注意区分世界银行的观点和自己的观点，界线始终清楚：这是你们，那是我们……世界银行与中国的关系堪称天作之合。两个机构都庞大、官僚化、高度专业、极为投入，彼此再合适不过。中国"
+    },
+    {
+      "term_id": "price_reform",
+      "label": "价格改革",
+      "chapter": "5",
+      "segment_id": "5-s0047",
+      "bookmark": "idx_price_reform_10",
+      "snippet": "伍德以极其细密的方式记录了首个代表团的会谈，包括同国家物价总局、甘肃和四川省物价局、财政部、国家计划委员会、商业部和国家物资总局等机构的会谈。他在笔记中谨慎区分，所记录的究竟是中方"
+    },
+    {
+      "term_id": "opa",
+      "label": "美国物价管理局",
+      "chapter": "5",
+      "segment_id": "5-s0047",
+      "bookmark": "idx_opa_04",
+      "snippet": "伍德以极其细密的方式记录了首个代表团的会谈，包括同国家物价总局、甘肃和四川省物价局、财政部、国家计划委员会、商业部和国家物资总局等机构的会谈。他在笔记中谨慎区分，所记录的究竟是中方"
+    },
+    {
+      "term_id": "price_stabilization",
+      "label": "价格稳定",
+      "chapter": "5",
+      "segment_id": "5-s0048",
+      "bookmark": "idx_price_stabilization_10",
+      "snippet": "世界银行代表团在国家物价总局研究室了解到，中方如何看待本国价格政策的演变与市场改革的挑战。中方告诉他们，中国的价格体系是从过去“继承”而来的，共产党从未把全部价格推倒重来。中国效法"
+    },
+    {
+      "term_id": "price_reform",
+      "label": "价格改革",
+      "chapter": "5",
+      "segment_id": "5-s0049",
+      "bookmark": "idx_price_reform_11",
+      "snippet": "中国价格工作官员向世界银行代表团所作的介绍表明，从不同层级、众多官僚单位来看，他们对价格改革的基本挑战及其实践路径有共同认识。核心原则是稳定、审慎，并以既有商业和价格政策结构为起点"
+    },
+    {
+      "term_id": "state_owned_enterprise",
+      "label": "国有企业",
+      "chapter": "5",
+      "segment_id": "5-s0052",
+      "bookmark": "idx_state_owned_enterprise_04",
+      "snippet": "第三，“超产自销”规则也适用于农业，以及通过参与市场稳定物价。世界银行代表团1980年考察中国时，农业副业生产一般已不再受定额约束，可以在城乡市场出售。除棉花外，其他商品完成定额后"
+    },
+    {
+      "term_id": "opa",
+      "label": "美国物价管理局",
+      "chapter": "5",
+      "segment_id": "5-s0052",
+      "bookmark": "idx_opa_05",
+      "snippet": "第三，“超产自销”规则也适用于农业，以及通过参与市场稳定物价。世界银行代表团1980年考察中国时，农业副业生产一般已不再受定额约束，可以在城乡市场出售。除棉花外，其他商品完成定额后"
+    },
+    {
+      "term_id": "inflation",
+      "label": "通货膨胀",
+      "chapter": "5",
+      "segment_id": "5-s0060",
+      "bookmark": "idx_inflation_08",
+      "snippet": "如前所见，通货膨胀是国民政府垮台的重要经济原因（第三章）。革命一代领导人因此深知物价上涨的政治和社会危险。为应对这一挑战，陈云强调必须通过调整来改革，纠正部门间失衡，并压缩投资和居"
+    },
+    {
+      "term_id": "zhao_ziyang",
+      "label": "赵紫阳",
+      "chapter": "5",
+      "segment_id": "5-s0061",
+      "bookmark": "idx_zhao_ziyang_04",
+      "snippet": "赵紫阳担任四川省委第一书记时，曾率先推进农业和企业改革（2016，第335—338页）。他后来进入中央政治局常委会，并于1980年出任国务院总理。赵紫阳同样担忧通胀。例如，1981"
+    },
+    {
+      "term_id": "neoliberalism",
+      "label": "新自由主义",
+      "chapter": "5",
+      "segment_id": "5-s0066",
+      "bookmark": "idx_neoliberalism_05",
+      "snippet": "不过，到20世纪70年代末，中国经济学家同外国同行的交流，早已不限于使用社会主义词汇的外国人。20世纪70年代首个美国经济学家代表团，是尼克松访华不久后、1972年由大体同激进政治"
+    },
+    {
+      "term_id": "galbraith",
+      "label": "约翰·肯尼思·加尔布雷思",
+      "chapter": "5",
+      "segment_id": "5-s0066",
+      "bookmark": "idx_galbraith_06",
+      "snippet": "不过，到20世纪70年代末，中国经济学家同外国同行的交流，早已不限于使用社会主义词汇的外国人。20世纪70年代首个美国经济学家代表团，是尼克松访华不久后、1972年由大体同激进政治"
+    },
+    {
+      "term_id": "sik",
+      "label": "奥塔·锡克",
+      "chapter": "5",
+      "segment_id": "5-s0066",
+      "bookmark": "idx_sik_01",
+      "snippet": "不过，到20世纪70年代末，中国经济学家同外国同行的交流，早已不限于使用社会主义词汇的外国人。20世纪70年代首个美国经济学家代表团，是尼克松访华不久后、1972年由大体同激进政治"
+    },
+    {
+      "term_id": "brus",
+      "label": "弗沃齐米日·布鲁斯",
+      "chapter": "5",
+      "segment_id": "5-s0066",
+      "bookmark": "idx_brus_01",
+      "snippet": "不过，到20世纪70年代末，中国经济学家同外国同行的交流，早已不限于使用社会主义词汇的外国人。20世纪70年代首个美国经济学家代表团，是尼克松访华不久后、1972年由大体同激进政治"
+    },
+    {
+      "term_id": "united_states",
+      "label": "美国",
+      "chapter": "5",
+      "segment_id": "5-s0066",
+      "bookmark": "idx_united_states_08",
+      "snippet": "不过，到20世纪70年代末，中国经济学家同外国同行的交流，早已不限于使用社会主义词汇的外国人。20世纪70年代首个美国经济学家代表团，是尼克松访华不久后、1972年由大体同激进政治"
+    },
+    {
+      "term_id": "poland",
+      "label": "波兰",
+      "chapter": "5",
+      "segment_id": "5-s0068",
+      "bookmark": "idx_poland_03",
+      "snippet": "首位给中国改革派经济学家留下深刻印象的东欧经济学家，是弗沃济米日·布鲁斯（Liu，2010，第280页）。布鲁斯以社会主义条件下价值规律为题的论文开始研究生涯。中国一些改革派经济学"
+    },
+    {
+      "term_id": "big_bang",
+      "label": "“大爆炸”改革",
+      "chapter": "5",
+      "segment_id": "5-s0070",
+      "bookmark": "idx_big_bang_05",
+      "snippet": "布鲁斯在牛津有两名博士生（Lin，2016）。一位是“大爆炸”政策的强力倡导者安德斯·奥斯伦德。1991至1994年的关键时期，他后来同戴维·利普顿和杰弗里·萨克斯一道担任俄罗斯政"
+    },
+    {
+      "term_id": "russia",
+      "label": "俄罗斯",
+      "chapter": "5",
+      "segment_id": "5-s0070",
+      "bookmark": "idx_russia_05",
+      "snippet": "布鲁斯在牛津有两名博士生（Lin，2016）。一位是“大爆炸”政策的强力倡导者安德斯·奥斯伦德。1991至1994年的关键时期，他后来同戴维·利普顿和杰弗里·萨克斯一道担任俄罗斯政"
+    },
+    {
+      "term_id": "dong_furen",
+      "label": "董辅礽",
+      "chapter": "5",
+      "segment_id": "5-s0073",
+      "bookmark": "idx_dong_furen_02",
+      "snippet": "中国社会科学院经济研究所副所长董辅礽是一位留苏经济学家，20世纪60年代初曾支持陈云批评以重工业为导向的发展战略。他还发表文章主张彻底改革所有制。1979年7月，董辅礽访问牛津时邀"
+    },
+    {
+      "term_id": "hungary",
+      "label": "匈牙利",
+      "chapter": "5",
+      "segment_id": "5-s0074",
+      "bookmark": "idx_hungary_01",
+      "snippet": "布鲁斯告诉中国听众，第一要务是选择改革的目标模式。他解释说，自己的模式把市场同中央计划结合起来，运行效果最佳（赵人伟，1982，第2—18页）。他断言，中国不能零敲碎打地修补个别政"
+    },
+    {
+      "term_id": "yugoslavia",
+      "label": "南斯拉夫",
+      "chapter": "5",
+      "segment_id": "5-s0074",
+      "bookmark": "idx_yugoslavia_01",
+      "snippet": "布鲁斯告诉中国听众，第一要务是选择改革的目标模式。他解释说，自己的模式把市场同中央计划结合起来，运行效果最佳（赵人伟，1982，第2—18页）。他断言，中国不能零敲碎打地修补个别政"
+    },
+    {
+      "term_id": "shock_therapy",
+      "label": "休克疗法",
+      "chapter": "5",
+      "segment_id": "5-s0075",
+      "bookmark": "idx_shock_therapy_07",
+      "snippet": "布鲁斯在中国的讲课已隐约包含后来所谓休克疗法的许多关键要素（见导言），但有一点重要差别：同兰格（1967）和孙冶方一样，布鲁斯认为国家能够制定合理价格。因此，价格改革主要是价格结构"
+    },
+    {
+      "term_id": "big_bang",
+      "label": "“大爆炸”改革",
+      "chapter": "5",
+      "segment_id": "5-s0080",
+      "bookmark": "idx_big_bang_06",
+      "snippet": "事实证明——借用孙冶方的话——不只是“中学毕业生”会成为弗里德曼主义的门徒。赵人伟在经济研究所的同事吴敬琏说，米尔顿·弗里德曼1980年9至10月访华，对中国改革政策的直接影响很小"
+    },
+    {
+      "term_id": "wu_jinglian",
+      "label": "吴敬琏",
+      "chapter": "5",
+      "segment_id": "5-s0080",
+      "bookmark": "idx_wu_jinglian_02",
+      "snippet": "事实证明——借用孙冶方的话——不只是“中学毕业生”会成为弗里德曼主义的门徒。赵人伟在经济研究所的同事吴敬琏说，米尔顿·弗里德曼1980年9至10月访华，对中国改革政策的直接影响很小"
+    },
+    {
+      "term_id": "market_economy",
+      "label": "市场经济",
+      "chapter": "5",
+      "segment_id": "5-s0081",
+      "bookmark": "idx_market_economy_06",
+      "snippet": "吴敬琏在中国社会科学院听弗里德曼讲课，由此了解到二战后德国的价格放开（弗里德曼，1990；吴敬琏，2016）。弗里德曼之前，阿明·古托夫斯基、沃尔弗拉姆·恩格斯等德国秩序自由主义者"
+    },
+    {
+      "term_id": "wu_jinglian",
+      "label": "吴敬琏",
+      "chapter": "5",
+      "segment_id": "5-s0081",
+      "bookmark": "idx_wu_jinglian_03",
+      "snippet": "吴敬琏在中国社会科学院听弗里德曼讲课，由此了解到二战后德国的价格放开（弗里德曼，1990；吴敬琏，2016）。弗里德曼之前，阿明·古托夫斯基、沃尔弗拉姆·恩格斯等德国秩序自由主义者"
+    },
+    {
+      "term_id": "price_control",
+      "label": "价格管制",
+      "chapter": "5",
+      "segment_id": "5-s0084",
+      "bookmark": "idx_price_control_10",
+      "snippet": "按照弗里德曼的说法，许多国家的经验表明，价格管制只能压住通胀症状。“被封住的压力迟早会冲破控制，通胀升到更高水平，价格和工资管制也不得不放弃”（同上）。弗里德曼否定成本推动型通胀理"
+    },
+    {
+      "term_id": "price_control",
+      "label": "价格管制",
+      "chapter": "5",
+      "segment_id": "5-s0085",
+      "bookmark": "idx_price_control_11",
+      "snippet": "当时多数中国官员不可能信服这种轻率否定价格管制的观点。他们把解放以来建立并维持物价稳定视为重大成就，价格管制也被证明是重要工具。弗里德曼只重视一般价格水平上升，而否认个别商品涨价的"
+    },
+    {
+      "term_id": "price_liberalization",
+      "label": "价格自由化",
+      "chapter": "5",
+      "segment_id": "5-s0089",
+      "bookmark": "idx_price_liberalization_07",
+      "snippet": "转向经济改革理论后，锡克设想按照一项“综合性”计划实施改革（Bauer，1990，第247页）。依照他的方案，捷克斯洛伐克改革同时、一夜之间改变了制度的一切重要方面（同上），包括废"
+    },
+    {
+      "term_id": "yugoslavia",
+      "label": "南斯拉夫",
+      "chapter": "5",
+      "segment_id": "5-s0089",
+      "bookmark": "idx_yugoslavia_02",
+      "snippet": "转向经济改革理论后，锡克设想按照一项“综合性”计划实施改革（Bauer，1990，第247页）。依照他的方案，捷克斯洛伐克改革同时、一夜之间改变了制度的一切重要方面（同上），包括废"
+    },
+    {
+      "term_id": "state_monopoly",
+      "label": "国家专卖",
+      "chapter": "5",
+      "segment_id": "5-s0090",
+      "bookmark": "idx_state_monopoly_04",
+      "snippet": "时任中国社会科学院经济研究所副所长刘国光最早建议邀请布鲁斯；1981年，他又邀请锡克访华（Liu，2010，第280、289页）。为准备锡克来访，中国社会科学院期刊《苏联东欧问题》"
+    },
+    {
+      "term_id": "ma_hong",
+      "label": "马洪",
+      "chapter": "5",
+      "segment_id": "5-s0091",
+      "bookmark": "idx_ma_hong_01",
+      "snippet": "吴敬琏在布鲁斯理论中找到了自己所寻求的新世界观的一部分。我们在北京一所商学院他那间现代化办公室访谈时，吴敬琏说，锡克1981年访华期间，他负责接待陪同。吴敬琏同锡克一起前往上海、苏"
+    },
+    {
+      "term_id": "price_liberalization",
+      "label": "价格自由化",
+      "chapter": "5",
+      "segment_id": "5-s0092",
+      "bookmark": "idx_price_liberalization_08",
+      "snippet": "锡克向中国听众介绍的改革方案，记录在一本因审查而从未出版的小册子中，我仍设法得到了一本。锡克访华讲座的基本思路同布鲁斯相似：两人都把改革视为制度变迁，要求设定新的经济和政治目标模式"
+    },
+    {
+      "term_id": "macro_control",
+      "label": "宏观调控",
+      "chapter": "5",
+      "segment_id": "5-s0092",
+      "bookmark": "idx_macro_control_01",
+      "snippet": "锡克向中国听众介绍的改革方案，记录在一本因审查而从未出版的小册子中，我仍设法得到了一本。锡克访华讲座的基本思路同布鲁斯相似：两人都把改革视为制度变迁，要求设定新的经济和政治目标模式"
+    },
+    {
+      "term_id": "marketization",
+      "label": "市场化",
+      "chapter": "5",
+      "segment_id": "5-s0104",
+      "bookmark": "idx_marketization_05",
+      "snippet": "这显然激怒了邓力群等改革者；他们身为党政官员，自己也在推动市场化。中共中央书记处研究室公开发表《奥塔·锡克的反马克思主义经济改革理论》一文批判锡克（Liu，2010，第294—29"
+    },
+    {
+      "term_id": "kornai",
+      "label": "亚诺什·科尔奈",
+      "chapter": "5",
+      "segment_id": "5-s0108",
+      "bookmark": "idx_kornai_03",
+      "snippet": "一个主要由东欧流亡经济学家和世界银行官员组成的代表团，同负责价格改革的中国经济学家开会；中方由价格研究中心领导薛暮桥、刘卓甫、廖季立领衔。1980年世界银行开始在中国工作不久，林重"
+    },
+    {
+      "term_id": "hungary",
+      "label": "匈牙利",
+      "chapter": "5",
+      "segment_id": "5-s0108",
+      "bookmark": "idx_hungary_02",
+      "snippet": "一个主要由东欧流亡经济学家和世界银行官员组成的代表团，同负责价格改革的中国经济学家开会；中方由价格研究中心领导薛暮桥、刘卓甫、廖季立领衔。1980年世界银行开始在中国工作不久，林重"
+    },
+    {
+      "term_id": "moganshan",
+      "label": "莫干山会议",
+      "chapter": "5",
+      "segment_id": "5-s0110",
+      "bookmark": "idx_moganshan_01",
+      "snippet": "我在巴黎一家咖啡馆见到彼得·肯代时，他穿着同莫干山会议合影中一样的衣服。他说莫干山天气很热，东欧与会者当时都很害怕。所有流亡者在本国社会主义政权眼中都是异见人士（Kende，201"
+    },
+    {
+      "term_id": "great_leap",
+      "label": "“大跃进”",
+      "chapter": "5",
+      "segment_id": "5-s0113",
+      "bookmark": "idx_great_leap_02",
+      "snippet": "1979至1982年任国家物价总局局长的刘卓甫致开幕词。他深谙中国价格调节。在内战决胜之年和解放初期，他曾在战略地位重要的陕甘宁地区运用第三章所述《管子》式政策，为稳定物价作出重要"
+    },
+    {
+      "term_id": "macro_tightening",
+      "label": "宏观紧缩",
+      "chapter": "5",
+      "segment_id": "5-s0118",
+      "bookmark": "idx_macro_tightening_01",
+      "snippet": "薛暮桥作第二场发言，介绍全面调整与改革的进展和困难，并说明当时的宏观经济挑战；这是政治收紧和改革者日趋审慎的重要背景。他先讲政府控制财政赤字和物价上涨所面临的巨大困难。政府连续两年"
+    },
+    {
+      "term_id": "economic_system_reform",
+      "label": "经济体制改革",
+      "chapter": "5",
+      "segment_id": "5-s0119",
+      "bookmark": "idx_economic_system_reform_01",
+      "snippet": "薛暮桥认为，中国继续推进改革前，必须用行政手段纠正若干失衡。他相信计划仍须发挥关键作用，但要更多依靠经济杠杆。例如，若不得不用行政命令纠正产量，说明价格政策没有把企业引向正确方向。"
+    },
+    {
+      "term_id": "russia",
+      "label": "俄罗斯",
+      "chapter": "5",
+      "segment_id": "5-s0121",
+      "bookmark": "idx_russia_06",
+      "snippet": "所有外国代表都提交论文，介绍其他国家的改革经验，并从理论上阐述价格问题。就价格改革而言，布鲁斯、肯代、斯特鲁明斯基和伍德的发言最为重要。各篇报告以历史教训为主，讨论则围绕迫切政策问"
+    },
+    {
+      "term_id": "macro_control",
+      "label": "宏观调控",
+      "chapter": "5",
+      "segment_id": "5-s0129",
+      "bookmark": "idx_macro_control_02",
+      "snippet": "针对外国客人的报告，中方与会者一再强调，唯一的办法是“不走极端”。解放以来稳定物价促进了国家发展，为保持全局稳定必须予以维护。他们认为，1979年的缺点是过于乐观，农产品提价幅度太"
+    },
+    {
+      "term_id": "kornai",
+      "label": "亚诺什·科尔奈",
+      "chapter": "5",
+      "segment_id": "5-s0133",
+      "bookmark": "idx_kornai_04",
+      "snippet": "讨论转向通胀时，布鲁斯又援引弗里德曼访华时关于受抑制通胀的类似论证，以及科尔奈《短缺经济学》（1980），竭力让中方接受激进改革。布鲁斯认为，社会主义国家始终存在受抑制通胀。从宏观"
+    },
+    {
+      "term_id": "dual_track",
+      "label": "价格双轨制",
+      "chapter": "5",
+      "segment_id": "5-s0139",
+      "bookmark": "idx_dual_track_07",
+      "snippet": "代表团对农业改革的广度和成就印象深刻，却对这场改革的核心机制之一——价格双轨制——作出毁灭性判断："
+    },
+    {
+      "term_id": "gradualism",
+      "label": "渐进主义",
+      "chapter": "5",
+      "segment_id": "5-s0144",
+      "bookmark": "idx_gradualism_03",
+      "snippet": "东欧经济学家的总体议程同兰格式市场社会主义思想一致。对他们来说，关键是尽快把价格定对；用休克疗法的语言说，就是后来所谓“大爆炸”。在某些地方，东欧改革经济学家也承认，价格改革不可能"
+    },
+    {
+      "term_id": "gradualism",
+      "label": "渐进主义",
+      "chapter": "5",
+      "segment_id": "5-s0145",
+      "bookmark": "idx_gradualism_04",
+      "snippet": "斯特鲁明斯基的建议可以说明这两种渐进主义。他认为，中国不应发动“闪电式价格改革”，而应制定一套按预定步骤实施、规定取消配给目标日期的方案。这可称为计划型渐进主义：在限定时间内，按预"
+    },
+    {
+      "term_id": "dual_track",
+      "label": "价格双轨制",
+      "chapter": "6",
+      "segment_id": "6-s0003",
+      "bookmark": "idx_dual_track_08",
+      "snippet": "农村改革、青年知识分子与价格双轨制"
+    },
+    {
+      "term_id": "dual_track",
+      "label": "价格双轨制",
+      "chapter": "6",
+      "segment_id": "6-s0005",
+      "bookmark": "idx_dual_track_09",
+      "snippet": "陈一谘认为，包产到户是农民的创造，而双轨价格在中国早已有之，并且一直存在。"
+    },
+    {
+      "term_id": "household_responsibility",
+      "label": "家庭联产承包责任制",
+      "chapter": "6",
+      "segment_id": "6-s0005",
+      "bookmark": "idx_household_responsibility_01",
+      "snippet": "陈一谘认为，包产到户是农民的创造，而双轨价格在中国早已有之，并且一直存在。"
+    },
+    {
+      "term_id": "chen_yizi",
+      "label": "陈一谘",
+      "chapter": "6",
+      "segment_id": "6-s0005",
+      "bookmark": "idx_chen_yizi_02",
+      "snippet": "陈一谘认为，包产到户是农民的创造，而双轨价格在中国早已有之，并且一直存在。"
+    },
+    {
+      "term_id": "chen_yizi",
+      "label": "陈一谘",
+      "chapter": "6",
+      "segment_id": "6-s0006",
+      "bookmark": "idx_chen_yizi_03",
+      "snippet": "（陈一谘，农发组负责人、经济体制改革研究所所长，2013，第310页）"
+    },
+    {
+      "term_id": "economic_system_reform",
+      "label": "经济体制改革",
+      "chapter": "6",
+      "segment_id": "6-s0006",
+      "bookmark": "idx_economic_system_reform_02",
+      "snippet": "（陈一谘，农发组负责人、经济体制改革研究所所长，2013，第310页）"
+    },
+    {
+      "term_id": "cultural_revolution",
+      "label": "“文化大革命”",
+      "chapter": "6",
+      "segment_id": "6-s0007",
+      "bookmark": "idx_cultural_revolution_06",
+      "snippet": "改革初期，中国主要的改革思想家形成了若干相对分明的群体；这些群体在一定程度上由其所处的世代界定。中国近现代史动荡不已，不同的人生阶段塑造了迥异的个人经历；而他们的思想养成，则很大程"
+    },
+    {
+      "term_id": "zhao_ziyang",
+      "label": "赵紫阳",
+      "chapter": "6",
+      "segment_id": "6-s0008",
+      "bookmark": "idx_zhao_ziyang_05",
+      "snippet": "相比之下，老一代人（生于1900—1919年）的关键成长经历，是农村革命斗争和经济战（见第三章）。赵紫阳的秘书李湘鲁强调，赵紫阳、万里等老一辈革命家非常熟悉市场如何运作。他们在中国"
+    },
+    {
+      "term_id": "xue_muqiao",
+      "label": "薛暮桥",
+      "chapter": "6",
+      "segment_id": "6-s0008",
+      "bookmark": "idx_xue_muqiao_07",
+      "snippet": "相比之下，老一代人（生于1900—1919年）的关键成长经历，是农村革命斗争和经济战（见第三章）。赵紫阳的秘书李湘鲁强调，赵紫阳、万里等老一辈革命家非常熟悉市场如何运作。他们在中国"
+    },
+    {
+      "term_id": "sun_yefang",
+      "label": "孙冶方",
+      "chapter": "6",
+      "segment_id": "6-s0008",
+      "bookmark": "idx_sun_yefang_03",
+      "snippet": "相比之下，老一代人（生于1900—1919年）的关键成长经历，是农村革命斗争和经济战（见第三章）。赵紫阳的秘书李湘鲁强调，赵紫阳、万里等老一辈革命家非常熟悉市场如何运作。他们在中国"
+    },
+    {
+      "term_id": "soviet_union",
+      "label": "苏联",
+      "chapter": "6",
+      "segment_id": "6-s0008",
+      "bookmark": "idx_soviet_union_09",
+      "snippet": "相比之下，老一代人（生于1900—1919年）的关键成长经历，是农村革命斗争和经济战（见第三章）。赵紫阳的秘书李湘鲁强调，赵紫阳、万里等老一辈革命家非常熟悉市场如何运作。他们在中国"
+    },
+    {
+      "term_id": "cultural_revolution",
+      "label": "“文化大革命”",
+      "chapter": "6",
+      "segment_id": "6-s0009",
+      "bookmark": "idx_cultural_revolution_07",
+      "snippet": "“文化大革命”期间经历“上山下乡”的一代青年知识分子（生于1940—1960年），在农业改革进程中成长为有影响力的改革经济学家。如同他们之前的老一辈革命家，这些人的思想与政治养成，"
+    },
+    {
+      "term_id": "price_reform",
+      "label": "价格改革",
+      "chapter": "6",
+      "segment_id": "6-s0010",
+      "bookmark": "idx_price_reform_12",
+      "snippet": "价格改革和理想目标体制的理论争论，占据着与青年科学工作者合作的中年成名知识分子的思考。与此同时，新老联盟促成了农村改革的突破，在其中发挥了关键作用；这场突破彻底改变了中国多数农民的"
+    },
+    {
+      "term_id": "economic_system_reform",
+      "label": "经济体制改革",
+      "chapter": "6",
+      "segment_id": "6-s0010",
+      "bookmark": "idx_economic_system_reform_03",
+      "snippet": "价格改革和理想目标体制的理论争论，占据着与青年科学工作者合作的中年成名知识分子的思考。与此同时，新老联盟促成了农村改革的突破，在其中发挥了关键作用；这场突破彻底改变了中国多数农民的"
+    },
+    {
+      "term_id": "mao",
+      "label": "毛泽东",
+      "chapter": "6",
+      "segment_id": "6-s0011",
+      "bookmark": "idx_mao_09",
+      "snippet": "第四章已经说明，毛泽东时代的发展模式建立在严格的城乡分割以及从农村汲取资源支持城市工业化的基础上。改革首先重新调整这种关系，1978年农产品相对价格的提高正是其表现。尖锐的城乡分割"
+    },
+    {
+      "term_id": "mao",
+      "label": "毛泽东",
+      "chapter": "6",
+      "segment_id": "6-s0014",
+      "bookmark": "idx_mao_10",
+      "snippet": "陈一谘成为青年知识分子一代的领军人物，并在建立同主要干部的密切联系方面发挥了关键作用。他出身于一个连续数代均有影响力知识分子的家庭（Fewsmith，1994）。1959至1969"
+    },
+    {
+      "term_id": "deng",
+      "label": "邓小平",
+      "chapter": "6",
+      "segment_id": "6-s0018",
+      "bookmark": "idx_deng_10",
+      "snippet": "陈一谘留了下来。经罗小朋介绍，邓力群之子邓英淘后来也加入进来。邓力群曾任刘少奇的秘书；刘少奇是中国前国家主席，很早便坚持有必要建立饥荒救济制度。大饥荒后的经济稳定工作中，刘少奇发挥"
+    },
+    {
+      "term_id": "chen_yun",
+      "label": "陈云",
+      "chapter": "6",
+      "segment_id": "6-s0018",
+      "bookmark": "idx_chen_yun_07",
+      "snippet": "陈一谘留了下来。经罗小朋介绍，邓力群之子邓英淘后来也加入进来。邓力群曾任刘少奇的秘书；刘少奇是中国前国家主席，很早便坚持有必要建立饥荒救济制度。大饥荒后的经济稳定工作中，刘少奇发挥"
+    },
+    {
+      "term_id": "deng",
+      "label": "邓小平",
+      "chapter": "6",
+      "segment_id": "6-s0019",
+      "bookmark": "idx_deng_11",
+      "snippet": "陈一谘同胡耀邦也保持着密切关系；胡耀邦1952至1966年任共青团中央书记时，两人便已相识（Fewsmith，1994，第33页）。胡耀邦出生于湖南一个客家农民家庭，14岁辍学加入"
+    },
+    {
+      "term_id": "great_leap",
+      "label": "“大跃进”",
+      "chapter": "6",
+      "segment_id": "6-s0019",
+      "bookmark": "idx_great_leap_03",
+      "snippet": "陈一谘同胡耀邦也保持着密切关系；胡耀邦1952至1966年任共青团中央书记时，两人便已相识（Fewsmith，1994，第33页）。胡耀邦出生于湖南一个客家农民家庭，14岁辍学加入"
+    },
+    {
+      "term_id": "chen_yun",
+      "label": "陈云",
+      "chapter": "6",
+      "segment_id": "6-s0020",
+      "bookmark": "idx_chen_yun_08",
+      "snippet": "事实证明，胡耀邦甚至比这些年轻朋友更为激进。听到他们试图改革农业学校的经历后，胡耀邦表示，不必再在旧办法上费力，现在需要的是一条新路。罗小朋后来回想，此时已经可以清楚看出胡耀邦反对"
+    },
+    {
+      "term_id": "third_plenum",
+      "label": "中共十一届三中全会",
+      "chapter": "6",
+      "segment_id": "6-s0024",
+      "bookmark": "idx_third_plenum_03",
+      "snippet": "1978年十一届三中全会后，邓小平进入权力核心，包产到户一时仍属非法，但地方试验得到默许。其中最著名的是邓小平长期盟友万里主持下的安徽试验。万里出生在山东山区一个贫苦农民家庭，内战"
+    },
+    {
+      "term_id": "zhao_ziyang",
+      "label": "赵紫阳",
+      "chapter": "6",
+      "segment_id": "6-s0050",
+      "bookmark": "idx_zhao_ziyang_06",
+      "snippet": "如果说1978年的十一届三中全会标志着改革转折，那么1980年则标志着关键改革者进入权力中心。胡耀邦当选中共中央主席（这一职务后来由总书记取代）；胡耀邦和赵紫阳进入中共中央政治局常"
+    },
+    {
+      "term_id": "zhao_ziyang",
+      "label": "赵紫阳",
+      "chapter": "6",
+      "segment_id": "6-s0051",
+      "bookmark": "idx_zhao_ziyang_07",
+      "snippet": "因此，农村改革要实现突破，就必须争取这些反对者。农发组开展的调查，为包产到户的实际效果提供了重要事实证据。研究这些试验的并非只有农发组，但这个小组被视为相对中立，处在通常的党政结构"
+    },
+    {
+      "term_id": "price_reform",
+      "label": "价格改革",
+      "chapter": "6",
+      "segment_id": "6-s0054",
+      "bookmark": "idx_price_reform_13",
+      "snippet": "农业产出增长取得压倒性成功后，农发组于1984年开始研究改革中的新紧迫问题，其中之一就是价格改革。农民之子宋国青曾当过生产大队干部，后来进入北京大学学习几何学；他把数学能力与政治经"
+    },
+    {
+      "term_id": "price_reform",
+      "label": "价格改革",
+      "chapter": "6",
+      "segment_id": "6-s0055",
+      "bookmark": "idx_price_reform_14",
+      "snippet": "试验设计是在一个县实行较为谨慎的价格改革政策，在另一个县实行更激进的政策。宋国青的逻辑源于这样一个观察：国家粮食征购价低于市场价。他认为，从农民角度看，按较低的计划价格向国家交售征"
+    },
+    {
+      "term_id": "ever_normal_granary",
+      "label": "常平仓",
+      "chapter": "6",
+      "segment_id": "6-s0061",
+      "bookmark": "idx_ever_normal_granary_05",
+      "snippet": "正是在家庭承包责任制大获成功之际，多层次价格体系背后《管子》式的逻辑清楚显现出来。多层次价格最初鼓励农民增产，因为他们此时能够把劳动成果用于个人利益。但随着粮食供应猛增、价格迅速下"
+    },
+    {
+      "term_id": "guanzi",
+      "label": "《管子》",
+      "chapter": "6",
+      "segment_id": "6-s0061",
+      "bookmark": "idx_guanzi_09",
+      "snippet": "正是在家庭承包责任制大获成功之际，多层次价格体系背后《管子》式的逻辑清楚显现出来。多层次价格最初鼓励农民增产，因为他们此时能够把劳动成果用于个人利益。但随着粮食供应猛增、价格迅速下"
+    },
+    {
+      "term_id": "price_stabilization",
+      "label": "价格稳定",
+      "chapter": "6",
+      "segment_id": "6-s0063",
+      "bookmark": "idx_price_stabilization_11",
+      "snippet": "这次失败的试验，给农发组内那些或许相信可以快速、激进推进价格改革的人上了一课。即使形势看似有利——农业产量爆发式增长便是如此——谨慎推进仍优于承受政策诱发的休克式放开风险。试验也向"
+    },
+    {
+      "term_id": "xue_muqiao",
+      "label": "薛暮桥",
+      "chapter": "6",
+      "segment_id": "6-s0065",
+      "bookmark": "idx_xue_muqiao_08",
+      "snippet": "薛暮桥指出，当时中国的条件已经与过去完全不同：过去担心吃饭、穿衣，如今却担心粮食和棉布积压在仓库里；其他消费品也有足够库存，不必再害怕发生抢购风潮。"
+    },
+    {
+      "term_id": "world_bank",
+      "label": "世界银行",
+      "chapter": "6",
+      "segment_id": "6-s0067",
+      "bookmark": "idx_world_bank_07",
+      "snippet": "由于农村改革取得成功，加之工农业产品价格之间的“剪刀差”收窄，到1984年，粮食供应是否充足的问题已经基本解决。与此同时，一次价格调整又在服装供应上取得重大突破。改革最初的动力来自"
+    },
+    {
+      "term_id": "opa",
+      "label": "美国物价管理局",
+      "chapter": "6",
+      "segment_id": "6-s0067",
+      "bookmark": "idx_opa_06",
+      "snippet": "由于农村改革取得成功，加之工农业产品价格之间的“剪刀差”收窄，到1984年，粮食供应是否充足的问题已经基本解决。与此同时，一次价格调整又在服装供应上取得重大突破。改革最初的动力来自"
+    },
+    {
+      "term_id": "lou_jiwei",
+      "label": "楼继伟",
+      "chapter": "6",
+      "segment_id": "6-s0074",
+      "bookmark": "idx_lou_jiwei_01",
+      "snippet": "城市改革的新势头，为青年研究者贡献观点创造了机会。在唐宗焜主持编辑工作后，中国主要经济学期刊《经济研究》改变办刊方向，开始鼓励青年作者发表文章（唐宗焜，2016）。较早由研究生发表"
+    },
+    {
+      "term_id": "zhou_xiaochuan",
+      "label": "周小川",
+      "chapter": "6",
+      "segment_id": "6-s0074",
+      "bookmark": "idx_zhou_xiaochuan_01",
+      "snippet": "城市改革的新势头，为青年研究者贡献观点创造了机会。在唐宗焜主持编辑工作后，中国主要经济学期刊《经济研究》改变办刊方向，开始鼓励青年作者发表文章（唐宗焜，2016）。较早由研究生发表"
+    },
+    {
+      "term_id": "marketization",
+      "label": "市场化",
+      "chapter": "6",
+      "segment_id": "6-s0075",
+      "bookmark": "idx_marketization_06",
+      "snippet": "周小川2002年在朱镕基总理任内获任命为中国人民银行行长，任职至2018年。他主导了利率和汇率市场化，21世纪初曾被广泛视为国务院副总理人选（McGregor，2006）。撰写价格"
+    },
+    {
+      "term_id": "sik",
+      "label": "奥塔·锡克",
+      "chapter": "6",
+      "segment_id": "6-s0077",
+      "bookmark": "idx_sik_02",
+      "snippet": "楼继伟和周小川的研究训练，体现在他们解决价格调整问题的方法上：把投入产出分析、动态线性规划和可计算一般均衡模型结合起来。他们建议的基本逻辑，是用混合模型计算均衡价格，再从最重要、因"
+    },
+    {
+      "term_id": "brus",
+      "label": "弗沃齐米日·布鲁斯",
+      "chapter": "6",
+      "segment_id": "6-s0077",
+      "bookmark": "idx_brus_02",
+      "snippet": "楼继伟和周小川的研究训练，体现在他们解决价格调整问题的方法上：把投入产出分析、动态线性规划和可计算一般均衡模型结合起来。他们建议的基本逻辑，是用混合模型计算均衡价格，再从最重要、因"
+    },
+    {
+      "term_id": "an_zhiwen",
+      "label": "安志文",
+      "chapter": "6",
+      "segment_id": "6-s0080",
+      "bookmark": "idx_an_zhiwen_01",
+      "snippet": "农发组对农业改革作出关键贡献后，赵紫阳开始支持新成立的国家经济体制改革委员会（以下简称“国家体改委”）副主任安志文的一项建议：组建一个由青年知识分子构成的研究所（邓力群，2005，"
+    },
+    {
+      "term_id": "state_owned_enterprise",
+      "label": "国有企业",
+      "chapter": "6",
+      "segment_id": "6-s0081",
+      "bookmark": "idx_state_owned_enterprise_05",
+      "snippet": "在安徽，赵紫阳果然询问了王小强对价格改革的看法（王小强，2017）。三十多年后，我们在香港一家银行研究部那间阳光充足的办公室见面时，王小强拿出一张纸画了一幅图——正是他当年给赵紫阳"
+    },
+    {
+      "term_id": "township_enterprise",
+      "label": "乡镇企业",
+      "chapter": "6",
+      "segment_id": "6-s0081",
+      "bookmark": "idx_township_enterprise_01",
+      "snippet": "在安徽，赵紫阳果然询问了王小强对价格改革的看法（王小强，2017）。三十多年后，我们在香港一家银行研究部那间阳光充足的办公室见面时，王小强拿出一张纸画了一幅图——正是他当年给赵紫阳"
+    },
+    {
+      "term_id": "state_owned_enterprise",
+      "label": "国有企业",
+      "chapter": "6",
+      "segment_id": "6-s0083",
+      "bookmark": "idx_state_owned_enterprise_06",
+      "snippet": "图6.2　国有企业投资利润率，1979年。"
+    },
+    {
+      "term_id": "price_liberalization",
+      "label": "价格自由化",
+      "chapter": "6",
+      "segment_id": "6-s0085",
+      "bookmark": "idx_price_liberalization_09",
+      "snippet": "纺织品价格调整的经验表明，只要近似替代品的价格同时下降，人们就愿意接受某些商品涨价；这使中国领导人对进一步改革燃起热情。尽管如此，王小强仍警告，为使改革更安全，应当尽量避免让所有人"
+    },
+    {
+      "term_id": "ma_hong",
+      "label": "马洪",
+      "chapter": "6",
+      "segment_id": "6-s0085",
+      "bookmark": "idx_ma_hong_02",
+      "snippet": "纺织品价格调整的经验表明，只要近似替代品的价格同时下降，人们就愿意接受某些商品涨价；这使中国领导人对进一步改革燃起热情。尽管如此，王小强仍警告，为使改革更安全，应当尽量避免让所有人"
+    },
+    {
+      "term_id": "planned_economy",
+      "label": "计划经济",
+      "chapter": "6",
+      "segment_id": "6-s0089",
+      "bookmark": "idx_planned_economy_08",
+      "snippet": "王小强陪同赵紫阳赴安徽考察的同时，1984年9月3日至10日，一场中青年学者会议在莫干山举行，得到浙江省社会科学院和数家主要新闻媒体支持。朱嘉明是改革初期从农村返城、后来成为主要改"
+    },
+    {
+      "term_id": "moganshan",
+      "label": "莫干山会议",
+      "chapter": "6",
+      "segment_id": "6-s0090",
+      "bookmark": "idx_moganshan_02",
+      "snippet": "农发组的白南风、罗小朋、卢迈、周其仁，以及中国社会科学院的王小鲁等人，参加了莫干山青年会议的筹备工作。征文启事发出后，全国各地共提交1300多篇论文，最终选出124篇。遴选主要以文"
+    },
+    {
+      "term_id": "hua_sheng",
+      "label": "华生",
+      "chapter": "6",
+      "segment_id": "6-s0091",
+      "bookmark": "idx_hua_sheng_02",
+      "snippet": "插图2　莫干山中青年经济科学工作者学术讨论会，1984年9月3—10日。第一排左起：赵明、蔡小鹏、陈一谘、丁望、马宾、张钢、张琦、贾春峰、刘佑成、朱嘉明、白若冰、黄江南、王岐山、徐"
+    },
+    {
+      "term_id": "li_jiange",
+      "label": "李剑阁",
+      "chapter": "6",
+      "segment_id": "6-s0091",
+      "bookmark": "idx_li_jiange_01",
+      "snippet": "插图2　莫干山中青年经济科学工作者学术讨论会，1984年9月3—10日。第一排左起：赵明、蔡小鹏、陈一谘、丁望、马宾、张钢、张琦、贾春峰、刘佑成、朱嘉明、白若冰、黄江南、王岐山、徐"
+    },
+    {
+      "term_id": "zhang_weiying",
+      "label": "张维迎",
+      "chapter": "6",
+      "segment_id": "6-s0091",
+      "bookmark": "idx_zhang_weiying_01",
+      "snippet": "插图2　莫干山中青年经济科学工作者学术讨论会，1984年9月3—10日。第一排左起：赵明、蔡小鹏、陈一谘、丁望、马宾、张钢、张琦、贾春峰、刘佑成、朱嘉明、白若冰、黄江南、王岐山、徐"
+    },
+    {
+      "term_id": "world_bank",
+      "label": "世界银行",
+      "chapter": "6",
+      "segment_id": "6-s0093",
+      "bookmark": "idx_world_bank_08",
+      "snippet": "当时，北京价格研究界的主导问题，是如何依据计算机测算实现价格调整。作为莫干山世界银行会议共同主办方的价格研究中心，已经用三年时间收集数据、以投入产出模型计算“最优计划价格”，并努力"
+    },
+    {
+      "term_id": "planned_economy",
+      "label": "计划经济",
+      "chapter": "6",
+      "segment_id": "6-s0098",
+      "bookmark": "idx_planned_economy_09",
+      "snippet": "张维迎当时是西北大学硕士研究生。我们在北京大学一座中式院落中那间朴素的办公室会面时，他讲述了自己如何自学现代微观经济学，以及米尔顿和罗斯·弗里德曼的《自由选择》（1980）给他留下"
+    },
+    {
+      "term_id": "price_liberalization",
+      "label": "价格自由化",
+      "chapter": "6",
+      "segment_id": "6-s0098",
+      "bookmark": "idx_price_liberalization_10",
+      "snippet": "张维迎当时是西北大学硕士研究生。我们在北京大学一座中式院落中那间朴素的办公室会面时，他讲述了自己如何自学现代微观经济学，以及米尔顿和罗斯·弗里德曼的《自由选择》（1980）给他留下"
+    },
+    {
+      "term_id": "big_bang",
+      "label": "“大爆炸”改革",
+      "chapter": "6",
+      "segment_id": "6-s0100",
+      "bookmark": "idx_big_bang_07",
+      "snippet": "即使企业同意如此大幅调价，连锁反应的风险仍无法估量，并且必将震动整个经济（同上，第160页）。通货膨胀率可能超过7%或8%（同上，第169页），后果也不只体现在货币层面。生产资料价"
+    },
+    {
+      "term_id": "inflation",
+      "label": "通货膨胀",
+      "chapter": "6",
+      "segment_id": "6-s0100",
+      "bookmark": "idx_inflation_09",
+      "snippet": "即使企业同意如此大幅调价，连锁反应的风险仍无法估量，并且必将震动整个经济（同上，第160页）。通货膨胀率可能超过7%或8%（同上，第169页），后果也不只体现在货币层面。生产资料价"
+    },
+    {
+      "term_id": "soviet_union",
+      "label": "苏联",
+      "chapter": "6",
+      "segment_id": "6-s0100",
+      "bookmark": "idx_soviet_union_10",
+      "snippet": "即使企业同意如此大幅调价，连锁反应的风险仍无法估量，并且必将震动整个经济（同上，第160页）。通货膨胀率可能超过7%或8%（同上，第169页），后果也不只体现在货币层面。生产资料价"
+    },
+    {
+      "term_id": "price_stabilization",
+      "label": "价格稳定",
+      "chapter": "6",
+      "segment_id": "6-s0103",
+      "bookmark": "idx_price_stabilization_12",
+      "snippet": "按照莫干山方案，在各级行政层面负责物资调拨的机构，将成为价格双轨制的实际执行者。它们在继续运行国家调拨体系之外，还应“按市场价格或浮动价格买卖其他物资，并利用信息、资金和外贸渠道方"
+    },
+    {
+      "term_id": "guanzi",
+      "label": "《管子》",
+      "chapter": "6",
+      "segment_id": "6-s0103",
+      "bookmark": "idx_guanzi_10",
+      "snippet": "按照莫干山方案，在各级行政层面负责物资调拨的机构，将成为价格双轨制的实际执行者。它们在继续运行国家调拨体系之外，还应“按市场价格或浮动价格买卖其他物资，并利用信息、资金和外贸渠道方"
+    },
+    {
+      "term_id": "commodity_economy",
+      "label": "商品经济",
+      "chapter": "6",
+      "segment_id": "6-s0107",
+      "bookmark": "idx_commodity_economy_01",
+      "snippet": "1984年10月20日，中共中央通过《中共中央关于经济体制改革的决定》，标志着经济体制改革取得突破。《决定》对中国社会主义计划经济作出著名的新界定：“社会主义计划经济必须自觉依据和"
+    },
+    {
+      "term_id": "value_law",
+      "label": "价值规律",
+      "chapter": "6",
+      "segment_id": "6-s0107",
+      "bookmark": "idx_value_law_05",
+      "snippet": "1984年10月20日，中共中央通过《中共中央关于经济体制改革的决定》，标志着经济体制改革取得突破。《决定》对中国社会主义计划经济作出著名的新界定：“社会主义计划经济必须自觉依据和"
+    },
+    {
+      "term_id": "market_regulation",
+      "label": "市场调节",
+      "chapter": "6",
+      "segment_id": "6-s0109",
+      "bookmark": "idx_market_regulation_03",
+      "snippet": "对关系国计民生的重要产品中需要由国家调拨分配的部分，对关系全局的重大经济活动，实行指令性计划；对其他大量产品和经济活动，根据不同情况，分别实行指导性计划或完全由市场调节。"
+    },
+    {
+      "term_id": "big_bang",
+      "label": "“大爆炸”改革",
+      "chapter": "6",
+      "segment_id": "6-s0120",
+      "bookmark": "idx_big_bang_08",
+      "snippet": "可以用改造一座塔来比喻这两种路径。第一种路径主张，不管拆毁当下会造成多大痛苦，都要先把整座塔推倒，再按宏伟蓝图另建新塔。从这种角度看，必须用一次“大爆炸”摧毁现行体制，为建造新的乌"
+    },
+    {
+      "term_id": "marketization",
+      "label": "市场化",
+      "chapter": "7",
+      "segment_id": "7-s0011",
+      "bookmark": "idx_marketization_07",
+      "snippet": "1984年的《决定》把价格双轨制确立为全国政策。多层次价格的逻辑——维持体制核心运转，同时从边缘引入市场——已经成为占主导地位的改革路径。1985年1月24日，国家物价局和国家物资"
+    },
+    {
+      "term_id": "dual_track",
+      "label": "价格双轨制",
+      "chapter": "7",
+      "segment_id": "7-s0011",
+      "bookmark": "idx_dual_track_10",
+      "snippet": "1984年的《决定》把价格双轨制确立为全国政策。多层次价格的逻辑——维持体制核心运转，同时从边缘引入市场——已经成为占主导地位的改革路径。1985年1月24日，国家物价局和国家物资"
+    },
+    {
+      "term_id": "opa",
+      "label": "美国物价管理局",
+      "chapter": "7",
+      "segment_id": "7-s0011",
+      "bookmark": "idx_opa_07",
+      "snippet": "1984年的《决定》把价格双轨制确立为全国政策。多层次价格的逻辑——维持体制核心运转，同时从边缘引入市场——已经成为占主导地位的改革路径。1985年1月24日，国家物价局和国家物资"
+    },
+    {
+      "term_id": "price_reform",
+      "label": "价格改革",
+      "chapter": "7",
+      "segment_id": "7-s0012",
+      "bookmark": "idx_price_reform_15",
+      "snippet": "同年春天，政府在渐进价格改革方面又迈出重要一步。1985年4月12日，程志平在中央电视台正式宣布："
+    },
+    {
+      "term_id": "price_reform",
+      "label": "价格改革",
+      "chapter": "7",
+      "segment_id": "7-s0013",
+      "bookmark": "idx_price_reform_16",
+      "snippet": "“1985年价格改革的基本方针是：放调结合，小步前进。就是放活价格与调整价格相结合，走小步子，稳步前进。”改革的重点将是放开生猪和猪肉价格，并改革农村粮食购销价格。"
+    },
+    {
+      "term_id": "mao",
+      "label": "毛泽东",
+      "chapter": "7",
+      "segment_id": "7-s0015",
+      "bookmark": "idx_mao_11",
+      "snippet": "程志平的话听起来像一份平淡无奇的官僚通告。事实上，这项声明终结了毛泽东时代农业经济的支柱：粮食统购制度被废除（见第四章）。这套制度的核心，是农村公社必须按中央规定的价格向国家交售定"
+    },
+    {
+      "term_id": "dual_track",
+      "label": "价格双轨制",
+      "chapter": "7",
+      "segment_id": "7-s0016",
+      "bookmark": "idx_dual_track_11",
+      "snippet": "因此，1985年，粮食统购暂时被一种近似帝制时代常平仓的制度取代（见第一章）。农民可以把粮食直接卖到自由市场，也可以同国家签订收购合同（程志平，2006，第76页）。国家的角色由向"
+    },
+    {
+      "term_id": "ever_normal_granary",
+      "label": "常平仓",
+      "chapter": "7",
+      "segment_id": "7-s0016",
+      "bookmark": "idx_ever_normal_granary_06",
+      "snippet": "因此，1985年，粮食统购暂时被一种近似帝制时代常平仓的制度取代（见第一章）。农民可以把粮食直接卖到自由市场，也可以同国家签订收购合同（程志平，2006，第76页）。国家的角色由向"
+    },
+    {
+      "term_id": "zhao_ziyang",
+      "label": "赵紫阳",
+      "chapter": "7",
+      "segment_id": "7-s0016",
+      "bookmark": "idx_zhao_ziyang_08",
+      "snippet": "因此，1985年，粮食统购暂时被一种近似帝制时代常平仓的制度取代（见第一章）。农民可以把粮食直接卖到自由市场，也可以同国家签订收购合同（程志平，2006，第76页）。国家的角色由向"
+    },
+    {
+      "term_id": "shock_therapy",
+      "label": "休克疗法",
+      "chapter": "7",
+      "segment_id": "7-s0017",
+      "bookmark": "idx_shock_therapy_08",
+      "snippet": "中国农业经济的转型、双轨改革向工业经济核心的扩展，以及物价上涨压力，构成20世纪80年代后半期两种市场化范式——渐进市场化与休克疗法——激烈碰撞的背景。到1985年，价格双轨制已经"
+    },
+    {
+      "term_id": "marketization",
+      "label": "市场化",
+      "chapter": "7",
+      "segment_id": "7-s0017",
+      "bookmark": "idx_marketization_08",
+      "snippet": "中国农业经济的转型、双轨改革向工业经济核心的扩展，以及物价上涨压力，构成20世纪80年代后半期两种市场化范式——渐进市场化与休克疗法——激烈碰撞的背景。到1985年，价格双轨制已经"
+    },
+    {
+      "term_id": "shock_therapy",
+      "label": "休克疗法",
+      "chapter": "7",
+      "segment_id": "7-s0018",
+      "bookmark": "idx_shock_therapy_09",
+      "snippet": "另一方面，那些长期主张以一次“大推进”理顺价格体系的人，把1985年工业增长加速和宏观经济失衡视为双轨制引发过热的信号。他们发起强力运动，要求实行严格宏观控制，为价格改革的“大爆炸"
+    },
+    {
+      "term_id": "big_bang",
+      "label": "“大爆炸”改革",
+      "chapter": "7",
+      "segment_id": "7-s0018",
+      "bookmark": "idx_big_bang_09",
+      "snippet": "另一方面，那些长期主张以一次“大推进”理顺价格体系的人，把1985年工业增长加速和宏观经济失衡视为双轨制引发过热的信号。他们发起强力运动，要求实行严格宏观控制，为价格改革的“大爆炸"
+    },
+    {
+      "term_id": "price_reform",
+      "label": "价格改革",
+      "chapter": "7",
+      "segment_id": "7-s0018",
+      "bookmark": "idx_price_reform_17",
+      "snippet": "另一方面，那些长期主张以一次“大推进”理顺价格体系的人，把1985年工业增长加速和宏观经济失衡视为双轨制引发过热的信号。他们发起强力运动，要求实行严格宏观控制，为价格改革的“大爆炸"
+    },
+    {
+      "term_id": "macro_control",
+      "label": "宏观调控",
+      "chapter": "7",
+      "segment_id": "7-s0018",
+      "bookmark": "idx_macro_control_03",
+      "snippet": "另一方面，那些长期主张以一次“大推进”理顺价格体系的人，把1985年工业增长加速和宏观经济失衡视为双轨制引发过热的信号。他们发起强力运动，要求实行严格宏观控制，为价格改革的“大爆炸"
+    },
+    {
+      "term_id": "privatization",
+      "label": "私有化",
+      "chapter": "7",
+      "segment_id": "7-s0018",
+      "bookmark": "idx_privatization_05",
+      "snippet": "另一方面，那些长期主张以一次“大推进”理顺价格体系的人，把1985年工业增长加速和宏观经济失衡视为双轨制引发过热的信号。他们发起强力运动，要求实行严格宏观控制，为价格改革的“大爆炸"
+    },
+    {
+      "term_id": "big_bang",
+      "label": "“大爆炸”改革",
+      "chapter": "7",
+      "segment_id": "7-s0019",
+      "bookmark": "idx_big_bang_10",
+      "snippet": "本章讲述一个广受忽视的故事：1986年，这场“大爆炸”差一点付诸实施；一批同样全力追求市场化、却信奉“摸着石头过河”这条不同道路的经济学家，如何揭破并阻止了它。这是中国改革的关键岔"
+    },
+    {
+      "term_id": "economic_system_reform",
+      "label": "经济体制改革",
+      "chapter": "7",
+      "segment_id": "7-s0019",
+      "bookmark": "idx_economic_system_reform_04",
+      "snippet": "本章讲述一个广受忽视的故事：1986年，这场“大爆炸”差一点付诸实施；一批同样全力追求市场化、却信奉“摸着石头过河”这条不同道路的经济学家，如何揭破并阻止了它。这是中国改革的关键岔"
+    },
+    {
+      "term_id": "wu_jinglian",
+      "label": "吴敬琏",
+      "chapter": "7",
+      "segment_id": "7-s0021",
+      "bookmark": "idx_wu_jinglian_04",
+      "snippet": "吴敬琏后来主张，如果不采取强有力的措施，在较短时期内取代双轨制，立即搭起新体制的初步框架，问题就会越来越多。"
+    },
+    {
+      "term_id": "wu_jinglian",
+      "label": "吴敬琏",
+      "chapter": "7",
+      "segment_id": "7-s0022",
+      "bookmark": "idx_wu_jinglian_05",
+      "snippet": "（吴敬琏，2013b［1988］，第201页）"
+    },
+    {
+      "term_id": "price_liberalization",
+      "label": "价格自由化",
+      "chapter": "7",
+      "segment_id": "7-s0023",
+      "bookmark": "idx_price_liberalization_11",
+      "snippet": "价格双轨制一成为正式政策，便遭到一批受新古典经济学、货币主义和东欧改革者路径启发的经济学家猛烈攻击。他们沿用锡克的价格改革方案，却把锡克对自身路径局限性的警告置于一旁（见第五章）。"
+    },
+    {
+      "term_id": "macro_tightening",
+      "label": "宏观紧缩",
+      "chapter": "7",
+      "segment_id": "7-s0023",
+      "bookmark": "idx_macro_tightening_02",
+      "snippet": "价格双轨制一成为正式政策，便遭到一批受新古典经济学、货币主义和东欧改革者路径启发的经济学家猛烈攻击。他们沿用锡克的价格改革方案，却把锡克对自身路径局限性的警告置于一旁（见第五章）。"
+    },
+    {
+      "term_id": "sik",
+      "label": "奥塔·锡克",
+      "chapter": "7",
+      "segment_id": "7-s0023",
+      "bookmark": "idx_sik_03",
+      "snippet": "价格双轨制一成为正式政策，便遭到一批受新古典经济学、货币主义和东欧改革者路径启发的经济学家猛烈攻击。他们沿用锡克的价格改革方案，却把锡克对自身路径局限性的警告置于一旁（见第五章）。"
+    },
+    {
+      "term_id": "neoliberalism",
+      "label": "新自由主义",
+      "chapter": "7",
+      "segment_id": "7-s0026",
+      "bookmark": "idx_neoliberalism_06",
+      "snippet": "这并非吴敬琏第一次接触西方世界的主要经济学家。他曾参与世界银行代表团的工作（见第五章）；1981年又赴雅典参加国际经济学会组织的“相对价格经济学”会议。参会者包括苏联数学家列昂尼德"
+    },
+    {
+      "term_id": "kornai",
+      "label": "亚诺什·科尔奈",
+      "chapter": "7",
+      "segment_id": "7-s0026",
+      "bookmark": "idx_kornai_05",
+      "snippet": "这并非吴敬琏第一次接触西方世界的主要经济学家。他曾参与世界银行代表团的工作（见第五章）；1981年又赴雅典参加国际经济学会组织的“相对价格经济学”会议。参会者包括苏联数学家列昂尼德"
+    },
+    {
+      "term_id": "world_bank",
+      "label": "世界银行",
+      "chapter": "7",
+      "segment_id": "7-s0026",
+      "bookmark": "idx_world_bank_09",
+      "snippet": "这并非吴敬琏第一次接触西方世界的主要经济学家。他曾参与世界银行代表团的工作（见第五章）；1981年又赴雅典参加国际经济学会组织的“相对价格经济学”会议。参会者包括苏联数学家列昂尼德"
+    },
+    {
+      "term_id": "soviet_union",
+      "label": "苏联",
+      "chapter": "7",
+      "segment_id": "7-s0026",
+      "bookmark": "idx_soviet_union_11",
+      "snippet": "这并非吴敬琏第一次接触西方世界的主要经济学家。他曾参与世界银行代表团的工作（见第五章）；1981年又赴雅典参加国际经济学会组织的“相对价格经济学”会议。参会者包括苏联数学家列昂尼德"
+    },
+    {
+      "term_id": "hungary",
+      "label": "匈牙利",
+      "chapter": "7",
+      "segment_id": "7-s0026",
+      "bookmark": "idx_hungary_03",
+      "snippet": "这并非吴敬琏第一次接触西方世界的主要经济学家。他曾参与世界银行代表团的工作（见第五章）；1981年又赴雅典参加国际经济学会组织的“相对价格经济学”会议。参会者包括苏联数学家列昂尼德"
+    },
+    {
+      "term_id": "kornai",
+      "label": "亚诺什·科尔奈",
+      "chapter": "7",
+      "segment_id": "7-s0027",
+      "bookmark": "idx_kornai_06",
+      "snippet": "科尔奈最初凭借数理经济学的理论贡献赢得国际声誉，刚刚出版《短缺经济学》（1980）。这部书写于他在斯德哥尔摩的家中，面向匈牙利读者，却使他名扬整个社会主义世界。科尔奈（2006，第"
+    },
+    {
+      "term_id": "hungary",
+      "label": "匈牙利",
+      "chapter": "7",
+      "segment_id": "7-s0027",
+      "bookmark": "idx_hungary_04",
+      "snippet": "科尔奈最初凭借数理经济学的理论贡献赢得国际声誉，刚刚出版《短缺经济学》（1980）。这部书写于他在斯德哥尔摩的家中，面向匈牙利读者，却使他名扬整个社会主义世界。科尔奈（2006，第"
+    },
+    {
+      "term_id": "planned_economy",
+      "label": "计划经济",
+      "chapter": "7",
+      "segment_id": "7-s0028",
+      "bookmark": "idx_planned_economy_10",
+      "snippet": "雅典会议上，科尔奈同苏联经济协会时任会长V. R. 哈恰图罗夫发生争论。哈恰图罗夫认为，短缺源于计划失误，提高计划水平便可克服（科尔奈，2006，第250页）。科尔奈则坚持书中的立"
+    },
+    {
+      "term_id": "brus",
+      "label": "弗沃齐米日·布鲁斯",
+      "chapter": "7",
+      "segment_id": "7-s0028",
+      "bookmark": "idx_brus_03",
+      "snippet": "雅典会议上，科尔奈同苏联经济协会时任会长V. R. 哈恰图罗夫发生争论。哈恰图罗夫认为，短缺源于计划失误，提高计划水平便可克服（科尔奈，2006，第250页）。科尔奈则坚持书中的立"
+    },
+    {
+      "term_id": "world_bank",
+      "label": "世界银行",
+      "chapter": "7",
+      "segment_id": "7-s0028",
+      "bookmark": "idx_world_bank_10",
+      "snippet": "雅典会议上，科尔奈同苏联经济协会时任会长V. R. 哈恰图罗夫发生争论。哈恰图罗夫认为，短缺源于计划失误，提高计划水平便可克服（科尔奈，2006，第250页）。科尔奈则坚持书中的立"
+    },
+    {
+      "term_id": "soviet_union",
+      "label": "苏联",
+      "chapter": "7",
+      "segment_id": "7-s0028",
+      "bookmark": "idx_soviet_union_12",
+      "snippet": "雅典会议上，科尔奈同苏联经济协会时任会长V. R. 哈恰图罗夫发生争论。哈恰图罗夫认为，短缺源于计划失误，提高计划水平便可克服（科尔奈，2006，第250页）。科尔奈则坚持书中的立"
+    },
+    {
+      "term_id": "gradualism",
+      "label": "渐进主义",
+      "chapter": "7",
+      "segment_id": "7-s0030",
+      "bookmark": "idx_gradualism_05",
+      "snippet": "吴敬琏（1984，第82页）赞扬了科尔奈的论文，但细读两人在会议上的发言，会发现二者在逻辑上并不一致。吴敬琏提出，“价格体系是一种替代官僚的机制”，并敦促推进价格改革（Csikós"
+    },
+    {
+      "term_id": "neoliberalism",
+      "label": "新自由主义",
+      "chapter": "7",
+      "segment_id": "7-s0031",
+      "bookmark": "idx_neoliberalism_07",
+      "snippet": "如果像科尔奈和吴敬琏那样相信改革必须实现体制转变，那么冒险让经济机制陷入瓦解，或许也并非毫无益处。中文“危机”由两个字组成：“危”指危险，“机”指机会；危机因而兼具危险与机会。这恰"
+    },
+    {
+      "term_id": "inflation",
+      "label": "通货膨胀",
+      "chapter": "7",
+      "segment_id": "7-s0031",
+      "bookmark": "idx_inflation_10",
+      "snippet": "如果像科尔奈和吴敬琏那样相信改革必须实现体制转变，那么冒险让经济机制陷入瓦解，或许也并非毫无益处。中文“危机”由两个字组成：“危”指危险，“机”指机会；危机因而兼具危险与机会。这恰"
+    },
+    {
+      "term_id": "hyperinflation",
+      "label": "恶性通货膨胀",
+      "chapter": "7",
+      "segment_id": "7-s0031",
+      "bookmark": "idx_hyperinflation_04",
+      "snippet": "如果像科尔奈和吴敬琏那样相信改革必须实现体制转变，那么冒险让经济机制陷入瓦解，或许也并非毫无益处。中文“危机”由两个字组成：“危”指危险，“机”指机会；危机因而兼具危险与机会。这恰"
+    },
+    {
+      "term_id": "united_states",
+      "label": "美国",
+      "chapter": "7",
+      "segment_id": "7-s0032",
+      "bookmark": "idx_united_states_09",
+      "snippet": "Bockman（2011）指出，跨越冷战分界的跨国网络是东欧新自由主义的温床；吴敬琏是加入这张网络的中国经济学家中一个突出例子。不过，接触西方经济学的远不止他一人。美国中央情报局（"
+    },
+    {
+      "term_id": "zhao_ziyang",
+      "label": "赵紫阳",
+      "chapter": "7",
+      "segment_id": "7-s0033",
+      "bookmark": "idx_zhao_ziyang_09",
+      "snippet": "1984年夏，吴敬琏结束在耶鲁大学的学习后回国，进入国务院发展研究中心（Fewsmith，1994，第161—162页；刘红，2002，第248页）。他发现，在自己赴美期间，青年改"
+    },
+    {
+      "term_id": "chen_yizi",
+      "label": "陈一谘",
+      "chapter": "7",
+      "segment_id": "7-s0033",
+      "bookmark": "idx_chen_yizi_04",
+      "snippet": "1984年夏，吴敬琏结束在耶鲁大学的学习后回国，进入国务院发展研究中心（Fewsmith，1994，第161—162页；刘红，2002，第248页）。他发现，在自己赴美期间，青年改"
+    },
+    {
+      "term_id": "inflation",
+      "label": "通货膨胀",
+      "chapter": "7",
+      "segment_id": "7-s0034",
+      "bookmark": "idx_inflation_11",
+      "snippet": "吴敬琏通过多种学术和大众刊物宣传其主张。1985年5月，他把同年2月发表于《人民日报》的一篇文章加以扩展，刊于权威期刊《经济研究》，系统阐述一步完成改革的构想（吴敬琏，1985a、"
+    },
+    {
+      "term_id": "price_control",
+      "label": "价格管制",
+      "chapter": "7",
+      "segment_id": "7-s0035",
+      "bookmark": "idx_price_control_12",
+      "snippet": "为了进一步强调财政货币紧缩既是长期持续增长的起点，也是结构转型时期的必要条件，吴敬琏除宣扬艾哈德奇迹这一新自由主义神话（Weber，2020）外，又推广所谓“道奇路线”。约瑟夫·道"
+    },
+    {
+      "term_id": "price_liberalization",
+      "label": "价格自由化",
+      "chapter": "7",
+      "segment_id": "7-s0036",
+      "bookmark": "idx_price_liberalization_12",
+      "snippet": "自邓小平1978年访问日本以来，中国改革者便开始研究日本的战后转型。在曾参与日本战时经济转型的大来佐武郎和谷牧主持下，中日官员每年举行会议（Vogel，2011，第462—463页"
+    },
+    {
+      "term_id": "deng",
+      "label": "邓小平",
+      "chapter": "7",
+      "segment_id": "7-s0036",
+      "bookmark": "idx_deng_12",
+      "snippet": "自邓小平1978年访问日本以来，中国改革者便开始研究日本的战后转型。在曾参与日本战时经济转型的大来佐武郎和谷牧主持下，中日官员每年举行会议（Vogel，2011，第462—463页"
+    },
+    {
+      "term_id": "guo_shuqing",
+      "label": "郭树清",
+      "chapter": "7",
+      "segment_id": "7-s0037",
+      "bookmark": "idx_guo_shuqing_01",
+      "snippet": "为了建立一个机构，传播布鲁斯、锡克、科尔奈等人概括的东欧经验，吴敬琏、赵人伟和荣敬本于1985年创办《经济社会体制比较》（Huang，2004；Peng，2016）。创刊号上由郭树"
+    },
+    {
+      "term_id": "market_regulation",
+      "label": "市场调节",
+      "chapter": "7",
+      "segment_id": "7-s0038",
+      "bookmark": "idx_market_regulation_04",
+      "snippet": "郭树清后来于2013至2017年担任工业大省山东的省长，写作本书时任中国银行保险监督管理委员会主席。当年，他是中国社会科学院马列主义毛泽东思想研究所博士研究生，在学习西方主流经济学"
+    },
+    {
+      "term_id": "mao",
+      "label": "毛泽东",
+      "chapter": "7",
+      "segment_id": "7-s0038",
+      "bookmark": "idx_mao_12",
+      "snippet": "郭树清后来于2013至2017年担任工业大省山东的省长，写作本书时任中国银行保险监督管理委员会主席。当年，他是中国社会科学院马列主义毛泽东思想研究所博士研究生，在学习西方主流经济学"
+    },
+    {
+      "term_id": "zhang_weiying",
+      "label": "张维迎",
+      "chapter": "7",
+      "segment_id": "7-s0038",
+      "bookmark": "idx_zhang_weiying_02",
+      "snippet": "郭树清后来于2013至2017年担任工业大省山东的省长，写作本书时任中国银行保险监督管理委员会主席。当年，他是中国社会科学院马列主义毛泽东思想研究所博士研究生，在学习西方主流经济学"
+    },
+    {
+      "term_id": "market_economy",
+      "label": "市场经济",
+      "chapter": "7",
+      "segment_id": "7-s0040",
+      "bookmark": "idx_market_economy_07",
+      "snippet": "郭树清对双轨改革的立场甚至比吴敬琏更激进。他认为价格双轨制即使作为过渡模式也不能接受（同上，第26页）。同莫干山世界银行会议外国专家的结论相似，郭树清认为，同一产品存在多种价格，绝"
+    },
+    {
+      "term_id": "commodity_economy",
+      "label": "商品经济",
+      "chapter": "7",
+      "segment_id": "7-s0040",
+      "bookmark": "idx_commodity_economy_02",
+      "snippet": "郭树清对双轨改革的立场甚至比吴敬琏更激进。他认为价格双轨制即使作为过渡模式也不能接受（同上，第26页）。同莫干山世界银行会议外国专家的结论相似，郭树清认为，同一产品存在多种价格，绝"
+    },
+    {
+      "term_id": "package_reform",
+      "label": "配套改革",
+      "chapter": "7",
+      "segment_id": "7-s0042",
+      "bookmark": "idx_package_reform_03",
+      "snippet": "他们进一步认为，只要旧体制仍占主导，“投资饥渴”和表现为短缺的总需求过剩就必然存在，经济快速增长与经济体制改革因而彼此冲突。东欧改革的经验表明，唯一办法是严格控制总需求，再实施一套"
+    },
+    {
+      "term_id": "economic_system_reform",
+      "label": "经济体制改革",
+      "chapter": "7",
+      "segment_id": "7-s0042",
+      "bookmark": "idx_economic_system_reform_05",
+      "snippet": "他们进一步认为，只要旧体制仍占主导，“投资饥渴”和表现为短缺的总需求过剩就必然存在，经济快速增长与经济体制改革因而彼此冲突。东欧改革的经验表明，唯一办法是严格控制总需求，再实施一套"
+    },
+    {
+      "term_id": "poland",
+      "label": "波兰",
+      "chapter": "7",
+      "segment_id": "7-s0043",
+      "bookmark": "idx_poland_04",
+      "snippet": "他们还在西德和日本“奇迹”之外增加一个反面案例，用来支持“宏观紧缩加价格放开”这套箴言：20世纪70年代的波兰证明，渐进改革必然失败。波兰未能执行全面价格改革计划，只把改革限于约4"
+    },
+    {
+      "term_id": "macro_control",
+      "label": "宏观调控",
+      "chapter": "7",
+      "segment_id": "7-s0044",
+      "bookmark": "idx_macro_control_04",
+      "snippet": "最后，他们借助世界银行的权威，进一步强化放弃渐进路径、按总体规划改革的主张。文章援引一份报告说：“在某些方面，尽管存在决策错误的风险，我们最好仍同时实施一整套根本性改革措施。”（同"
+    },
+    {
+      "term_id": "zhao_ziyang",
+      "label": "赵紫阳",
+      "chapter": "7",
+      "segment_id": "7-s0045",
+      "bookmark": "idx_zhao_ziyang_10",
+      "snippet": "赵紫阳于1985年5月19日读到报告后表示，进一步研究这条思路只会有益，不会有害（郭树清等，2012，第28页；吴敬琏，2016）。国务院责成国家经济体制改革委员会成立工作小组。1"
+    },
+    {
+      "term_id": "lou_jiwei",
+      "label": "楼继伟",
+      "chapter": "7",
+      "segment_id": "7-s0045",
+      "bookmark": "idx_lou_jiwei_02",
+      "snippet": "赵紫阳于1985年5月19日读到报告后表示，进一步研究这条思路只会有益，不会有害（郭树清等，2012，第28页；吴敬琏，2016）。国务院责成国家经济体制改革委员会成立工作小组。1"
+    },
+    {
+      "term_id": "market_economy",
+      "label": "市场经济",
+      "chapter": "7",
+      "segment_id": "7-s0047",
+      "bookmark": "idx_market_economy_08",
+      "snippet": "方案的关键优先事项之一，是把每种商品的多条价格轨道合并为一条；工作小组认为，这是建立市场经济的关键（经济体制改革总体规划研究小组，1986）。他们考虑了三种并轨办法。第一，逐步提高"
+    },
+    {
+      "term_id": "zhou_xiaochuan",
+      "label": "周小川",
+      "chapter": "7",
+      "segment_id": "7-s0047",
+      "bookmark": "idx_zhou_xiaochuan_02",
+      "snippet": "方案的关键优先事项之一，是把每种商品的多条价格轨道合并为一条；工作小组认为，这是建立市场经济的关键（经济体制改革总体规划研究小组，1986）。他们考虑了三种并轨办法。第一，逐步提高"
+    },
+    {
+      "term_id": "price_stabilization",
+      "label": "价格稳定",
+      "chapter": "7",
+      "segment_id": "7-s0049",
+      "bookmark": "idx_price_stabilization_13",
+      "snippet": "第三种办法，也是改革方案作者所偏好的办法，是一次性放开当时处于双轨制下的全部价格。这显然预示了后来推动价格改革“大爆炸”的努力。尤其关键的是，方案把供应短缺的重要原材料价格也包括在"
+    },
+    {
+      "term_id": "dong_furen",
+      "label": "董辅礽",
+      "chapter": "7",
+      "segment_id": "7-s0053",
+      "bookmark": "idx_dong_furen_03",
+      "snippet": "要求实行宏观紧缩和全面价格改革的主张，从第二次与世界银行联合举办的大型会议的与会者那里获得了象征意义极强的支持。会议于1985年9月2日至7日在沿长江航行的“巴山号”客轮上举行（L"
+    },
+    {
+      "term_id": "bashan",
+      "label": "巴山轮会议",
+      "chapter": "7",
+      "segment_id": "7-s0053",
+      "bookmark": "idx_bashan_01",
+      "snippet": "要求实行宏观紧缩和全面价格改革的主张，从第二次与世界银行联合举办的大型会议的与会者那里获得了象征意义极强的支持。会议于1985年9月2日至7日在沿长江航行的“巴山号”客轮上举行（L"
+    },
+    {
+      "term_id": "bashan",
+      "label": "巴山轮会议",
+      "chapter": "7",
+      "segment_id": "7-s0054",
+      "bookmark": "idx_bashan_02",
+      "snippet": "巴山轮会议的环境，与20世纪80年代青年知识分子在公园或中国研究机构简陋空置的办公室里开会的情形形成鲜明反差，中国社会科学院经济研究所就是一例。（2016年我参观经济研究所旧址时，"
+    },
+    {
+      "term_id": "privatization",
+      "label": "私有化",
+      "chapter": "7",
+      "segment_id": "7-s0057",
+      "bookmark": "idx_privatization_06",
+      "snippet": "这支外国“长队”中，还有几位因围绕价格改革这一关键问题发言而格外引人注目：诺贝尔奖得主、新凯恩斯主义经济学家詹姆斯·托宾；曾任德意志联邦银行行长（1976—1979）的奥特玛·埃明"
+    },
+    {
+      "term_id": "xue_muqiao",
+      "label": "薛暮桥",
+      "chapter": "7",
+      "segment_id": "7-s0057",
+      "bookmark": "idx_xue_muqiao_09",
+      "snippet": "这支外国“长队”中，还有几位因围绕价格改革这一关键问题发言而格外引人注目：诺贝尔奖得主、新凯恩斯主义经济学家詹姆斯·托宾；曾任德意志联邦银行行长（1976—1979）的奥特玛·埃明"
+    },
+    {
+      "term_id": "liu_guoguang",
+      "label": "刘国光",
+      "chapter": "7",
+      "segment_id": "7-s0057",
+      "bookmark": "idx_liu_guoguang_03",
+      "snippet": "这支外国“长队”中，还有几位因围绕价格改革这一关键问题发言而格外引人注目：诺贝尔奖得主、新凯恩斯主义经济学家詹姆斯·托宾；曾任德意志联邦银行行长（1976—1979）的奥特玛·埃明"
+    },
+    {
+      "term_id": "ma_hong",
+      "label": "马洪",
+      "chapter": "7",
+      "segment_id": "7-s0057",
+      "bookmark": "idx_ma_hong_03",
+      "snippet": "这支外国“长队”中，还有几位因围绕价格改革这一关键问题发言而格外引人注目：诺贝尔奖得主、新凯恩斯主义经济学家詹姆斯·托宾；曾任德意志联邦银行行长（1976—1979）的奥特玛·埃明"
+    },
+    {
+      "term_id": "an_zhiwen",
+      "label": "安志文",
+      "chapter": "7",
+      "segment_id": "7-s0057",
+      "bookmark": "idx_an_zhiwen_02",
+      "snippet": "这支外国“长队”中，还有几位因围绕价格改革这一关键问题发言而格外引人注目：诺贝尔奖得主、新凯恩斯主义经济学家詹姆斯·托宾；曾任德意志联邦银行行长（1976—1979）的奥特玛·埃明"
+    },
+    {
+      "term_id": "yugoslavia",
+      "label": "南斯拉夫",
+      "chapter": "7",
+      "segment_id": "7-s0057",
+      "bookmark": "idx_yugoslavia_03",
+      "snippet": "这支外国“长队”中，还有几位因围绕价格改革这一关键问题发言而格外引人注目：诺贝尔奖得主、新凯恩斯主义经济学家詹姆斯·托宾；曾任德意志联邦银行行长（1976—1979）的奥特玛·埃明"
+    },
+    {
+      "term_id": "price_control",
+      "label": "价格管制",
+      "chapter": "7",
+      "segment_id": "7-s0059",
+      "bookmark": "idx_price_control_13",
+      "snippet": "凯恩克罗斯在日记中记载，晚宴上工资和价格改革是“总理提出的首要问题”（凯恩克罗斯，1985）。托宾提醒说：“中国应当比我们任何一方都做得更好，设计出新的制度。”埃明格则主张中国应走"
+    },
+    {
+      "term_id": "gradualism",
+      "label": "渐进主义",
+      "chapter": "7",
+      "segment_id": "7-s0069",
+      "bookmark": "idx_gradualism_06",
+      "snippet": "在船上，科尔奈直截了当地批评了这种计划与市场的二元并存。他对听众说：“渐进式改革很可能造成‘交通规则’不统一的问题，从而引起经济运行的混乱”（Liu et al.，1987，第13"
+    },
+    {
+      "term_id": "planned_economy",
+      "label": "计划经济",
+      "chapter": "7",
+      "segment_id": "7-s0075",
+      "bookmark": "idx_planned_economy_11",
+      "snippet": "到20世纪80年代中期，在中国占据主导地位、又受到“一举改革”派攻击的改革模式，是以增长推动市场化。我把这一过程称为“在增长中进入市场”，而不是“从计划中生长出来”（Byrd，19"
+    },
+    {
+      "term_id": "package_reform",
+      "label": "配套改革",
+      "chapter": "7",
+      "segment_id": "7-s0076",
+      "bookmark": "idx_package_reform_04",
+      "snippet": "与此形成鲜明对照的是，主张休克疗法式配套改革的人，以零和博弈的眼光看待经济。必须切除计划经济，才能为市场腾出空间。如同做手术，病人必须接受麻醉。这意味着，为了启动必要而痛苦的调整，"
+    },
+    {
+      "term_id": "yugoslavia",
+      "label": "南斯拉夫",
+      "chapter": "7",
+      "segment_id": "7-s0077",
+      "bookmark": "idx_yugoslavia_04",
+      "snippet": "巴伊特支持这一思路，认为南斯拉夫的问题在于未能实行宏观经济控制（凯恩克罗斯，1985；Liu et al.，1987，第33页）。科尔奈解释说，如果任由经济“过热”，通常会引发重新"
+    },
+    {
+      "term_id": "price_stabilization",
+      "label": "价格稳定",
+      "chapter": "7",
+      "segment_id": "7-s0078",
+      "bookmark": "idx_price_stabilization_14",
+      "snippet": "然而，这些措施实际上能否稳定价格水平、使价格改革变得安全，并不清楚。一些与会者担心，宏观控制会受到微观经济条件的限制。例如托宾提醒说，许多发展中国家的经验表明，科尔奈所提的这类宏观"
+    },
+    {
+      "term_id": "state_owned_enterprise",
+      "label": "国有企业",
+      "chapter": "7",
+      "segment_id": "7-s0079",
+      "bookmark": "idx_state_owned_enterprise_07",
+      "snippet": "科尔奈实际上已经提出了一些理由，说明在中国既有制度安排下，投资总量和总体价格水平的控制，很难同他主张的迅速放开价格相容。科尔奈最著名的洞见之一，是“软预算约束”问题。由于国有企业与"
+    },
+    {
+      "term_id": "hua_sheng",
+      "label": "华生",
+      "chapter": "7",
+      "segment_id": "7-s0084",
+      "bookmark": "idx_hua_sheng_03",
+      "snippet": "巴山轮会议后不久，1985年9月下旬召开的中国共产党全国代表会议通过了将于1986年开始实施的《关于制定国民经济和社会发展第七个五年计划的建议》（Wu and Ma，2016，第2"
+    },
+    {
+      "term_id": "cpc",
+      "label": "中国共产党",
+      "chapter": "7",
+      "segment_id": "7-s0084",
+      "bookmark": "idx_cpc_06",
+      "snippet": "巴山轮会议后不久，1985年9月下旬召开的中国共产党全国代表会议通过了将于1986年开始实施的《关于制定国民经济和社会发展第七个五年计划的建议》（Wu and Ma，2016，第2"
+    },
+    {
+      "term_id": "bao_tong",
+      "label": "鲍彤",
+      "chapter": "7",
+      "segment_id": "7-s0088",
+      "bookmark": "idx_bao_tong_01",
+      "snippet": "到1986年3月，赵紫阳对下一步改革的设想已经成形。他对秘书鲍彤和白美清说，配套改革优于单项改革（Zhao，2016a，第305页；Zhang S.，2017，第538页）。最重要"
+    },
+    {
+      "term_id": "deng",
+      "label": "邓小平",
+      "chapter": "7",
+      "segment_id": "7-s0091",
+      "bookmark": "idx_deng_13",
+      "snippet": "赵紫阳成功争取到筹备“决定性一步”所需的政治支持。1986年3月25日，国务院成立经济体制改革方案设计办公室（通常简称“方案办”，下文称方案办公室），负责拟订改革方案（Wu，200"
+    },
+    {
+      "term_id": "chen_yizi",
+      "label": "陈一谘",
+      "chapter": "7",
+      "segment_id": "7-s0096",
+      "bookmark": "idx_chen_yizi_05",
+      "snippet": "方案办公室由赵紫阳信任的门生田纪云领导。田纪云随赵紫阳从四川来到中央，当时任国务院副总理（Fewsmith，1994，第149、177、185页）。主持日常工作的是国家经济体制改革"
+    },
+    {
+      "term_id": "united_states",
+      "label": "美国",
+      "chapter": "7",
+      "segment_id": "7-s0096",
+      "bookmark": "idx_united_states_10",
+      "snippet": "方案办公室由赵紫阳信任的门生田纪云领导。田纪云随赵紫阳从四川来到中央，当时任国务院副总理（Fewsmith，1994，第149、177、185页）。主持日常工作的是国家经济体制改革"
+    },
+    {
+      "term_id": "state_owned_enterprise",
+      "label": "国有企业",
+      "chapter": "7",
+      "segment_id": "7-s0101",
+      "bookmark": "idx_state_owned_enterprise_08",
+      "snippet": "作为方案设计者之一，吴敬琏强调，这套以价格改革为核心的方案遵循锡克“先调后放”的基本模式（同上，第6页；Wu，2016）。然而，结合第五章的讨论可以看出，《基本思路》在几个关键方面"
+    },
+    {
+      "term_id": "xue_muqiao",
+      "label": "薛暮桥",
+      "chapter": "7",
+      "segment_id": "7-s0104",
+      "bookmark": "idx_xue_muqiao_10",
+      "snippet": "同月，中国最重要的老一辈改革经济学家之一站出来支持方案办公室：在吴敬琏推动下，薛暮桥致信赵紫阳和田纪云，支持激进价格改革计划（Xue M.，2011a，第115页）。薛暮桥写道：“"
+    },
+    {
+      "term_id": "li_yining",
+      "label": "厉以宁",
+      "chapter": "7",
+      "segment_id": "7-s0110",
+      "bookmark": "idx_li_yining_01",
+      "snippet": "一些在莫干山青年会议后成为重要改革思想家的青年经济学家，如华生、何家成、罗小朋，以及周其仁、张维迎等人，认为新旧体制的核心矛盾不在于两种不同价格继续并存，而在于产权关系界定不清（H"
+    },
+    {
+      "term_id": "cultural_revolution",
+      "label": "“文化大革命”",
+      "chapter": "7",
+      "segment_id": "7-s0113",
+      "bookmark": "idx_cultural_revolution_08",
+      "snippet": "厉以宁利用北京大学纪念1919年五四运动六十七周年的讲话，从理论上破除了“大爆炸”方案。Rebecca Karl（2019，第379页）恰当地把五四概括为一项反帝国主义的“知识与行"
+    },
+    {
+      "term_id": "cpc",
+      "label": "中国共产党",
+      "chapter": "7",
+      "segment_id": "7-s0114",
+      "bookmark": "idx_cpc_07",
+      "snippet": "改革开始后，厉以宁终于在1979年、四十九岁时成为北京大学正教授，并于1984年加入中国共产党（Fewsmith，1994，第186页）。从1979年起，他在北京大学组织每周一次的"
+    },
+    {
+      "term_id": "galbraith",
+      "label": "约翰·肯尼思·加尔布雷思",
+      "chapter": "7",
+      "segment_id": "7-s0115",
+      "bookmark": "idx_galbraith_07",
+      "snippet": "回到北京大学、重返学术工作后，厉以宁利用二十年的阅读与思考，出版了多部介绍当代经济思想潮流的著作（同上，第56—57页）。他的第一部专著《论加尔布雷思的制度经济学说》批评了加尔布雷"
+    },
+    {
+      "term_id": "galbraith",
+      "label": "约翰·肯尼思·加尔布雷思",
+      "chapter": "7",
+      "segment_id": "7-s0120",
+      "bookmark": "idx_galbraith_08",
+      "snippet": "厉以宁论证的核心，是中国处于结构性非均衡状态；这一论点显然令人想到加尔布雷思（1980，第28页）的“非均衡体系”（见第二章）。厉以宁以瓦尔拉斯均衡概念为对照，界定自己的非均衡概念"
+    },
+    {
+      "term_id": "li_jiange",
+      "label": "李剑阁",
+      "chapter": "7",
+      "segment_id": "7-s0149",
+      "bookmark": "idx_li_jiange_02",
+      "snippet": "1986年5月至6月中旬，在乔治·索罗斯资助下，以方案办公室负责人高尚全为团长、陈一谘和王小强为副团长的代表团访问了匈牙利和南斯拉夫（同上；CESRRI，1987；Zhang，20"
+    },
+    {
+      "term_id": "opa",
+      "label": "美国物价管理局",
+      "chapter": "7",
+      "segment_id": "7-s0149",
+      "bookmark": "idx_opa_08",
+      "snippet": "1986年5月至6月中旬，在乔治·索罗斯资助下，以方案办公室负责人高尚全为团长、陈一谘和王小强为副团长的代表团访问了匈牙利和南斯拉夫（同上；CESRRI，1987；Zhang，20"
+    },
+    {
+      "term_id": "inflation",
+      "label": "通货膨胀",
+      "chapter": "8",
+      "segment_id": "8-s0003",
+      "bookmark": "idx_inflation_12",
+      "snippet": "1988年通货膨胀的成因与后果"
+    },
+    {
+      "term_id": "deng",
+      "label": "邓小平",
+      "chapter": "8",
+      "segment_id": "8-s0004",
+      "bookmark": "idx_deng_14",
+      "snippet": "谈到物价改革问题时，邓小平说：“这是要冒很大风险的事情，但我们是可以完成的……同时，我们要把工作的基点放在出现较大的风险上，也准备好对策。这样，即使出现了大的风险，天也不会塌下来。"
+    },
+    {
+      "term_id": "big_bang",
+      "label": "“大爆炸”改革",
+      "chapter": "8",
+      "segment_id": "8-s0007",
+      "bookmark": "idx_big_bang_11",
+      "snippet": "1986年，相信市场化却反对“大爆炸”的改革经济学家，破除了全面放开价格的方案。赵紫阳放弃这套改革蓝图后，1987年至1988年初的政策，是把企业承包同新的沿海发展战略结合起来。这"
+    },
+    {
+      "term_id": "marketization",
+      "label": "市场化",
+      "chapter": "8",
+      "segment_id": "8-s0007",
+      "bookmark": "idx_marketization_09",
+      "snippet": "1986年，相信市场化却反对“大爆炸”的改革经济学家，破除了全面放开价格的方案。赵紫阳放弃这套改革蓝图后，1987年至1988年初的政策，是把企业承包同新的沿海发展战略结合起来。这"
+    },
+    {
+      "term_id": "price_reform",
+      "label": "价格改革",
+      "chapter": "8",
+      "segment_id": "8-s0007",
+      "bookmark": "idx_price_reform_18",
+      "snippet": "1986年，相信市场化却反对“大爆炸”的改革经济学家，破除了全面放开价格的方案。赵紫阳放弃这套改革蓝图后，1987年至1988年初的政策，是把企业承包同新的沿海发展战略结合起来。这"
+    },
+    {
+      "term_id": "price_liberalization",
+      "label": "价格自由化",
+      "chapter": "8",
+      "segment_id": "8-s0007",
+      "bookmark": "idx_price_liberalization_13",
+      "snippet": "1986年，相信市场化却反对“大爆炸”的改革经济学家，破除了全面放开价格的方案。赵紫阳放弃这套改革蓝图后，1987年至1988年初的政策，是把企业承包同新的沿海发展战略结合起来。这"
+    },
+    {
+      "term_id": "dual_track",
+      "label": "价格双轨制",
+      "chapter": "8",
+      "segment_id": "8-s0007",
+      "bookmark": "idx_dual_track_12",
+      "snippet": "1986年，相信市场化却反对“大爆炸”的改革经济学家，破除了全面放开价格的方案。赵紫阳放弃这套改革蓝图后，1987年至1988年初的政策，是把企业承包同新的沿海发展战略结合起来。这"
+    },
+    {
+      "term_id": "inflation",
+      "label": "通货膨胀",
+      "chapter": "8",
+      "segment_id": "8-s0007",
+      "bookmark": "idx_inflation_13",
+      "snippet": "1986年，相信市场化却反对“大爆炸”的改革经济学家，破除了全面放开价格的方案。赵紫阳放弃这套改革蓝图后，1987年至1988年初的政策，是把企业承包同新的沿海发展战略结合起来。这"
+    },
+    {
+      "term_id": "zhao_ziyang",
+      "label": "赵紫阳",
+      "chapter": "8",
+      "segment_id": "8-s0007",
+      "bookmark": "idx_zhao_ziyang_11",
+      "snippet": "1986年，相信市场化却反对“大爆炸”的改革经济学家，破除了全面放开价格的方案。赵紫阳放弃这套改革蓝图后，1987年至1988年初的政策，是把企业承包同新的沿海发展战略结合起来。这"
+    },
+    {
+      "term_id": "shock_therapy",
+      "label": "休克疗法",
+      "chapter": "8",
+      "segment_id": "8-s0009",
+      "bookmark": "idx_shock_therapy_10",
+      "snippet": "面对彼此冲突的各种说法，手边又少有可靠证据，要弄清1988年这一改革转折点的确切动力并不容易。带着这一保留，下面提出我对中国1988年摆脱休克疗法的理解。我的综合判断建立在广泛访谈"
+    },
+    {
+      "term_id": "big_bang",
+      "label": "“大爆炸”改革",
+      "chapter": "8",
+      "segment_id": "8-s0010",
+      "bookmark": "idx_big_bang_12",
+      "snippet": "中国在1988年痛苦地避开“大爆炸”，是天安门广场抗议与屠杀更广阔的背景之一。英语文献对1988年为何尝试激进价格改革，基本有两种解释。第一种强调邓小平的重要性：据此，邓小平担心自"
+    },
+    {
+      "term_id": "price_reform",
+      "label": "价格改革",
+      "chapter": "8",
+      "segment_id": "8-s0010",
+      "bookmark": "idx_price_reform_19",
+      "snippet": "中国在1988年痛苦地避开“大爆炸”，是天安门广场抗议与屠杀更广阔的背景之一。英语文献对1988年为何尝试激进价格改革，基本有两种解释。第一种强调邓小平的重要性：据此，邓小平担心自"
+    },
+    {
+      "term_id": "package_reform",
+      "label": "配套改革",
+      "chapter": "8",
+      "segment_id": "8-s0010",
+      "bookmark": "idx_package_reform_05",
+      "snippet": "中国在1988年痛苦地避开“大爆炸”，是天安门广场抗议与屠杀更广阔的背景之一。英语文献对1988年为何尝试激进价格改革，基本有两种解释。第一种强调邓小平的重要性：据此，邓小平担心自"
+    },
+    {
+      "term_id": "deng",
+      "label": "邓小平",
+      "chapter": "8",
+      "segment_id": "8-s0010",
+      "bookmark": "idx_deng_15",
+      "snippet": "中国在1988年痛苦地避开“大爆炸”，是天安门广场抗议与屠杀更广阔的背景之一。英语文献对1988年为何尝试激进价格改革，基本有两种解释。第一种强调邓小平的重要性：据此，邓小平担心自"
+    },
+    {
+      "term_id": "zhao_ziyang",
+      "label": "赵紫阳",
+      "chapter": "8",
+      "segment_id": "8-s0010",
+      "bookmark": "idx_zhao_ziyang_12",
+      "snippet": "中国在1988年痛苦地避开“大爆炸”，是天安门广场抗议与屠杀更广阔的背景之一。英语文献对1988年为何尝试激进价格改革，基本有两种解释。第一种强调邓小平的重要性：据此，邓小平担心自"
+    },
+    {
+      "term_id": "price_reform",
+      "label": "价格改革",
+      "chapter": "8",
+      "segment_id": "8-s0011",
+      "bookmark": "idx_price_reform_20",
+      "snippet": "这两种解释大体对应于20世纪80年代围绕正确市场改革道路相互竞争的经济学家所作的说明。例如，陈一谘（2013，第512—515页）和朱嘉明（2013，第44页）强调，是邓小平发起价"
+    },
+    {
+      "term_id": "zhao_ziyang",
+      "label": "赵紫阳",
+      "chapter": "8",
+      "segment_id": "8-s0011",
+      "bookmark": "idx_zhao_ziyang_13",
+      "snippet": "这两种解释大体对应于20世纪80年代围绕正确市场改革道路相互竞争的经济学家所作的说明。例如，陈一谘（2013，第512—515页）和朱嘉明（2013，第44页）强调，是邓小平发起价"
+    },
+    {
+      "term_id": "wu_jinglian",
+      "label": "吴敬琏",
+      "chapter": "8",
+      "segment_id": "8-s0011",
+      "bookmark": "idx_wu_jinglian_06",
+      "snippet": "这两种解释大体对应于20世纪80年代围绕正确市场改革道路相互竞争的经济学家所作的说明。例如，陈一谘（2013，第512—515页）和朱嘉明（2013，第44页）强调，是邓小平发起价"
+    },
+    {
+      "term_id": "chen_yizi",
+      "label": "陈一谘",
+      "chapter": "8",
+      "segment_id": "8-s0011",
+      "bookmark": "idx_chen_yizi_06",
+      "snippet": "这两种解释大体对应于20世纪80年代围绕正确市场改革道路相互竞争的经济学家所作的说明。例如，陈一谘（2013，第512—515页）和朱嘉明（2013，第44页）强调，是邓小平发起价"
+    },
+    {
+      "term_id": "marketization",
+      "label": "市场化",
+      "chapter": "8",
+      "segment_id": "8-s0012",
+      "bookmark": "idx_marketization_10",
+      "snippet": "我试图同时考虑两种解释。权衡之下，我的理解更接近第一种。但我不把注意力集中于邓小平个人，而是把实行全面价格改革的决定，置于当时中国政治领导层的冲突以及市场化引起的社会紧张加剧之中。"
+    },
+    {
+      "term_id": "price_liberalization",
+      "label": "价格自由化",
+      "chapter": "8",
+      "segment_id": "8-s0012",
+      "bookmark": "idx_price_liberalization_14",
+      "snippet": "我试图同时考虑两种解释。权衡之下，我的理解更接近第一种。但我不把注意力集中于邓小平个人，而是把实行全面价格改革的决定，置于当时中国政治领导层的冲突以及市场化引起的社会紧张加剧之中。"
+    },
+    {
+      "term_id": "dual_track",
+      "label": "价格双轨制",
+      "chapter": "8",
+      "segment_id": "8-s0012",
+      "bookmark": "idx_dual_track_13",
+      "snippet": "我试图同时考虑两种解释。权衡之下，我的理解更接近第一种。但我不把注意力集中于邓小平个人，而是把实行全面价格改革的决定，置于当时中国政治领导层的冲突以及市场化引起的社会紧张加剧之中。"
+    },
+    {
+      "term_id": "mao",
+      "label": "毛泽东",
+      "chapter": "8",
+      "segment_id": "8-s0014",
+      "bookmark": "idx_mao_13",
+      "snippet": "要理解1988年夏季的事态进程，必须先考察总体政治格局。1987年10月召开的中国共产党第十三次全国代表大会，标志着中国市场改革议程得到巩固。它加剧了两类领导人之间的紧张：赵紫阳、"
+    },
+    {
+      "term_id": "chen_yun",
+      "label": "陈云",
+      "chapter": "8",
+      "segment_id": "8-s0014",
+      "bookmark": "idx_chen_yun_09",
+      "snippet": "要理解1988年夏季的事态进程，必须先考察总体政治格局。1987年10月召开的中国共产党第十三次全国代表大会，标志着中国市场改革议程得到巩固。它加剧了两类领导人之间的紧张：赵紫阳、"
+    },
+    {
+      "term_id": "cpc",
+      "label": "中国共产党",
+      "chapter": "8",
+      "segment_id": "8-s0014",
+      "bookmark": "idx_cpc_08",
+      "snippet": "要理解1988年夏季的事态进程，必须先考察总体政治格局。1987年10月召开的中国共产党第十三次全国代表大会，标志着中国市场改革议程得到巩固。它加剧了两类领导人之间的紧张：赵紫阳、"
+    },
+    {
+      "term_id": "mao",
+      "label": "毛泽东",
+      "chapter": "8",
+      "segment_id": "8-s0020",
+      "bookmark": "idx_mao_14",
+      "snippet": "这意味着一种新的“凡是主义”，同毛泽东指定的接班人华国锋所说的形成鲜明对照。1977年，华国锋那句名言是：“凡是毛主席作出的决策，我们都坚决维护；凡是毛主席的指示，我们都始终不渝地"
+    },
+    {
+      "term_id": "cpc",
+      "label": "中国共产党",
+      "chapter": "8",
+      "segment_id": "8-s0024",
+      "bookmark": "idx_cpc_09",
+      "snippet": "在邓小平看来，必须保持中国共产党的唯一领导，才能引导中国达到足以建立更完整社会主义的经济发展阶段。这是对新“凡是主义”的严格限制。但在通向这一目标的道路上，他认为必须无畏地推进市场"
+    },
+    {
+      "term_id": "planned_economy",
+      "label": "计划经济",
+      "chapter": "8",
+      "segment_id": "8-s0025",
+      "bookmark": "idx_planned_economy_12",
+      "snippet": "邓小平的构想同陈云发生冲突，后者拒绝像邓小平那样大幅拆解既有国家社会主义（Bachman，1986）。20世纪80年代后半期，邓小平的路线占据上风。1984年，市场化已经进入城市工"
+    },
+    {
+      "term_id": "chen_yun",
+      "label": "陈云",
+      "chapter": "8",
+      "segment_id": "8-s0025",
+      "bookmark": "idx_chen_yun_10",
+      "snippet": "邓小平的构想同陈云发生冲突，后者拒绝像邓小平那样大幅拆解既有国家社会主义（Bachman，1986）。20世纪80年代后半期，邓小平的路线占据上风。1984年，市场化已经进入城市工"
+    },
+    {
+      "term_id": "macro_tightening",
+      "label": "宏观紧缩",
+      "chapter": "8",
+      "segment_id": "8-s0029",
+      "bookmark": "idx_macro_tightening_03",
+      "snippet": "政治对抗日益加剧之时，广大民众的情绪也已接近临界点。市场化使腐败愈演愈烈，社会紧张上升，又加剧了中国领导层两派之间的冲突。即便在1988年夏季通货膨胀螺旋式失控之前，中国的通胀率按"
+    },
+    {
+      "term_id": "package_reform",
+      "label": "配套改革",
+      "chapter": "8",
+      "segment_id": "8-s0032",
+      "bookmark": "idx_package_reform_06",
+      "snippet": "吴敬琏等配套改革派认为，通货膨胀是总需求过剩的结果（Wu and Reynolds，1988，第464页），并以货币主义方式把“通货膨胀的根源”归于“1986年以后货币供应量加速增"
+    },
+    {
+      "term_id": "wu_jinglian",
+      "label": "吴敬琏",
+      "chapter": "8",
+      "segment_id": "8-s0032",
+      "bookmark": "idx_wu_jinglian_07",
+      "snippet": "吴敬琏等配套改革派认为，通货膨胀是总需求过剩的结果（Wu and Reynolds，1988，第464页），并以货币主义方式把“通货膨胀的根源”归于“1986年以后货币供应量加速增"
+    },
+    {
+      "term_id": "zhou_xiaochuan",
+      "label": "周小川",
+      "chapter": "8",
+      "segment_id": "8-s0032",
+      "bookmark": "idx_zhou_xiaochuan_03",
+      "snippet": "吴敬琏等配套改革派认为，通货膨胀是总需求过剩的结果（Wu and Reynolds，1988，第464页），并以货币主义方式把“通货膨胀的根源”归于“1986年以后货币供应量加速增"
+    },
+    {
+      "term_id": "russia",
+      "label": "俄罗斯",
+      "chapter": "8",
+      "segment_id": "8-s0033",
+      "bookmark": "idx_russia_07",
+      "snippet": "前几章已经说明，价格双轨制没有直接废除既有计划制度。但当它进入中国经济的核心时，便释放出强大的市场动力，既改造又侵蚀现存国家社会主义制度。价格双轨制旨在把社会主义生产单位转变为面向"
+    },
+    {
+      "term_id": "shock_therapy",
+      "label": "休克疗法",
+      "chapter": "8",
+      "segment_id": "8-s0034",
+      "bookmark": "idx_shock_therapy_11",
+      "snippet": "中国的休克疗法倡导者开始运用弗吉尼亚学派的公共选择理论和新制度主义理论，特别是“寻租”概念，来反对双轨制改革。他们由此追上了新自由主义反对国家干预的最新攻势。新古典福利经济学把国家"
+    },
+    {
+      "term_id": "neoliberalism",
+      "label": "新自由主义",
+      "chapter": "8",
+      "segment_id": "8-s0034",
+      "bookmark": "idx_neoliberalism_08",
+      "snippet": "中国的休克疗法倡导者开始运用弗吉尼亚学派的公共选择理论和新制度主义理论，特别是“寻租”概念，来反对双轨制改革。他们由此追上了新自由主义反对国家干预的最新攻势。新古典福利经济学把国家"
+    },
+    {
+      "term_id": "price_control",
+      "label": "价格管制",
+      "chapter": "8",
+      "segment_id": "8-s0037",
+      "bookmark": "idx_price_control_14",
+      "snippet": "要摆脱这个恶性循环，就不能再管制经济，必须取消〔计划之下的〕专卖和价格管制。只有使企业同国家官僚机构分离、放开价格、实现充分市场化，才能建立公平竞争。"
+    },
+    {
+      "term_id": "lou_jiwei",
+      "label": "楼继伟",
+      "chapter": "8",
+      "segment_id": "8-s0038",
+      "bookmark": "idx_lou_jiwei_03",
+      "snippet": "寻租分析的政策含义，最终与1986年流产的“大爆炸”完全一致。吴敬琏等配套改革派根据其货币主义分析，认为通胀上升的根本原因在于货币；此时更加强调必须实行宏观紧缩，使总需求低于总供给"
+    },
+    {
+      "term_id": "guo_shuqing",
+      "label": "郭树清",
+      "chapter": "8",
+      "segment_id": "8-s0038",
+      "bookmark": "idx_guo_shuqing_02",
+      "snippet": "寻租分析的政策含义，最终与1986年流产的“大爆炸”完全一致。吴敬琏等配套改革派根据其货币主义分析，认为通胀上升的根本原因在于货币；此时更加强调必须实行宏观紧缩，使总需求低于总供给"
+    },
+    {
+      "term_id": "li_jiange",
+      "label": "李剑阁",
+      "chapter": "8",
+      "segment_id": "8-s0038",
+      "bookmark": "idx_li_jiange_03",
+      "snippet": "寻租分析的政策含义，最终与1986年流产的“大爆炸”完全一致。吴敬琏等配套改革派根据其货币主义分析，认为通胀上升的根本原因在于货币；此时更加强调必须实行宏观紧缩，使总需求低于总供给"
+    },
+    {
+      "term_id": "market_economy",
+      "label": "市场经济",
+      "chapter": "8",
+      "segment_id": "8-s0044",
+      "bookmark": "idx_market_economy_09",
+      "snippet": "1988年建议的基本方向仍与1986年方案办公室的计划相同，但语调进一步激进，改革范围也由价格、税制、工资和财政改革的结合，扩大到所有制改革、使政府体制适应市场经济的改革、金融自由"
+    },
+    {
+      "term_id": "state_owned_enterprise",
+      "label": "国有企业",
+      "chapter": "8",
+      "segment_id": "8-s0044",
+      "bookmark": "idx_state_owned_enterprise_09",
+      "snippet": "1988年建议的基本方向仍与1986年方案办公室的计划相同，但语调进一步激进，改革范围也由价格、税制、工资和财政改革的结合，扩大到所有制改革、使政府体制适应市场经济的改革、金融自由"
+    },
+    {
+      "term_id": "privatization",
+      "label": "私有化",
+      "chapter": "8",
+      "segment_id": "8-s0044",
+      "bookmark": "idx_privatization_07",
+      "snippet": "1988年建议的基本方向仍与1986年方案办公室的计划相同，但语调进一步激进，改革范围也由价格、税制、工资和财政改革的结合，扩大到所有制改革、使政府体制适应市场经济的改革、金融自由"
+    },
+    {
+      "term_id": "price_stabilization",
+      "label": "价格稳定",
+      "chapter": "8",
+      "segment_id": "8-s0046",
+      "bookmark": "idx_price_stabilization_15",
+      "snippet": "农业改革推行初期迅速见效，后来却日益遇到困难。20世纪80年代初粮食产量达到空前水平，如何在不造成总需求过剩的情况下实现工业化这一老问题（见第四章），一度得到某种缓解。到1988年"
+    },
+    {
+      "term_id": "li_yining",
+      "label": "厉以宁",
+      "chapter": "8",
+      "segment_id": "8-s0049",
+      "bookmark": "idx_li_yining_02",
+      "snippet": "事实证明，生产资料市场价格迅速而混乱地上涨，在市场轨边缘触发了成本推动型通胀的有限版本；这正是体改所、厉以宁等人1986年为阻止全面放开价格而向赵紫阳发出警告时所预见的。市场价相对"
+    },
+    {
+      "term_id": "state_owned_enterprise",
+      "label": "国有企业",
+      "chapter": "8",
+      "segment_id": "8-s0051",
+      "bookmark": "idx_state_owned_enterprise_10",
+      "snippet": "与此形成鲜明对照的是，体改所研究者继续强烈反对休克纲领的逻辑。1987年，在国有企业承包制推向全国后，他们仿照1986年的工作，再次开展大规模调查，评估改革状况（CESRRI，19"
+    },
+    {
+      "term_id": "enterprise_contract",
+      "label": "企业承包制",
+      "chapter": "8",
+      "segment_id": "8-s0051",
+      "bookmark": "idx_enterprise_contract_01",
+      "snippet": "与此形成鲜明对照的是，体改所研究者继续强烈反对休克纲领的逻辑。1987年，在国有企业承包制推向全国后，他们仿照1986年的工作，再次开展大规模调查，评估改革状况（CESRRI，19"
+    },
+    {
+      "term_id": "united_states",
+      "label": "美国",
+      "chapter": "8",
+      "segment_id": "8-s0056",
+      "bookmark": "idx_united_states_11",
+      "snippet": "考察归来后，赵紫阳于1988年1月概括沿海发展战略（Zhao，2016k，第342—343页）。他观察说：“劳动密集型产业总是向劳动力成本最低的地方转移。从亚太地区看，这类产业先从"
+    },
+    {
+      "term_id": "township_enterprise",
+      "label": "乡镇企业",
+      "chapter": "8",
+      "segment_id": "8-s0058",
+      "bookmark": "idx_township_enterprise_02",
+      "snippet": "这项战略会把乡镇企业在轻工业中的大量投资引向出口。按照赵紫阳的构想，从事出口工业的小企业可以私有化，从而释放资金，投入技术密集型上游工业。上游工业扩张又有助于克服工业投入品短缺——"
+    },
+    {
+      "term_id": "privatization",
+      "label": "私有化",
+      "chapter": "8",
+      "segment_id": "8-s0058",
+      "bookmark": "idx_privatization_08",
+      "snippet": "这项战略会把乡镇企业在轻工业中的大量投资引向出口。按照赵紫阳的构想，从事出口工业的小企业可以私有化，从而释放资金，投入技术密集型上游工业。上游工业扩张又有助于克服工业投入品短缺——"
+    },
+    {
+      "term_id": "market_economy",
+      "label": "市场经济",
+      "chapter": "8",
+      "segment_id": "8-s0060",
+      "bookmark": "idx_market_economy_10",
+      "snippet": "当然，20世纪80年代后期，并非所有以价格双轨制倡导者身份进入市场改革争论的青年经济学家，都继续主张渐进改革。对此，有一篇在中国国内外广泛讨论的文章值得一提。文章作者是华生、张学军"
+    },
+    {
+      "term_id": "hua_sheng",
+      "label": "华生",
+      "chapter": "8",
+      "segment_id": "8-s0060",
+      "bookmark": "idx_hua_sheng_04",
+      "snippet": "当然，20世纪80年代后期，并非所有以价格双轨制倡导者身份进入市场改革争论的青年经济学家，都继续主张渐进改革。对此，有一篇在中国国内外广泛讨论的文章值得一提。文章作者是华生、张学军"
+    },
+    {
+      "term_id": "reform_opening",
+      "label": "改革开放",
+      "chapter": "8",
+      "segment_id": "8-s0065",
+      "bookmark": "idx_reform_opening_02",
+      "snippet": "“六四”以后李鹏他们在批判我的时候，说我讲改革开放腐败是不可避免的，是必然的；说我对腐败采取放任态度。"
+    },
+    {
+      "term_id": "macro_control",
+      "label": "宏观调控",
+      "chapter": "8",
+      "segment_id": "8-s0068",
+      "bookmark": "idx_macro_control_05",
+      "snippet": "引人注意的是，李鹏等反对进一步改革者所提的政策建议，同配套改革派建议的准备步骤十分相似。认为改革过快的人与认为改革不够深入的人，都赞同1988年需要宏观经济紧缩。当然，双方对实现宏"
+    },
+    {
+      "term_id": "price_stabilization",
+      "label": "价格稳定",
+      "chapter": "8",
+      "segment_id": "8-s0071",
+      "bookmark": "idx_price_stabilization_16",
+      "snippet": "赵紫阳的沿海发展战略，遭到与反对价格双轨制同一批人的反对。陈云担心，中国必须先进口原材料，如果加工产品随后不能成功出口，就可能出现外汇赤字。姚依林和李鹏警告，这种出口导向会进一步加"
+    },
+    {
+      "term_id": "opa",
+      "label": "美国物价管理局",
+      "chapter": "8",
+      "segment_id": "8-s0073",
+      "bookmark": "idx_opa_09",
+      "snippet": "3月中旬，赵紫阳再次表达相似观点，并补充说，渐进调价只有配合增加农产品生产的措施才会有效。为平衡市场波动，他再次强调国营商业的关键作用（见第六章）。农产品商业体系需要改进，还要设立"
+    },
+    {
+      "term_id": "price_control",
+      "label": "价格管制",
+      "chapter": "8",
+      "segment_id": "8-s0074",
+      "bookmark": "idx_price_control_15",
+      "snippet": "然而，在同一届全国人民代表大会上，邓小平敦促说，价格改革是最紧迫的问题，必须加快（Yang，1998，第390页）。赵紫阳的方案被搁置。赵紫阳警告不要让农产品价格混乱上涨，国务院却"
+    },
+    {
+      "term_id": "value_law",
+      "label": "价值规律",
+      "chapter": "8",
+      "segment_id": "8-s0076",
+      "bookmark": "idx_value_law_06",
+      "snippet": "在农副产品价格如何管理的问题上失利，对赵紫阳是一次重大挫折，因为他一直认为这组价格对总体价格稳定极为重要。与此同时，他受到刘国光、吴敬琏等主要配套改革派日益严厉的批评；中国传奇经济"
+    },
+    {
+      "term_id": "xue_muqiao",
+      "label": "薛暮桥",
+      "chapter": "8",
+      "segment_id": "8-s0076",
+      "bookmark": "idx_xue_muqiao_11",
+      "snippet": "在农副产品价格如何管理的问题上失利，对赵紫阳是一次重大挫折，因为他一直认为这组价格对总体价格稳定极为重要。与此同时，他受到刘国光、吴敬琏等主要配套改革派日益严厉的批评；中国传奇经济"
+    },
+    {
+      "term_id": "liu_guoguang",
+      "label": "刘国光",
+      "chapter": "8",
+      "segment_id": "8-s0076",
+      "bookmark": "idx_liu_guoguang_04",
+      "snippet": "在农副产品价格如何管理的问题上失利，对赵紫阳是一次重大挫折，因为他一直认为这组价格对总体价格稳定极为重要。与此同时，他受到刘国光、吴敬琏等主要配套改革派日益严厉的批评；中国传奇经济"
+    },
+    {
+      "term_id": "hyperinflation",
+      "label": "恶性通货膨胀",
+      "chapter": "8",
+      "segment_id": "8-s0077",
+      "bookmark": "idx_hyperinflation_05",
+      "snippet": "正是在这种背景下，拉丁美洲的开放、工业化与通货膨胀经验进入中国改革争论。这一拉丁美洲联系，导致有人把1988年的赵紫阳解释为“提出要把中国带上巴西恶性通货膨胀的道路”（Shih，2"
+    },
+    {
+      "term_id": "bao_tong",
+      "label": "鲍彤",
+      "chapter": "8",
+      "segment_id": "8-s0079",
+      "bookmark": "idx_bao_tong_02",
+      "snippet": "必须记住，20世纪80年代末，中国改革者仰慕拉丁美洲战后现代化的成功，渴望达到相似的基础设施发展、工业化和城市化水平（Zhu，2009，第524页）。围绕经济改革下一步如何走的紧张"
+    },
+    {
+      "term_id": "chen_yizi",
+      "label": "陈一谘",
+      "chapter": "8",
+      "segment_id": "8-s0080",
+      "bookmark": "idx_chen_yizi_07",
+      "snippet": "1988年，朱嘉明刚从河南省经济体制改革委员会调到中国国际信托投资公司（CITIC）国际所，与赵紫阳前秘书李湘鲁共事；两人也都参与开放社会基金会中国分支的工作。中信公司国际所的设立"
+    },
+    {
+      "term_id": "economic_system_reform",
+      "label": "经济体制改革",
+      "chapter": "8",
+      "segment_id": "8-s0080",
+      "bookmark": "idx_economic_system_reform_06",
+      "snippet": "1988年，朱嘉明刚从河南省经济体制改革委员会调到中国国际信托投资公司（CITIC）国际所，与赵紫阳前秘书李湘鲁共事；两人也都参与开放社会基金会中国分支的工作。中信公司国际所的设立"
+    },
+    {
+      "term_id": "xue_muqiao",
+      "label": "薛暮桥",
+      "chapter": "8",
+      "segment_id": "8-s0088",
+      "bookmark": "idx_xue_muqiao_12",
+      "snippet": "对赵紫阳和青年改革者的指控，不只来自反对继续改革的人，也得到中国配套改革派传播，成为一种常见解释。薛暮桥在回忆录中写道：“赵紫阳受错误思想影响，在抑制通货膨胀问题上动摇了。”（Xu"
+    },
+    {
+      "term_id": "planned_economy",
+      "label": "计划经济",
+      "chapter": "8",
+      "segment_id": "8-s0092",
+      "bookmark": "idx_planned_economy_13",
+      "snippet": "朱嘉明和陈一谘都属于广义上的青年改革知识分子运动，却在许多改革问题上意见不合。青年改革者最初是一个宽泛而流动的运动，成员在公园和空办公室里讨论中国未来（见第六章）；到1988年，运"
+    },
+    {
+      "term_id": "neoliberalism",
+      "label": "新自由主义",
+      "chapter": "8",
+      "segment_id": "8-s0094",
+      "bookmark": "idx_neoliberalism_09",
+      "snippet": "陈一谘早年曾努力改进河南集体农业，此时已经走过很长的思想道路。他同样赞赏皮诺切特的经济成就、智利的社会稳定，以及军事政权对“芝加哥男孩”经济专长的利用。陈一谘认为，萨尔瓦多·阿连德"
+    },
+    {
+      "term_id": "kornai",
+      "label": "亚诺什·科尔奈",
+      "chapter": "8",
+      "segment_id": "8-s0101",
+      "bookmark": "idx_kornai_07",
+      "snippet": "5月16日和19日的中央政治局常委会上，赵紫阳加入邓小平要求价格改革的行列。他敦促，各方此时必须集中力量闯过价格改革关；一旦最终理顺价格，就能为今后改革奠定必要基础。他呼应科尔奈等"
+    },
+    {
+      "term_id": "hungary",
+      "label": "匈牙利",
+      "chapter": "8",
+      "segment_id": "8-s0101",
+      "bookmark": "idx_hungary_05",
+      "snippet": "5月16日和19日的中央政治局常委会上，赵紫阳加入邓小平要求价格改革的行列。他敦促，各方此时必须集中力量闯过价格改革关；一旦最终理顺价格，就能为今后改革奠定必要基础。他呼应科尔奈等"
+    },
+    {
+      "term_id": "yugoslavia",
+      "label": "南斯拉夫",
+      "chapter": "8",
+      "segment_id": "8-s0101",
+      "bookmark": "idx_yugoslavia_05",
+      "snippet": "5月16日和19日的中央政治局常委会上，赵紫阳加入邓小平要求价格改革的行列。他敦促，各方此时必须集中力量闯过价格改革关；一旦最终理顺价格，就能为今后改革奠定必要基础。他呼应科尔奈等"
+    },
+    {
+      "term_id": "poland",
+      "label": "波兰",
+      "chapter": "8",
+      "segment_id": "8-s0101",
+      "bookmark": "idx_poland_05",
+      "snippet": "5月16日和19日的中央政治局常委会上，赵紫阳加入邓小平要求价格改革的行列。他敦促，各方此时必须集中力量闯过价格改革关；一旦最终理顺价格，就能为今后改革奠定必要基础。他呼应科尔奈等"
+    },
+    {
+      "term_id": "kornai",
+      "label": "亚诺什·科尔奈",
+      "chapter": "8",
+      "segment_id": "8-s0108",
+      "bookmark": "idx_kornai_08",
+      "snippet": "1988年6月4日，邓小平再次要求价格改革后（Fang，2014，第343页），《人民日报》（1988a）以直白语言报道了这项推动。他谈到物价改革时说“长痛不如短痛”，其修辞同几年"
+    },
+    {
+      "term_id": "soviet_union",
+      "label": "苏联",
+      "chapter": "8",
+      "segment_id": "8-s0108",
+      "bookmark": "idx_soviet_union_13",
+      "snippet": "1988年6月4日，邓小平再次要求价格改革后（Fang，2014，第343页），《人民日报》（1988a）以直白语言报道了这项推动。他谈到物价改革时说“长痛不如短痛”，其修辞同几年"
+    },
+    {
+      "term_id": "hungary",
+      "label": "匈牙利",
+      "chapter": "8",
+      "segment_id": "8-s0109",
+      "bookmark": "idx_hungary_06",
+      "snippet": "体改所非但不像一些观察者所指控的那样要为这次休克疗法尝试负责，反而再次动员起来反对这项改革方案。为了最后一次阻止计划实施，陈一谘和王小强接受社会民主主义的弗里德里希·艾伯特基金会邀"
+    },
+    {
+      "term_id": "yugoslavia",
+      "label": "南斯拉夫",
+      "chapter": "8",
+      "segment_id": "8-s0109",
+      "bookmark": "idx_yugoslavia_06",
+      "snippet": "体改所非但不像一些观察者所指控的那样要为这次休克疗法尝试负责，反而再次动员起来反对这项改革方案。为了最后一次阻止计划实施，陈一谘和王小强接受社会民主主义的弗里德里希·艾伯特基金会邀"
+    },
+    {
+      "term_id": "macro_control",
+      "label": "宏观调控",
+      "chapter": "8",
+      "segment_id": "8-s0110",
+      "bookmark": "idx_macro_control_06",
+      "snippet": "王小强反对在中国尝试“艾哈德奇迹”，理由是20世纪40年代的西德与80年代的中国条件差异太大（Wang，1998，第148页）。赫伯特·吉尔施有力印证了王小强和陈一谘的看法。吉尔施"
+    },
+    {
+      "term_id": "russia",
+      "label": "俄罗斯",
+      "chapter": "8",
+      "segment_id": "8-s0118",
+      "bookmark": "idx_russia_08",
+      "snippet": "俄罗斯的休克疗法派断言：“共产党一党统治的瓦解，是有效转向市场经济不可或缺的条件”（利普顿和萨克斯，1990，第87页）。邓小平则相反，把中国共产党领导视为一项基本原则，认为这对于"
+    },
+    {
+      "term_id": "light_heavy",
+      "label": "轻重之术",
+      "chapter": "8",
+      "segment_id": "8-s0123",
+      "bookmark": "idx_light_heavy_02",
+      "snippet": "物价局局长成致平强调，1988年末，为重新控制经济，20世纪40年代以及“大跃进”之后的经验至关重要（另见第3章）。据成致平（2006，第119页）记述，稳定工作遵循陈云的判断：政"
+    },
+    {
+      "term_id": "guanzi",
+      "label": "《管子》",
+      "chapter": "8",
+      "segment_id": "8-s0123",
+      "bookmark": "idx_guanzi_11",
+      "snippet": "物价局局长成致平强调，1988年末，为重新控制经济，20世纪40年代以及“大跃进”之后的经验至关重要（另见第3章）。据成致平（2006，第119页）记述，稳定工作遵循陈云的判断：政"
+    },
+    {
+      "term_id": "great_leap",
+      "label": "“大跃进”",
+      "chapter": "8",
+      "segment_id": "8-s0123",
+      "bookmark": "idx_great_leap_04",
+      "snippet": "物价局局长成致平强调，1988年末，为重新控制经济，20世纪40年代以及“大跃进”之后的经验至关重要（另见第3章）。据成致平（2006，第119页）记述，稳定工作遵循陈云的判断：政"
+    },
+    {
+      "term_id": "opa",
+      "label": "美国物价管理局",
+      "chapter": "8",
+      "segment_id": "8-s0123",
+      "bookmark": "idx_opa_10",
+      "snippet": "物价局局长成致平强调，1988年末，为重新控制经济，20世纪40年代以及“大跃进”之后的经验至关重要（另见第3章）。据成致平（2006，第119页）记述，稳定工作遵循陈云的判断：政"
+    },
+    {
+      "term_id": "price_breakthrough",
+      "label": "价格闯关",
+      "chapter": "8",
+      "segment_id": "8-s0128",
+      "bookmark": "idx_price_breakthrough_01",
+      "snippet": "果然，1988年出现了高度通货膨胀。后来有人将这一年的通货膨胀算在邓小平同志“价格闯关”头上，完全是黑白颠倒。小平同志针对价格双轨制造成的腐败和经济秩序混乱，要求价格必须并轨，服从"
+    },
+    {
+      "term_id": "world_bank",
+      "label": "世界银行",
+      "chapter": "8",
+      "segment_id": "8-s0130",
+      "bookmark": "idx_world_bank_11",
+      "snippet": "参加世界银行第一次访华代表团的经济学家阿德里安·伍德，所得结论与楼继伟相近。他在1990年10月发表于《金融时报》的一篇文章中写道："
+    },
+    {
+      "term_id": "economic_system_reform",
+      "label": "经济体制改革",
+      "chapter": "8",
+      "segment_id": "8-s0139",
+      "bookmark": "idx_economic_system_reform_07",
+      "snippet": "尽管如此，5月19日，在赵紫阳支持下获得影响力的青年经济学家决定以自己的名义发声。他们来自国家经济体制改革研究所、国务院农村发展研究中心农村发展研究所和中国国际信托投资公司国际研究"
+    },
+    {
+      "term_id": "neoliberalism",
+      "label": "新自由主义",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0004",
+      "bookmark": "idx_neoliberalism_10",
+      "snippet": "1978年改革启动之初，谁也无法想象中国后来经历的经济转型。在新自由主义全球化的数十年间，中国取得了历史性的经济增长，这同全球南方多数经济体的命运形成鲜明对照。1950—1980年"
+    },
+    {
+      "term_id": "mao",
+      "label": "毛泽东",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0005",
+      "bookmark": "idx_mao_15",
+      "snippet": "国内生产总值增长当然是一项粗略指标，但它仍能大致反映一国相对于世界经济的位置如何变化。“文化大革命”结束后，中国经济学家回到北京投身改革时，中国仍很贫穷，正在摸索通向经济繁荣的道路"
+    },
+    {
+      "term_id": "cultural_revolution",
+      "label": "“文化大革命”",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0005",
+      "bookmark": "idx_cultural_revolution_09",
+      "snippet": "国内生产总值增长当然是一项粗略指标，但它仍能大致反映一国相对于世界经济的位置如何变化。“文化大革命”结束后，中国经济学家回到北京投身改革时，中国仍很贫穷，正在摸索通向经济繁荣的道路"
+    },
+    {
+      "term_id": "economic_system_reform",
+      "label": "经济体制改革",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0006",
+      "bookmark": "idx_economic_system_reform_08",
+      "snippet": "中国崛起如今已是不争的现实。但从当年中国经济学家围绕正确改革道路展开斗争的视角看，这一历史结果至多是一种大胆的希望，甚至近乎不可能。青年改革知识分子在偏远乡村生活多年后回到北京，涌"
+    },
+    {
+      "term_id": "world_bank",
+      "label": "世界银行",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0006",
+      "bookmark": "idx_world_bank_12",
+      "snippet": "中国崛起如今已是不争的现实。但从当年中国经济学家围绕正确改革道路展开斗争的视角看，这一历史结果至多是一种大胆的希望，甚至近乎不可能。青年改革知识分子在偏远乡村生活多年后回到北京，涌"
+    },
+    {
+      "term_id": "hungary",
+      "label": "匈牙利",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0006",
+      "bookmark": "idx_hungary_07",
+      "snippet": "中国崛起如今已是不争的现实。但从当年中国经济学家围绕正确改革道路展开斗争的视角看，这一历史结果至多是一种大胆的希望，甚至近乎不可能。青年改革知识分子在偏远乡村生活多年后回到北京，涌"
+    },
+    {
+      "term_id": "yugoslavia",
+      "label": "南斯拉夫",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0006",
+      "bookmark": "idx_yugoslavia_07",
+      "snippet": "中国崛起如今已是不争的现实。但从当年中国经济学家围绕正确改革道路展开斗争的视角看，这一历史结果至多是一种大胆的希望，甚至近乎不可能。青年改革知识分子在偏远乡村生活多年后回到北京，涌"
+    },
+    {
+      "term_id": "dual_track",
+      "label": "价格双轨制",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0007",
+      "bookmark": "idx_dual_track_14",
+      "snippet": "20世纪80年代中国改革争论所触及的，正是人们对经济基本运行机制的共同认识。争论伊始，中国经济知识界的主流观点认为，市场力量必须在社会中发挥更大作用，而这必然要求改革价格。中国经济"
+    },
+    {
+      "term_id": "soviet_union",
+      "label": "苏联",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0007",
+      "bookmark": "idx_soviet_union_14",
+      "snippet": "20世纪80年代中国改革争论所触及的，正是人们对经济基本运行机制的共同认识。争论伊始，中国经济知识界的主流观点认为，市场力量必须在社会中发挥更大作用，而这必然要求改革价格。中国经济"
+    },
+    {
+      "term_id": "shock_therapy",
+      "label": "休克疗法",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0008",
+      "bookmark": "idx_shock_therapy_12",
+      "snippet": "中国改革经济学家首先共享一个目标：经济进步。他们也认同，为追求经济发展，市场化不可或缺。但两大基本思想流派对于如何前进发生冲突。一种立场符合后来所谓的转型休克疗法学说——这是一套席"
+    },
+    {
+      "term_id": "neoliberalism",
+      "label": "新自由主义",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0008",
+      "bookmark": "idx_neoliberalism_11",
+      "snippet": "中国改革经济学家首先共享一个目标：经济进步。他们也认同，为追求经济发展，市场化不可或缺。但两大基本思想流派对于如何前进发生冲突。一种立场符合后来所谓的转型休克疗法学说——这是一套席"
+    },
+    {
+      "term_id": "marketization",
+      "label": "市场化",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0008",
+      "bookmark": "idx_marketization_11",
+      "snippet": "中国改革经济学家首先共享一个目标：经济进步。他们也认同，为追求经济发展，市场化不可或缺。但两大基本思想流派对于如何前进发生冲突。一种立场符合后来所谓的转型休克疗法学说——这是一套席"
+    },
+    {
+      "term_id": "shock_therapy",
+      "label": "休克疗法",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0011",
+      "bookmark": "idx_shock_therapy_13",
+      "snippet": "中国所谓配套改革的倡导者，同世界各地的休克疗法派一样（见导言），主张以价格改革的初始“大爆炸”破局。整套方案要一次性调整原材料、能源等关键生产资料的价格，继而实行自由化。配套改革派"
+    },
+    {
+      "term_id": "big_bang",
+      "label": "“大爆炸”改革",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0011",
+      "bookmark": "idx_big_bang_13",
+      "snippet": "中国所谓配套改革的倡导者，同世界各地的休克疗法派一样（见导言），主张以价格改革的初始“大爆炸”破局。整套方案要一次性调整原材料、能源等关键生产资料的价格，继而实行自由化。配套改革派"
+    },
+    {
+      "term_id": "price_reform",
+      "label": "价格改革",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0011",
+      "bookmark": "idx_price_reform_21",
+      "snippet": "中国所谓配套改革的倡导者，同世界各地的休克疗法派一样（见导言），主张以价格改革的初始“大爆炸”破局。整套方案要一次性调整原材料、能源等关键生产资料的价格，继而实行自由化。配套改革派"
+    },
+    {
+      "term_id": "package_reform",
+      "label": "配套改革",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0011",
+      "bookmark": "idx_package_reform_07",
+      "snippet": "中国所谓配套改革的倡导者，同世界各地的休克疗法派一样（见导言），主张以价格改革的初始“大爆炸”破局。整套方案要一次性调整原材料、能源等关键生产资料的价格，继而实行自由化。配套改革派"
+    },
+    {
+      "term_id": "soviet_union",
+      "label": "苏联",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0011",
+      "bookmark": "idx_soviet_union_15",
+      "snippet": "中国所谓配套改革的倡导者，同世界各地的休克疗法派一样（见导言），主张以价格改革的初始“大爆炸”破局。整套方案要一次性调整原材料、能源等关键生产资料的价格，继而实行自由化。配套改革派"
+    },
+    {
+      "term_id": "big_bang",
+      "label": "“大爆炸”改革",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0012",
+      "bookmark": "idx_big_bang_14",
+      "snippet": "配套改革路径认为，过时的旧体制与理想的新体制并存，会造成有害摩擦，使新旧两套调节机制都无法有效运转。在配套改革派看来，价格双轨制至多只能作为暂时的过渡措施，必须尽快克服。“大爆炸”"
+    },
+    {
+      "term_id": "planned_economy",
+      "label": "计划经济",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0012",
+      "bookmark": "idx_planned_economy_14",
+      "snippet": "配套改革路径认为，过时的旧体制与理想的新体制并存，会造成有害摩擦，使新旧两套调节机制都无法有效运转。在配套改革派看来，价格双轨制至多只能作为暂时的过渡措施，必须尽快克服。“大爆炸”"
+    },
+    {
+      "term_id": "price_control",
+      "label": "价格管制",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0012",
+      "bookmark": "idx_price_control_16",
+      "snippet": "配套改革路径认为，过时的旧体制与理想的新体制并存，会造成有害摩擦，使新旧两套调节机制都无法有效运转。在配套改革派看来，价格双轨制至多只能作为暂时的过渡措施，必须尽快克服。“大爆炸”"
+    },
+    {
+      "term_id": "dual_track",
+      "label": "价格双轨制",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0012",
+      "bookmark": "idx_dual_track_15",
+      "snippet": "配套改革路径认为，过时的旧体制与理想的新体制并存，会造成有害摩擦，使新旧两套调节机制都无法有效运转。在配套改革派看来，价格双轨制至多只能作为暂时的过渡措施，必须尽快克服。“大爆炸”"
+    },
+    {
+      "term_id": "package_reform",
+      "label": "配套改革",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0012",
+      "bookmark": "idx_package_reform_08",
+      "snippet": "配套改革路径认为，过时的旧体制与理想的新体制并存，会造成有害摩擦，使新旧两套调节机制都无法有效运转。在配套改革派看来，价格双轨制至多只能作为暂时的过渡措施，必须尽快克服。“大爆炸”"
+    },
+    {
+      "term_id": "price_reform",
+      "label": "价格改革",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0013",
+      "bookmark": "idx_price_reform_22",
+      "snippet": "激进价格改革的倡导者承认，他们的方案包含一项严重风险，即总体价格水平上涨。然而，正如弗里德曼（1966，第20页）以燃料过多的炉子作比，认为只有一次释放全部热量才能排除危险（见第2"
+    },
+    {
+      "term_id": "price_control",
+      "label": "价格管制",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0013",
+      "bookmark": "idx_price_control_17",
+      "snippet": "激进价格改革的倡导者承认，他们的方案包含一项严重风险，即总体价格水平上涨。然而，正如弗里德曼（1966，第20页）以燃料过多的炉子作比，认为只有一次释放全部热量才能排除危险（见第2"
+    },
+    {
+      "term_id": "macro_control",
+      "label": "宏观调控",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0013",
+      "bookmark": "idx_macro_control_07",
+      "snippet": "激进价格改革的倡导者承认，他们的方案包含一项严重风险，即总体价格水平上涨。然而，正如弗里德曼（1966，第20页）以燃料过多的炉子作比，认为只有一次释放全部热量才能排除危险（见第2"
+    },
+    {
+      "term_id": "kornai",
+      "label": "亚诺什·科尔奈",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0013",
+      "bookmark": "idx_kornai_09",
+      "snippet": "激进价格改革的倡导者承认，他们的方案包含一项严重风险，即总体价格水平上涨。然而，正如弗里德曼（1966，第20页）以燃料过多的炉子作比，认为只有一次释放全部热量才能排除危险（见第2"
+    },
+    {
+      "term_id": "brus",
+      "label": "弗沃齐米日·布鲁斯",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0013",
+      "bookmark": "idx_brus_04",
+      "snippet": "激进价格改革的倡导者承认，他们的方案包含一项严重风险，即总体价格水平上涨。然而，正如弗里德曼（1966，第20页）以燃料过多的炉子作比，认为只有一次释放全部热量才能排除危险（见第2"
+    },
+    {
+      "term_id": "deng",
+      "label": "邓小平",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0013",
+      "bookmark": "idx_deng_16",
+      "snippet": "激进价格改革的倡导者承认，他们的方案包含一项严重风险，即总体价格水平上涨。然而，正如弗里德曼（1966，第20页）以燃料过多的炉子作比，认为只有一次释放全部热量才能排除危险（见第2"
+    },
+    {
+      "term_id": "planned_economy",
+      "label": "计划经济",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0014",
+      "bookmark": "idx_planned_economy_15",
+      "snippet": "如第4、5、6章所述，配套改革派从已经放弃市场社会主义、转向新古典主流经济学和货币主义的东欧流亡经济学家那里汲取灵感。年轻一代还借用了工程学中的最优设计与控制概念。配套改革派大多是"
+    },
+    {
+      "term_id": "market_economy",
+      "label": "市场经济",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0014",
+      "bookmark": "idx_market_economy_11",
+      "snippet": "如第4、5、6章所述，配套改革派从已经放弃市场社会主义、转向新古典主流经济学和货币主义的东欧流亡经济学家那里汲取灵感。年轻一代还借用了工程学中的最优设计与控制概念。配套改革派大多是"
+    },
+    {
+      "term_id": "price_reform",
+      "label": "价格改革",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0019",
+      "bookmark": "idx_price_reform_23",
+      "snippet": "纯粹市场正统与纯粹计划范式之间的相似，也体现在方案办公室1986年提出的具体步骤中；这些步骤旨在推动中国价格改革取得突破。按照1986年议程，首先通过计算把价格统一为计划均衡价格，"
+    },
+    {
+      "term_id": "gradualism",
+      "label": "渐进主义",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0020",
+      "bookmark": "idx_gradualism_07",
+      "snippet": "在这方面，所谓“艾哈德奇迹”被当作理论可行性的轶事证据。然而，主张仿效西德案例的人，并未深入分析艾哈德价格与货币改革的真实经济史，也没有认真考察这些政策是否适合应对20世纪80年代"
+    },
+    {
+      "term_id": "price_liberalization",
+      "label": "价格自由化",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0020",
+      "bookmark": "idx_price_liberalization_15",
+      "snippet": "在这方面，所谓“艾哈德奇迹”被当作理论可行性的轶事证据。然而，主张仿效西德案例的人，并未深入分析艾哈德价格与货币改革的真实经济史，也没有认真考察这些政策是否适合应对20世纪80年代"
+    },
+    {
+      "term_id": "world_bank",
+      "label": "世界银行",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0020",
+      "bookmark": "idx_world_bank_13",
+      "snippet": "在这方面，所谓“艾哈德奇迹”被当作理论可行性的轶事证据。然而，主张仿效西德案例的人，并未深入分析艾哈德价格与货币改革的真实经济史，也没有认真考察这些政策是否适合应对20世纪80年代"
+    },
+    {
+      "term_id": "state_owned_enterprise",
+      "label": "国有企业",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0024",
+      "bookmark": "idx_state_owned_enterprise_11",
+      "snippet": "正如古代“盐铁论”中一样，在20世纪80年代中国价格改革争论里，注重实际的学者和商业官员向理想主义路径提出挑战（见第5—8章）。他们没有试图一步跃向从理论推导出的目标模式，而是开展"
+    },
+    {
+      "term_id": "hungary",
+      "label": "匈牙利",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0024",
+      "bookmark": "idx_hungary_08",
+      "snippet": "正如古代“盐铁论”中一样，在20世纪80年代中国价格改革争论里，注重实际的学者和商业官员向理想主义路径提出挑战（见第5—8章）。他们没有试图一步跃向从理论推导出的目标模式，而是开展"
+    },
+    {
+      "term_id": "yugoslavia",
+      "label": "南斯拉夫",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0024",
+      "bookmark": "idx_yugoslavia_08",
+      "snippet": "正如古代“盐铁论”中一样，在20世纪80年代中国价格改革争论里，注重实际的学者和商业官员向理想主义路径提出挑战（见第5—8章）。他们没有试图一步跃向从理论推导出的目标模式，而是开展"
+    },
+    {
+      "term_id": "market_economy",
+      "label": "市场经济",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0025",
+      "bookmark": "idx_market_economy_12",
+      "snippet": "渐进派更仔细地考察战后西德转型，进一步加深了他们对于在中国复制“艾哈德奇迹”——即所谓“大爆炸”——的怀疑。仅仅取消价格管制，不可能把国有企业变成市场企业。只要企业无权决定所使用的"
+    },
+    {
+      "term_id": "state_owned_enterprise",
+      "label": "国有企业",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0025",
+      "bookmark": "idx_state_owned_enterprise_12",
+      "snippet": "渐进派更仔细地考察战后西德转型，进一步加深了他们对于在中国复制“艾哈德奇迹”——即所谓“大爆炸”——的怀疑。仅仅取消价格管制，不可能把国有企业变成市场企业。只要企业无权决定所使用的"
+    },
+    {
+      "term_id": "price_liberalization",
+      "label": "价格自由化",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0026",
+      "bookmark": "idx_price_liberalization_16",
+      "snippet": "价格双轨制的捍卫者预言，快速放开价格的处方即便按其自身标准衡量也会失败。在他们看来，无论纯粹中央控制还是一夜之间自由化，都无法应对追赶先进资本主义世界、全面提高生活水平的挑战。但他"
+    },
+    {
+      "term_id": "gradualism",
+      "label": "渐进主义",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0027",
+      "bookmark": "idx_gradualism_08",
+      "snippet": "在渐进主义试验派看来，废除价格管制并不等于实现市场定价。他们认为，价格的决定方式取决于微观层面的运行方式。同理，尤其在中国这样的条件下，通胀也不能被理解为纯粹货币现象。这些务实经济"
+    },
+    {
+      "term_id": "marketization",
+      "label": "市场化",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0029",
+      "bookmark": "idx_marketization_12",
+      "snippet": "价格双轨制的实质，可以用《管子》轻重之术中控制重要部分、放开次要部分的原则来把握（见第1章）。必须明确，商品的相对重要性不仅由物理属性决定，还取决于其市场的具体地方条件和生产的社会"
+    },
+    {
+      "term_id": "township_enterprise",
+      "label": "乡镇企业",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0029",
+      "bookmark": "idx_township_enterprise_03",
+      "snippet": "价格双轨制的实质，可以用《管子》轻重之术中控制重要部分、放开次要部分的原则来把握（见第1章）。必须明确，商品的相对重要性不仅由物理属性决定，还取决于其市场的具体地方条件和生产的社会"
+    },
+    {
+      "term_id": "light_heavy",
+      "label": "轻重之术",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0029",
+      "bookmark": "idx_light_heavy_03",
+      "snippet": "价格双轨制的实质，可以用《管子》轻重之术中控制重要部分、放开次要部分的原则来把握（见第1章）。必须明确，商品的相对重要性不仅由物理属性决定，还取决于其市场的具体地方条件和生产的社会"
+    },
+    {
+      "term_id": "guanzi",
+      "label": "《管子》",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0029",
+      "bookmark": "idx_guanzi_12",
+      "snippet": "价格双轨制的实质，可以用《管子》轻重之术中控制重要部分、放开次要部分的原则来把握（见第1章）。必须明确，商品的相对重要性不仅由物理属性决定，还取决于其市场的具体地方条件和生产的社会"
+    },
+    {
+      "term_id": "mao",
+      "label": "毛泽东",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0030",
+      "bookmark": "idx_mao_16",
+      "snippet": "究竟谁应被视为价格双轨制的创始人，至今仍有争议。本书第二部分始终主张，这一改革机制实际上并非任何个人的发明。价格双轨制是在对工业经济运行最不关键的边缘领域逐步放松控制的过程中产生的"
+    },
+    {
+      "term_id": "sang_hongyang",
+      "label": "桑弘羊",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0031",
+      "bookmark": "idx_sang_hongyang_05",
+      "snippet": "这同“盐铁论”形成一项出人意料的呼应（见第1章）。价格双轨制捍卫者的基本视野，在一定程度上近似桑弘羊的立场。双方都着眼于各自面对的既定现实，例如（自然）垄断、季节波动和指令经济结构"
+    },
+    {
+      "term_id": "galbraith",
+      "label": "约翰·肯尼思·加尔布雷思",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0032",
+      "bookmark": "idx_galbraith_09",
+      "snippet": "这种面对经济政策的实用主义立场当然并非中国独有。本书叙述的激烈争论表明，中国传统本身也绝非铁板一块。第2章说明，第二次世界大战主要参战国的战时经济采取过一种务实路径，同几十年后中国"
+    },
+    {
+      "term_id": "united_states",
+      "label": "美国",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0032",
+      "bookmark": "idx_united_states_12",
+      "snippet": "这种面对经济政策的实用主义立场当然并非中国独有。本书叙述的激烈争论表明，中国传统本身也绝非铁板一块。第2章说明，第二次世界大战主要参战国的战时经济采取过一种务实路径，同几十年后中国"
+    },
+    {
+      "term_id": "russia",
+      "label": "俄罗斯",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0033",
+      "bookmark": "idx_russia_09",
+      "snippet": "本书始终表明，主张突然跃入不受管制市场经济的人，一再强烈挑战中国渐进务实的经济决策路径。渐进试验主义绝非注定胜出；它是在激烈的思想与政治斗争中被捍卫下来的。站在20世纪80年代的十"
+    },
+    {
+      "term_id": "zhao_ziyang",
+      "label": "赵紫阳",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0035",
+      "bookmark": "idx_zhao_ziyang_14",
+      "snippet": "20世纪80年代启动了中国市场化进程。1989年，许多在80年代崭露头角、从战略上捍卫以双轨方式适应市场的青年经济学家，与赵紫阳一同失势。军队镇压天安门广场抗议、时任中共中央总书记"
+    },
+    {
+      "term_id": "socialist_market_economy",
+      "label": "社会主义市场经济",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0036",
+      "bookmark": "idx_socialist_market_economy_01",
+      "snippet": "1992年10月，邓小平南方谈话重启改革议程后，中共十四大正式决定建立有中国特色的社会主义市场经济。接替赵紫阳出任总书记的江泽民解释了这一新的指导思想："
+    },
+    {
+      "term_id": "deng",
+      "label": "邓小平",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0036",
+      "bookmark": "idx_deng_17",
+      "snippet": "1992年10月，邓小平南方谈话重启改革议程后，中共十四大正式决定建立有中国特色的社会主义市场经济。接替赵紫阳出任总书记的江泽民解释了这一新的指导思想："
+    },
+    {
+      "term_id": "zhao_ziyang",
+      "label": "赵紫阳",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0036",
+      "bookmark": "idx_zhao_ziyang_15",
+      "snippet": "1992年10月，邓小平南方谈话重启改革议程后，中共十四大正式决定建立有中国特色的社会主义市场经济。接替赵紫阳出任总书记的江泽民解释了这一新的指导思想："
+    },
+    {
+      "term_id": "russia",
+      "label": "俄罗斯",
+      "chapter": "conclusion",
+      "segment_id": "conclusion-s0040",
+      "bookmark": "idx_russia_10",
+      "snippet": "1992和1993年的价格自由化，造成中国改革时期唯一一次通胀超过经济增长的局面（见导言图0.4），但它并未演变为席卷俄罗斯的那种恶性通胀（见导言图0.3）。自由化以前已经发生的深"
+    }
+  ],
+  "missing_index_terms": [],
+  "toc_entries": [
+    {
+      "title": "前言",
+      "level": 0,
+      "chapter": "preface",
+      "bookmark": "toc_preface"
+    },
+    {
+      "title": "中国重要改革经济学家",
+      "level": 1,
+      "chapter": "preface",
+      "bookmark": "toc_preface_h01"
+    },
+    {
+      "title": "注",
+      "level": 1,
+      "chapter": "preface",
+      "bookmark": "toc_preface_h02"
+    },
+    {
+      "title": "作者访谈",
+      "level": 1,
+      "chapter": "preface",
+      "bookmark": "toc_preface_h03"
+    },
+    {
+      "title": "缩略语",
+      "level": 0,
+      "chapter": "abbreviations",
+      "bookmark": "toc_abbreviations"
+    },
+    {
+      "title": "图表目录",
+      "level": 0,
+      "chapter": "illustrations",
+      "bookmark": "toc_illustrations"
+    },
+    {
+      "title": "插图目录",
+      "level": 1,
+      "chapter": "illustrations",
+      "bookmark": "toc_illustrations_h01"
+    },
+    {
+      "title": "导言",
+      "level": 0,
+      "chapter": "introduction",
+      "bookmark": "toc_introduction"
+    },
+    {
+      "title": "休克疗法的逻辑",
+      "level": 1,
+      "chapter": "introduction",
+      "bookmark": "toc_introduction_h01"
+    },
+    {
+      "title": "中国渐进市场化并摆脱休克疗法的思想基础",
+      "level": 1,
+      "chapter": "introduction",
+      "bookmark": "toc_introduction_h02"
+    },
+    {
+      "title": "本书的研究路径",
+      "level": 1,
+      "chapter": "introduction",
+      "bookmark": "toc_introduction_h03"
+    },
+    {
+      "title": "市场创造与价格调节的不同模式",
+      "level": 0,
+      "chapter": "part-1",
+      "bookmark": "toc_part_1"
+    },
+    {
+      "title": "官僚机构参与市场",
+      "level": 0,
+      "chapter": "1",
+      "bookmark": "toc_ch1"
+    },
+    {
+      "title": "官僚机构参与市场",
+      "level": 1,
+      "chapter": "1",
+      "bookmark": "toc_ch1_h01"
+    },
+    {
+      "title": "导论",
+      "level": 1,
+      "chapter": "1",
+      "bookmark": "toc_ch1_h02"
+    },
+    {
+      "title": "《管子》调节价格的“轻重”原则",
+      "level": 1,
+      "chapter": "1",
+      "bookmark": "toc_ch1_h03"
+    },
+    {
+      "title": "历史背景",
+      "level": 1,
+      "chapter": "1",
+      "bookmark": "toc_ch1_h04"
+    },
+    {
+      "title": "轻重原则",
+      "level": 1,
+      "chapter": "1",
+      "bookmark": "toc_ch1_h05"
+    },
+    {
+      "title": "平抑粮价",
+      "level": 1,
+      "chapter": "1",
+      "bookmark": "toc_ch1_h06"
+    },
+    {
+      "title": "盐铁专卖",
+      "level": 1,
+      "chapter": "1",
+      "bookmark": "toc_ch1_h07"
+    },
+    {
+      "title": "《盐铁论》中贤良文学的挑战",
+      "level": 1,
+      "chapter": "1",
+      "bookmark": "toc_ch1_h08"
+    },
+    {
+      "title": "历史背景",
+      "level": 1,
+      "chapter": "1",
+      "bookmark": "toc_ch1_h09"
+    },
+    {
+      "title": "论争：理想主义与现实主义的务实取向",
+      "level": 1,
+      "chapter": "1",
+      "bookmark": "toc_ch1_h10"
+    },
+    {
+      "title": "论争的结果、遗产与《管子》的治理逻辑",
+      "level": 1,
+      "chapter": "1",
+      "bookmark": "toc_ch1_h11"
+    },
+    {
+      "title": "结论",
+      "level": 1,
+      "chapter": "1",
+      "bookmark": "toc_ch1_h12"
+    },
+    {
+      "title": "从市场到战时经济，再回到市场",
+      "level": 0,
+      "chapter": "2",
+      "bookmark": "toc_ch2"
+    },
+    {
+      "title": "从市场到战时经济，再回到市场",
+      "level": 1,
+      "chapter": "2",
+      "bookmark": "toc_ch2_h01"
+    },
+    {
+      "title": "导论",
+      "level": 1,
+      "chapter": "2",
+      "bookmark": "toc_ch2_h02"
+    },
+    {
+      "title": "如何为战争筹资：关于价格管制的思考",
+      "level": 1,
+      "chapter": "2",
+      "bookmark": "toc_ch2_h03"
+    },
+    {
+      "title": "美国价格管制的实践尝试",
+      "level": 1,
+      "chapter": "2",
+      "bookmark": "toc_ch2_h04"
+    },
+    {
+      "title": "美国价格管制的成效",
+      "level": 1,
+      "chapter": "2",
+      "bookmark": "toc_ch2_h05"
+    },
+    {
+      "title": "向和平时期经济转型及战时经济的教训",
+      "level": 1,
+      "chapter": "2",
+      "bookmark": "toc_ch2_h06"
+    },
+    {
+      "title": "对价格管制的攻击及其反复出现",
+      "level": 1,
+      "chapter": "2",
+      "bookmark": "toc_ch2_h07"
+    },
+    {
+      "title": "结论",
+      "level": 1,
+      "chapter": "2",
+      "bookmark": "toc_ch2_h08"
+    },
+    {
+      "title": "重建经济",
+      "level": 0,
+      "chapter": "3",
+      "bookmark": "toc_ch3"
+    },
+    {
+      "title": "重建经济",
+      "level": 1,
+      "chapter": "3",
+      "bookmark": "toc_ch3_h01"
+    },
+    {
+      "title": "导论",
+      "level": 1,
+      "chapter": "3",
+      "bookmark": "toc_ch3_h02"
+    },
+    {
+      "title": "恶性通货膨胀与价格管制的失败",
+      "level": 1,
+      "chapter": "3",
+      "bookmark": "toc_ch3_h03"
+    },
+    {
+      "title": "共产党通过“经济战”稳定物价",
+      "level": 1,
+      "chapter": "3",
+      "bookmark": "toc_ch3_h04"
+    },
+    {
+      "title": "薛暮桥：革命经济学家与经济改革设计者",
+      "level": 1,
+      "chapter": "3",
+      "bookmark": "toc_ch3_h05"
+    },
+    {
+      "title": "革命与战胜恶性通货膨胀",
+      "level": 1,
+      "chapter": "3",
+      "bookmark": "toc_ch3_h06"
+    },
+    {
+      "title": "结论",
+      "level": 1,
+      "chapter": "3",
+      "bookmark": "toc_ch3_h07"
+    },
+    {
+      "title": "中国市场改革争论",
+      "level": 0,
+      "chapter": "part-2",
+      "bookmark": "toc_part_2"
+    },
+    {
+      "title": "起点",
+      "level": 0,
+      "chapter": "4",
+      "bookmark": "toc_ch4"
+    },
+    {
+      "title": "起点",
+      "level": 1,
+      "chapter": "4",
+      "bookmark": "toc_ch4_h01"
+    },
+    {
+      "title": "导言",
+      "level": 1,
+      "chapter": "4",
+      "bookmark": "toc_ch4_h02"
+    },
+    {
+      "title": "工业化、城乡分割与价格稳定",
+      "level": 1,
+      "chapter": "4",
+      "bookmark": "toc_ch4_h03"
+    },
+    {
+      "title": "毛泽东时代定价体系的基本运作",
+      "level": 1,
+      "chapter": "4",
+      "bookmark": "toc_ch4_h04"
+    },
+    {
+      "title": "商品分类与价格类型",
+      "level": 1,
+      "chapter": "4",
+      "bookmark": "toc_ch4_h05"
+    },
+    {
+      "title": "国营企业、财务指标与价格",
+      "level": 1,
+      "chapter": "4",
+      "bookmark": "toc_ch4_h06"
+    },
+    {
+      "title": "改革压力与价格的作用",
+      "level": 1,
+      "chapter": "4",
+      "bookmark": "toc_ch4_h07"
+    },
+    {
+      "title": "结论",
+      "level": 1,
+      "chapter": "4",
+      "bookmark": "toc_ch4_h08"
+    },
+    {
+      "title": "为市场平反",
+      "level": 0,
+      "chapter": "5",
+      "bookmark": "toc_ch5"
+    },
+    {
+      "title": "为市场平反",
+      "level": 1,
+      "chapter": "5",
+      "bookmark": "toc_ch5_h01"
+    },
+    {
+      "title": "导言",
+      "level": 1,
+      "chapter": "5",
+      "bookmark": "toc_ch5_h02"
+    },
+    {
+      "title": "改变价格体系的最初步骤",
+      "level": 1,
+      "chapter": "5",
+      "bookmark": "toc_ch5_h03"
+    },
+    {
+      "title": "价格改革的基本原则——《管子》视角下的价值规律",
+      "level": 1,
+      "chapter": "5",
+      "bookmark": "toc_ch5_h04"
+    },
+    {
+      "title": "中国官员向世界银行解释价格改革",
+      "level": 1,
+      "chapter": "5",
+      "bookmark": "toc_ch5_h05"
+    },
+    {
+      "title": "同外国经济学家的交流：引入“大爆炸”逻辑",
+      "level": 1,
+      "chapter": "5",
+      "bookmark": "toc_ch5_h06"
+    },
+    {
+      "title": "改革即制度变迁：布鲁斯",
+      "level": 1,
+      "chapter": "5",
+      "bookmark": "toc_ch5_h07"
+    },
+    {
+      "title": "在中国传播“艾哈德奇迹”：弗里德曼",
+      "level": 1,
+      "chapter": "5",
+      "bookmark": "toc_ch5_h08"
+    },
+    {
+      "title": "以价格放开为目标、以计算为方法：锡克",
+      "level": 1,
+      "chapter": "5",
+      "bookmark": "toc_ch5_h09"
+    },
+    {
+      "title": "莫干山世界银行会议：提出“大爆炸”方案",
+      "level": 1,
+      "chapter": "5",
+      "bookmark": "toc_ch5_h10"
+    },
+    {
+      "title": "结论",
+      "level": 1,
+      "chapter": "5",
+      "bookmark": "toc_ch5_h11"
+    },
+    {
+      "title": "市场创造与价格自由化",
+      "level": 0,
+      "chapter": "6",
+      "bookmark": "toc_ch6"
+    },
+    {
+      "title": "市场创造与价格自由化",
+      "level": 1,
+      "chapter": "6",
+      "bookmark": "toc_ch6_h01"
+    },
+    {
+      "title": "导言",
+      "level": 1,
+      "chapter": "6",
+      "bookmark": "toc_ch6_h02"
+    },
+    {
+      "title": "农村改革与青年知识分子的崛起",
+      "level": 1,
+      "chapter": "6",
+      "bookmark": "toc_ch6_h03"
+    },
+    {
+      "title": "从实践到政策：莫干山青年会议与价格双轨制",
+      "level": 1,
+      "chapter": "6",
+      "bookmark": "toc_ch6_h04"
+    },
+    {
+      "title": "1984年的《决定》",
+      "level": 1,
+      "chapter": "6",
+      "bookmark": "toc_ch6_h05"
+    },
+    {
+      "title": "结论",
+      "level": 1,
+      "chapter": "6",
+      "bookmark": "toc_ch6_h06"
+    },
+    {
+      "title": "破除休克疗法",
+      "level": 0,
+      "chapter": "7",
+      "bookmark": "toc_ch7"
+    },
+    {
+      "title": "破除休克疗法",
+      "level": 1,
+      "chapter": "7",
+      "bookmark": "toc_ch7_h01"
+    },
+    {
+      "title": "导言",
+      "level": 1,
+      "chapter": "7",
+      "bookmark": "toc_ch7_h02"
+    },
+    {
+      "title": "为“大步走”作准备",
+      "level": 1,
+      "chapter": "7",
+      "bookmark": "toc_ch7_h03"
+    },
+    {
+      "title": "为价格改革“大爆炸”搭台",
+      "level": 1,
+      "chapter": "7",
+      "bookmark": "toc_ch7_h04"
+    },
+    {
+      "title": "外来助力：巴山轮会议",
+      "level": 1,
+      "chapter": "7",
+      "bookmark": "toc_ch7_h05"
+    },
+    {
+      "title": "1986年方案办公室",
+      "level": 1,
+      "chapter": "7",
+      "bookmark": "toc_ch7_h06"
+    },
+    {
+      "title": "破除“大爆炸”",
+      "level": 1,
+      "chapter": "7",
+      "bookmark": "toc_ch7_h07"
+    },
+    {
+      "title": "价格改革“大爆炸”解决不了结构性失衡：厉以宁的挑战",
+      "level": 1,
+      "chapter": "7",
+      "bookmark": "toc_ch7_h08"
+    },
+    {
+      "title": "来自改革实践的经验：经济体制改革研究所在中国、匈牙利和南斯拉夫的调查",
+      "level": 1,
+      "chapter": "7",
+      "bookmark": "toc_ch7_h09"
+    },
+    {
+      "title": "给赵紫阳的警告",
+      "level": 1,
+      "chapter": "7",
+      "bookmark": "toc_ch7_h10"
+    },
+    {
+      "title": "结论",
+      "level": 1,
+      "chapter": "7",
+      "bookmark": "toc_ch7_h11"
+    },
+    {
+      "title": "摆脱休克疗法",
+      "level": 0,
+      "chapter": "8",
+      "bookmark": "toc_ch8"
+    },
+    {
+      "title": "摆脱休克疗法",
+      "level": 1,
+      "chapter": "8",
+      "bookmark": "toc_ch8_h01"
+    },
+    {
+      "title": "导言",
+      "level": 1,
+      "chapter": "8",
+      "bookmark": "toc_ch8_h02"
+    },
+    {
+      "title": "改革的僵局",
+      "level": 1,
+      "chapter": "8",
+      "bookmark": "toc_ch8_h03"
+    },
+    {
+      "title": "迫近的通货膨胀、腐败与相互竞争的改革范式",
+      "level": 1,
+      "chapter": "8",
+      "bookmark": "toc_ch8_h04"
+    },
+    {
+      "title": "赵紫阳的立场及其受到的批评",
+      "level": 1,
+      "chapter": "8",
+      "bookmark": "toc_ch8_h05"
+    },
+    {
+      "title": "拉丁美洲联系",
+      "level": 1,
+      "chapter": "8",
+      "bookmark": "toc_ch8_h06"
+    },
+    {
+      "title": "强行推进价格改革",
+      "level": 1,
+      "chapter": "8",
+      "bookmark": "toc_ch8_h07"
+    },
+    {
+      "title": "结论",
+      "level": 1,
+      "chapter": "8",
+      "bookmark": "toc_ch8_h08"
+    },
+    {
+      "title": "结论",
+      "level": 0,
+      "chapter": "conclusion",
+      "bookmark": "toc_conclusion"
+    },
+    {
+      "title": "配套改革的理想主义",
+      "level": 1,
+      "chapter": "conclusion",
+      "bookmark": "toc_conclusion_h01"
+    },
+    {
+      "title": "双轨制改革者的实用主义",
+      "level": 1,
+      "chapter": "conclusion",
+      "bookmark": "toc_conclusion_h02"
+    },
+    {
+      "title": "道路就此铺开",
+      "level": 1,
+      "chapter": "conclusion",
+      "bookmark": "toc_conclusion_h03"
+    },
+    {
+      "title": "参考文献",
+      "level": 0,
+      "chapter": "bibliography",
+      "bookmark": "toc_bibliography"
+    },
+    {
+      "title": "索引",
+      "level": 0,
+      "chapter": "index",
+      "bookmark": "toc_index"
+    }
+  ],
+  "static_toc_entries": 98,
+  "static_index_entries": 81,
+  "includes_index": true,
+  "embedded_figures": [
+    "asset-0005-3b9759a495",
+    "asset-0006-addbf8e778",
+    "asset-0007-561cfc5b05",
+    "asset-0008-4cdc74488a",
+    "asset-0009-ef5a66e067",
+    "asset-0010-d1f70d3316",
+    "asset-0011-776747aa0e",
+    "asset-0012-6cb18af666",
+    "asset-0013-63305c8001",
+    "asset-0014-2d2357368f",
+    "asset-0015-cfb2e70613",
+    "asset-0016-1b5cfb012a",
+    "asset-0017-f7671290eb",
+    "asset-0018-daa6977c81",
+    "asset-0019-f0db7a5042",
+    "asset-0020-ad52e0d1a1",
+    "asset-0021-80e68ea69d",
+    "asset-0022-eff0a96d45",
+    "asset-0023-cf44731626",
+    "asset-0024-c53c719ab7"
+  ],
+  "embedded_figure_count": 20,
+  "embedded_front_images": [],
+  "embedded_front_image_count": 0
+}

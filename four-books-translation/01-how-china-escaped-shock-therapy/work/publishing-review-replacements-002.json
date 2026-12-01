@@ -1,0 +1,122 @@
+[
+  {
+    "issue_id": "PR-BOOK01-004",
+    "id": "preface-s0012",
+    "category": "factual date",
+    "old": "安志文参加了1985年巴山轮会议",
+    "new": "安志文参加了1986年巴山轮会议",
+    "evidence": "English authority segment states: ‘An participated in the Bashan Conference in 1986.’"
+  },
+  {
+    "issue_id": "PR-BOOK01-005",
+    "id": "preface-s0014",
+    "category": "established event name",
+    "old": "莫干山中青年经济科学工作者讨论会",
+    "new": "莫干山中青年经济科学工作者学术讨论会",
+    "evidence": "Use the established Chinese name of the 1984 Moganshan meeting consistently."
+  },
+  {
+    "issue_id": "PR-BOOK01-006",
+    "id": "preface-s0016",
+    "category": "fidelity and register",
+    "old": "被送往“五七”干校劳动改造，直到1975年。",
+    "new": "被下放到“五七”干校接受再教育并劳动，直到1975年。",
+    "evidence": "Authority says ‘sent for reeducation to the May Seventh Cadre School and labored there’; avoid strengthening this to criminal punishment."
+  },
+  {
+    "issue_id": "PR-BOOK01-007",
+    "id": "preface-s0020",
+    "category": "office title precision",
+    "old": "升任国家物价委员会和国家计划委员会财贸物价组负责人。",
+    "new": "升任国家物价委员会主任兼国家计划委员会财贸物价组组长。",
+    "evidence": "Authority identifies Cheng as director of both bodies; restore the office titles rather than the vague ‘负责人’."
+  },
+  {
+    "issue_id": "PR-BOOK01-008",
+    "id": "preface-s0022",
+    "category": "fidelity and rhetoric",
+    "old": "下放农村劳动改造。",
+    "new": "下放农村接受劳动再教育。",
+    "evidence": "Authority says ‘sent to the countryside for reeducation by labor’; avoid strengthening this to criminal punishment."
+  },
+  {
+    "issue_id": "PR-BOOK01-009",
+    "id": "preface-s0022",
+    "category": "fidelity and rhetoric",
+    "old": "1989年天安门流血事件后",
+    "new": "1989年天安门屠杀事件后",
+    "evidence": "Authority explicitly says ‘In the aftermath of the Tiananmen massacre’; preserve the author’s wording without euphemistic weakening."
+  },
+  {
+    "issue_id": "PR-BOOK01-010",
+    "id": "preface-s0024",
+    "category": "institution name",
+    "old": "中国科学院经济研究所副研究员",
+    "new": "中国社会科学院经济研究所副研究员",
+    "evidence": "Authority says ‘Chinese Academy of Social Sciences (CASS)’."
+  },
+  {
+    "issue_id": "PR-BOOK01-011",
+    "id": "preface-s0024",
+    "category": "syntax and chronology",
+    "old": "1989年至2004年去世，一直担任",
+    "new": "自1989年起至2004年逝世，一直担任",
+    "evidence": "Authority says ‘From 1989 until his death in 2004’; repair the Chinese chronology."
+  },
+  {
+    "issue_id": "PR-BOOK01-012",
+    "id": "preface-s0030",
+    "category": "institution localization",
+    "old": "University of Oxford",
+    "new": "牛津大学",
+    "evidence": "Use the established mainland Chinese name for the institution."
+  },
+  {
+    "issue_id": "PR-BOOK01-013",
+    "id": "preface-s0032",
+    "category": "institution localization",
+    "old": "Princeton University、Johns Hopkins University及Atlantic Commission",
+    "new": "普林斯顿大学、约翰斯·霍普金斯大学及大西洋委员会",
+    "evidence": "Use established Chinese names in running prose while retaining original-language bibliography separately."
+  },
+  {
+    "issue_id": "PR-BOOK01-014",
+    "id": "preface-s0034",
+    "category": "event and institution localization",
+    "old": "莫干山中青年经济科学工作者讨论会",
+    "new": "莫干山中青年经济科学工作者学术讨论会",
+    "evidence": "Use the established Chinese event name consistently."
+  },
+  {
+    "issue_id": "PR-BOOK01-015",
+    "id": "preface-s0034",
+    "category": "institution localization",
+    "old": "University of Oxford",
+    "new": "牛津大学",
+    "evidence": "Use the established mainland Chinese name for the institution."
+  },
+  {
+    "issue_id": "PR-BOOK01-016",
+    "id": "preface-s0036",
+    "category": "established event name",
+    "old": "莫干山中青年经济科学工作者讨论会",
+    "new": "莫干山中青年经济科学工作者学术讨论会",
+    "evidence": "Use the established Chinese event name consistently."
+  },
+  {
+    "issue_id": "PR-BOOK01-017",
+    "id": "preface-s0040",
+    "category": "event and institution localization",
+    "old": "莫干山中青年经济科学工作者讨论会",
+    "new": "莫干山中青年经济科学工作者学术讨论会",
+    "evidence": "Use the established Chinese event name consistently."
+  },
+  {
+    "issue_id": "PR-BOOK01-018",
+    "id": "preface-s0040",
+    "category": "institution localization",
+    "old": "Columbia University",
+    "new": "哥伦比亚大学",
+    "evidence": "Use the established mainland Chinese name for the institution."
+  }
+]

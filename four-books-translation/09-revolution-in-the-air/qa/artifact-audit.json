@@ -1,0 +1,41 @@
+{
+  "docx": {
+    "xml_parts": 76,
+    "xml_parse_failures": [],
+    "has_footnotes_part": true,
+    "footnote_references": 426,
+    "footnote_definitions": 426,
+    "reference_ids_continuous": true,
+    "definition_ids_continuous": true,
+    "reference_ids_contiguous": true,
+    "definition_ids_contiguous": true,
+    "footnote_start": 1,
+    "reference_definition_ids_equal": true,
+    "footnote_paragraphs_max": 1,
+    "keep_lines_missing_ids": [],
+    "longest_footnote_chars": 801,
+    "longest_footnote_id": 3,
+    "has_toc_field": true,
+    "has_index_field": true,
+    "has_xe_fields": false,
+    "core_metadata_text": "�����еĸ�������ʮ�����������ת��������ë�����С��������� ��������ѧר�������뱾 ����˶�,��������,�¹��������˶�,����,ë��,�С������� 1 2026-08-09T00:00:00Z 2026-08-09T00:00:00Z"
+  },
+  "pdf": {
+    "pages": 394,
+    "page_sizes_pt": [
+      [
+        481.89,
+        680.287
+      ]
+    ],
+    "searchable_pages": 394,
+    "total_text_chars": 419996,
+    "placeholder_hits": [],
+    "link_annotations": 852,
+    "broken_link_annotations": [],
+    "outline_top_level": 29,
+    "encrypted": false
+  },
+  "passed": true,
+  "failures": []
+}

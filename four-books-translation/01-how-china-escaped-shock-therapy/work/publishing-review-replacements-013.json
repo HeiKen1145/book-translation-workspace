@@ -1,0 +1,10 @@
+[
+  {
+    "issue_id": "PR-BOOK01-059",
+    "id": "1-s0039",
+    "category": "target-language original restoration",
+    "old": "物藏则重，发则轻，散则多。……散则轻，聚则重。",
+    "new": "物藏则重，发则轻。……散则轻，聚则重。",
+    "evidence": "Restore the verified originals while preserving the English quotation’s scope; the source does not quote ‘散则多’, so that clause must not be silently added."
+  }
+]
